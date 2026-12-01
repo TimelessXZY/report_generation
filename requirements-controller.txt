@@ -1,0 +1,7 @@
+# Supplement to the existing conda hf-env. CUDA-enabled torch 2.5.1 is inherited.
+# The BGE checkpoint must be safetensors with this Transformers version.
+transformers==4.56.2
+peft==0.18.1
+accelerate==1.1.1
+Flask==3.0.3
+Werkzeug==3.0.6

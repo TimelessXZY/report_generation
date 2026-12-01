@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>区域国别学报告生成系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <div class="brand">
+            <span class="brand-mark">RG</span>
+            <div class="brand-text">
+                <h1>区域国别学报告生成系统</h1>
+                <p>早报段落检索 · 多角色论证 · 澎湃文风控制写作</p>
+            </div>
+        </div>
+        <div class="header-stats" id="header-stats">
+            <div class="stat-pill" id="es-status">
+                <span class="dot dot-idle"></span>
+                <span class="stat-text">正在连接 Elasticsearch…</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="layout">
+        <!-- 数据概览 -->
+        <section class="overview">
+            <div class="stat-card">
+                <div class="stat-icon">📰</div>
+                <div class="stat-body">
+                    <div class="stat-value" id="article-count">—</div>
+                    <div class="stat-label">文章数量</div>
+                    <div class="stat-sub" id="article-index">article index</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📑</div>
+                <div class="stat-body">
+                    <div class="stat-value" id="paragraph-count">—</div>
+                    <div class="stat-label">段落数量</div>
+                    <div class="stat-sub" id="paragraph-index">paragraph index</div>
+                </div>
+            </div>
+            <div class="stat-card stat-card-meta">
+                <div class="stat-body">
+                    <div class="stat-meta-row"><span>ES 服务</span><b id="es-endpoint">—</b></div>
+                    <div class="stat-meta-row"><span>连接状态</span><b id="es-connected">—</b></div>
+                    <button class="btn btn-ghost btn-sm" id="refresh-stats">刷新统计</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 功能页签 -->
+        <nav class="tabs">
+            <button class="tab active" data-tab="report">📝 报告生成</button>
+            <button class="tab" data-tab="style">🎨 写作模版生成</button>
+            <button class="tab" data-tab="benchmark">📊 文风控制 Benchmark</button>
+        </nav>
+
+        <!-- 报告生成 -->
+        <section class="tab-panel active" id="panel-report">
+            <div class="panel-grid">
+                <div class="card control-card">
+                    <h2>生成配置</h2>
+                    <label class="field">
+                        <span>报告主题</span>
+                        <textarea id="report-query" rows="3" placeholder="例如：新加坡人工智能行业发展与前景"></textarea>
+                    </label>
+                    <label class="field">
+                        <span>报告风格</span>
+                        <select id="report-style">
+                            <option value="shelun">社论</option>
+                            <option value="gongwen">公文（规范调研报告）</option>
+                        </select>
+                    </label>
+                    <label class="field">
+                        <span>最终写作方式</span>
+                        <select id="report-writing-mode">
+                            <option value="lora">文风控制模型（澎湃社论 · LoRA v2）</option>
+                            <option value="api">API 模型（原 Plan–Write 流程）</option>
+                        </select>
+                    </label>
+                    <p class="hint" id="report-writing-hint">材料整理成结构化草稿后，由训练后的 LoRA v2 完成整篇社论。</p>
+                    <details class="advanced">
+                        <summary>高级参数</summary>
+                        <div class="advanced-grid">
+                            <label class="field">
+                                <span>检索段落数</span>
+                                <input type="number" id="report-size" value="200" min="20" max="1000">
+                            </label>
+                            <label class="field">
+                                <span>聚类 eps</span>
+                                <input type="number" id="report-eps" value="0.2" step="0.05" min="0.05" max="1">
+                            </label>
+                            <label class="field">
+                                <span>min_samples</span>
+                                <input type="number" id="report-min-samples" value="3" min="2" max="20">
+                            </label>
+                        </div>
+                    </details>
+                    <button class="btn btn-primary" id="btn-generate-report">开始生成报告</button>
+                    <p class="hint">生成涉及大模型多轮调用，通常需要数分钟，请耐心等待。</p>
+                </div>
+
+                <div class="card progress-card">
+                    <h2>生成进度</h2>
+                    <ol class="stage-list" id="stage-list"></ol>
+                    <div class="status-line" id="report-status-line">尚未开始</div>
+                    <details class="log-box">
+                        <summary>运行日志</summary>
+                        <pre id="report-logs"></pre>
+                    </details>
+                </div>
+            </div>
+
+            <!-- 观点文档 -->
+            <div class="card result-card" id="arguments-card" hidden>
+                <div class="result-head">
+                    <h2>观点生成文档</h2>
+                    <button class="btn btn-outline btn-sm" id="btn-download-arguments">下载 Word</button>
+                </div>
+                <p class="result-desc">各聚类的多角色观点与证据段落，可作为报告的论据来源。</p>
+                <div class="markdown-view" id="arguments-view"></div>
+            </div>
+
+            <!-- 最终报告 -->
+            <div class="card result-card" id="report-card" hidden>
+                <div class="result-head">
+                    <h2>最终报告</h2>
+                    <button class="btn btn-primary btn-sm" id="btn-download-report">下载 Word</button>
+                </div>
+                <div class="report-stats" id="report-final-stats"></div>
+                <div id="report-audit" class="hint" aria-live="polite"></div>
+                <details id="report-draft" hidden><summary>查看文风模型的结构化输入</summary><pre id="report-draft-view" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details>
+                <div class="markdown-view report-final" id="report-view"></div>
+            </div>
+        </section>
+
+        <!-- 写作模版生成 -->
+        <section class="tab-panel" id="panel-style">
+            <div class="panel-grid">
+                <div class="card control-card">
+                    <h2>模版配置</h2>
+                    <label class="field">
+                        <span>样本来源</span>
+                        <select id="style-source"><option value="">加载中…</option></select>
+                    </label>
+                    <label class="field">
+                        <span>或手动输入来源子目录名</span>
+                        <input type="text" id="style-source-manual" placeholder="例如：pengpai / zaobao">
+                    </label>
+                    <details class="advanced">
+                        <summary>高级参数</summary>
+                        <div class="advanced-grid">
+                            <label class="field">
+                                <span>最大文章数</span>
+                                <input type="number" id="style-max-articles" value="40" min="0" max="500">
+                            </label>
+                            <label class="field">
+                                <span>每篇字符上限</span>
+                                <input type="number" id="style-max-chars" value="1600" min="200" max="8000">
+                            </label>
+                            <label class="field">
+                                <span>温度</span>
+                                <input type="number" id="style-temperature" value="0.3" step="0.1" min="0" max="1">
+                            </label>
+                        </div>
+                    </details>
+                    <button class="btn btn-primary" id="btn-generate-style">生成写作模版</button>
+                    <p class="hint">样本根目录：<code id="style-root">—</code></p>
+
+                    <div class="template-list">
+                        <h3>已生成模版</h3>
+                        <ul id="template-list"></ul>
+                    </div>
+                </div>
+
+                <div class="card result-card" id="style-result-card">
+                    <div class="result-head">
+                        <h2>生成结果</h2>
+                        <button class="btn btn-outline btn-sm" id="btn-download-style" hidden>下载 Word</button>
+                    </div>
+                    <div class="status-line" id="style-status-line">尚未开始</div>
+                    <div class="markdown-view" id="style-view"></div>
+                </div>
+            </div>
+        </section>
+        {% include 'benchmark.html' %}
+    </main>
+
+    <footer class="app-footer">报告生成系统 · Web 可视化界面</footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

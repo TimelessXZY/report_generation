@@ -1,0 +1,66 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>报告生成系统：专家反馈与规则记忆方案</title><style>body{max-width:1060px;margin:40px auto;padding:0 22px;color:#182b39;background:#fafcfe;font:16px/1.85 system-ui}h1,h2,h3{line-height:1.4}h2{margin-top:40px;border-bottom:1px solid #c8d7e4;padding-bottom:10px}table{border-collapse:collapse;width:100%;background:white}td,th{border:1px solid #c8d7e4;padding:12px;text-align:left;vertical-align:top}pre{background:#eaf0f5;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere}a{color:#096a91}.callout{background:#e9f5f1;padding:20px;border-left:4px solid #278770}small{color:#566c7a}code{overflow-wrap:anywhere}</style>
+<h1>专家改一次，后续任务能够记住：设计与原型验证</h1><p>项目：xzy_ReportGenerate · 2026-11-06 · 范围：方案设计、独立交互原型、真实 API 小规模试验。</p>
+<div class="callout"><strong>建议：持久化专家审核节点 + 经专家确认的规则记忆 + 生成后复核。</strong><p>无需立即重新训练 LoRA，也无需迁移整个框架。专家修改首先更新当前任务的结构化观点；只有明确确认的可复用规则才进入长期记忆。下一任务按项目、阶段和主题召回规则，约束观点提出、质询和修订，再进行违规检查。</p><p>已经实现独立原型和测试。正式 5000 端口主系统尚未接入专家审核节点，生产 pipeline 与模型权重没有修改。下文区分已验证能力与下一阶段工程工作。</p></div>
+<h2>1. 调研结论与技术选择</h2>
+<table><tr><th>方案</th><th>能解决什么</th><th>本系统的选择</th></tr><tr><td>LangGraph interrupt / checkpoint</td><td>保存节点状态、等待人类输入、恢复执行。文档提醒恢复会重新执行被中断节点的部分代码，需要控制副作用。</td><td>借鉴持久化检查点和恢复语义。当前 Flask + 自定义工作流可用数据库状态机实现，不为此整体迁移 LangGraph。</td></tr><tr><td>LangGraph 长期记忆分类</td><td>区分事实记忆、经历记忆和程序性规则；跨线程记忆使用 namespace 隔离。</td><td>规则存独立表，修改前后快照保留为案例。事实更新保留时间与来源，不当作永久通用规则。</td></tr><tr><td>Reflexion</td><td>通过语言反馈和经验记忆改善后续尝试，无需修改模型权重。</td><td>借鉴“反馈→可复用经验→下一次调用”。专家确认优先于模型自我反思，不能把自评当事实。</td></tr><tr><td>Mem0</td><td>提取、整合和检索跨会话记忆。</td><td>可作为未来记忆抽取/检索层候选；不能替代审核状态机、专家权限、规则冲突处理和证据核验。小规模先用 SQLite，便于追溯。</td></tr><tr><td>持续 SFT / DPO</td><td>积累稳定反馈后把习惯写入参数。</td><td>不作为第一步。单次修订要即时生效且可撤销，用外部记忆更合适；足够多高质量记录后再评估训练。</td></tr></table>
+<p>来源（本次实际读取的官方文档/论文；论文中的公开实验结果不代表本系统效果）：</p><ul><li><a href="https://docs.langchain.com/oss/python/langgraph/interrupts">LangGraph — Interrupts</a></li><li><a href="https://docs.langchain.com/oss/python/langgraph/memory">LangGraph — Memory overview</a></li><li><a href="https://arxiv.org/abs/2303.11366">Reflexion: Language Agents with Verbal Reinforcement Learning</a></li><li><a href="https://arxiv.org/abs/2504.19413">Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory</a></li></ul>
+<h2>2. 当前代码与需要解决的衔接问题</h2>
+<ul><li><code>tweet_clustering_report_clean.py::generate_report</code>：检索、聚类后调用 <code>run_agentic_report_game</code>；<code>arguments_ready</code> 仅通知页面，不暂停执行，随后立即进入 <code>PlanWriteAgent.generate</code>。</li><li><code>modules/agentic_report/workflow.py</code>：多角色观点→质询修订→事实裁判→观点筛选→聚类摘要→全篇规划。最适合在全局观点筛选后、最终摘要/规划定稿前加入专家审核。</li><li><code>webapp/services/report_service.py::JobManager</code>：单线程执行队列，任务保存在内存。不能让该线程用等待事件长时间等专家，否则后续用户任务全部堵塞。</li><li>写作同时使用 <code>claims</code>、<code>final_clusters</code> 和 <code>editorial_plan</code>。只修改 Markdown 会导致文章继续采用旧观点；审核后必须重算受影响的摘要和规划，并更新事实核验结果。</li><li><code>GameResult.to_debug_dict()</code> 会截断证据文本、聚类摘要等字段。它适合调试，不足以作为可恢复检查点，需新增无截断且带 schema_version 的完整序列化。</li></ul>
+<h2>3. 目标交互和数据流程</h2>
+<pre>用户 query
+  → 检索原始证据 → 聚类
+  → 按项目/阶段/主题召回已确认规则（冻结本任务的规则版本）
+  → 多角色观点 → 质询修订 → 事实裁判 → 筛选
+  → 规则复核
+  → 持久化检查点：awaiting_review，释放执行队列
+  → 专家查看观点、证据、问题提示和生效规则
+      修改 / 删除 / 新增观点 + 修改原因
+      本次生效 / 提议长期规则（可编辑内容和范围）
+  → 确认 → 原子保存观点修订、事件和确认的规则
+  → 重新核验有变化的观点
+      有未解决问题：needs_revision，返回专家
+      通过：重建摘要、全篇规划 → 加入写作队列
+  → API 写作 或 无风格草稿整理 → LoRA 写作
+  → 最终事实、覆盖及规则复核 → 报告
+
+下一任务：加载已经确认的适用规则；不需要重训模型，也不需要附带整段历史对话。</pre>
+<p>页面采用“左侧证据、右侧观点”的审核工作台。每条观点保留稳定 ID，显示角色、证据引用、修订差异与原因。删除观点只影响该条；从删除动作不能自动推断“以后永远不能讨论这一主题”。新增事实必须附来源并走证据检查。审核人与时间写入记录。</p>
+<h2>4. 记什么、不自动泛化什么</h2>
+<table><tr><th>专家动作</th><th>处理方式</th><th>适用边界</th></tr><tr><td>把“相关证明因果”改成“尚不能确定因果”</td><td>候选推理规则：没有因果识别证据不得作确定性因果断言。</td><td>可以申请项目通用；明确允许有充分因果证据时作判断。</td></tr><tr><td>把“计划已见效”改成“尚待实施”</td><td>区分拟议、实施中、已完成和效果评估；生成与核验时检查。</td><td>可复用的证据规则；具体计划状态仍从当次检索获取。</td></tr><tr><td>要求解释分为事实、推断、建议</td><td>观点阶段的结构规则，可确定性检查三个字段/标签。</td><td>只约束观点，不要求最终社论保留这些标签，以保持现有 LoRA 输入分布。</td></tr><tr><td>更正某国某年的统计数字</td><td>保存事实修订、来源、时间和当前案例；重新检索核实。</td><td>不转成永久事实，不覆盖未来最新材料。</td></tr><tr><td>要求本次删去某个政策观点</td><td>本次观点删除与原因进入案例记录。</td><td>除非专家明确确认，否则不成为跨任务立场禁令。</td></tr></table>
+<p>建议每条候选规则包含：instruction、触发条件、反例/例外、project_id、topic_scope、stage、来源 feedback_event_id、reviewer、版本、状态、有效期。避免“牢记下次注意”这种不可检验的空泛规则。</p>
+<p>后续自动提炼接口输入原观点、修改后观点、原因、相关证据；输出候选规则及适用范围，默认 <code>candidate</code>。专家确认后才变为 <code>active</code>。当前原型由专家直接填写/确认规则，未实现自动抽取模型，避免把抽取准确率与存储功能混为一谈。</p>
+<h2>5. 持久化、检索、冲突与撤销</h2>
+<p>原型使用 SQLite：<code>reviews</code> 保存审核状态，<code>events</code> 保存修改前后快照，<code>rules</code> 保存规则。事务同时提交当前观点和记忆；版本不符返回 409，防止覆盖另一位专家的结果。关闭进程后重开仍可读取。原型同项目、同 key、同主题列表的新规则会替代旧版本；这仅是显式替代机制，不是语义矛盾识别。</p>
+<p>初期规则少，先做项目/阶段/有效期硬过滤，再主题匹配，最多召回 5 条，限制提示词长度。原型采用主题关键词匹配、2400 字符预算；不声称能处理同义词和语义冲突。规则增加后再使用现有 BGE/ES 做语义召回与重排，但项目范围、生命周期和权限必须先过滤。</p>
+<p>建议优先级：证据与可核验事实约束 → 当前专家明确要求 → 项目已确认规则 → 普通写作偏好。当前要求与事实冲突时显示冲突并请求核查，不能靠“高优先级”覆盖事实。对矛盾规则给出冲突提示，由专家选择版本。撤销规则后新任务不再调用；已启动任务持有版本快照，需要明确“重新生成”才刷新，保证结果可追溯。</p>
+<p>案例记忆保留“之前错在哪里、怎么改、为什么”。后续最多检索少量相关案例作为示例，案例里的事实不能作为新任务事实来源。第一版只召回规则，避免把历史事实混入新文章。</p>
+<h2>6. 正式集成的接口与状态机</h2>
+<table><tr><th>接口（设计）</th><th>用途</th></tr><tr><td>POST /api/report/generate，增加 expert_review</td><td>默认保持原自动模式；专家模式进入审核节点。</td></tr><tr><td>GET /api/report/{id}/review</td><td>返回完整观点、证据、版本、规则快照与检查问题。</td></tr><tr><td>POST /api/report/{id}/review/draft</td><td>保存审核草稿，不触发继续写作。</td></tr><tr><td>POST /api/report/{id}/review/approve</td><td>提交 expected_revision、观点操作、原因、确认规则和幂等键。</td></tr><tr><td>GET /api/expert-memory 与 POST /api/expert-memory/{id}/revoke</td><td>查看规则、来源、范围、生效版本及撤销。</td></tr></table>
+<pre>running_arguments → awaiting_review → validating_review
+  → needs_revision → awaiting_review
+  → queued_writing → writing → succeeded
+异常 → failed（保留检查点，允许重试）</pre>
+<p>把当前 generate_report 拆为 prepare_arguments 与 finish_report。前者结束时返回并释放单 worker；确认后通过持久化 outbox 入队，后台 worker 原子领取写作任务。服务重启恢复 queued 状态，不重复触发正在确认的任务。不要在 arguments_ready 回调中阻塞等用户，也不要仅靠内存事件恢复任务。</p>
+<p>正式检查点必须保留 query、writing_mode、检索证据完整文本与来源、cluster_results、完整 GameResult、审核版本、生成配置和规则版本。更新观点后使旧 FactVerdict 失效并重新核验；清除被删除观点在摘要、规划中的残留；两种写作模式均从同一批准版本构建材料。</p>
+<p>接入点建议：给工作流传可选 expert_context，使用每任务独立的 RuleAwareLLM 包装观点提出、质询和修订调用；事实裁判接收规则作为附加核验条件，不能豁免证据要求。避免修改共享 llm 实例的 system prompt，否则并发用户会相互影响。无规则时包装器原样转发调用，维持原接口。</p>
+<h2>7. 已完成原型与测试结果</h2>
+<p>代码目录：<code>experiments/expert_memory/</code>。交互原型包含模拟证据、修改/删除/新增观点、填写原因、确认记忆、跨任务召回、查看和撤销规则。支持刷新恢复审核结果。界面没有接入主系统，也没有把模拟规则写入正式任务。</p>
+<table><tr><th>检查</th><th>结果与解释</th></tr><tr><td>12 项自动测试</td><td>全部通过：显式记忆、重开数据库、项目/主题隔离、重复确认与版本冲突、错误证据回滚、规则错误整笔回滚、撤销、替代版本、过期输入拒绝、调用兼容性、审查异常保守处理、HTTP 提交。</td></tr><tr><td>浏览器交互</td><td>修改、删除、确认、记忆召回、刷新持久化、不相关主题排除、撤销通过；桌面和 390px 手机宽度无横向溢出，无 JavaScript 页面错误。</td></tr><tr><td>真实生成试验：6 次调用</td><td>使用项目配置的 Qwen/Qwen2.5-72B-Instruct API，调用现有 MultiRoleDebate.propose_claims，单角色、每主题每条件一次，temperature=0。模拟人工智能主题专家修订后，在教育、港口、养老三个新主题对比。</td></tr><tr><td>可自动度量的结构遵循</td><td>无记忆：0/3 案例所有观点同时包含事实/推断/建议标签；有记忆：3/3。证明规则可跨任务传递并改变可观测输出，不等于事实准确率提升到 100%。</td></tr><tr><td>语义问题</td><td>有记忆输出仍出现对制度障碍、外部依赖的缺乏证据的推断。港口案例仍将同期改善表述为“试点显示环境效益”。提示词记忆不能保证不重犯。</td></tr><tr><td>3 次追加规则审查</td><td>三个案例均被标记 needs_expert_review，返回问题与建议，未自动覆盖原文或放行。人工检查发现教育案例的“拟议措施已见效”问题标签不够准确，部分港口修订建议仍保留被指出的无依据推断，因此裁判输出不能自动视为正确。</td></tr></table>
+<p><strong>验证结论：</strong>持久化、范围控制、规则跨任务调用、专家审核和保守拦截机制可运行；“只注入规则就能可靠消除语义错误”的假设未通过。推荐方案必须保留专家复核，并针对规则定义可执行的检查项。生成和审查使用相同模型，有相关错误风险，不能把模型自评当独立质量结论。本实验未验证完整检索到 LoRA/API 成文链路，也未验证多人身份权限、服务重启后自动恢复写作或长期效果。</p>
+<h2>8. 下一阶段实施与验收</h2>
+<ol><li><strong>先接审核节点：</strong>拆分 pipeline，完整检查点与队列恢复，审核 UI/API，批准观点重建摘要/规划，原自动模式默认保持。两种 writer 分别做集成回归。</li><li><strong>再接记忆：</strong>候选规则提炼与人工确认、主题范围、版本撤销、冲突提示、召回和审计。规则注入观点提出与修订，规则检查合并到已有裁判以控制额外延迟。</li><li><strong>最后扩展验证：</strong>准备不少于 30 个跨主题案例，分别测试无记忆、规则提示、规则+检查三个条件；每例多次生成。专家盲评同类问题复发率、误拦截率、规则误用率、人工修改耗时，并记录延迟。原型三例不是统计显著性证明。</li></ol>
+<p>关键回归：拒绝/删除观点不再出现在最终材料；修改得到两种 writer 一致采用；没有规则时调用行为不变；等待审核不占用执行 worker；重复确认只启动一次写作；服务重启能恢复；撤销后新任务不召回；不相关任务不受影响；自动检查失败必须显式显示，不能默默放行。再用已有 benchmark 检查内容覆盖和文风评分是否退化。</p>
+<p>原型目前是单用户实验，reviewer 为手工标记；正式多人服务需接入真实登录身份和项目权限。长期存储建议 PostgreSQL；初期单机 SQLite 足以验证。无需新增向量数据库或立刻引入一套多 agent 框架。</p>
+<h2>9. 复现与文件索引</h2>
+<pre>cd /home/admin2024/repos/xzy_ReportGenerate
+# 独立交互原型，默认只监听本机 5013
+.venv/bin/python -m experiments.expert_memory.demo
+# 功能回归
+.venv/bin/python -m unittest discover -s tests -p test_expert_memory.py -v
+# 浏览器验证（base Python 中已安装 Playwright）
+python -m experiments.expert_memory.browser_check
+# 以下两项会真实调用配置中的 API
+.venv/bin/python -m experiments.expert_memory.experiment
+.venv/bin/python -m experiments.expert_memory.audit_experiment</pre>
+<ul><li>core.py：事务审核、规则存储/召回、调用适配器、审查门控。</li><li>demo.py / templates/review.html：独立交互原型；/design 返回本文。</li><li>experiment.py / audit_experiment.py：真实模型对照和后置审查。</li><li>tests/test_expert_memory.py：功能与故障路径测试。</li><li>reports/validation/expert_memory/live_results.json：完整生成原文、规则与条件。</li><li>reports/validation/expert_memory/audit_results.json：完整审查输出，包括未完全解决的问题。</li><li>reports/validation/expert_memory/tests.log、browser.log、review-*.png：测试证据。</li></ul>
+</html>

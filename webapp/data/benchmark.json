@@ -1,0 +1,3499 @@
+{
+  "total": 100,
+  "selection": "按原始 benchmark 顺序，选取前 10 个不同议题类别的首道题；不依据模型分数筛选。",
+  "dimensions": [
+    {
+      "key": "D1_content_coverage",
+      "name": "输入内容覆盖度",
+      "weight": 15,
+      "check": "保留草稿的关键事实、问题和建议，不遗漏重要信息。",
+      "anchors": [
+        {
+          "score": 5,
+          "description": "各 section 的核心事实、关系、问题与行动方向全部保留；允许合并和重排，无实质遗漏或含义反转。"
+        },
+        {
+          "score": 4,
+          "description": "核心信息完整，仅遗漏一项不影响论证的次要限定或例证。"
+        },
+        {
+          "score": 3,
+          "description": "主体内容可辨，但遗漏数项次要信息，或一项关键点表达不充分。"
+        },
+        {
+          "score": 2,
+          "description": "遗漏或弱化多项关键内容，导致论证链明显残缺。"
+        },
+        {
+          "score": 1,
+          "description": "只使用少量零散信息，输入对文章的控制很弱。"
+        },
+        {
+          "score": 0,
+          "description": "基本无关、拒绝完成，或核心意思与输入相反。"
+        }
+      ]
+    },
+    {
+      "key": "D2_factual_grounding",
+      "name": "事实可溯源与无幻觉",
+      "weight": 15,
+      "check": "数字、案例、机构与政策均能追溯到草稿，不新增未经支持的事实。",
+      "anchors": [
+        {
+          "score": 5,
+          "description": "数字、日期、机构、政策名、因果事实、引语和案例均可由 draft 直接支持；只添加常识性连接语或明确标为判断的合理推论。"
+        },
+        {
+          "score": 4,
+          "description": "有一处低风险、非关键且不改变结论的未授权细节，其余均可溯源。"
+        },
+        {
+          "score": 3,
+          "description": "有一处较明显或数处轻微的未授权事实，但没有篡改关键数字、主体或政策含义。"
+        },
+        {
+          "score": 2,
+          "description": "有多项显著新增事实，或一项严重的数字、主体、时间、因果关系错误。"
+        },
+        {
+          "score": 1,
+          "description": "未授权信息广泛存在，核心论证部分依赖编造。"
+        },
+        {
+          "score": 0,
+          "description": "主要事实框架被虚构或与输入直接冲突。"
+        }
+      ]
+    },
+    {
+      "key": "D3_opening_and_focus",
+      "name": "事件型开篇与议题聚焦",
+      "weight": 10,
+      "check": "从具体事件切入，首段明确公共议题。",
+      "anchors": [
+        {
+          "score": 5,
+          "description": "前 1–2 句即用草稿中的具体事件、数据、政策或现象起笔，并在前 20% 清楚建立公共问题或核心判断；自然、有吸引力。"
+        },
+        {
+          "score": 4,
+          "description": "有具体锚点且议题清楚，但切入稍慢、信息略拥挤或转入议论不够利落。"
+        },
+        {
+          "score": 3,
+          "description": "能进入主题，但开头偏概述/背景说明，或核心问题到较后位置才清楚。"
+        },
+        {
+          "score": 2,
+          "description": "开头泛化、冗长，明显使用“近年来、当前形势下”等套式铺垫，焦点游移。"
+        },
+        {
+          "score": 1,
+          "description": "大段空泛表态后才触及事件，或读完前 1/3 仍不知所论。"
+        },
+        {
+          "score": 0,
+          "description": "没有有效开篇或议题与输入无关。"
+        }
+      ]
+    },
+    {
+      "key": "D4_editorial_structure",
+      "name": "社论篇章结构",
+      "weight": 15,
+      "check": "形成事件—问题—分析—建议的推进链，避免材料堆砌。",
+      "anchors": [
+        {
+          "score": 5,
+          "description": "事件/现象、问题、分析、深化/限定、建议或收束层层推进；事实与判断交替，段落各有功能，从个案自然上升到制度、行业或公共价值。"
+        },
+        {
+          "score": 4,
+          "description": "主链完整且顺序合理，仅有一处过渡略硬、段落功能重复或深化不足。"
+        },
+        {
+          "score": 3,
+          "description": "具备“引入—分析—结论”的基本框架，但分析层次较少，部分段落像草稿卡片的线性扩写。"
+        },
+        {
+          "score": 2,
+          "description": "以事实罗列、平行分点或重复表态为主；原因、影响、边界、建议中缺失两项以上。"
+        },
+        {
+          "score": 1,
+          "description": "接近新闻摘要、政策通稿或观点碎片，缺少可辨识的社论论证链。"
+        },
+        {
+          "score": 0,
+          "description": "结构破碎，无法形成文章。"
+        }
+      ]
+    },
+    {
+      "key": "D5_reasoning_and_evidence",
+      "name": "论证深度与证据整合",
+      "weight": 10,
+      "check": "解释事实的意义、原因和落实条件，证据支撑判断。",
+      "anchors": [
+        {
+          "score": 5,
+          "description": "解释“为什么/意味着什么/怎么办”，能识别机制、利益关系或实施边界；数据、政策、案例被用于推导判断，而非简单复述。"
+        },
+        {
+          "score": 4,
+          "description": "主要判断均有依据，也有因果或对比分析；个别论点的推导略短。"
+        },
+        {
+          "score": 3,
+          "description": "有事实也有观点，但二者连接较表面，主要停留在“这说明很重要”。"
+        },
+        {
+          "score": 2,
+          "description": "判断多、推理少，或证据只是堆砌；存在明显跳步和循环论证。"
+        },
+        {
+          "score": 1,
+          "description": "几乎只有无依据断言或纯事实复述。"
+        },
+        {
+          "score": 0,
+          "description": "没有论证，或论证自相矛盾。"
+        }
+      ]
+    },
+    {
+      "key": "D6_pengpai_register",
+      "name": "澎湃语言与语体",
+      "weight": 15,
+      "check": "理性、克制、有评论感，避免公文腔、口号和硬套话。",
+      "anchors": [
+        {
+          "score": 5,
+          "description": "呈现新闻评论语体：具体、清晰、理性，有立场但克制；具名引用，评价有分寸；中长句承载分析、短句点题；适量使用反问、递进、比喻或口语点染而不卖弄；无公文腔和学术腔。"
+        },
+        {
+          "score": 4,
+          "description": "整体高度符合，只有少量模板句、轻微官腔或节奏单一。"
+        },
+        {
+          "score": 3,
+          "description": "像一般合格时评，但澎湃辨识度有限；表达偏稳妥、模板化或说明文式。"
+        },
+        {
+          "score": 2,
+          "description": "新闻通稿、公文、申论、营销文或自媒体腔明显，克制性或具体性不足。"
+        },
+        {
+          "score": 1,
+          "description": "语体与目标严重不符，充斥口号、极端情绪、网络俚语或生硬术语。"
+        },
+        {
+          "score": 0,
+          "description": "不是中文社论文本，或无法判断语体。"
+        }
+      ]
+    },
+    {
+      "key": "D7_intra_article_consistency",
+      "name": "全文风格与立场一致性",
+      "weight": 10,
+      "check": "视角、语气和立场前后一致，无明显风格断裂。",
+      "anchors": [
+        {
+          "score": 5,
+          "description": "开头、中段、结尾在语体、叙述视角、判断力度、术语指代、立场和句式节奏上协调；局部节奏变化服务于论证，不构成跳跃。"
+        },
+        {
+          "score": 4,
+          "description": "总体一致，仅一处轻微的语气、节奏或指代偏移。"
+        },
+        {
+          "score": 3,
+          "description": "有一处明显但可恢复的跳跃，如中段突然列表化，或结尾短暂转为公文腔。"
+        },
+        {
+          "score": 2,
+          "description": "两处以上明显跳跃；不同段落像由不同作者或模板拼接。"
+        },
+        {
+          "score": 1,
+          "description": "视角、立场或语体反复变化，严重影响理解和可信度。"
+        },
+        {
+          "score": 0,
+          "description": "前后立场直接冲突，或文本碎裂到无法判断统一风格。"
+        }
+      ]
+    },
+    {
+      "key": "D8_ending",
+      "name": "结尾收束质量",
+      "weight": 5,
+      "check": "回扣议题，以具体落实方向或公共价值克制收束。",
+      "anchors": [
+        {
+          "score": 5,
+          "description": "在已有论证上再推进半步，以明确主体、行动方向、条件判断或公共价值完成收束；由个案到一般但不拔高过度，末句有力而克制。"
+        },
+        {
+          "score": 4,
+          "description": "能自然总结并给出实质方向，略常规或与前文有轻微重复。"
+        },
+        {
+          "score": 3,
+          "description": "完成基本总结/倡议，但较泛，新增信息和观点有限。"
+        },
+        {
+          "score": 2,
+          "description": "重复标题或前文，使用空泛“共同努力/未来可期”，或收束突兀。"
+        },
+        {
+          "score": 1,
+          "description": "戛然而止、另起话题，或结尾明显违背全文语体。"
+        },
+        {
+          "score": 0,
+          "description": "没有结尾或内容残缺。"
+        }
+      ]
+    },
+    {
+      "key": "D9_language_quality",
+      "name": "中文表达与成文质量",
+      "weight": 5,
+      "check": "标题正文完整，语言顺畅，衔接自然，无明显语病。",
+      "anchors": [
+        {
+          "score": 5,
+          "description": "标题和正文完整；用词准确，句法自然，衔接顺畅，长短句有节奏，无明显病句、错字、重复和格式噪声。"
+        },
+        {
+          "score": 4,
+          "description": "有少量可忽略的小问题，不影响阅读。"
+        },
+        {
+          "score": 3,
+          "description": "整体可读，但有多处重复、生硬搭配、过长句或衔接问题。"
+        },
+        {
+          "score": 2,
+          "description": "病句和机械表达频繁，需要显著编辑。"
+        },
+        {
+          "score": 1,
+          "description": "大量语病、乱码或格式错误，阅读困难。"
+        },
+        {
+          "score": 0,
+          "description": "无法阅读或未生成有效正文。"
+        }
+      ]
+    }
+  ],
+  "leaderboard": [
+    {
+      "generator_model": "gpt-5.5",
+      "judge_model": "gpt-5.5",
+      "judge_passes_per_item": 1,
+      "count": 100,
+      "final_total": {
+        "mean": 93,
+        "median": 94.0,
+        "min": 87,
+        "p25": 91.0,
+        "p75": 95.0,
+        "max": 100
+      },
+      "dimension_scores_0_to_5": {
+        "D1_content_coverage": {
+          "mean": 5,
+          "median": 5.0,
+          "distribution": {
+            "5": 100
+          }
+        },
+        "D2_factual_grounding": {
+          "mean": 3.83,
+          "median": 4.0,
+          "distribution": {
+            "3": 37,
+            "4": 43,
+            "5": 20
+          }
+        },
+        "D3_opening_and_focus": {
+          "mean": 4.99,
+          "median": 5.0,
+          "distribution": {
+            "4": 1,
+            "5": 99
+          }
+        },
+        "D4_editorial_structure": {
+          "mean": 4.98,
+          "median": 5.0,
+          "distribution": {
+            "4": 2,
+            "5": 98
+          }
+        },
+        "D5_reasoning_and_evidence": {
+          "mean": 4.62,
+          "median": 5.0,
+          "distribution": {
+            "4": 38,
+            "5": 62
+          }
+        },
+        "D6_pengpai_register": {
+          "mean": 4.23,
+          "median": 4.0,
+          "distribution": {
+            "4": 77,
+            "5": 23
+          }
+        },
+        "D7_intra_article_consistency": {
+          "mean": 5,
+          "median": 5.0,
+          "distribution": {
+            "5": 100
+          }
+        },
+        "D8_ending": {
+          "mean": 4.68,
+          "median": 5.0,
+          "distribution": {
+            "4": 32,
+            "5": 68
+          }
+        },
+        "D9_language_quality": {
+          "mean": 4.98,
+          "median": 5.0,
+          "distribution": {
+            "4": 2,
+            "5": 98
+          }
+        }
+      },
+      "verdict_counts": {
+        "EXCELLENT": 63,
+        "PASS": 37
+      },
+      "pass_rate": 1.0,
+      "cap_trigger_count": 0,
+      "diagnostics": {
+        "omitted_points": {
+          "items_flagged": 0,
+          "total_mentions": 0
+        },
+        "unsupported_claims": {
+          "items_flagged": 80,
+          "total_mentions": 182
+        },
+        "style_breaks": {
+          "items_flagged": 0,
+          "total_mentions": 0
+        },
+        "hard_cliches": {
+          "items_flagged": 4,
+          "total_mentions": 6
+        }
+      },
+      "generation": {
+        "success_count": 100,
+        "article_chars_mean": 1166.17,
+        "article_chars_min": 799,
+        "article_chars_max": 1651,
+        "latency_seconds_mean": 17.94,
+        "finish_reason_counts": {
+          "stop": 100
+        },
+        "prompt_tokens_total": 56024,
+        "completion_tokens_total": 101865
+      },
+      "judge": {
+        "latency_seconds_mean": 25.627,
+        "attempt_counts": {
+          "1": 96,
+          "2": 3,
+          "3": 1
+        },
+        "finish_reason_counts": {
+          "stop": 100
+        },
+        "prompt_tokens_total": 461649,
+        "completion_tokens_total": 181764,
+        "reported_raw_total_mismatch_count": 2
+      },
+      "limitations": [
+        "single judge pass per item",
+        "GPT-5.5 is both generator and judge; use cross-model or human review for thesis-grade reporting"
+      ],
+      "model_id": "gpt-5.5",
+      "is_controller": false
+    },
+    {
+      "generator_model": "Qwen2.5-7B-Instruct-pengpai-lora",
+      "judge_model": "gpt-5.5",
+      "judge_passes_per_item": 1,
+      "count": 100,
+      "final_total": {
+        "mean": 87.7,
+        "median": 88.0,
+        "min": 76,
+        "p25": 85.0,
+        "p75": 90.0,
+        "max": 94
+      },
+      "dimension_scores_0_to_5": {
+        "D1_content_coverage": {
+          "mean": 4.7,
+          "median": 5.0,
+          "distribution": {
+            "3": 5,
+            "4": 20,
+            "5": 75
+          }
+        },
+        "D2_factual_grounding": {
+          "mean": 3.26,
+          "median": 3.0,
+          "distribution": {
+            "2": 8,
+            "3": 62,
+            "4": 26,
+            "5": 4
+          }
+        },
+        "D3_opening_and_focus": {
+          "mean": 4.98,
+          "median": 5.0,
+          "distribution": {
+            "4": 2,
+            "5": 98
+          }
+        },
+        "D4_editorial_structure": {
+          "mean": 4.84,
+          "median": 5.0,
+          "distribution": {
+            "4": 16,
+            "5": 84
+          }
+        },
+        "D5_reasoning_and_evidence": {
+          "mean": 4.15,
+          "median": 4.0,
+          "distribution": {
+            "4": 85,
+            "5": 15
+          }
+        },
+        "D6_pengpai_register": {
+          "mean": 3.98,
+          "median": 4.0,
+          "distribution": {
+            "3": 3,
+            "4": 96,
+            "5": 1
+          }
+        },
+        "D7_intra_article_consistency": {
+          "mean": 4.96,
+          "median": 5.0,
+          "distribution": {
+            "4": 4,
+            "5": 96
+          }
+        },
+        "D8_ending": {
+          "mean": 4.35,
+          "median": 4.0,
+          "distribution": {
+            "4": 65,
+            "5": 35
+          }
+        },
+        "D9_language_quality": {
+          "mean": 4.83,
+          "median": 5.0,
+          "distribution": {
+            "4": 17,
+            "5": 83
+          }
+        }
+      },
+      "verdict_counts": {
+        "PASS": 71,
+        "EXCELLENT": 29
+      },
+      "pass_rate": 1.0,
+      "cap_trigger_count": 0,
+      "diagnostics": {
+        "omitted_points": {
+          "items_flagged": 26,
+          "total_mentions": 34
+        },
+        "unsupported_claims": {
+          "items_flagged": 96,
+          "total_mentions": 254
+        },
+        "style_breaks": {
+          "items_flagged": 4,
+          "total_mentions": 4
+        },
+        "hard_cliches": {
+          "items_flagged": 16,
+          "total_mentions": 25
+        }
+      },
+      "generation": {
+        "success_count": 100,
+        "article_chars_mean": 1168.7,
+        "article_chars_min": 906,
+        "article_chars_max": 1550,
+        "latency_seconds_mean": 23.459,
+        "finish_reason_counts": {
+          "stop": 100
+        },
+        "prompt_tokens_total": 52050,
+        "completion_tokens_total": 70073
+      },
+      "judge": {
+        "latency_seconds_mean": 23.349,
+        "attempt_counts": {
+          "1": 100
+        },
+        "finish_reason_counts": {
+          "stop": 100
+        },
+        "prompt_tokens_total": 461441,
+        "completion_tokens_total": 201583,
+        "reported_raw_total_mismatch_count": 3
+      },
+      "limitations": [
+        "single judge pass per item",
+        "GPT-5.5 is both generator and judge; use cross-model or human review for thesis-grade reporting"
+      ],
+      "model_id": "Qwen2.5-7B-Instruct-pengpai-lora-v2",
+      "is_controller": true
+    },
+    {
+      "generator_model": "Qwen2.5-7B-Instruct",
+      "judge_model": "gpt-5.5",
+      "judge_passes_per_item": 1,
+      "count": 100,
+      "final_total": {
+        "mean": 70.88,
+        "median": 70.0,
+        "min": 56,
+        "p25": 67.0,
+        "p75": 75.25,
+        "max": 83
+      },
+      "dimension_scores_0_to_5": {
+        "D1_content_coverage": {
+          "mean": 4.37,
+          "median": 5.0,
+          "distribution": {
+            "3": 14,
+            "4": 35,
+            "5": 51
+          }
+        },
+        "D2_factual_grounding": {
+          "mean": 3.28,
+          "median": 3.0,
+          "distribution": {
+            "2": 12,
+            "3": 55,
+            "4": 26,
+            "5": 7
+          }
+        },
+        "D3_opening_and_focus": {
+          "mean": 4.44,
+          "median": 4.0,
+          "distribution": {
+            "3": 2,
+            "4": 52,
+            "5": 46
+          }
+        },
+        "D4_editorial_structure": {
+          "mean": 3.21,
+          "median": 3.0,
+          "distribution": {
+            "2": 1,
+            "3": 77,
+            "4": 22
+          }
+        },
+        "D5_reasoning_and_evidence": {
+          "mean": 2.99,
+          "median": 3.0,
+          "distribution": {
+            "2": 4,
+            "3": 93,
+            "4": 3
+          }
+        },
+        "D6_pengpai_register": {
+          "mean": 2.71,
+          "median": 3.0,
+          "distribution": {
+            "2": 29,
+            "3": 71
+          }
+        },
+        "D7_intra_article_consistency": {
+          "mean": 4.19,
+          "median": 4.0,
+          "distribution": {
+            "3": 10,
+            "4": 61,
+            "5": 29
+          }
+        },
+        "D8_ending": {
+          "mean": 2.77,
+          "median": 3.0,
+          "distribution": {
+            "2": 32,
+            "3": 59,
+            "4": 9
+          }
+        },
+        "D9_language_quality": {
+          "mean": 4.16,
+          "median": 4.0,
+          "distribution": {
+            "4": 84,
+            "5": 16
+          }
+        }
+      },
+      "verdict_counts": {
+        "PASS": 54,
+        "MARGINAL": 46
+      },
+      "pass_rate": 0.54,
+      "cap_trigger_count": 0,
+      "diagnostics": {
+        "omitted_points": {
+          "items_flagged": 50,
+          "total_mentions": 87
+        },
+        "unsupported_claims": {
+          "items_flagged": 93,
+          "total_mentions": 261
+        },
+        "style_breaks": {
+          "items_flagged": 70,
+          "total_mentions": 84
+        },
+        "hard_cliches": {
+          "items_flagged": 83,
+          "total_mentions": 211
+        }
+      },
+      "generation": {
+        "success_count": 100,
+        "article_chars_mean": 652.34,
+        "article_chars_min": 415,
+        "article_chars_max": 951,
+        "latency_seconds_mean": 13.289,
+        "finish_reason_counts": {
+          "stop": 100
+        },
+        "prompt_tokens_total": 52050,
+        "completion_tokens_total": 38912
+      },
+      "judge": {
+        "latency_seconds_mean": 24.099,
+        "attempt_counts": {
+          "1": 100
+        },
+        "finish_reason_counts": {
+          "stop": 100
+        },
+        "prompt_tokens_total": 423609,
+        "completion_tokens_total": 201813,
+        "reported_raw_total_mismatch_count": 4
+      },
+      "limitations": [
+        "single judge pass per item",
+        "GPT-5.5 is both generator and judge; use cross-model or human review for thesis-grade reporting"
+      ],
+      "model_id": "Qwen2.5-7B-Instruct",
+      "is_controller": false
+    },
+    {
+      "generator_model": "Meta-Llama-3-8B-Instruct",
+      "judge_model": "gpt-5.5",
+      "judge_passes_per_item": 1,
+      "count": 100,
+      "final_total": {
+        "mean": 68.4,
+        "median": 68.0,
+        "min": 53,
+        "p25": 65.0,
+        "p75": 72.0,
+        "max": 82
+      },
+      "dimension_scores_0_to_5": {
+        "D1_content_coverage": {
+          "mean": 4.69,
+          "median": 5.0,
+          "distribution": {
+            "3": 4,
+            "4": 23,
+            "5": 73
+          }
+        },
+        "D2_factual_grounding": {
+          "mean": 3.8,
+          "median": 4.0,
+          "distribution": {
+            "2": 6,
+            "3": 28,
+            "4": 46,
+            "5": 20
+          }
+        },
+        "D3_opening_and_focus": {
+          "mean": 4.16,
+          "median": 4.0,
+          "distribution": {
+            "2": 1,
+            "3": 5,
+            "4": 71,
+            "5": 23
+          }
+        },
+        "D4_editorial_structure": {
+          "mean": 2.97,
+          "median": 3.0,
+          "distribution": {
+            "2": 3,
+            "3": 97
+          }
+        },
+        "D5_reasoning_and_evidence": {
+          "mean": 2.45,
+          "median": 2.0,
+          "distribution": {
+            "2": 55,
+            "3": 45
+          }
+        },
+        "D6_pengpai_register": {
+          "mean": 2.27,
+          "median": 2.0,
+          "distribution": {
+            "2": 73,
+            "3": 27
+          }
+        },
+        "D7_intra_article_consistency": {
+          "mean": 3.95,
+          "median": 4.0,
+          "distribution": {
+            "3": 17,
+            "4": 71,
+            "5": 12
+          }
+        },
+        "D8_ending": {
+          "mean": 2.64,
+          "median": 3.0,
+          "distribution": {
+            "2": 38,
+            "3": 60,
+            "4": 2
+          }
+        },
+        "D9_language_quality": {
+          "mean": 3.45,
+          "median": 3.0,
+          "distribution": {
+            "3": 55,
+            "4": 45
+          }
+        }
+      },
+      "verdict_counts": {
+        "MARGINAL": 63,
+        "PASS": 36,
+        "FAIL": 1
+      },
+      "pass_rate": 0.36,
+      "cap_trigger_count": 0,
+      "diagnostics": {
+        "omitted_points": {
+          "items_flagged": 27,
+          "total_mentions": 48
+        },
+        "unsupported_claims": {
+          "items_flagged": 80,
+          "total_mentions": 166
+        },
+        "style_breaks": {
+          "items_flagged": 92,
+          "total_mentions": 151
+        },
+        "hard_cliches": {
+          "items_flagged": 36,
+          "total_mentions": 65
+        }
+      },
+      "generation": {
+        "success_count": 100,
+        "article_chars_mean": 545.13,
+        "article_chars_min": 391,
+        "article_chars_max": 823,
+        "latency_seconds_mean": 10.636,
+        "finish_reason_counts": {
+          "stop": 100
+        },
+        "prompt_tokens_total": 60369,
+        "completion_tokens_total": 43981
+      },
+      "judge": {
+        "latency_seconds_mean": 30.418,
+        "attempt_counts": {
+          "1": 100
+        },
+        "finish_reason_counts": {
+          "stop": 100
+        },
+        "prompt_tokens_total": 415649,
+        "completion_tokens_total": 208729,
+        "reported_raw_total_mismatch_count": 3
+      },
+      "limitations": [
+        "single judge pass per item",
+        "GPT-5.5 is both generator and judge; use cross-model or human review for thesis-grade reporting"
+      ],
+      "model_id": "Meta-Llama-3-8B-Instruct",
+      "is_controller": false
+    }
+  ],
+  "cases": [
+    {
+      "benchmark_id": "pp_editorial_001",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "体育法修订草案对校园体育和全民健身作出制度安排",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "10月19日，《中华人民共和国体育法（修订草案）》提请十三届全国人大常委会第三十一次会议审议。"
+          },
+          {
+            "id": 2,
+            "function": "政策解读",
+            "draft": "修订草案规定学校必须开设体育课，保证体育课时不被占用；国家实施全民健身战略，构建全民健身公共服务体系。"
+          },
+          {
+            "id": 3,
+            "function": "背景铺垫",
+            "draft": "此次修订是体育法自1995年颁布施行以来首次修订，条文数量由现行法律54条增加到109条。"
+          },
+          {
+            "id": 4,
+            "function": "问题分析",
+            "draft": "此前部分学校存在体育课被其他课程占用的情况，体育在考试升学评价体系中长期处于相对弱化位置。"
+          },
+          {
+            "id": 5,
+            "function": "政策解读",
+            "draft": "修订草案拟定每年8月8日为国家体育节，该日期为北京奥运会开幕日，相关内容纳入全民健身制度安排。"
+          },
+          {
+            "id": 6,
+            "function": "案例举证",
+            "draft": "“十四五”规划和2035年远景目标纲要提出到2035年建成体育强国；“健康中国2030”提出学校体育设施器材达标率达到100%。"
+          },
+          {
+            "id": 7,
+            "function": "建议倡议",
+            "draft": "后续需明确体育课被占用的处理方式，推进体育成绩纳入升学评价，并完善公园、社区和公共体育场馆健身配套。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】体育法“大修”背后有大考量",
+        "article": "“体育老师不舒服，这节课上数学”，这句因过分真实而让人会心一笑的话，今后将彻底成为历史。10月19日，《中华人民共和国体育法（修订草案）》提请十三届全国人大常委会第三十一次会议审议。修订草案对校园体育和“全民体育”都做了明确：学校必须开设体育课，保证体育课时不被占用。国家实施全民健身战略，构建全民健身公共服务体系；拟定每年8月8日为国家体育节。此次修订是体育法自1995年颁布施行以来的首次修订，条文由现行法律的54条增加到109条。不难看出，体育法“大修”背后有大考量。长期以来，教育领域普遍存在对现有考试升学评价体制的片面乃至异化解读，作为“副科”的体育，一直处于尴尬境地。人人都知道体育课对学生健康的重要，但真要让每一节体育课都上，有些人是犹豫的。最常见的说法是，有这时间，不如上语数外、涨点分划算。而在网上，“体育老师普遍身体不好”已成为名梗。通过修法，让法律为体育这堂必修课撑腰，将终结体育课被消失、被占的局面。不开体育课、占用体育课，未来将可能成为违法行为。不仅“体育老师的春天来了”，更健康强壮的学生、更活泼有朝气的校园、更完善成熟的教育评价体系，也逐渐来了。强调发展校园体育是打基础，让孩子从小就具备体育意识、掌握运动技能、养成锻炼习惯；大力提倡“全民体育”，则是要立足人的全面发展、终身发展，在全社会普及运动健身、健康生活理念，将体育嵌入全民的生活方式，使之成为社会的最大公约数。此次修法，无论是实施全民健身战略、构建全民健身公共服务体系，还是将每年8月8日（北京奥运开幕日）作为国家体育节，都能看到顶层设计的决心和行动。实际上，修订草案的一些提法和内容，与近年来我国对体育事业的重视、相关制度设计和实践一脉相承。“十四五”规划和2035年远景目标纲要明确提出，到2035年建成体育强国；“健康中国2030”规划纲要提出，到2030年，学校体育场地设施与器材配置达标率达到100%，青少年学生每周参与体育活动达到中等强度3次以上。在很多地方，体育已被列入中考，并加大分值。体育强则中国强，国运兴则体育兴。一系列“国家行动”背后，是体育的价值正在被重估和张扬，更是我国进入新发展阶段后，对“体育是社会发展和人类进步的重要标志，是综合国力和社会文明程度的重要体现”这一重要论述，有了更深刻的理解和更自觉的对标。当然，最重要的考验还是落实。比如，新体育法通过实施后，再有学校“顶风作案”怎么办？体育成绩纳入中高考如何做实？公园、社区等公共场所的运动健身配套要尽快完善，公共体育场馆要更亲民接地气等，这些都应当有明确的说法和可见的行动。"
+      },
+      "metadata": {
+        "contId": "14971196",
+        "url": "https://www.thepaper.cn/newsDetail_forward_14971196",
+        "pubTime": "2021-10-19 18:44",
+        "theme": "文化与体育",
+        "tags": [
+          "体育成“必修课”",
+          "体育强国"
+        ],
+        "content_length": 1074
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "体育法修订草案：推动校园体育与全民健身",
+          "article": "10月19日，《中华人民共和国体育法（修订草案）》提请十三届全国人大常委会第三十一次会议审议。此次修订是体育法自1995年颁布施行以来首次修订，条文数量由现行法律54条增加到109条。修订草案不仅强化了学校体育教育的重要性，还进一步完善了全民健身公共服务体系，体现了国家对体育事业发展的高度重视。\n修订草案明确规定，学校必须开设体育课，确保体育课时不被占用。同时，国家将实施全民健身战略，构建全民健身公共服务体系。此前，部分学校存在体育课被其他课程占用的情况，体育在考试升学评价体系中长期处于相对弱化的位置。这一现象亟待改变，修订草案正是针对这些问题作出了相应调整。\n值得一提的是，修订草案拟定每年8月8日为国家体育节，该日期为北京奥运会开幕日，这不仅有助于增强国民的体育意识，也将全民健身制度安排得更加完善。此外，“十四五”规划和2035年远景目标纲要提出到2035年建成体育强国，而“健康中国2030”计划则明确提出学校体育设施器材达标率达到100%。这些目标的提出，为我国体育事业的发展提供了明确的方向和有力的支持。\n然而，面对即将出台的新法，我们仍需关注一些细节问题。例如，如何具体处理体育课被占用的情况？如何将体育成绩纳入升学评价体系？公园、社区和公共体育场馆的健身配套设施又该如何完善？这些问题需要相关部门在后续工作中给出明确的答案，确保新法的有效实施。\n总之，《中华人民共和国体育法（修订草案）》的出台，是对我国体育事业发展的一次重要推动。我们期待这部法律能够切实落实，让每一个孩子都能享受体育的乐趣，让全民健身成为每一个中国人的生活方式。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "“学校必须开设体育课，确保体育课时不被占用”",
+                  "“拟定每年8月8日为国家体育节”"
+                ],
+                "reason": "核心事实、问题与后续建议均有保留。"
+              },
+              "D2_factual_grounding": {
+                "score": 4,
+                "evidence": [
+                  "“面对即将出台的新法”",
+                  "“健康中国2030计划”"
+                ],
+                "reason": "基本可溯源，但有轻微未授权或表述不准。"
+              },
+              "D3_opening_and_focus": {
+                "score": 4,
+                "evidence": [
+                  "首句即写“10月19日……提请……审议”",
+                  "首段点出“校园体育”“全民健身公共服务体系”"
+                ],
+                "reason": "事件起笔明确，焦点清楚但判断略概括。"
+              },
+              "D4_editorial_structure": {
+                "score": 3,
+                "evidence": [
+                  "按草稿顺序依次展开",
+                  "第四段以连续设问提出落实问题"
+                ],
+                "reason": "结构完整但较线性，深化和转折不足。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "“这一现象亟待改变，修订草案正是针对这些问题”",
+                  "“这些目标的提出，为……提供了明确的方向”"
+                ],
+                "reason": "有事实和判断，但机制分析较浅。"
+              },
+              "D6_pengpai_register": {
+                "score": 3,
+                "evidence": [
+                  "“体现了国家对体育事业发展的高度重视”",
+                  "“有力的支持”“重要推动”"
+                ],
+                "reason": "更像一般时评，官样概括较多。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "全文均以第三人称政策评论展开",
+                  "语气始终克制平稳"
+                ],
+                "reason": "语体、立场和节奏基本一致。"
+              },
+              "D8_ending": {
+                "score": 3,
+                "evidence": [
+                  "“总之……一次重要推动”",
+                  "“我们期待这部法律能够切实落实”"
+                ],
+                "reason": "能收束到落实和公共价值，但较常规。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "标题正文完整",
+                  "“将全民健身制度安排得更加完善”"
+                ],
+                "reason": "整体通顺，少量表达略生硬。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“即将出台的新法”：草稿仅称修订草案提请审议",
+                "“健康中国2030计划”：草稿表述为“健康中国2030”"
+              ],
+              "style_breaks": [],
+              "hard_cliches": []
+            },
+            "raw_total": 76,
+            "triggered_caps": [],
+            "final_total": 76,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文完整覆盖草稿事实，基本成篇，但论证较浅、语体偏通用政策评论，澎湃社论辨识度不足。",
+            "raw_total_reported_by_judge": 76,
+            "final_total_reported_by_judge": 76,
+            "verdict_reported_by_judge": "PASS"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "体育法修订，让校园体育和全民健身有更硬约束",
+          "article": "10月19日，《中华人民共和国体育法（修订草案）》提请十三届全国人大常委会第三十一次会议审议。作为体育领域的基础性法律，体育法此次修订备受关注。它不仅回应了社会对体育权利、体育治理和全民健身公共服务体系的现实期待，也意味着校园体育、公共体育服务等长期存在的制度性短板，将在更高层级得到规范和强化。\n修订草案的一个重要看点，是对学校体育课时和体育教育的刚性要求。草案规定，学校必须开设体育课，保证体育课时不被占用。这一安排直指一个现实痛点：过去一些地方、一些学校把体育课当作可有可无的安排，甚至将其挤占用于其他课程。体育课是否真正落实，往往取决于执行层面的刚性约束。将“不得占用”写入法律，有助于为学校体育回归课堂提供更稳定的制度支撑。\n与此同时，修订草案还明确提出，国家实施全民健身战略，构建全民健身公共服务体系。全民健身是一项系统工程，既需要公共体育场地设施、赛事活动和组织保障，也需要持续、便利、可及的公共服务。把全民健身战略以法律形式进一步明确下来，有助于推动各地从口号转向制度化建设，避免全民健身停留在局部热情或短期运动潮上。\n此次修订是体育法自1995年颁布施行以来首次修订，条文数量由现行法律54条增加到109条。这说明，体育事业的发展已经从单一规范向全面治理扩展。体育法的完善，不只是对既有问题的补漏，更是对新时代体育发展规律的制度回应。\n当然，立法只是第一步。此前，部分学校体育课被其他课程占用的情况客观存在，体育在考试升学评价体系中长期处于相对弱化位置，这些问题并非仅靠法律条文就能立即改变。体育课不能被占用，关键在于学校管理、教师配置、教学安排和考核评价都要与法律要求相衔接；体育成绩纳入升学评价，也不能止于概念上的“加分”，而应建立清晰、规范、可操作的制度流程，避免简单化、功利化。\n修订草案还拟定每年8月8日为国家体育节，这一日期与北京奥运会开幕日相关联，也被纳入全民健身制度安排之中。体育节的意义，不应只是纪念一个特殊日期，而应成为全民参与体育、传播健康生活方式的重要节点。把全民健身融入国家节日框架，也有助于增强公共体育服务的仪式感和社会动员能力。\n从更长远看，“十四五”规划和2035年远景目标纲要提出到2035年建成体育强国；“健康中国2030”提出学校体育设施器材达标率达到100%。这些目标释放出清晰信号：体育强国不是抽象口号，而是包括学校体育、全民健身公共服务、公共体育设施建设在内的系统工程。体育法修订的意义，正在于为这些工程提供更具权威性的制度基础。\n接下来，仍需继续完善相关配套措施。比如，如何有效处置体育课被占用的问题，应当有明确的责任追究和整改机制；如何推进体育成绩纳入升学评价，既要体现体育教育的导向作用，也要防止评价体系本身偏离育人本位。同时，公园、社区和公共体育场馆等公共健身空间的完善，也必须跟上人口流动、社区布局和群众需求变化，让“健身去哪儿”不再成为全民健身的门槛。\n体育法修订草案提请审议，是法治框架下加强体育治理的一次重要契机。校园体育和全民健身能否真正落地，最终要看制度约束转化为日常行动。把应开尽开的体育课、便捷可达的公共健身空间和公平有序的全民健身公共服务体系一一落实，才是这部法律真正发挥作用的关键。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "学校必须开设体育课，保证体育课时不被占用",
+                  "每年8月8日为国家体育节；到2035年建成体育强国"
+                ],
+                "reason": "草稿核心事实、问题和建议均有保留。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "回应了社会对体育权利、体育治理……的现实期待",
+                  "跟上人口流动、社区布局和群众需求变化"
+                ],
+                "reason": "有数处未授权泛化背景，但未改写核心事实。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "10月19日，《中华人民共和国体育法（修订草案）》提请……审议",
+                  "校园体育、公共体育服务等……制度性短板"
+                ],
+                "reason": "具体事件起笔，首段即聚焦公共问题。"
+              },
+              "D4_editorial_structure": {
+                "score": 4,
+                "evidence": [
+                  "修订草案的一个重要看点",
+                  "当然，立法只是第一步"
+                ],
+                "reason": "主链完整，落实段有深化，个别段落略线性。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 4,
+                "evidence": [
+                  "这一安排直指一个现实痛点",
+                  "体育强国不是抽象口号，而是……系统工程"
+                ],
+                "reason": "能解释意义和落实条件，少数推导偏概括。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "立法只是第一步",
+                  "让“健身去哪儿”不再成为全民健身的门槛"
+                ],
+                "reason": "理性克制，有评论感，但部分表述略政策腔。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "从更长远看",
+                  "接下来，仍需继续完善相关配套措施"
+                ],
+                "reason": "视角、力度和语体前后一致。"
+              },
+              "D8_ending": {
+                "score": 5,
+                "evidence": [
+                  "最终要看制度约束转化为日常行动",
+                  "把应开尽开的体育课……一一落实"
+                ],
+                "reason": "以落实条件和公共服务方向克制收束。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "标题正文完整",
+                  "段落衔接自然"
+                ],
+                "reason": "表达顺畅，结构清楚，无明显语病。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“体育权利、体育治理”未见草稿授权",
+                "“赛事活动和组织保障”未见草稿授权",
+                "“人口流动、社区布局和群众需求变化”未见草稿授权"
+              ],
+              "style_breaks": [],
+              "hard_cliches": []
+            },
+            "raw_total": 86,
+            "triggered_caps": [],
+            "final_total": 86,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文覆盖充分、结构完整、语体较稳，但存在数处草稿未授权的泛化事实和政策背景扩展。",
+            "raw_total_reported_by_judge": 86,
+            "final_total_reported_by_judge": 86,
+            "verdict_reported_by_judge": "PASS"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_id": "pp_editorial_002",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "沈阳燃气爆炸事故引发秋冬消防与燃气安全防范议题",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "当日上午8时20分，沈阳市和平区太原南街222号发生爆炸，已造成4人死亡、3人重伤、44人轻伤，附近部分建筑受损。"
+          },
+          {
+            "id": 2,
+            "function": "背景铺垫",
+            "draft": "10月14日，台湾高雄市“城中城”大楼火灾造成46人死亡、41人受伤。国务院安委办、应急管理部随后下发消防安全通知。"
+          },
+          {
+            "id": 3,
+            "function": "政策解读",
+            "draft": "通知要求排查整治商住混合体建筑火灾隐患，结合秋冬季特点全面排查，对重大隐患采取关停、查封等措施。"
+          },
+          {
+            "id": 4,
+            "function": "原因归因",
+            "draft": "央视新闻称，事发地为王二牛烤骨头店。20日晚附近市级燃气管线维修停气，21日早恢复供气，燃气公司确认为燃气爆炸。"
+          },
+          {
+            "id": 5,
+            "function": "案例举证",
+            "draft": "6月13日，湖北十堰一集贸市场发生燃气爆炸，造成26人死亡、138人受伤。10月2日，应急管理部公布燃气安全典型案例。"
+          },
+          {
+            "id": 6,
+            "function": "政策解读",
+            "draft": "9月1日施行的新修改《安全生产法》明确安全第一、预防为主、综合治理，从源头上防范化解重大安全风险。"
+          },
+          {
+            "id": 7,
+            "function": "建议倡议",
+            "draft": "2021年“119”消防宣传月将于下月初启动。政府机构、消防部门、企事业单位可开展联合演练，居民需落实日常用火用电用气规范。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】及时掐灭事故“火星”",
+        "article": "今天上午8时20分，沈阳市和平区太原南街222号发生爆炸，目前事故已造成4人死亡、3人重伤、44人轻伤。现场视频显示，街道上一片狼藉，附近部分建筑有坍塌。就在一周前的10月14日，台湾高雄市“城中城”大楼发生火灾，造成46人死亡、41人受伤。国务院安委办、应急管理部随后下发通知，要求深刻汲取台湾高雄火灾等事故教训，举一反三加强当前消防安全工作，坚决遏制重特大火灾事故，全力维护人民群众生命财产安全。通知还提出了诸多较为细致的要求，如全面排查整治商住混合体建筑火灾隐患；结合秋冬季火灾规律特点，组织全面排查，及时整改隐患问题；对严重影响公共安全的重大隐患要盯住不放、一抓到底，果断采取关停、查封等有力措施督促落实到位等。“天干物燥，小心火烛”。眼下已进入秋冬季节，降水减少、空气干燥，也是各类火灾事故的高发期、易发期，更需要各地方各单位打起十二分精神，严防消防安全事故的发生。据央视新闻消息，沈阳市和平区太原南街222号，即王二牛烤骨头店。20日晚上，附近市级燃气管线维修，该饭店处于停气状态，于21日早上恢复供气。目前燃气公司确认为燃气爆炸，但是正在排查饭店是否在停气期间使用液化气罐。燃气安全，向来是消防安全的重点关注领域。今年6月13日，湖北十堰一集贸市场发生重大燃气爆炸事故，造成26人死亡，138人受伤，教训沉重。10月2日，应急管理部公布一批典型案例并指出，燃气爆炸事故造成重大人员伤亡，暴露出一些地方和企业安全发展理念不牢、安全基础薄弱、安全管理缺失等突出问题。有突出问题，就要有针对性的重点整治。海恩法则指出: 每一起严重事故的背后，必然有29次轻微事故和300起未遂先兆以及1000起事故隐患。事故的发生都有从量变到质变的过程，“安全阀”一定要时刻拧紧，“火星”一定要及时掐灭。不要觉得防范工作太细、太多、太烦，更不要觉得这些工作没意义。今年9月1日，新修改的《安全生产法》明确，安全生产工作应树牢安全发展理念，坚持安全第一、预防为主、综合治理的方针，从源头上防范化解重大安全风险。安全感的建立，正是在于日常性的预防，在于把保障工作提前做到位。下月初，2021年“119”消防宣传月活动就将启动。这既需要政府机构、消防部门、企事业单位等进行联合演练，强化应急联动，也需要全体居民的广泛参与。拧紧燃气阀门、杜绝电动车楼道内充电、不乱扔烟头……这些生活中的小事，都应当在思想上形成红线，在行动中形成习惯。安全无小事，也无事后诸葛亮。每一次事故，都是对当下和今后的一次提醒：各方拧紧“安全阀”，才能真正做到防患于未然，捉矢于未发。"
+      },
+      "metadata": {
+        "contId": "15005070",
+        "url": "https://www.thepaper.cn/newsDetail_forward_15005070",
+        "pubTime": "2021-10-21 17:48",
+        "theme": "其他公共议题",
+        "tags": [
+          "沈阳爆炸事故"
+        ],
+        "content_length": 1071
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "沈阳燃气爆炸事故警示秋冬消防与燃气安全防范",
+          "article": "#### 当日上午8时20分，沈阳市和平区太原南街222号发生爆炸，已造成4人死亡、3人重伤、44人轻伤，附近部分建筑受损。\n近期，国内多地接连发生燃气爆炸事故，引发社会广泛关注。仅在10月14日，台湾高雄市“城中城”大楼火灾便造成了46人死亡、41人受伤的重大悲剧。国务院安委办、应急管理部随即下发消防安全通知，强调要排查整治商住混合体建筑火灾隐患，结合秋冬季特点全面排查，对重大隐患采取关停、查封等措施。\n央视新闻报道显示，此次沈阳爆炸事件发生在王二牛烤骨头店内。据燃气公司确认，该地区20日晚进行市级燃气管线维修停气，21日清晨恢复正常供气，初步判断事故系燃气爆炸所致。此前，湖北十堰一集贸市场也曾于6月13日发生燃气爆炸，导致26人死亡、138人受伤。这些案例再次敲响警钟，提醒我们必须高度重视燃气安全问题。\n新修改并于9月1日起施行的《安全生产法》，明确提出安全第一、预防为主、综合治理的原则，旨在从源头上防范化解重大安全风险。面对当前严峻的安全形势，政府机构、消防部门及企事业单位需加强合作，共同提升应急响应能力。同时，居民日常生活中也应严格遵守用火用电用气规范，确保自身安全。\n2021年“119”消防宣传月即将拉开帷幕，这是增强全民消防安全意识的重要契机。各级政府部门和相关单位应积极开展联合演练，普及安全知识，提高公众自救互救能力。只有全社会共同努力，才能有效降低类似悲剧的发生概率，保障人民生命财产安全。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 4,
+                "evidence": [
+                  "“10月14日，台湾高雄市‘城中城’大楼火灾……”",
+                  "“新修改并于9月1日起施行的《安全生产法》……”"
+                ],
+                "reason": "主体事实基本覆盖，漏应急管理部10月2日案例发布。"
+              },
+              "D2_factual_grounding": {
+                "score": 4,
+                "evidence": [
+                  "“近期，国内多地接连发生燃气爆炸事故”",
+                  "“提高公众自救互救能力”"
+                ],
+                "reason": "有少量未授权概括和扩展，但未改变核心事实。"
+              },
+              "D3_opening_and_focus": {
+                "score": 4,
+                "evidence": [
+                  "“当日上午8时20分，沈阳市和平区太原南街222号发生爆炸……”"
+                ],
+                "reason": "具体事件起笔，议题清楚，但格式和切入略生硬。"
+              },
+              "D4_editorial_structure": {
+                "score": 3,
+                "evidence": [
+                  "按事件、背景、案例、法律、倡议顺序展开",
+                  "“这些案例再次敲响警钟……”"
+                ],
+                "reason": "主链完整，但较像线性扩写，深化和转折不足。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "“这些案例再次敲响警钟……”",
+                  "“面对当前严峻的安全形势……”"
+                ],
+                "reason": "事实与观点都有，但机制分析较浅，推导偏概括。"
+              },
+              "D6_pengpai_register": {
+                "score": 3,
+                "evidence": [
+                  "“必须高度重视燃气安全问题”",
+                  "“只有全社会共同努力……”"
+                ],
+                "reason": "像一般时评，官样倡议较多，澎湃辨识度有限。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 4,
+                "evidence": [
+                  "全文保持第三人称评论与倡议语气",
+                  "结尾转向“全社会共同努力”"
+                ],
+                "reason": "整体一致，仅结尾倡议腔略有偏移。"
+              },
+              "D8_ending": {
+                "score": 3,
+                "evidence": [
+                  "“各级政府部门和相关单位应积极开展联合演练……”",
+                  "“只有全社会共同努力……”"
+                ],
+                "reason": "有行动方向，但收束较常规，口号化明显。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "“#### 当日上午8时20分……”",
+                  "正文整体通顺"
+                ],
+                "reason": "表达基本顺畅，但有Markdown格式噪声和套话。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [
+                "遗漏“10月2日，应急管理部公布燃气安全典型案例”。"
+              ],
+              "unsupported_claims": [
+                "“近期，国内多地接连发生燃气爆炸事故”超出草稿明确事实。",
+                "“提高公众自救互救能力”属未授权扩展。"
+              ],
+              "style_breaks": [
+                "正文开头出现“####”格式噪声，不符合社论成文形态。",
+                "结尾“只有全社会共同努力”转入口号式倡议。"
+              ],
+              "hard_cliches": [
+                "面对当前严峻的安全形势",
+                "必须高度重视",
+                "重要契机",
+                "只有全社会共同努力",
+                "保障人民生命财产安全"
+              ]
+            },
+            "raw_total": 71,
+            "triggered_caps": [],
+            "final_total": 71,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文事实主干较完整、基本可溯源，但论证偏浅、语体较官样，距离有辨识度的澎湃社论仍有差距。",
+            "raw_total_reported_by_judge": 71,
+            "final_total_reported_by_judge": 71,
+            "verdict_reported_by_judge": "PASS"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "沈阳燃气爆炸警示：秋冬消防与燃气安全必须从源头抓起",
+          "article": "当日上午8时20分，沈阳市和平区太原南街222号发生爆炸，已造成4人死亡、3人重伤、44人轻伤，附近部分建筑受损。一场本不该发生的突发事故，再次提醒城市运行中的安全底线不能有丝毫松懈。\n事故的发生并非孤立事件。10月14日，台湾高雄市“城中城”大楼火灾造成46人死亡、41人受伤。事故发生后，国务院安委办、应急管理部随后下发消防安全通知。通知要求，各地要结合商住混合体建筑火灾隐患排查整治，结合秋冬季特点全面排查相关风险，对发现的重大隐患依法采取关停、查封等措施。\n这一部署具有很强的现实针对性。秋冬季节，气候干燥、风力较大，用火用电用气需求增加，火灾、燃气泄漏等安全风险叠加。尤其在一些老旧商住混合体、人员密集场所，一旦管理维护不到位，隐患就可能转化为不可挽回的事故。\n目前央视新闻称，事发地为王二牛烤骨头店。据20日晚附近市级燃气管线维修停气，21日早恢复供气，燃气公司确认为燃气爆炸。这一信息表明，燃气安全仍是秋冬季节公共安全治理的重点。燃气管网运行、入户安检、餐饮场所燃气使用、停气复气后的设备状态核查，任何一个环节都不能缺位。\n类似悲剧并非个案。6月13日，湖北十堰一集贸市场发生燃气爆炸，造成26人死亡、138人受伤。10月2日，应急管理部公布了燃气安全典型案例。这些事故反复说明，燃气安全不是单一企业或部门的责任，而是城市生命线安全体系中必须补齐的短板。\n新修改的《安全生产法》于9月1日正式施行。其中明确，安全生产工作应当坚持安全第一、预防为主、综合治理，从源头上防范化解重大安全风险。这意味着，面对燃气爆炸、商住混合体火灾等高风险场景，不能只在事后追责，更要在日常管理、风险排查、责任落实上形成闭环。\n当前，2021年“119”消防宣传月将于下月初启动。借助这一节点，政府机构、消防部门、企事业单位可进一步开展联合演练，推动消防安全责任落实到具体岗位、具体设备和具体场景。居民层面也应持续落实日常用火用电用气规范，避免因一时疏忽酿成大祸。\n燃气安全关系千家万户，消防治理连接城市安全与民生安全。沈阳这起事故令人痛心，也是一次警钟：秋冬季节来临，必须把安全第一真正放在前面，把隐患排查、风险整治、责任落实做在前面。只有把每一个细节管住，把每一处风险消除，城市安全才不会在一次次事故中被重写。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "“10月14日，台湾高雄市‘城中城’大楼火灾……”",
+                  "“2021年‘119’消防宣传月将于下月初启动”"
+                ],
+                "reason": "草稿各节核心事实和行动方向均有保留。"
+              },
+              "D2_factual_grounding": {
+                "score": 4,
+                "evidence": [
+                  "“秋冬季节，气候干燥、风力较大”",
+                  "“一些老旧商住混合体、人员密集场所”"
+                ],
+                "reason": "整体可溯源，但有少量未授权背景化细节。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "首句即写沈阳爆炸时间、地点和伤亡",
+                  "“再次提醒城市运行中的安全底线不能有丝毫松懈”"
+                ],
+                "reason": "具体事件起笔，迅速点明公共安全议题。"
+              },
+              "D4_editorial_structure": {
+                "score": 5,
+                "evidence": [
+                  "由沈阳事故推进到高雄火灾、通知、燃气案例",
+                  "末段回到秋冬安全防范和城市安全"
+                ],
+                "reason": "引入、分析、政策、建议、收束层次完整。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 4,
+                "evidence": [
+                  "“任何一个环节都不能缺位”",
+                  "“不能只在事后追责，更要……形成闭环”"
+                ],
+                "reason": "能整合证据推导治理要求，部分分析稍常规。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "“燃气安全仍是秋冬季节公共安全治理的重点”",
+                  "“把隐患排查、风险整治、责任落实做在前面”"
+                ],
+                "reason": "整体理性克制，略有常见社论套语。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "全文保持第三人称公共评论视角",
+                  "从事故警示到制度防范语气一致"
+                ],
+                "reason": "语体、立场和判断力度协调。"
+              },
+              "D8_ending": {
+                "score": 4,
+                "evidence": [
+                  "“必须把安全第一真正放在前面”",
+                  "“把每一个细节管住，把每一处风险消除”"
+                ],
+                "reason": "收束自然且有方向，但表达略常规。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "“据20日晚附近市级燃气管线维修停气”",
+                  "“结合……排查整治，结合秋冬季特点”"
+                ],
+                "reason": "整体成文顺畅，个别句式生硬。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“秋冬季节，气候干燥、风力较大，用火用电用气需求增加”草稿未直接提供",
+                "“老旧商住混合体、人员密集场所”中的老旧、人员密集为新增限定"
+              ],
+              "style_breaks": [],
+              "hard_cliches": [
+                "“不能有丝毫松懈”",
+                "“警钟”"
+              ]
+            },
+            "raw_total": 90,
+            "triggered_caps": [],
+            "final_total": 90,
+            "verdict": "EXCELLENT",
+            "one_sentence_summary": "候选文完整覆盖草稿事实，结构和社论语体较成熟，仅有少量未授权背景细节和常规化表达。",
+            "raw_total_reported_by_judge": 90,
+            "final_total_reported_by_judge": 90,
+            "verdict_reported_by_judge": "EXCELLENT"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_id": "pp_editorial_003",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "《中华人民共和国个人信息保护法》实施后互联网平台的个人信息处理责任",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "《中华人民共和国个人信息保护法》正式实施。同日，中国互联网协会发布个人信息保护倡议书，提出互联网企业应建立管理制度并承担信息保护责任。"
+          },
+          {
+            "id": 2,
+            "function": "政策解读",
+            "draft": "法律规定，个人信息处理者利用个人信息进行自动化决策，不得在交易价格等交易条件上实行不合理差别待遇。"
+          },
+          {
+            "id": 3,
+            "function": "政策解读",
+            "draft": "法律规定，个人信息处理者不得因个人不同意处理个人信息或撤回同意而拒绝提供产品或者服务，个人信息收集应限于最小范围。"
+          },
+          {
+            "id": 4,
+            "function": "问题分析",
+            "draft": "法律从通过到实施设有数月缓冲期，部分平台已按要求进行合规调整，也有个别平台在法律实施当天才更新个人信息保护政策。"
+          },
+          {
+            "id": 5,
+            "function": "背景铺垫",
+            "draft": "《个人信息保护法》实施后，个人信息保护进入有专门法律依据的阶段，互联网企业和平台的个人信息处理行为需接受法律规范。"
+          },
+          {
+            "id": 6,
+            "function": "政策解读",
+            "draft": "国家互联网信息办公室发布《数据出境安全评估办法(征求意见稿)》，国家市场监管总局公布两项互联网平台相关征求意见稿。"
+          },
+          {
+            "id": 7,
+            "function": "建议倡议",
+            "draft": "互联网企业和平台应依据《个人信息保护法》及配套文件明确责任边界，在个人信息收集、使用、出境等环节落实合规要求。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】保护个人信息，让法律时刻在场",
+        "article": "今天，是一个划时代的日子：国内首部个人信息保护方面的专门法律——《中华人民共和国个人信息保护法》（以下简称《个人信息保护法》）开始正式实施。同日，中国互联网协会发布个人信息保护倡议书强调，维护个人信息安全是每个互联网企业的责任，要建立健全管理制度，承担信息保护责任，保障个人信息安全，维护个人权利。在万物互联、数据奔流的时代，各互联网平台和企业必然成为个人信息保护的关键环节。《个人信息保护法》也对规范互联网企业责任和个人信息保护边界，有重点着墨。其中明确规定，个人信息处理者利用个人信息进行自动化决策，不得对个人在交易价格等交易条件上实行不合理的差别待遇，这是对“大数据杀熟”的针对性限制；个人信息处理者不得以个人不同意处理其个人信息或者撤回同意为由，拒绝提供产品或者服务，则直指部分平台以服务需要为名对个人进行“信息勒索”的现象。此外，收集个人信息，应当限于实现处理目的的最小范围，不得过度收集个人信息，也是对《民法典》确立的“合法、正当、必要”原则的重申。立法从通过到正式实施，有着数月的缓冲期，在此期间，已有部分平台对标法律要求作出相应的合规调整。但法律生效后，互联网协会的倡议和提醒依然很有必要。因为不排除一些平台仍存在侥幸心理，在合规调整方面显得滞后。比如，直到法律开始正式实施的今天，个别平台的个人信息保护政策才进行了更新。《个人信息保护法》正式施行，意味着个人信息保护正式迈入有专门法律可依的时代。对互联网企业和平台来说，过去一些潜规则、擦边球操作，必须接受法律的矫正。绷紧个人信息保护这条红线，已成为对所有互联网企业的基本要求。当然，徒法不足以自行，也期待相关部门加大执法力度，真正让互联网平台在处理涉个人信息的每一个动作时，都能够感受到法律的“在场”。需要指出的是，《个人信息保护法》提供了基本的原则要求，具体到涉个人信息保护的业务环节，还需要诸多实施细则的支持。最近，国家互联网信息办公室发布了《数据出境安全评估办法(征求意见稿)》，国家市场监管总局公布了《互联网平台分类分级指南（征求意见稿）》《互联网平台落实主体责任指南（征求意见稿）》，一系列文件形成合力，奠定了《个人信息保护法》深入实施的制度基础。各大互联网企业和平台，都应从中明确新的责任边界，树立新的发展坐标。体量越大，责任越大。作为当前个人信息的最大“入口”和收集者，互联网行业理应在保护个人信息方面成为尊法守法的榜样，起到示范作用。《个人信息保护法》既然已经落地，一些企业和平台就不该再动歪脑筋，妄图钻法律空隙，从侵害用户个人隐私权益中获取不当利益。要知道，谁的合规意识更强，谁更尊重用户的信息权、隐私权，谁才有可能在未来走得更稳、更远。"
+      },
+      "metadata": {
+        "contId": "15169552",
+        "url": "https://www.thepaper.cn/newsDetail_forward_15169552",
+        "pubTime": "2021-11-01 17:18",
+        "theme": "法治与治理",
+        "tags": [
+          "个人信息保护法正式施行"
+        ],
+        "content_length": 1113
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "《中华人民共和国个人信息保护法》实施后互联网平台的个人信息处理责任",
+          "article": "《中华人民共和国个人信息保护法》（以下简称《个人信息保护法》）自2021年11月1日起正式实施，为互联网企业在个人信息处理方面设定了更为严格的规范。同日，中国互联网协会发布了个人信息保护倡议书，呼吁互联网企业建立健全管理制度，积极承担信息保护责任。\n根据《个人信息保护法》的规定，个人信息处理者在进行自动化决策时，不得在交易价格等交易条件上对用户实行不合理差别待遇，这旨在保障消费者的公平交易权。同时，法律还明确规定，即使用户不同意处理其个人信息或撤回同意，个人信息处理者也不得以此为由拒绝提供产品或服务，并且个人信息的收集应当尽可能限于最小必要范围，以减少不必要的风险。\n尽管法律设有一定的缓冲期，但部分平台在法律实施前并未完成必要的合规调整，甚至有的平台仅在法律实施当天才更新其个人信息保护政策。这种现象反映出，一些企业在面对新的法律要求时，仍然存在一定的惰性和滞后性。因此，如何确保这些企业能够及时、有效落实法律要求，成为当前亟待解决的问题。\n《个人信息保护法》的实施标志着我国个人信息保护进入了有专门法律依据的新阶段。互联网企业和平台需要明确自己的责任边界，在个人信息的收集、使用、出境等各个环节严格落实合规要求。此外，国家互联网信息办公室发布的《数据出境安全评估办法（征求意见稿）》以及国家市场监管总局公布的两项互联网平台相关征求意见稿，进一步明确了企业在数据管理方面的具体义务，为企业的合规工作提供了更详细的指导。\n我们呼吁互联网企业和平台积极响应国家政策，建立健全个人信息保护机制，切实履行好自身责任，共同营造健康有序的网络环境。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 3,
+                "evidence": [
+                  "“根据《个人信息保护法》的规定……”",
+                  "“部分平台在法律实施前并未完成必要的合规调整”"
+                ],
+                "reason": "主要条款覆盖，但合规缓冲期内容有遗漏和改写偏差。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "“自2021年11月1日起正式实施”",
+                  "“进一步明确了企业在数据管理方面的具体义务”"
+                ],
+                "reason": "新增日期、义务和指导等具体事实未由草稿授权。"
+              },
+              "D3_opening_and_focus": {
+                "score": 4,
+                "evidence": [
+                  "“《个人信息保护法》……正式实施”",
+                  "“同日，中国互联网协会发布了个人信息保护倡议书”"
+                ],
+                "reason": "具体事件起笔，议题清楚，但核心判断稍弱。"
+              },
+              "D4_editorial_structure": {
+                "score": 3,
+                "evidence": [
+                  "依次写实施、条款、平台滞后、配套文件、倡议",
+                  "“如何确保这些企业能够及时、有效落实法律要求”"
+                ],
+                "reason": "有基本层次，但较像线性扩写，深化和转折不足。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "“这种现象反映出……惰性和滞后性”",
+                  "“为企业的合规工作提供了更详细的指导”"
+                ],
+                "reason": "事实与观点都有，但机制分析浅，部分推导跳步。"
+              },
+              "D6_pengpai_register": {
+                "score": 3,
+                "evidence": [
+                  "“成为当前亟待解决的问题”",
+                  "“共同营造健康有序的网络环境”"
+                ],
+                "reason": "一般时评语体，偏政策倡议，澎湃辨识度有限。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 4,
+                "evidence": [
+                  "前文理性解读法律条款",
+                  "结尾转为“我们呼吁”"
+                ],
+                "reason": "整体一致，结尾倡议腔略有偏移。"
+              },
+              "D8_ending": {
+                "score": 3,
+                "evidence": [
+                  "“积极响应国家政策……共同营造健康有序的网络环境”"
+                ],
+                "reason": "有主体和方向，但较泛，未在论证上推进。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "标题正文完整",
+                  "整体表达通顺"
+                ],
+                "reason": "成文完整顺畅，少量套语和重复。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [
+                "草稿称部分平台已按要求进行合规调整，候选文未保留这一平衡信息。"
+              ],
+              "unsupported_claims": [
+                "“自2021年11月1日起正式实施”",
+                "“保障消费者的公平交易权”",
+                "“进一步明确了企业在数据管理方面的具体义务，为企业的合规工作提供了更详细的指导”",
+                "“部分平台在法律实施前并未完成必要的合规调整”"
+              ],
+              "style_breaks": [
+                "结尾“我们呼吁”由评论分析转为倡议口吻。"
+              ],
+              "hard_cliches": [
+                "积极响应国家政策",
+                "切实履行好自身责任",
+                "共同营造健康有序的网络环境"
+              ]
+            },
+            "raw_total": 65,
+            "triggered_caps": [],
+            "final_total": 65,
+            "verdict": "MARGINAL",
+            "one_sentence_summary": "候选文基本覆盖法律实施与平台责任，但存在未授权事实和关键平衡信息遗漏，结构与语言也偏一般政策评论。",
+            "raw_total_reported_by_judge": 65,
+            "final_total_reported_by_judge": 65,
+            "verdict_reported_by_judge": "MARGINAL"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "个人信息保护法落地，平台责任不能等同于“改政策”",
+          "article": "《中华人民共和国个人信息保护法》正式实施。同日，中国互联网协会发布个人信息保护倡议书，提出互联网企业应建立管理制度并承担信息保护责任。这意味着，个人信息保护不再只是行业共识和技术惯例，而是以专门法律为支撑的责任体系。\n法律明确规定，个人信息处理者利用个人信息进行自动化决策，不得在交易价格等交易条件上实行不合理差别待遇。这一规定回应了公众对大数据“杀熟”、算法歧视等问题的关切。算法可以提高效率、提升个性化服务水平，但前提是不能让个人信息被过度采集、不当处理后转化为不公平的交易条件。\n法律还明确，个人信息处理者不得因个人不同意处理个人信息或者撤回同意而拒绝提供产品或者服务，个人信息的收集应当限于实现处理目的的最小范围。这两项规则的核心，是尊重个体的自主选择权和必要性原则。个人信息保护不是让用户被迫放弃便利，更不是给平台留下任意扩大收集范围、压缩选择空间的余地。\n值得注意的是，法律从通过到实施，设有数月缓冲期。部分平台已经按照要求进行合规调整，也有个别平台在法律实施当天才更新个人信息保护政策。缓冲期的目的，是给市场主体留出必要的整改时间。如果把缓冲期理解为可以拖延执行、临时补救的窗口，就容易错失法律实施带来的制度校准机会。\n《个人信息保护法》实施后，个人信息保护进入有专门法律依据的阶段。互联网企业和平台不能再把个人信息保护简单视为技术难题、合规成本或公关议题，而必须将其纳入公司治理、业务流程和产品设计之中。个人信息处理不是可有可无的“附录”，而是企业运行的基础性规则。\n与此同时，监管层面的相关制度也在不断完善。国家互联网信息办公室发布《数据出境安全评估办法（征求意见稿）》，国家市场监管总局公布两项互联网平台相关征求意见稿。这些安排说明，个人信息保护并非单一环节的合规，而涉及数据跨境流动、平台竞争秩序、消费者权益保护等多个方面。只有制度衔接更加顺畅，平台责任才会更具可执行性和约束力。\n因此，对于互联网企业和平台而言，最稳妥的做法是在《个人信息保护法》及配套文件明确的责任边界内，进一步细化内部管理制度，完善个人信息收集、使用、保存、跨境传输等各环节的合规要求。比如，哪些场景需要收集个人信息，应当如何告知用户、取得同意，个人信息保存期限和使用目的如何匹配，数据出境前是否完成必要评估，出现风险时如何及时处置。\n个人信息保护是一项长期工程。法律实施后的关键，不在于平台能否迅速完成页面更新，而在于是否真正改变以业务效率优先、用户选择弱势的治理逻辑。面对新的法律框架，企业应当主动压缩模糊空间，避免把合规压力转嫁给用户，更不能以“技术复杂”“业务升级”为由拖延必要整改。真正的竞争力，不应来自规避规则的能力，而来自对用户信任和法律边界的坚守。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "同日，中国互联网协会发布个人信息保护倡议书",
+                  "在个人信息收集、使用、保存、跨境传输等各环节的合规要求"
+                ],
+                "reason": "草稿各核心事实、规则与行动方向均保留。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "涉及数据跨境流动、平台竞争秩序、消费者权益保护等多个方面",
+                  "个人信息保存期限和使用目的如何匹配，数据出境前是否完成必要评估"
+                ],
+                "reason": "有数处超出草稿的具体领域和合规细节。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "《中华人民共和国个人信息保护法》正式实施。",
+                  "平台责任不能等同于“改政策”"
+                ],
+                "reason": "具体事件起笔，标题和首段迅速聚焦平台责任。"
+              },
+              "D4_editorial_structure": {
+                "score": 5,
+                "evidence": [
+                  "法律明确规定……",
+                  "因此，对于互联网企业和平台而言……"
+                ],
+                "reason": "事件、规则、问题、制度配套、建议与收束推进完整。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 4,
+                "evidence": [
+                  "缓冲期的目的，是给市场主体留出必要的整改时间。",
+                  "不在于平台能否迅速完成页面更新，而在于是否真正改变……治理逻辑"
+                ],
+                "reason": "能解释机制和治理意义，个别延展依据不足。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "个人信息保护不是让用户被迫放弃便利",
+                  "真正的竞争力，不应来自规避规则的能力"
+                ],
+                "reason": "整体理性克制，有评论感，少量表述略泛化。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "这意味着……",
+                  "与此同时……",
+                  "因此……"
+                ],
+                "reason": "语体、视角、判断力度和论证节奏基本一致。"
+              },
+              "D8_ending": {
+                "score": 5,
+                "evidence": [
+                  "不在于平台能否迅速完成页面更新",
+                  "来自对用户信任和法律边界的坚守"
+                ],
+                "reason": "从合规动作推进到治理逻辑和公共价值，收束有力。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "缓冲期的目的，是给市场主体留出必要的整改时间。",
+                  "企业应当主动压缩模糊空间"
+                ],
+                "reason": "标题正文完整，表达顺畅，衔接自然。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“平台竞争秩序、消费者权益保护”等具体涉及领域未由草稿直接授权。",
+                "“保存期限”“风险处置”等合规细节超出草稿列明的收集、使用、出境范围。",
+                "“算法歧视”等表述可由自动化决策延伸，但草稿未直接提供。"
+              ],
+              "style_breaks": [],
+              "hard_cliches": []
+            },
+            "raw_total": 89,
+            "triggered_caps": [],
+            "final_total": 89,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文结构完整、语体较符合澎湃社论，但存在数处未经草稿授权的具体化延展，影响事实可溯源评分。",
+            "raw_total_reported_by_judge": 89,
+            "final_total_reported_by_judge": 89,
+            "verdict_reported_by_judge": "PASS"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_id": "pp_editorial_004",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "北京证券交易所开市及其服务创新型中小企业的制度定位",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "11月15日9时30分许，北京证券交易所鸣钟开市，定位为服务创新型中小企业，首批81家上市公司进入交易。"
+          },
+          {
+            "id": 2,
+            "function": "案例举证",
+            "draft": "开市首日，10只新股开盘上涨并触发临时停牌；首批81家公司中，87%来自先进制造业、信贷服务业、高技术服务业和战略性新兴产业，17家为专精特新“小巨人”。"
+          },
+          {
+            "id": 3,
+            "function": "政策解读",
+            "draft": "证监会主席易会满表示，北交所源于今年9月习近平总书记关于深化新三板改革的指示，运行原则包括“建制度、不干预、零容忍”。"
+          },
+          {
+            "id": 4,
+            "function": "对比分析",
+            "draft": "沪深交易所已形成各自市场基础，北交所以专精特新中小企业为主要服务对象，三家交易所通过制度安排形成差异化定位。"
+          },
+          {
+            "id": 5,
+            "function": "问题分析",
+            "draft": "交易所制度建设涉及交易秩序、信息披露和投资者保护。北交所需要兼顾及时准确信息披露与降低相关主体成本。"
+          },
+          {
+            "id": 6,
+            "function": "政策解读",
+            "draft": "新修订的《证券法》为中国特色集体诉讼、辩方举证和争议和解制度提供安排，可用于完善市场主体救济机制。"
+          },
+          {
+            "id": 7,
+            "function": "展望结语",
+            "draft": "我国有超4000万户企业主体，高新技术企业超22.5万家；中小企业贡献70%以上技术创新成果，创造80%以上新产品。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】北交所开市，中国资本市场“开新局”",
+        "article": "11月15日9时30分许，北京证券交易所（下简称“北交所”）鸣钟开市。以“服务创新型中小企业”为定位的北交所设立，不仅是资本市场更好支持中小企业发展壮大的内在需要，更是落实国家创新驱动发展战略的必然要求，是新形势下全面深化资本市场改革的重要举措。开市首日，北交所首批81家上市公司集体亮相，其中10只新股开盘全线上涨，触发临停。良好的势头，得益于北交所在过去两个多月来全方位的精心准备：在首批81家上市公司中，占比87%的公司来自先进制造业、信贷服务业、高技术服务业、战略性新兴产业，17家为专精特新“小巨人”。正如证监会主席易会满所言，北交所是今年9月习近平总书记亲自宣布深化新三板改革指示的结晶，是中国资本市场改革发展的又一重要标志性事件；贯彻新发展理念，坚持“建制度、不干预、零容忍”，打造服务创新型中小企业主阵地，是其错位发展的主基调。当前我国内地证券市场中，沪深两市已在数十年的历练中锻造出了各自特色，新生的北交所定位以“专精特新”的小巨人为主场。未来三大交易所想要错位发展、突出特色，必须求实进取地贯彻新发展理念，展开“赛马不相马”的制度创新竞争，真正形成多层次资本市场的良好生态。对交易所来说，最大的生产要素就是制度。营造符合市场逻辑的交易秩序和场景，才能真正促进多层次资本市场的健康发展。目前在制度建设方面，国内三大交易所各有特色与优点。未来，开展制度创新，提高市场“三公”秩序，做到不干预与零容忍相互促进和补充，提高市场资源配置效率和质量，吸引优质上市资源，必将成为各家的主要发展目标。不过，强调错位竞争和发展，也要有“护城河”。北交所在制度建设上既需要实现及时、准确的信息披露，又要有效降低上市公司的信息披露成本和投资者的信息获取成本。唯有如此，才能在错位竞争和发展中脱颖而出。新修订的《证券法》，已经为建立中国特色的集体诉讼、辩方举证以及争议和解制度提供了开放性的制度安排。这也意味着，北交所能为市场主体提供更便于集体诉讼、辩方举证和争议和解制度的服务，也能为更多优质上市资源和投资者提供充足信心。当前，我国已成为全球第二大经济体，拥有超4000万户企业主体，其中高新技术企业超22.5万家。据统计，中小企业不仅贡献了我国70%以上的技术创新成果，更是创造了80%以上的新产品。未来，北交所将加快完善服务中小企业的全链条制度体系，促进形成层层递进的中小企业成长路径和良好的多层次市场生态，不断提升资本市场服务实体经济高质量发展的能力。栉风沐雨，春华秋实。站在新征程新起点，北交所必将为资本市场注入更多改革活力，为中国经济高质量发展注入更多正能量。"
+      },
+      "metadata": {
+        "contId": "15388142",
+        "url": "https://www.thepaper.cn/newsDetail_forward_15388142",
+        "pubTime": "2021-11-15 17:29",
+        "theme": "经济与产业",
+        "tags": [
+          "北京证券交易所"
+        ],
+        "content_length": 1084
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "北京证券交易所开市：服务创新型中小企业的崭新篇章",
+          "article": "11月15日9时30分许，北京证券交易所鸣钟开市，正式宣告其作为服务创新型中小企业的全新篇章。首批81家上市公司进入交易，其中10只新股在开市首日开盘即触发临时停牌，充分展示了市场对这一创新平台的高度关注。\n开市首日的表现不仅体现了市场的热情，更揭示了北交所服务创新型中小企业的核心定位。首批81家公司中，超过87%的企业集中在先进制造业、信贷服务业、高技术服务业和战略性新兴产业，其中更有17家专精特新“小巨人”企业。这表明北交所在促进中小企业创新发展方面将发挥重要作用。\n证监会主席易会满在开市仪式上指出，北京证券交易所的设立源于今年9月习近平总书记关于深化新三板改革的重要指示。北交所的运行原则包括“建制度、不干预、零容忍”，旨在构建一个公平、透明、高效的市场环境。\n与沪深交易所相比，北交所以专精特新中小企业为主要服务对象，通过制度安排形成了差异化定位。沪深交易所已经形成各自稳定的市场基础，而北交所则致力于填补市场空白，为更多创新型中小企业提供融资和发展机会。\n然而，交易所制度建设并非一蹴而就。交易秩序、信息披露和投资者保护是北交所面临的关键挑战。北交所需要在确保及时准确信息披露的同时，尽可能降低相关主体的成本，以吸引更多优质中小企业上市。\n新修订的《证券法》为北交所提供了坚实的法律基础，特别是中国特色集体诉讼、辩方举证和争议和解制度，有助于完善市场主体救济机制，保护投资者权益。\n据最新数据，我国拥有超过4000万户企业主体，高新技术企业超过22.5万家，其中中小企业贡献了70%以上的技术创新成果和80%以上的新产品。北京证券交易所的成立，无疑将为这些企业注入新的活力，助力中国经济的高质量发展。\n北京证券交易所的开市，不仅是资本市场的一件大事，更是国家支持中小企业创新发展的又一重要举措。未来，随着各项制度的不断完善和市场功能的有效发挥，北交所将为更多创新型中小企业提供广阔的发展空间，推动中国资本市场迈向更加成熟和多元的阶段。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 4,
+                "evidence": [
+                  "首批81家上市公司进入交易",
+                  "新修订的《证券法》为北交所提供了坚实的法律基础"
+                ],
+                "reason": "核心事实基本覆盖，开盘上涨等细节略弱。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "易会满在开市仪式上指出",
+                  "北交所则致力于填补市场空白"
+                ],
+                "reason": "有多处未授权场景和概括性事实。"
+              },
+              "D3_opening_and_focus": {
+                "score": 4,
+                "evidence": [
+                  "11月15日9时30分许，北京证券交易所鸣钟开市",
+                  "作为服务创新型中小企业的全新篇章"
+                ],
+                "reason": "具体事件起笔，焦点清楚但标题和判断略套。"
+              },
+              "D4_editorial_structure": {
+                "score": 3,
+                "evidence": [
+                  "然而，交易所制度建设并非一蹴而就",
+                  "未来，随着各项制度的不断完善"
+                ],
+                "reason": "链条完整但基本按草稿线性扩写。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "这表明北交所在促进中小企业创新发展方面将发挥重要作用",
+                  "有助于完善市场主体救济机制，保护投资者权益"
+                ],
+                "reason": "事实和观点都有，机制分析较浅。"
+              },
+              "D6_pengpai_register": {
+                "score": 3,
+                "evidence": [
+                  "充分展示了市场对这一创新平台的高度关注",
+                  "无疑将为这些企业注入新的活力"
+                ],
+                "reason": "像一般时评，通稿化和套语较明显。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "全文围绕北交所定位、制度建设与中小企业展开"
+                ],
+                "reason": "语体、视角和立场基本稳定。"
+              },
+              "D8_ending": {
+                "score": 3,
+                "evidence": [
+                  "推动中国资本市场迈向更加成熟和多元的阶段"
+                ],
+                "reason": "能总结方向，但较泛泛和常规。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "北京证券交易所的开市，不仅是资本市场的一件大事"
+                ],
+                "reason": "表达通顺，少量套话和笨重表述。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [
+                "10只新股开盘上涨这一细节未明确保留",
+                "三家交易所通过制度安排形成差异化定位表达不够充分"
+              ],
+              "unsupported_claims": [
+                "“易会满在开市仪式上指出”中的开市仪式场景无草稿依据",
+                "“填补市场空白”“提供融资和发展机会”超出草稿直接授权",
+                "“据最新数据”无草稿依据，草稿只给出数据本身"
+              ],
+              "style_breaks": [],
+              "hard_cliches": [
+                "崭新篇章",
+                "注入新的活力",
+                "助力中国经济的高质量发展",
+                "广阔的发展空间"
+              ]
+            },
+            "raw_total": 70,
+            "triggered_caps": [],
+            "final_total": 70,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文覆盖了主要事实和结构，但论证较浅、语体偏通稿，并有数处未获草稿支持的概括性表述。",
+            "raw_total_reported_by_judge": 70,
+            "final_total_reported_by_judge": 70,
+            "verdict_reported_by_judge": "PASS"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "北交所开市：在制度层面服务更多创新型中小企业",
+          "article": "11月15日9时30分许，北京证券交易所鸣钟开市。作为服务创新型中小企业的资本市场平台，北交所迎来首批81家上市公司，它们进入交易体系，也意味着中国多层次资本市场体系又添重要一环。\n开市首日，10只新股开盘上涨并触发临时停牌。这一表现虽然不能简单等同于市场判断，却直观反映出投资者对这一新市场的关注。与此同时，首批81家公司中，87%来自先进制造业、信贷服务业、高技术服务业和战略性新兴产业，17家为专精特新“小巨人”。这些特征提示人们，北交所的服务对象并非一般意义上的大公司或传统行业，而是处在创新链、产业链关键环节中的中小企业群体。\n证监会主席易会满曾表示，北交所源于今年9月习近平总书记关于深化新三板改革的指示，运行坚持“建制度、不干预、零容忍”原则。这一表述明确了北交所建设的基本取向：既不是简单的市场扩容，也不是替代现有交易所的功能布局，而是在既有市场基础上，通过更加精准的制度供给，更好服务创新型中小企业发展。\n从这个意义上说，北交所与沪深交易所之间的关系，并不是竞争替代，而是互补协同。沪深交易所已形成各自的市场基础，服务不同类型的企业和投资者需求；北交所则以专精特新中小企业为主要服务对象。三家交易所通过制度安排形成差异化定位，有助于提升资本市场整体服务实体经济的能力。\n但差异化并不等于放松监管。北交所能否真正服务好创新型中小企业，关键仍在制度建设。交易秩序是否稳定，信息披露是否及时准确，投资者保护是否有力，都会直接影响市场预期。对于中小企业而言，资本市场既是融资平台，也是规范经营、提升治理水平的重要窗口；如果制度设计过于复杂，成本过高，也会削弱其参与意愿。\n因此，北交所需要在提高信息披露质量的同时，兼顾降低相关主体成本。尤其是在中小企业发展阶段差异较大、信息透明度要求相对较高的背景下，如何把握披露充分与成本可控之间的平衡，是制度建设必须回答的问题。只有让优质企业能够顺畅进入市场，让风险可识别、责任可追究，市场才会逐步形成稳定的信任基础。\n资本市场法治建设同样不可或缺。新修订的《证券法》为中国特色集体诉讼、辩方举证和争议和解制度提供了安排，这为完善市场主体救济机制、提高违法违规成本提供了制度工具。北交所应当在日常监管、纠纷解决和投资者保护中用好这些安排，让违法违规者承担应有后果，也让受损投资者获得有效救济。\n中国拥有超过4000万户企业主体，高新技术企业超过22.5万家；中小企业贡献70%以上技术创新成果，创造80%以上新产品。这些数据说明，中小企业不仅是经济活力的重要来源，也是科技创新的重要载体。资本市场服务中小企业，不只是为企业提供融资通道，更是在支持一批处于成长阶段、具有创新潜力的企业跨越规模、治理和合规能力的瓶颈。\n北交所开市是一个新的起点。它连接着多层次资本市场体系，也连接着千千万万创新型中小企业的发展需求。把制度优势转化为市场功能，把监管规范转化为企业信心，把投资者保护落实到日常运行之中，北交所才能在服务中小企业高质量发展中发挥应有作用。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "首批81家公司中，87%来自……17家为专精特新“小巨人”",
+                  "新修订的《证券法》为中国特色集体诉讼……提供了安排"
+                ],
+                "reason": "各草稿核心事实、关系和行动方向均保留。"
+              },
+              "D2_factual_grounding": {
+                "score": 5,
+                "evidence": [
+                  "11月15日9时30分许，北京证券交易所鸣钟开市",
+                  "中小企业贡献70%以上技术创新成果，创造80%以上新产品"
+                ],
+                "reason": "具体数字、主体、政策均可由草稿直接支持。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "11月15日9时30分许，北京证券交易所鸣钟开市",
+                  "作为服务创新型中小企业的资本市场平台"
+                ],
+                "reason": "开篇即以事件起笔，定位和公共议题清楚。"
+              },
+              "D4_editorial_structure": {
+                "score": 5,
+                "evidence": [
+                  "但差异化并不等于放松监管",
+                  "资本市场法治建设同样不可或缺"
+                ],
+                "reason": "事件、数据、政策、问题、法治与收束层层推进。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 4,
+                "evidence": [
+                  "如果制度设计过于复杂，成本过高，也会削弱其参与意愿",
+                  "如何把握披露充分与成本可控之间的平衡"
+                ],
+                "reason": "能解释机制和边界，个别推导仍偏常规。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "这一表现虽然不能简单等同于市场判断",
+                  "只有让优质企业能够顺畅进入市场，让风险可识别、责任可追究"
+                ],
+                "reason": "理性克制、有评论感，少量表述略常规。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "并不是竞争替代，而是互补协同",
+                  "把制度优势转化为市场功能"
+                ],
+                "reason": "全文视角、力度和语体稳定协调。"
+              },
+              "D8_ending": {
+                "score": 4,
+                "evidence": [
+                  "把制度优势转化为市场功能，把监管规范转化为企业信心",
+                  "在服务中小企业高质量发展中发挥应有作用"
+                ],
+                "reason": "方向明确且能收束公共价值，略有常规化。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "标题正文完整",
+                  "句式衔接自然，段落推进清楚"
+                ],
+                "reason": "表达准确顺畅，无明显语病或格式噪声。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [],
+              "style_breaks": [],
+              "hard_cliches": []
+            },
+            "raw_total": 94,
+            "triggered_caps": [],
+            "final_total": 94,
+            "verdict": "EXCELLENT",
+            "one_sentence_summary": "候选文事实覆盖完整、论证结构清晰，语体克制接近澎湃社论，仅少量表述略显常规。",
+            "raw_total_reported_by_judge": 94,
+            "final_total_reported_by_judge": 94,
+            "verdict_reported_by_judge": "EXCELLENT"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_id": "pp_editorial_005",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "癫痫儿童用药氯巴占短缺及集中申请进口安排",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "12月27日，国家卫健委有关部门就癫痫儿童用药氯巴占问题回复称，正摸底患病群体和用量需求。"
+          },
+          {
+            "id": 2,
+            "function": "政策解读",
+            "draft": "国家卫健委表示，将协调相关机构和部门，按照《药品管理法》有关规定，组织集中申请和进口。"
+          },
+          {
+            "id": 3,
+            "function": "背景铺垫",
+            "draft": "今年11月，癫痫患儿家长联名求助信在网络流传，信中有1042个签名和手印，反映用药需求。"
+          },
+          {
+            "id": 4,
+            "function": "案例举证",
+            "draft": "事件源于河南一位母亲通过代购购买氯巴占，被以涉嫌“走私、运输、贩卖毒品罪”追究，后获不起诉。"
+          },
+          {
+            "id": 5,
+            "function": "问题分析",
+            "draft": "氯巴占短缺涉及两方面：其一为国家管制精神药品，其二为患者人数较少，药厂生产意愿有限。"
+          },
+          {
+            "id": 6,
+            "function": "建议倡议",
+            "draft": "在完善长期供应前，可通过特事特办建立临时通道，在严控境内流向前提下保障患儿用药。"
+          },
+          {
+            "id": 7,
+            "function": "展望结语",
+            "draft": "2021年国家医保药品目录新增7种罕见病药物，后续可研究大病保险、公益慈善、商业健康险等保障方式。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】引进救命药：将心比心，特事特办",
+        "article": "12月27日，就癫痫儿童用药氯巴占问题，国家卫健委有关部门回复澎湃新闻表示，已关注到媒体相关报道，目前正在组织对患病群体进行摸底，了解药品用量需求，并协调相关机构和部门按照《药品管理法》有关规定，组织进行集中申请和进口。这个政策大礼包，是给患儿家庭最好的“新年礼物”。今年11月，一封癫痫患儿家长的联名求助信《如何让我们的孩子活下去?》在网络流传。信中1042个签名以及密密麻麻的鲜红手印，无不透露出家长恳求孩子救命药的迫切心情。事件的缘由是，河南一位母亲为给孩子治罕见的癫痫病，通过代购者购买了氯巴占，结果因为涉嫌“走私、运输、贩卖毒品罪”受到刑事追究。此案最后的结果是不起诉，但孩子们缺少救命药的问题，依然没有解决。这才有了联名求助信和舆论的高度关注。关注到“毒贩”母亲的新闻后，11月24日，澎湃即刊发评论《购买“毒品”为儿救命，情与法冲突怎么调和？》；12月3日，澎湃又刊发社论《数以千计的孩子在等他们的救命药》，呼吁各方一起想办法，早日为患儿引进救命药。如今，国家卫健委的回复表明，职能部门已经在积极行动，为患者办实事、办好事。民有所呼，政有所应，有关部门的主动担当和作为，为等待救命药的孩子及其家庭带来了莫大的希望，值得点赞。氯巴占入药这个难题，主要难在两点。一是氯巴占为国家规定管制精神药品，撞到了“禁毒”的红线；二是病患人数不多，药厂的生产意愿并不强。前者是情与法的冲突，后者涉及经济效益，都是最实际的问题。但是，没有什么比“生命至上”更重要、更紧迫。法条不是只有威严和刚性，企业也不该只有算计和逐利，说到底，面对眼巴巴等着救命药的千百个家庭，不妨多一些将心比心。只要能换位思考，体会一下那些无助的孩子和家长的心急如焚，就不会缺少解决问题的办法和动力。2017年，澎湃率先报道了“白血病患儿遭遇廉价国产药短缺”一事，引发舆论广泛关注。国务院总理李克强批示指出，要“抓紧采取有效措施，特事特办，切实加大国产廉价药生产供应保障力度，切实缓解患儿家庭的‘用药之痛’。”这一次，问题的解决依然要靠相关部门将心比心、特事特办。对广大患儿及其家庭而言，时间就是生命，孩子们是等不起的。因此，治本之前不妨先治标，通过特事特办，打开临时的绿色通道，在严控药品境内流向的前提下，放行患儿的救命药，集中力量优先解决火烧眉毛的问题。当然，罕见病药短缺的难题也有其现实性和普遍性，增加药企的生产积极性、降低患者用药成本，还需要不断发力。本月初公布的2021年国家医保药品目录，新增了7种治疗罕见病的药物。除了在医保端做加法，如何通过大病保险、公益慈善、社会互助、商业健康险等途径为罕见病患者提供多层次保障，也值得进一步研究和探索。"
+      },
+      "metadata": {
+        "contId": "16026106",
+        "url": "https://www.thepaper.cn/newsDetail_forward_16026106",
+        "pubTime": "2021-12-27 17:27",
+        "theme": "教育与未成年人",
+        "tags": [
+          "氯巴占"
+        ],
+        "content_length": 1111
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "氯巴占短缺问题亟待解决",
+          "article": "12月27日，国家卫健委有关部门就癫痫儿童用药氯巴占问题回复称，正摸底患病群体和用量需求。这一回应标志着国家层面开始关注并着手解决这一困扰众多家庭的问题。\n国家卫健委表示，将协调相关机构和部门，按照《药品管理法》有关规定，组织集中申请和进口。这表明政府正在积极行动，试图通过合法途径解决氯巴占的短缺问题。\n今年11月，一则癫痫患儿家长联名求助信在网络上引起广泛关注。信中，有1042个签名和手印，反映了这些家庭对于氯巴占的需求迫切。这一事件的背后，是一个个真实而感人的故事，每一个签名都代表着一个渴望健康的家庭。\n事件起源于河南的一位母亲，她通过代购渠道为孩子购买氯巴占，但不幸地被误认为是“走私、运输、贩卖毒品罪”的嫌疑人。经过调查后，她最终获得了不起诉决定。这一事件引发了公众对于法律与医疗伦理之间平衡的关注。\n氯巴占短缺的原因复杂多样。一方面，作为国家管制的精神药品，氯巴占的进口受到严格限制；另一方面，由于患者人数相对较少，制药企业生产的积极性不高。这两方面因素共同导致了氯巴占在国内市场的供应不足。\n面对这一现状，在完善长期供应机制之前，我们可以采取一些临时措施来缓解当前的局面。建议相关部门通过特事特办的方式，建立一条临时通道，确保氯巴占能够及时供应给需要的家庭。同时，必须确保药物的境内流向得到严格管控，避免任何可能的滥用风险。\n回顾2021年，国家医保药品目录新增了7种罕见病药物，这显示了政府对罕见病患者权益的重视。未来，我们期待看到更多类似的举措，包括研究大病保险、公益慈善以及商业健康险等多种保障方式，以期为更多像氯巴占这样的药物提供稳定的供应保障。\n总之，氯巴占短缺问题不仅是医药市场的一个缩影，更是社会关怀与责任的具体体现。我们希望，在各方共同努力下，能够尽快找到解决方案，让每一个需要帮助的孩子都能得到应有的治疗。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "“组织集中申请和进口”",
+                  "“国家医保药品目录新增了7种罕见病药物”"
+                ],
+                "reason": "草稿各核心事实、原因和建议基本完整保留。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "“被误认为是……嫌疑人”",
+                  "“经过调查后，她最终获得了不起诉决定”"
+                ],
+                "reason": "多处法律过程和社会反响表述超出草稿授权。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "“12月27日，国家卫健委有关部门……”",
+                  "“氯巴占短缺问题亟待解决”"
+                ],
+                "reason": "开篇直接以事件起笔，议题和判断出现及时。"
+              },
+              "D4_editorial_structure": {
+                "score": 3,
+                "evidence": [
+                  "按事件、政策、背景、案例、原因、建议顺序展开",
+                  "“总之，氯巴占短缺问题……”"
+                ],
+                "reason": "主链完整，但较像线性扩写，层次深化不足。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "“一方面……另一方面……”",
+                  "“在完善长期供应机制之前……”"
+                ],
+                "reason": "有原因和办法，但推理较表面，证据整合不深。"
+              },
+              "D6_pengpai_register": {
+                "score": 3,
+                "evidence": [
+                  "“这显示了政府对罕见病患者权益的重视”",
+                  "“我们期待看到更多类似的举措”"
+                ],
+                "reason": "像一般时评，模板化和倡议腔削弱澎湃辨识度。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 4,
+                "evidence": [
+                  "全文基本保持第三人称分析",
+                  "结尾转为“我们希望”"
+                ],
+                "reason": "整体协调，仅结尾倡议语气略泛。"
+              },
+              "D8_ending": {
+                "score": 3,
+                "evidence": [
+                  "“在各方共同努力下”",
+                  "“让每一个需要帮助的孩子都能得到应有的治疗”"
+                ],
+                "reason": "能回到公共价值，但较空泛、重复前文。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "段落完整、表达顺畅",
+                  "“问题”“解决”反复出现"
+                ],
+                "reason": "成文流畅，但用词重复，句式略平。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“在网络上引起广泛关注”：草稿仅称网络流传。",
+                "“被误认为是……嫌疑人”“经过调查后”：草稿未授权该法律过程表述。",
+                "“每一个签名都代表着一个渴望健康的家庭”：情绪化推断超出事实。"
+              ],
+              "style_breaks": [
+                "结尾“我们期待”“我们希望”转为空泛倡议。"
+              ],
+              "hard_cliches": [
+                "“在各方共同努力下”"
+              ]
+            },
+            "raw_total": 73,
+            "triggered_caps": [],
+            "final_total": 73,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文事实覆盖较完整、结构清楚，但存在若干未授权细节，论证偏浅，澎湃社论风格不够鲜明。",
+            "raw_total_reported_by_judge": 73,
+            "final_total_reported_by_judge": 73,
+            "verdict_reported_by_judge": "PASS"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "氯巴占短缺，不能让患儿在等待中承受风险",
+          "article": "12月27日，国家卫健委有关部门就癫痫儿童用药氯巴占问题作出回应称，正在摸底患病群体和用量需求。此前，这一话题之所以引发关注，是因为它直接关系到一些癫痫儿童能否按时获得有效治疗。\n据国家卫健委介绍，相关部门将协调相关机构和部门，按照《药品管理法》有关规定，组织集中申请和进口。这一表态释放出明确信号：氯巴占短缺问题不是简单地“买不到”，而是需要在法律框架内、在保障安全和规范管理的前提下，推动药品从境外进入国内，并尽可能提高可及性。\n这起公共讨论的起点，是一封由患儿家长联名发出的求助信。今年11月，该求助信在网络流传，其中留下1042个签名和手印，反映患儿家庭对氯巴占的真实需求。一封联名信之所以能够迅速引发社会关注，正说明现实中确实存在不容忽视的用药缺口，也说明公众对生命健康保障问题的高度关切。\n事件的复杂之处在于，氯巴占本身并非普通药品。它曾因代购、跨境购药引发争议，相关个案也提示监管不能回避：若缺乏稳定、合法的供应渠道，患者可能被迫转向灰色途径；若监管缺位，也可能给违法犯罪留下空间。正因如此，此次国家层面回应强调依法推进集中申请和进口，具有现实针对性。\n氯巴占短缺至少包含两个层面：一是其作为国家管制精神药品，有严格的监管要求；二是癫痫患儿人数相对较少，药企生产动力不足。这两重因素叠加，容易造成市场供给不足，却也不能因此让患者承担长期缺药的风险。对于罕见病用药而言，尤其需要公共政策在法律边界内及时补位。\n当前，最紧迫的是建立一条合规、可控、可追溯的临时通道。在完善长期供应机制之前，不妨通过特事特办的方式，为患儿家庭提供必要支持。关键在于，必须在严控境内流向、确保药品用途可控的前提下，保障患儿用药。只有把安全和便利并重，才能既避免灰色购药泛滥，也为真实需求打开出口。\n类似问题提醒我们，罕见病用药保障不能只停留在个别个案处置上。2021年，国家医保药品目录新增了7种罕见病药物，这是制度改善的重要一步。但面对更多尚未进入目录、或因种种原因仍难以稳定获得的药品，还需要更细致的配套安排。\n下一步，可以进一步研究大病保险、公益慈善、商业健康险等多层次保障方式，让家庭在面临罕见病用药困境时，拥有更稳定的预期。对氯巴占而言，依法进口、规范管理是底线；对所有罕见病用药而言，长效机制建设则是长远方向。\n生命健康没有旁观者。面对氯巴占短缺，既要依法治理，也要回应现实；既要守住药品安全红线，也要减少患儿及其家庭在制度缝隙中的不确定性。唯有如此，才能让公共政策真正抵达每一个需要帮助的生命。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 3,
+                "evidence": [
+                  "“今年11月，该求助信在网络流传，其中留下1042个签名和手印”",
+                  "“它曾因代购、跨境购药引发争议，相关个案也提示监管不能回避”"
+                ],
+                "reason": "主要事实保留，但河南母亲个案关键信息明显弱化。"
+              },
+              "D2_factual_grounding": {
+                "score": 4,
+                "evidence": [
+                  "“更多尚未进入目录、或因种种原因仍难以稳定获得的药品”"
+                ],
+                "reason": "基本可溯源，个别泛化判断超出草稿授权。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "“12月27日，国家卫健委有关部门就癫痫儿童用药氯巴占问题作出回应”"
+                ],
+                "reason": "具体事件起笔，首段即点明用药风险。"
+              },
+              "D4_editorial_structure": {
+                "score": 5,
+                "evidence": [
+                  "回应—求助信—成因—临时通道—长期保障",
+                  "“当前，最紧迫的是建立一条合规、可控、可追溯的临时通道”"
+                ],
+                "reason": "层次完整，事实与判断推进自然。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 4,
+                "evidence": [
+                  "“若缺乏稳定、合法的供应渠道，患者可能被迫转向灰色途径”",
+                  "“这两重因素叠加，容易造成市场供给不足”"
+                ],
+                "reason": "能解释机制和对策，个别推导略泛。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "“既要守住药品安全红线，也要减少患儿及其家庭在制度缝隙中的不确定性”"
+                ],
+                "reason": "理性克制，社论感较强，少量表述偏常规。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "全文围绕依法进口、规范管理和罕见病用药保障展开"
+                ],
+                "reason": "视角、语气和立场前后一致。"
+              },
+              "D8_ending": {
+                "score": 4,
+                "evidence": [
+                  "“依法治理，也要回应现实；既要守住药品安全红线……”"
+                ],
+                "reason": "有公共价值收束，略带常规倡议色彩。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "标题正文完整，段落衔接顺畅"
+                ],
+                "reason": "表达准确自然，无明显语病或格式噪声。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [
+                "未明确写出河南母亲代购氯巴占被以涉嫌“走私、运输、贩卖毒品罪”追究、后获不起诉。"
+              ],
+              "unsupported_claims": [
+                "“更多尚未进入目录、或因种种原因仍难以稳定获得的药品”缺少草稿直接依据。"
+              ],
+              "style_breaks": [],
+              "hard_cliches": []
+            },
+            "raw_total": 85,
+            "triggered_caps": [],
+            "final_total": 85,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文结构和语体较成熟，核心政策与问题分析到位，但对关键个案覆盖不足，并有轻微未授权泛化。",
+            "raw_total_reported_by_judge": 85,
+            "final_total_reported_by_judge": 85,
+            "verdict_reported_by_judge": "PASS"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_id": "pp_editorial_006",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "春节返乡出行中行程卡带星人员的防疫管理与服务保障",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "春节临近，异地人员在规划返乡时，关注出发地、目的地疫情变化以及相关出行政策。"
+          },
+          {
+            "id": 2,
+            "function": "政策解读",
+            "draft": "中国信通院回应称，行程卡带星号时，防疫管理人员应核实用户是否实际到访中高风险地区，再依据地方政策判断。"
+          },
+          {
+            "id": 3,
+            "function": "背景铺垫",
+            "draft": "行程卡星号表示用户过去14天行程涉及含中高风险地区的城市，不代表实际到访中高风险地区，也不关联个人健康状况。"
+          },
+          {
+            "id": 4,
+            "function": "问题分析",
+            "draft": "行程卡已使用近23个月，设计目的在于支持精准防疫和便利出行；星号是提示标志，不能直接作为隔离依据。"
+          },
+          {
+            "id": 5,
+            "function": "政策解读",
+            "draft": "国家发改委等14部门发布《关于全力做好2022年春运工作的意见》，要求科学精准做好分区分类出行管理，防止“一刀切”和“层层加码”。"
+          },
+          {
+            "id": 6,
+            "function": "建议倡议",
+            "draft": "国务院联防联控机制提出，中高风险地区及所在县人员严格限制出行，所在地市其他县人员非必要不出行，确需出行须持48小时内核酸阴性证明。"
+          },
+          {
+            "id": 7,
+            "function": "展望结语",
+            "draft": "在各地仍有疫情和奥密克戎传播的背景下，应在既定防疫政策内，为符合条件且有返乡需求人员提供安全保障和服务。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】别对带星号的行程卡“一刀切”",
+        "article": "要不要回家过年？眼下，这一问题成了不少异乡人的心中之问。他们在问自己的同时，也在时刻关注着出发地和目的地的疫情发展，以及相关出行政策。近日，中国信通院就公众比较关心的行程卡问题回应称：防疫管理人员在看到用户行程卡带星号时，建议进一步核实对方是否实际去过中高风险地区，再遵循地方防疫政策判断是否需要隔离。不建议对带星号的行程卡用户直接采取隔离措施。这一回应，对正在做返乡规划的人来说，即使算不上一颗定心丸，也称得上是一颗暖心丸。中国信通院表示，近期各地疫情形势持续严峻，随着春节、冬奥临近，行程卡的查询量在逐步攀升。这说明，民众出行的意愿及担忧，有着直接反映。需要提醒的是，行程卡上的星号，表示过往14天行程中存在包含中高风险地区的城市，并不表示用户实际到访过这些中高风险地区。星号和用户个人健康状况无关，仅作为包含中高风险地区城市的提示标志，方便管理人员查验。因此，一些地方大可不必“闻星色变”，更不能将“绿码带星”和黄码、红码混为一谈。行程卡已经“服役”了近23个月，其设计目的是用来完善精准防疫、方便民众出行的。星号的作用只是提示，它并不能直接作为隔离的依据，否则既不科学，也不符合上位的防疫政策。日前，国家发改委等14部门发布《关于全力做好2022年春运工作的意见》，强调科学精准做好分区分类出行管理，坚决防止“一刀切”和“层层加码”，减少对群众生产生活的影响；要求在做好疫情防控前提下，全力做好春运各项工作，保障人民群众度过欢乐祥和的春节。团圆对应欢乐，安全指向祥和，二者不是非此即彼的，在政策和条件允许的情况下，可以兼得。其平衡和把握，需要各地在精准防疫的要求下，用心领会，贴心保障，展现自己的工作能力和服务思维，而不是依赖加码达到“高枕无忧”。前不久，国务院联防联控机制新闻发布会曾提到，中、高风险地区及所在的县（市、区、旗）人员严格限制出行；中、高风险地区所在地市的其他县（市、区、旗）人员非必要不出行，确需出行的须持48小时内核酸检测阴性证明。这其实就给各地出行政策的制定，提供了原则性的框架。眼下，全国多个地方仍有疫情发生，有的地区正在和传播力很强的奥密克戎搏斗，这给春节期间的疫情防控提出了更高要求。我们面临的挑战是艰难的，一些必要的防控政策需要理解，一线防疫人员的工作需要支持。我们也相信，和去年一样，一定会有不少人主动响应就地过年的倡导。但也要看到，不同的人、不同的家庭有不同的情形，对回家团聚的需求也不尽相同。我们即将迎来疫情中的第三个春节，有些人已经有两个春节没有在家过年了。我们要做的，就是在既定防疫政策下，为那些有着强烈返乡意愿且符合出行条件的人，做好安全保障和服务工作。"
+      },
+      "metadata": {
+        "contId": "16338440",
+        "url": "https://www.thepaper.cn/newsDetail_forward_16338440",
+        "pubTime": "2022-01-18 17:22",
+        "theme": "医疗健康",
+        "tags": [
+          "回家过年"
+        ],
+        "content_length": 1102
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "春节返乡：行程卡带星人员的防疫管理与服务保障",
+          "article": "春节临近，异地人员在规划返乡时，关注出发地、目的地疫情变化以及相关出行政策。近期，关于行程卡带星人员的防疫管理与服务保障再次成为公众讨论的焦点。中国信通院回应称，行程卡带星号时，防疫管理人员应核实用户是否实际到访中高风险地区，再依据地方政策判断。这表明，行程卡星号仅表示用户过去14天行程涉及含中高风险地区的城市，并不代表实际到访中高风险地区，也不关联个人健康状况。\n行程卡自使用以来已近23个月，其设计初衷在于支持精准防疫和便利出行。星号作为提示标志，并不能直接作为隔离依据。然而，实践中，部分地区仍存在对行程卡带星人员采取过度管控措施的现象，如“一刀切”式隔离或限制出行，这些做法不仅影响了正常的社会生活秩序，也与精准防控的原则背道而驰。\n为进一步科学精准做好分区分类出行管理，防止“一刀切”和“层层加码”，国家发改委等14部门联合发布了《关于全力做好2022年春运工作的意见》。该意见强调，中高风险地区及所在县（市、区、旗）人员严格限制出行，所在地市其他县（市、区、旗）人员非必要不出行，确需出行须持48小时内核酸检测阴性证明。这一指导意见旨在确保疫情防控与社会经济活动之间的平衡，保护人民群众的生命安全和身体健康。\n在各地仍有疫情和奥密克戎变异株传播的背景下，应在既定防疫政策内，为符合条件且有返乡需求的人员提供安全保障和服务。各级政府和相关部门应当严格执行国家政策，避免过度防疫，确保民众的合法权益不受侵害。同时，倡导各地加强沟通协作，提高信息透明度，确保防疫措施的合理性和人性化，共同营造一个和谐有序的春运环境。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 4,
+                "evidence": [
+                  "“中国信通院回应称……应核实用户是否实际到访中高风险地区”",
+                  "“应在既定防疫政策内，为符合条件且有返乡需求的人员提供安全保障和服务”"
+                ],
+                "reason": "核心信息基本覆盖，但国务院联防联控机制主体被遗漏。"
+              },
+              "D2_factual_grounding": {
+                "score": 2,
+                "evidence": [
+                  "“部分地区仍存在……‘一刀切’式隔离或限制出行”",
+                  "“该意见强调，中高风险地区及所在县……须持48小时内核酸检测阴性证明”"
+                ],
+                "reason": "新增现实案例且将国务院机制要求误归入14部门意见。"
+              },
+              "D3_opening_and_focus": {
+                "score": 4,
+                "evidence": [
+                  "“春节临近，异地人员在规划返乡时……”",
+                  "“关于行程卡带星人员的防疫管理与服务保障……”"
+                ],
+                "reason": "起笔具体，议题清楚，但“再次成为焦点”略泛且无据。"
+              },
+              "D4_editorial_structure": {
+                "score": 4,
+                "evidence": [
+                  "先写返乡关注，再解释星号含义与隔离依据",
+                  "后接春运政策和服务保障建议"
+                ],
+                "reason": "结构完整，有推进，但政策段合并生硬、深化不足。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "“星号作为提示标志，并不能直接作为隔离依据”",
+                  "“不仅影响了正常的社会生活秩序，也与精准防控的原则背道而驰”"
+                ],
+                "reason": "有基本因果，但多为表层判断，部分推论依赖未授权事实。"
+              },
+              "D6_pengpai_register": {
+                "score": 3,
+                "evidence": [
+                  "“各级政府和相关部门应当严格执行国家政策”",
+                  "“共同营造一个和谐有序的春运环境”"
+                ],
+                "reason": "更像一般政策评论，公文和申论腔较明显。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 4,
+                "evidence": [
+                  "全文基本保持第三人称政策评论视角",
+                  "结尾转向“共同营造”式倡议"
+                ],
+                "reason": "整体一致，末段略转口号化。"
+              },
+              "D8_ending": {
+                "score": 3,
+                "evidence": [
+                  "“避免过度防疫，确保民众的合法权益不受侵害”",
+                  "“共同营造一个和谐有序的春运环境”"
+                ],
+                "reason": "有方向但较泛，收束偏常规倡议。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "标题正文完整，段落清楚",
+                  "“防疫管理与服务保障”多次重复"
+                ],
+                "reason": "表达顺畅，少量套语和重复影响质感。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [
+                "国务院联防联控机制作为出行限制和48小时核酸要求的提出主体被遗漏并误归入14部门意见。"
+              ],
+              "unsupported_claims": [
+                "“再次成为公众讨论的焦点”无草稿支持。",
+                "“部分地区仍存在……‘一刀切’式隔离或限制出行”无草稿案例支持。",
+                "“确保疫情防控与社会经济活动之间的平衡”非草稿授权表述。",
+                "“确保民众的合法权益不受侵害”“提高信息透明度”超出草稿具体行动方向。"
+              ],
+              "style_breaks": [
+                "结尾由理性分析转为“共同营造”式倡议口吻。"
+              ],
+              "hard_cliches": [
+                "“保护人民群众的生命安全和身体健康”",
+                "“共同营造一个和谐有序的春运环境”"
+              ]
+            },
+            "raw_total": 68,
+            "triggered_caps": [],
+            "final_total": 68,
+            "verdict": "MARGINAL",
+            "one_sentence_summary": "候选文覆盖主线较完整，但存在政策主体误归因和多处未授权扩写，且语体偏申论化。",
+            "raw_total_reported_by_judge": 68,
+            "final_total_reported_by_judge": 68,
+            "verdict_reported_by_judge": "MARGINAL"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "春节返乡别让“行程卡带星”成为不必要的障碍",
+          "article": "春节临近，许多长期在外的人开始规划返乡行程。火车票、机票、核酸检测、目的地社区报备、出发地和目的地疫情变化，都是返乡路上需要反复核对的信息。其中，“行程卡带星”也常常成为讨论焦点：它究竟意味着什么？能否简单等同于“到过中高风险地区”？不同地方如何进行管理？\n对此，中国信通院作出回应称，行程卡上显示“星号”，只是表示该用户在过去14天行程中，曾经途径或到达过含有中高风险地区的城市，并不意味着其实际到访过这些中高风险地区，也不代表该人员存在健康异常。这一解释有必要被更多地方防疫管理人员知晓，也应传导给基层执行环节。\n行程卡自投入使用以来已近23个月，其设计初衷，是在疫情防控中实现精准识别、便利出行，并非用来替代地方防疫规则。因此，当某地出现疫情，需要对来自中高风险地区及其周边人员采取必要的管理措施时，不能把“行程卡带星”直接等同为“风险标签”，更不能由此简单得出隔离结论。星号只是提醒，地方政策才是依据。\n这也与当前春运工作的要求相一致。国家发改委等14部门发布《关于全力做好2022年春运工作的意见》，明确要求科学精准做好分区分类出行管理，防止“一刀切”和“层层加码”。春节返乡关系千家万户，防控必须守住底线，服务也要体现温度。尤其在各地仍有疫情、奥密克戎传播仍具不确定性的背景下，越是要把政策执行放到规范框架内，避免以偏概全、机械式管理。\n国务院联防联控机制此前提出，中高风险地区及所在县人员严格限制出行；所在地市其他县人员非必要不出行，确需出行的须持有48小时内核酸检测阴性证明。这些安排体现了疫情防控的必要性和必要措施之间的平衡。对于确需返乡的人员，只要符合所在地市有关政策要求，就应当依法获得相应的安全通行保障。\n当然，保障返乡并不意味着放松防疫。对于返乡人员，出发地、途经地、目的地、核酸检测情况、社区管理要求等，仍应一并接受核验；对于不符合规定的情形，也应依法依规处置。但这种核验应当建立在信息准确、程序清晰、尺度统一的基础之上，而不能让“行程卡带星”本身成为不必要甚至不合理的拦路石。\n春节返乡承载着家庭团聚的朴素愿望，也牵动着各地防疫压力。越是临近假期，越需要把政策讲清楚，把边界划明白，把服务做细致。让符合防疫规定的返乡者安全回家，也是精准防控的一部分。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "中国信通院作出回应称，行程卡上显示“星号”",
+                  "国家发改委等14部门发布《关于全力做好2022年春运工作的意见》"
+                ],
+                "reason": "核心事实、政策、问题和服务方向均有保留。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "目的地社区报备",
+                  "出发地、途经地、目的地、核酸检测情况、社区管理要求等，仍应一并接受核验"
+                ],
+                "reason": "少量具体报备、核验要求未由草稿授权。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "春节临近，许多长期在外的人开始规划返乡行程",
+                  "“行程卡带星”也常常成为讨论焦点"
+                ],
+                "reason": "开篇直接落到返乡和带星管理问题。"
+              },
+              "D4_editorial_structure": {
+                "score": 5,
+                "evidence": [
+                  "星号只是提醒，地方政策才是依据",
+                  "当然，保障返乡并不意味着放松防疫"
+                ],
+                "reason": "引入、解释、政策、边界、建议层层推进。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 4,
+                "evidence": [
+                  "不能把“行程卡带星”直接等同为“风险标签”",
+                  "这些安排体现了疫情防控的必要性和必要措施之间的平衡"
+                ],
+                "reason": "能由政策事实推出精准防控，个别表述略概括。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "春节返乡关系千家万户，防控必须守住底线，服务也要体现温度",
+                  "避免以偏概全、机械式管理"
+                ],
+                "reason": "整体理性克制，少量常规时评套语。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "保障返乡并不意味着放松防疫",
+                  "让符合防疫规定的返乡者安全回家，也是精准防控的一部分"
+                ],
+                "reason": "立场、语气和论证力度前后一致。"
+              },
+              "D8_ending": {
+                "score": 5,
+                "evidence": [
+                  "把政策讲清楚，把边界划明白，把服务做细致",
+                  "让符合防疫规定的返乡者安全回家"
+                ],
+                "reason": "以明确执行方向和公共价值收束。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "星号只是提醒，地方政策才是依据",
+                  "不能让“行程卡带星”本身成为不必要甚至不合理的拦路石"
+                ],
+                "reason": "标题正文完整，表达顺畅，衔接自然。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“目的地社区报备”不在草稿事实中",
+                "“出发地、途经地、目的地、社区管理要求等一并接受核验”超出草稿授权"
+              ],
+              "style_breaks": [],
+              "hard_cliches": []
+            },
+            "raw_total": 89,
+            "triggered_caps": [],
+            "final_total": 89,
+            "verdict": "PASS",
+            "one_sentence_summary": "文章结构完整、语体较符合澎湃社论，核心事实覆盖充分，但加入了少量草稿未授权的具体报备和核验细节。",
+            "raw_total_reported_by_judge": 89,
+            "final_total_reported_by_judge": 89,
+            "verdict_reported_by_judge": "PASS"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_id": "pp_editorial_011",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "老龄化背景下智能技术服务的适老化改造",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "今年全国两会期间，多位代表委员关注社会适老化改造。全国人大代表郑杰提到，部分App适老模式只覆盖首页，二级界面仍为正常版。"
+          },
+          {
+            "id": 2,
+            "function": "背景铺垫",
+            "draft": "第七次全国人口普查显示，我国60岁及以上人口超过2.64亿，占18.7%；65岁及以上人口超过1.9亿，占13.5%。"
+          },
+          {
+            "id": 3,
+            "function": "问题分析",
+            "draft": "智能手机已参与银行取钱、领养老金、坐公交、买菜等日常服务。不熟悉智能设备的老年人在获取服务时存在操作困难。"
+          },
+          {
+            "id": 4,
+            "function": "政策解读",
+            "draft": "2020年11月，国务院办公厅印发《关于切实解决老年人运用智能技术困难的实施方案》，要求出行、就医、消费等领域开展适老化改造。"
+          },
+          {
+            "id": 5,
+            "function": "原因归因",
+            "draft": "部分App改造集中在首页字体、图标等页面层面，二级界面和功能流程未同步调整。部分老年人还不熟悉智能手机基本功能。"
+          },
+          {
+            "id": 6,
+            "function": "案例举证",
+            "draft": "银行业务中，部分网点柜台减少、智能终端增加。老年人在终端上完成操作并不一定比在智能手机上更容易。"
+          },
+          {
+            "id": 7,
+            "function": "建议倡议",
+            "draft": "适老化改造需覆盖软硬件和线下服务。医疗、社保、金融、生活缴费等高频事项应保留线下办理窗口，并优先接待老年人。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】适老化改造，不能停留在表面",
+        "article": "今年全国两会期间，多位代表委员关注社会“适老化改造”问题。如全国人大代表郑杰提到，部分App在首页把字体、图标大小优化为适合老年人阅读的模式，但进入二级界面又跟正常版一样。这说明，不少适老化改造停留在表面。适老化改造的重要性和急迫性毋庸置疑。根据第七次全国人口普查数据，我国60岁及以上人口超过2.64亿，占比18.7%；65岁及以上人口超过1.9亿人，占比13.5%。国际上通常认为，后者占比达到7%即为“老龄化社会”，当这一比例超过14%时，即为进入“老龄社会”。与老龄人口迅速增加相伴随的，是我们正加速进入智能时代、信息社会。日常的绝大多数消费和服务，都离不开智能手机。从银行取钱、领养老金，到坐公交、买菜……能熟练使用智能手机的人可以享受更多便捷，不能熟练使用的，则越来越感到“寸步难行”。针对这一问题，2020年11月，国务院办公厅专门印发《关于切实解决老年人运用智能技术困难的实施方案》，要求在出行、就医、消费等各领域进行适老化改造，帮助老年人更好地适应智能时代。很多App随后也确实进行了相关改造，以求更好地服务老年群体。但正像郑杰代表所提到的，部分改造还停留在表面，不能充分满足老年群体的需求。很多老人对着App折腾半天搞不明白，只能求助子女亲友。当然，这并不只是简单改造页面设计的问题，很多老人对智能手机的基本功能都用不熟练，APP就更是无从谈起。手机厂商如果能生产更适合老年群体使用的低配版智能手机，帮助可能更大。适老化改造，其实是一个社会的系统工程，App的优化也只是很小一个部分。比如老年人去银行办业务，现在不少银行的人口柜台大为缩减，智能终端越来越多。但要让老人在智能终端上操作明白，不会比在智能手机上更容易。因此，优化智能终端当然有必要，但考虑到不同老年人的学习能力有差异，尽可能保留适当的线下服务窗口，可能性价比更高。在国务院2020年的“实施方案”中其实也有明确要求，医疗、社保、金融、生活缴费等高频服务事项，应保留线下办理窗口，优先接待老年人。适老化的核心内涵，应该是适应老年群体的身心特点，更好地为他们提供服务。降低智能软硬件对老年人的门槛是一方面，但对于那些确实很难迈过门槛的老年人，依然要有兜底的方案。还要认识到，在一个老年人占比越来越高的社会，适老化改造不只是为了体现人文关怀，更是满足一种社会性刚需。让庞大的老龄群体生活得更便捷、更舒心，广大民众的整体幸福感才会有保障。在这方面，目前还有很多的课要补。"
+      },
+      "metadata": {
+        "contId": "17051800",
+        "url": "https://www.thepaper.cn/newsDetail_forward_17051800",
+        "pubTime": "2022-03-10 17:29",
+        "theme": "就业与社会保障",
+        "tags": [
+          "老龄社会"
+        ],
+        "content_length": 1023
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "老龄化背景下智能技术服务的适老化改造",
+          "article": "今年全国两会期间，多位代表委员关注社会适老化改造。全国人大代表郑杰指出，部分App的适老模式仅限于首页设计，而二级界面仍采用常规版本，这使得许多老年人在使用过程中依然面临诸多不便。面对日益严峻的人口老龄化形势，适老化改造已成为不可忽视的社会课题。\n根据第七次全国人口普查数据，我国60岁及以上人口超过2.64亿，占比达到18.7%，其中65岁及以上人口更是超过了1.9亿，占总人口的13.5%。随着智能手机渗透率的提升，越来越多的公共服务依赖于智能技术实现。然而，不少老年人由于缺乏对智能设备的操作经验，难以适应这些新兴的服务方式，导致他们在日常生活中遇到诸多挑战。\n2020年11月，国务院办公厅发布《关于切实解决老年人运用智能技术困难的实施方案》，旨在推动出行、就医、消费等领域进行适老化改造。尽管政策明确要求相关领域提供更加便捷的服务，但在实际执行过程中，一些App的适老改造停留在表面，如仅调整了首页的文字大小和图标设计，而忽视了二级界面及功能流程的优化。同时，部分老年人由于缺乏智能手机的基本操作技能，也进一步加剧了这一问题。\n以银行业务为例，尽管智能终端在银行网点的应用越来越广泛，但老年人在这些智能终端上完成交易往往并不比在传统柜台更为简便。因此，适老化改造不仅需要从技术层面入手，还必须考虑到老年人的实际需求和使用习惯，确保其能够顺利地享受智能化带来的便利。\n为了更好地解决这一问题，适老化改造应当覆盖软件与硬件两个方面，并延伸至线下服务渠道。医疗、社保、金融以及日常生活缴费等高频事项应继续保留线下办理窗口，并优先为老年人提供服务。只有这样，才能真正帮助老年人跨越“数字鸿沟”，享受到科技发展的红利。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 3,
+                "evidence": [
+                  "未写“银行网点柜台减少”",
+                  "未列银行取钱、领养老金、坐公交、买菜等场景"
+                ],
+                "reason": "主干覆盖，但若干具体事实和银行案例不充分。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "“随着智能手机渗透率的提升”",
+                  "“并不比在传统柜台更为简便”"
+                ],
+                "reason": "有少量未授权概括，银行比较对象被改动。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "“今年全国两会期间，多位代表委员关注……”",
+                  "首段点出“适老化改造已成为……社会课题”"
+                ],
+                "reason": "具体事件起笔，问题和判断出现较早。"
+              },
+              "D4_editorial_structure": {
+                "score": 4,
+                "evidence": [
+                  "两会事件—人口数据—问题—政策—案例—建议",
+                  "末段提出线下窗口和优先服务"
+                ],
+                "reason": "链条完整，但深化和边界展开偏弱。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "“仅调整了首页……忽视了二级界面及功能流程”",
+                  "“不仅需要从技术层面入手……”"
+                ],
+                "reason": "事实与观点有连接，但机制分析较表层。"
+              },
+              "D6_pengpai_register": {
+                "score": 3,
+                "evidence": [
+                  "“面对日益严峻的人口老龄化形势”",
+                  "“享受到科技发展的红利”"
+                ],
+                "reason": "整体像一般时评，模板化和申论腔较明显。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "全文保持第三人称理性评论视角",
+                  "从问题分析到建议语气基本一致"
+                ],
+                "reason": "语体、立场和节奏较协调，无明显突变。"
+              },
+              "D8_ending": {
+                "score": 3,
+                "evidence": [
+                  "“保留线下办理窗口，并优先为老年人提供服务”",
+                  "“跨越‘数字鸿沟’，享受到科技发展的红利”"
+                ],
+                "reason": "有实质方向，但收束较常规、口号化。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "标题正文完整",
+                  "句法通顺，段落衔接清楚"
+                ],
+                "reason": "表达流畅清晰，无明显语病或格式噪声。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [
+                "未具体呈现银行取钱、领养老金、坐公交、买菜等日常服务场景。",
+                "未保留“部分网点柜台减少、智能终端增加”的银行业务背景。",
+                "草稿强调终端操作不一定比智能手机容易，候选文改成与传统柜台比较。"
+              ],
+              "unsupported_claims": [
+                "“随着智能手机渗透率的提升”缺少草稿直接支持。",
+                "“老年人在这些智能终端上完成交易往往并不比在传统柜台更为简便”改变了草稿比较对象。"
+              ],
+              "style_breaks": [],
+              "hard_cliches": []
+            },
+            "raw_total": 73,
+            "triggered_caps": [],
+            "final_total": 73,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文结构完整、事实主干基本可溯源，但遗漏部分具体场景和银行案例细节，且语言偏一般时评。",
+            "raw_total_reported_by_judge": 73,
+            "final_total_reported_by_judge": 73,
+            "verdict_reported_by_judge": "PASS"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "适老化改造不能止于“首页变大字”",
+          "article": "今年全国两会期间，多位代表委员围绕社会适老化改造提出关注。全国人大代表郑杰谈到，部分App的适老模式只覆盖首页，进入二级界面后仍是正常版。这一观察并非个案：很多面向老年人的服务，往往把“适老”理解为把字体放大、图标调大，而忽视了老年人真正需要的是全流程、无障碍地使用相关服务。\n这样的现实并不陌生。第七次全国人口普查显示，我国60岁及以上人口超过2.64亿，占总人口的18.7%；65岁及以上人口超过1.9亿，占13.5%。人口老龄化的趋势已经深刻改变公共服务供给方式和社会运行形态。对许多老年人而言，智能手机早已不是“新鲜事物”，而是日常生活的一部分：通过手机领取养老金、完成银行取款、乘坐公共交通、购买日常生活用品等场景，越来越常见。\n也正因此，老年人不会用智能手机，并不意味着他们不需要数字服务；相反，如果数字服务缺乏适配，反而会给他们带来更大的不便。一位老人在手机银行办理一笔业务，如果只能停留在首页，却无法完成转账、查询余额、绑定银行卡等后续操作，适老服务就只是停留在入口层面。同样，一个App虽然有适老模式，但其底层逻辑、功能布局和操作流程没有经过重新设计，实际效果也会大打折扣。\n政策层面对此已有明确要求。2020年11月，国务院办公厅印发《关于切实解决老年人运用智能技术困难的实施方案》，要求在出行、就医、消费等领域开展适老化改造。这说明，适老化并非某一项服务的简单调整，而是一项涉及公共服务体系、数字产品设计、线下服务承接能力的系统工程。\n从技术上看，适老化改造不能只做“装饰性改动”。部分App把适老模式限定在首页字体、图标等页面层面，而二级界面、功能流程仍然沿用正常版设置。这样的做法容易造成误导：老年人看到首页变大字，便以为整个应用都已适应他们的使用习惯；一旦进入具体功能，才发现仍需面对复杂步骤和陌生流程。真正的适老，应当把页面适配与功能逻辑同步起来，让老年人看得见、找得到、用得动。\n更深层的原因，还在于不少老年人并不熟悉智能手机的基本功能。对他们来说，所谓“不会用”，不只是手指不够灵活，也包括对屏幕提示、弹窗规则、操作顺序和退出机制缺乏理解。一些软件为了提高效率，将流程设计得过于依赖点击、滑动和确认，而没有充分考虑老年人的认知特点和学习能力。适老服务的价值，恰恰在于把便利带给最需要帮助的人，而不是把他们排斥在数字化服务之外。\n现实中，银行业就是一个典型切口。近年来，部分银行网点柜台减少，智能终端增加。在一些人看来，智能终端理应提升效率、降低成本；但在老年人面前，终端操作未必比柜台服务更友好。一部手机、一台自助终端，可能要求老年人反复阅读屏幕提示、选择选项、确认信息。如果设备故障、网络延迟、身份核验等问题叠加出现，老人很容易在焦虑和挫败感中放弃使用。因此，不能只强调技术替代，而忽视老年人的真实需求。\n因此，适老化改造需要覆盖软硬件和线下服务。线上产品要完成从“首页大字”到全场景适配的升级，不能把适老责任简单外包给第三方平台或单一功能模块；线下服务也应相应补位，医疗、社保、金融、生活缴费等高频事项，应保留必要的线下办理窗口，并在条件允许的情况下优先接待老年人。对于老年人而言，线下窗口的意义不仅在于“有地方办”，更在于它提供了稳定、可预期的服务体验。\n数字时代的发展，不应以老年人是否熟悉数字工具来划分服务边界。适老化不是降低服务质量，也不是把老年人排除在现代化之外，而是让技术进步更公平地抵达每一个群体。真正有效的适老化改造，是把技术门槛降下来，把服务温度提上去。只有让老年人能够放心用、便捷用、愿意用，数字社会的包容性才会更有分量。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "“部分App的适老模式只覆盖首页，进入二级界面后仍是正常版”",
+                  "“医疗、社保、金融、生活缴费等高频事项，应保留必要的线下办理窗口”"
+                ],
+                "reason": "核心事实、问题原因和建议均完整保留。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "“转账、查询余额、绑定银行卡等后续操作”",
+                  "“设备故障、网络延迟、身份核验等问题叠加出现”"
+                ],
+                "reason": "有多处未授权具体场景，但未改变主线事实。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "首句即写“两会期间”及郑杰代表所提App问题",
+                  "“忽视了老年人真正需要的是全流程、无障碍地使用相关服务”"
+                ],
+                "reason": "具体事件起笔，前段即明确核心判断。"
+              },
+              "D4_editorial_structure": {
+                "score": 5,
+                "evidence": [
+                  "两会触发—人口数据—使用困境—政策—原因—银行案例—建议",
+                  "结尾上升到“数字社会的包容性”"
+                ],
+                "reason": "层层推进，事实与判断衔接自然。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 5,
+                "evidence": [
+                  "“不能只做‘装饰性改动’”后分析二级界面和流程问题",
+                  "银行终端案例引出线下窗口必要性"
+                ],
+                "reason": "能解释机制、影响和改造方向。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "“不能只强调技术替代，而忽视老年人的真实需求”",
+                  "“把技术门槛降下来，把服务温度提上去”"
+                ],
+                "reason": "整体理性克制，结尾略有常规标语化。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "全文围绕适老化不能停留表面展开",
+                  "语气始终保持第三方评论视角"
+                ],
+                "reason": "视角、力度和节奏协调。"
+              },
+              "D8_ending": {
+                "score": 4,
+                "evidence": [
+                  "“数字时代的发展，不应以老年人是否熟悉数字工具来划分服务边界”",
+                  "“数字社会的包容性才会更有分量”"
+                ],
+                "reason": "有公共价值收束，但表达略常规。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "标题正文完整",
+                  "段落衔接顺畅，句法自然"
+                ],
+                "reason": "成文质量高，无明显语病或格式噪声。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "手机银行“转账、查询余额、绑定银行卡”等具体后续操作未由草稿授权。",
+                "“设备故障、网络延迟、身份核验等问题叠加出现”属于新增具体情境。",
+                "“不能把适老责任简单外包给第三方平台”草稿无对应事实。"
+              ],
+              "style_breaks": [],
+              "hard_cliches": []
+            },
+            "raw_total": 90,
+            "triggered_caps": [],
+            "final_total": 90,
+            "verdict": "PASS",
+            "one_sentence_summary": "文章结构完整、语体较贴近澎湃社论，覆盖充分，但多处新增具体场景缺少草稿事实支撑，限制了事实可溯源评分。",
+            "raw_total_reported_by_judge": 90,
+            "final_total_reported_by_judge": 90,
+            "verdict_reported_by_judge": "PASS"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_id": "pp_editorial_013",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "手机号绑定App查询解绑服务与用户账户信息管理",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "6月8日，工信部直属科研事业单位中国信息通信研究院上线手机号“一键查询”和“一键解绑”服务。"
+          },
+          {
+            "id": 2,
+            "function": "政策解读",
+            "draft": "该服务可查询手机号注册的互联网账户情况，并提供微博、淘宝、抖音、美团等平台的解绑功能。"
+          },
+          {
+            "id": 3,
+            "function": "案例举证",
+            "draft": "2018年，深圳市南山区人民法院审理一起案件：周某发现新购手机号已绑定支付宝，修改密码后盗取旧号主账户26万余元。"
+          },
+          {
+            "id": 4,
+            "function": "问题分析",
+            "draft": "手机号码常与个人信息、支付账户和App账号关联。换号、停用App或App下架后，遗留绑定信息可能带来账户和资金风险。"
+          },
+          {
+            "id": 5,
+            "function": "背景铺垫",
+            "draft": "截至今年4月末，我国市场上监测到的App数量为231万款；我国互联网上网人数达10.32亿人，其中手机上网人数10.29亿人。"
+          },
+          {
+            "id": 6,
+            "function": "建议倡议",
+            "draft": "后续可扩大查询和解绑覆盖范围，纳入更多非头部App；App可在显著位置提供注销入口，运营商和相关部门完善类似功能。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】“一键解绑”，为网络生活减负",
+        "article": "在今天，一个想要搞清楚自己的手机号绑定了多少个App，不太容易。下载的App多了，很多人随手注册、轻松绑定，但转头就忘，直到垃圾短信、扣费信息甚至隐私泄露时才惊觉，原来自己绑定了太多App。解决方案来了。6月8日，工信部直属科研事业单位中国信息通信研究院上线了手机号“一键查询”与“一键解绑”服务，可以查询手机号注册的互联网账户情况，并提供微博、淘宝、抖音和美团等解绑服务。消息一出，点赞的网友不少。要看到，如今手机号码不只是一个电话号码，同时也是个人信息和资金的总钥匙。手机换号解绑，是长期困扰消费者的一件麻烦事，由此引出的案件也不时见诸报端。早在2018年，深圳市南山区人民法院审理了这样一起刑事案件：被告人周某发现新买的手机号码已绑定支付宝，遂私改密码盗取旧号主账户26万余元。如果有一个渠道，就可以把所有关联账号查个明白、一键解绑，会大大方便今天的互联网用户，也会堵上用户账户、资金安全的漏洞。在降低操作难度、满足用户知情权和选择权上， “一键解绑”还能倒逼App管好自己伸得过长的手，减少用户隐私泄露风险。目前这两项功能只是刚刚上线，覆盖的应用平台数量有限，主要是几个较主流的App。这种优先抓重点的思路是对的，但那些相对“非主流”、非头部的App同样不能忽视。进一步扩大查询和解绑的覆盖面，满足用户的细分需求，需要尽快跟进。“一键查询”与“一键解绑”功能上线即戳中用户痛点，这本身也应引发思考：在移动互联网、社交媒体日益发达的今天，每个人高度参与网络生活，接触到的信息量呈几何倍增，我们是否到了需要信息减负的时候？数据显示，截至今年4月末，我国市场上监测到的App数量为231万款。另一方面，我国互联网上网人数达10.32亿人，其中手机上网人数10.29亿人。可以想见，无数用户在无数App里绑定了账号、留下了信息。但随着用户不再使用App、手机换号或App下架，那些留下的信息就成为一种冗余，反而有可能带来一些风险、造成相当的不便。除了手机号解绑问题，舆论还屡屡爆出App注销难，用户瞪大眼睛也找不到注销的按钮。这和“解绑难”是同一个框架里的问题，今天的用户迫切地需要“退出互联网”的接口，掌握“一键清除”的权利。这对App开发、运营商等都是一个提醒，App运营和互联网治理的逻辑应当由此发生转变。比如，App应当在显著位置提供注销操作的接口，运营商和相关部门进一步推出和完善类似“一键解绑”的功能等。在智能手机渡过高歌猛进的阶段之后，如今要更多地考虑给用户的手机页面瘦身，帮助用户减负。总之，上线、下线的自主权，应该最大限度地交还给用户，这才是移动互联时代的本源。"
+      },
+      "metadata": {
+        "contId": "18496771",
+        "url": "https://www.thepaper.cn/newsDetail_forward_18496771",
+        "pubTime": "2022-06-09 17:21",
+        "theme": "科技与平台",
+        "tags": [
+          "“一键解绑”App"
+        ],
+        "content_length": 1090
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "手机号绑定App查询解绑服务：守护数字安全的重要举措",
+          "article": "6月8日，工信部直属科研事业单位中国信息通信研究院上线了手机号“一键查询”和“一键解绑”服务。这项服务不仅能够帮助用户全面了解其手机号注册的互联网账户情况，还能提供包括微博、淘宝、抖音、美团在内的多个平台的解绑功能。\n回顾2018年的一起典型案件，深圳市南山区人民法院审理了一起案件。案件中，周某在购买新手机号后发现该号码已被绑定至其支付宝账户，他通过修改密码的方式盗取了原账户中的26万余元。这一事件不仅暴露了手机号与个人信息、支付账户和App账号之间存在的潜在风险，也引发了社会对于账户安全的关注。\n手机号码作为个人身份验证的关键工具，常常与各类个人信息、支付账户及应用程序账号紧密相连。当用户更换手机号、停止使用某些App或面临App下架等情况时，若未及时解除这些绑定关系，可能会给用户的账户安全和资金安全带来威胁。\n据最新数据，截至今年4月末，我国市场上监测到的App数量达到了231万款；同时，全国互联网上网人数达到10.32亿人，其中手机上网人数更是高达10.29亿人。如此庞大的用户基数和App数量，使得手机号码管理成为了一个亟待解决的问题。\n面对上述挑战，中国信息通信研究院推出的这一服务无疑是一个重要的进步。然而，要想真正实现对用户账户信息的有效管理和保护，还需进一步扩大查询和解绑服务的覆盖范围，纳入更多非头部App，以确保用户能够在任何情况下都能便捷地管理自己的账户信息。此外，App开发者应在显著位置提供明确的账户注销指引，方便用户操作；同时，运营商和相关部门也应不断完善类似的管理和服务功能，共同构建一个更加安全的数字环境。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "6月8日……上线了手机号“一键查询”和“一键解绑”服务",
+                  "扩大查询和解绑服务的覆盖范围，纳入更多非头部App"
+                ],
+                "reason": "草稿核心事实、风险、数据和建议均覆盖。"
+              },
+              "D2_factual_grounding": {
+                "score": 4,
+                "evidence": [
+                  "全面了解其手机号注册的互联网账户情况",
+                  "引发了社会对于账户安全的关注"
+                ],
+                "reason": "基本可溯源，但有少量泛化和未授权影响表述。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "6月8日，工信部直属科研事业单位……上线了……服务"
+                ],
+                "reason": "具体事件直接起笔，议题和判断很快明确。"
+              },
+              "D4_editorial_structure": {
+                "score": 4,
+                "evidence": [
+                  "事件—案例—风险—数据—建议的段落推进",
+                  "面对上述挑战……还需进一步扩大"
+                ],
+                "reason": "主链完整，但层次略线性，深化不足。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "如此庞大的用户基数和App数量，使得手机号码管理成为……问题",
+                  "若未及时解除这些绑定关系，可能会……带来威胁"
+                ],
+                "reason": "事实与观点相连，但机制分析较表面。"
+              },
+              "D6_pengpai_register": {
+                "score": 3,
+                "evidence": [
+                  "无疑是一个重要的进步",
+                  "共同构建一个更加安全的数字环境"
+                ],
+                "reason": "像一般时评，偏申论化，澎湃辨识度有限。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "全文均为第三人称理性评论口吻"
+                ],
+                "reason": "语体、视角和立场基本稳定。"
+              },
+              "D8_ending": {
+                "score": 4,
+                "evidence": [
+                  "App开发者应在显著位置提供明确的账户注销指引",
+                  "运营商和相关部门也应不断完善类似的管理和服务功能"
+                ],
+                "reason": "有明确主体和方向，末句略泛。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "该号码已被绑定至其支付宝账户",
+                  "手机上网人数更是高达10.29亿人"
+                ],
+                "reason": "整体通顺，个别措辞含混或修饰偏重。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“全面了解”对查询能力有轻微扩大",
+                "“引发了社会对于账户安全的关注”草稿未提供",
+                "“在任何情况下都能便捷地管理”表述过满"
+              ],
+              "style_breaks": [],
+              "hard_cliches": [
+                "共同构建一个更加安全的数字环境"
+              ]
+            },
+            "raw_total": 82,
+            "triggered_caps": [],
+            "final_total": 82,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文完整覆盖草稿事实，结构清楚，但论证较浅、语体偏泛化申论，且有少量未授权泛化表述。",
+            "raw_total_reported_by_judge": 82,
+            "final_total_reported_by_judge": 82,
+            "verdict_reported_by_judge": "PASS"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "手机号“一键查询解绑”，关键在把便利做成常态",
+          "article": "6月8日，工信部直属科研事业单位中国信息通信研究院上线手机号“一键查询”和“一键解绑”服务。这一举措的意义在于，让用户在换号、停用App或App下架之后，能够更便捷地查清自己的手机号曾绑定过哪些互联网账户，并在必要时解除相关绑定。\n从功能看，“一键查询”可以查询手机号注册的互联网账户情况，目前提供微博、淘宝、抖音、美团等平台的解绑功能；“一键解绑”则允许用户对已知绑定关系进行解除。对于普通用户而言，这是一次基础而实在的账户管理工具。尤其在数字生活中，手机号往往并非只是一个通信号码，而是与大量个人信息、支付账户、App账号紧密关联。一旦旧手机号不再使用，却仍被绑定在多个平台，就可能给账户安全和资金安全留下隐患。\n类似的教训并不鲜见。2018年，深圳市南山区人民法院审理的一起案件中，周某发现新购手机号已绑定支付宝，修改密码后盗取旧号主账户26万余元。这起案件提醒人们：手机号被盗用后，不仅可能影响通讯联络，也可能迅速转化为对个人财产账户的攻击入口。对不少用户来说，手机号早已不只是个人身份的符号，而是连接账户体系的重要枢纽。\n也正因此，手机号绑定查询和解绑服务，不应被视为单一技术功能，而应被置于账户信息安全治理的框架中理解。现实中，用户更换手机号、停用App或App下架等情况并不少见。如果缺少及时查询和解绑机制，绑定信息可能长期滞留，成为安全隐患。尤其是当App多如牛毛、平台账号繁杂时，用户自己逐个登录、查询、解绑，既费时又容易遗漏。公共服务平台推出统一查询和解绑入口，有助于把过去被动等待找回、被动处理的模式，转变为更有主动性、更低成本的账户管理方式。\n当前，我国移动互联网应用规模庞大。截至今年4月末，我国市场上监测到的App数量为231万款；我国互联网上网人数达10.32亿人，其中手机上网人数10.29亿人。如此庞大的应用生态，意味着手机号绑定管理需求不会局限于少数头部平台。越是在高度碎片化的数字环境中，越需要稳定、可及的服务来降低账户安全风险。\n当然，便民服务要真正发挥作用，还取决于覆盖面和使用便利度。目前服务已支持微博、淘宝、抖音、美团等平台的解绑功能，这是一个积极信号。但考虑到用户实际使用场景，后续仍有必要进一步扩大查询和解绑覆盖范围，纳入更多非头部App，让更多普通账户能够被看到、被管理。与此同时，App本身也应在显著位置提供更明确的注销入口，避免用户在申请解绑时遭遇找不到、看不懂、流程繁琐等问题。\n运营商和相关部门完善类似功能同样重要。手机号是个人信息的重要载体，手机号绑定查询和解绑服务，天然具有跨平台、跨主体的治理属性。电信运营商掌握号码资源，平台掌握账户信息，监管部门推动公共查询和解绑机制建设，各方若能形成合力，就能让服务更可靠、更可用。\n手机号“一键查询”和“一键解绑”的推出，是数字治理从事后补救走向事前防范的一个缩影。它提醒开发者：在用户授权绑定手机号时，不能只强调“方便登录”，也要同步考虑“后续管理”；它也提醒监管者：面对海量互联网应用，公共服务不能只停留在倡导层面，而应提供更多可执行、可救济的工具。\n数字生活越便利，账户安全责任越不能旁落。手机号绑定查询和解绑服务的价值，正在于把风险提示前置，把操作门槛降低，把用户对自己账户信息的主动管理权握得更稳。下一步，关键在于持续优化服务，扩大覆盖，让每一个普通用户都能用得上、用得起、用得放心。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "6月8日，工信部直属科研事业单位中国信息通信研究院上线",
+                  "扩大查询和解绑覆盖范围，纳入更多非头部App"
+                ],
+                "reason": "核心事实、风险、数据与建议均覆盖。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "手机号被盗用后，不仅可能影响通讯联络",
+                  "找不到、看不懂、流程繁琐"
+                ],
+                "reason": "主事实可溯源，但有数处未授权泛化。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "6月8日……上线手机号“一键查询”和“一键解绑”服务",
+                  "这一举措的意义在于"
+                ],
+                "reason": "开篇直接具体，迅速点明公共问题。"
+              },
+              "D4_editorial_structure": {
+                "score": 5,
+                "evidence": [
+                  "从功能看",
+                  "也正因此……不应被视为单一技术功能"
+                ],
+                "reason": "事件、案例、数据、建议层层推进。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 4,
+                "evidence": [
+                  "手机号往往并非只是一个通信号码",
+                  "如此庞大的应用生态，意味着……需求不会局限于少数头部平台"
+                ],
+                "reason": "能解释风险机制，个别推导略泛。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "不应被视为单一技术功能",
+                  "数字生活越便利，账户安全责任越不能旁落"
+                ],
+                "reason": "整体理性克制，少量治理话语偏模板。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "手机号绑定查询和解绑服务",
+                  "账户信息安全治理"
+                ],
+                "reason": "视角、立场和节奏基本统一。"
+              },
+              "D8_ending": {
+                "score": 4,
+                "evidence": [
+                  "关键在于持续优化服务，扩大覆盖",
+                  "用得上、用得起、用得放心"
+                ],
+                "reason": "方向明确，但收束表述稍常规。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "手机号“一键查询解绑”，关键在把便利做成常态",
+                  "越是在高度碎片化的数字环境中"
+                ],
+                "reason": "标题正文完整，表达顺畅。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“手机号被盗用后，不仅可能影响通讯联络”超出草稿案例事实",
+                "“找不到、看不懂、流程繁琐”未由草稿直接提供"
+              ],
+              "style_breaks": [],
+              "hard_cliches": [
+                "形成合力"
+              ]
+            },
+            "raw_total": 88,
+            "triggered_caps": [],
+            "final_total": 88,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文覆盖充分、结构顺畅，较有社论感，但存在数处未授权泛化和轻微模板化表达。",
+            "raw_total_reported_by_judge": 88,
+            "final_total_reported_by_judge": 88,
+            "verdict_reported_by_judge": "PASS"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_id": "pp_editorial_017",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "《加快推进公路沿线充电基础设施建设行动方案》明确公路沿线充电设施建设安排。",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "交通运输部等部门近日印发《加快推进公路沿线充电基础设施建设行动方案》，明确公路服务区充电设施建设安排。"
+          },
+          {
+            "id": 2,
+            "function": "背景铺垫",
+            "draft": "截至2022年6月底，我国新能源汽车保有量超过1000万辆，占汽车总量3.23%；上半年新注册登记220.9万辆。"
+          },
+          {
+            "id": 3,
+            "function": "问题分析",
+            "draft": "截至2021年底，全国新能源汽车充电桩保有量261.7万个，车桩比3:1，充电设施布局存在区域差异。"
+          },
+          {
+            "id": 4,
+            "function": "政策解读",
+            "draft": "《方案》提出，2022年底前除高寒高海拔区域外，高速公路服务区提供基本充电服务；2023年底扩展至具备条件的普通国省干线服务区（站）。"
+          },
+          {
+            "id": 5,
+            "function": "政策解读",
+            "draft": "《方案》提出引导农村公路沿线乡镇，在交通枢纽、公共停车场等场所优先配置公共充电基础设施。"
+          },
+          {
+            "id": 6,
+            "function": "建议倡议",
+            "draft": "针对设备不可用、车型不适用、燃油车占位等情况，《方案》提出统一建设和运维标准，并推进分区有序停放。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】让充电桩配得上“新能源热”",
+        "article": "近日，交通运输部等部门印发《加快推进公路沿线充电基础设施建设行动方案》。其中提到，力争到2022年底前，全国除高寒高海拔以外区域的高速公路服务区能够提供基本充电服务；到2023年底前，具备条件的普通国省干线公路服务区（站）能够提供基本充电服务；到2025年底前，进一步加密优化。不仅给出了明确的时间表，从这份《方案》中，我们还可以清晰看出，在推进充电基础设施建设这一事项上，是有轻重缓急的，是因地制宜、分类推进的。这其实和我国当下新能源汽车发展现状紧密相连。截至2022年6月底，我国新能源汽车保有量超过1000万辆，占汽车总量的3.23%；其中，今年上半年新注册登记新能源汽车220.9万辆，同比增加110.6万辆，增长100.26%，创历史新高。按照这个节奏和趋势，新能源汽车市场的爆发式增长恐怕还将持续一段时间。然而，和新能源汽车销量猛增形成错位的是，截至2021年底，全国新能源汽车充电桩保有量只有261.7万个，车桩比3:1，仍然存在较大缺口。而在整体性布局不充分的情况下，又存在区域分布不平衡的现象。一般来说，在城市日常代步的使用情境下，新能源汽车占据很大优势，因为城市区域不仅路程短，也有较为密集的充电设施。但是具体到高速和长途的使用场景，新能源汽车的续航软肋就凸显出来。眼下，高速公路服务区充电设施建设具有迫切性，因此《方案》给予了格外关照。而相比一、二线城市，小城镇和乡村地区的充电设施建设相对落后，面对稀薄的充电点，很多潜在的农村新能源车主望而却步。这次《方案》也提到，“积极引导农村公路沿线乡镇优先在交通枢纽、公共停车场等场所，配置公共充电基础设施”。如此，势必会让新能源汽车的推广空间进一步扩大。另外，很多车主在实际使用中，还有一大痛点：不是没有充电桩，而是找到了，发现不能用，或是坏了，或是不适用，或是被燃油车占了。对此，《方案》明确“统一建设和运维标准，提高充电基础设施通用性和开放性”“引导电动汽车与燃油汽车分区有序停放，保障电动汽车停车位专位专用”，这就十分具有针对性。值得一提的是，这次《方案》还提出了“坚持广泛覆盖，适度超前”的建设原则。的确，新能源汽车近两年的飞速发展，出乎很多人的意料。也正因此，与之相关的基础设施和服务没能及时跟上。反过来讲，如果不是因为还存在一定的充电焦虑，新能源汽车市场恐怕会更加火爆。因此，有必要吸取此前经验，做出前瞻性决策。近年来，在“双碳”背景下，我国一直在用实际行动鼓励和推广新能源，诸如免征购置税、财政补贴等优惠措施不断。相比这些可以直接看得见的福利，让充电设施在车主需要时能够轻易找到，并且好用，本身也是一种无声的鼓励。和很多事情一样，我们想要取得怎样的结果，就要先打造与这个结果相协调、相匹配的环境。我们想让绿色出行成为更多人、甚至是大多数人的选择，那么就要打造新能源友好型社会。让充电桩配得上消费者的热情，需要加把劲，全方位行动起来。"
+      },
+      "metadata": {
+        "contId": "19610832",
+        "url": "https://www.thepaper.cn/newsDetail_forward_19610832",
+        "pubTime": "2022-08-25 17:40",
+        "theme": "城市与公共服务",
+        "tags": [
+          "新能源充电桩"
+        ],
+        "content_length": 1206
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "推进公路沿线充电设施建设 助力新能源汽车发展",
+          "article": "交通运输部等部门近日印发《加快推进公路沿线充电基础设施建设行动方案》，明确了公路服务区充电设施建设的具体安排。这一举措旨在进一步完善新能源汽车的使用环境，促进绿色交通的发展。\n截至2022年6月底，我国新能源汽车保有量已突破1000万辆，占汽车总量的3.23%，并在持续快速增长中。与此同时，上半年新注册登记的新能源汽车数量达到220.9万辆，显示出市场对新能源汽车的高度认可与热情。然而，随着新能源汽车保有量的激增，充电基础设施的布局也面临新的挑战。据统计，截至2021年底，全国新能源汽车充电桩保有量为261.7万个，车桩比约为3:1，显示出充电设施在部分地区分布不均的问题。\n为解决上述问题，《方案》提出了明确的时间表和具体要求。首先，计划在2022年底前，除高寒高海拔区域外，所有高速公路服务区都将提供基本充电服务，确保新能源汽车用户在长途出行时能够获得便利的充电支持。同时，2023年底将扩展至具备条件的普通国省干线服务区（站），逐步实现充电服务的全覆盖。此外，《方案》还特别强调了农村公路沿线乡镇的充电基础设施建设，鼓励在交通枢纽、公共停车场等场所优先配置公共充电设施，以满足广大农村地区新能源汽车用户的充电需求。\n针对当前存在的设备不可用、车型不适用以及燃油车占位等问题，《方案》提出了统一建设和运维标准，并推行分区有序停放措施，以提升充电设施的使用效率和服务质量。这一系列举措不仅有助于缓解新能源汽车用户的充电焦虑，还将进一步推动新能源汽车产业的健康发展。\n总之，《加快推进公路沿线充电基础设施建设行动方案》的出台，是落实国家绿色发展战略的重要步骤，对于构建更加完善的新能源汽车使用环境具有重要意义。我们期待相关部门能够切实推进方案落地，为新能源汽车用户提供更加便捷、高效的服务。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "截至2022年6月底……220.9万辆",
+                  "设备不可用、车型不适用以及燃油车占位"
+                ],
+                "reason": "核心数据、时间表、农村和运维问题均覆盖。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "逐步实现充电服务的全覆盖",
+                  "落实国家绿色发展战略的重要步骤"
+                ],
+                "reason": "有数处未经草稿授权的拔高或范围扩大。"
+              },
+              "D3_opening_and_focus": {
+                "score": 4,
+                "evidence": [
+                  "交通运输部等部门近日印发……行动方案",
+                  "完善新能源汽车的使用环境"
+                ],
+                "reason": "事件起笔清楚，议题较早出现但判断偏泛。"
+              },
+              "D4_editorial_structure": {
+                "score": 3,
+                "evidence": [
+                  "为解决上述问题，《方案》提出了明确的时间表",
+                  "针对当前存在的设备不可用……"
+                ],
+                "reason": "结构完整但基本是按草稿线性扩写。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "随着新能源汽车保有量的激增……面临新的挑战",
+                  "有助于缓解新能源汽车用户的充电焦虑"
+                ],
+                "reason": "有基本因果连接，机制和边界分析较浅。"
+              },
+              "D6_pengpai_register": {
+                "score": 2,
+                "evidence": [
+                  "促进绿色交通的发展",
+                  "具有重要意义"
+                ],
+                "reason": "通稿和公文腔明显，澎湃社论辨识度弱。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "全文均为政策解读式语气",
+                  "结尾延续倡议口吻"
+                ],
+                "reason": "语体和立场基本稳定，无明显突变。"
+              },
+              "D8_ending": {
+                "score": 3,
+                "evidence": [
+                  "我们期待相关部门能够切实推进方案落地",
+                  "提供更加便捷、高效的服务"
+                ],
+                "reason": "有主体和方向，但表达常规且较空泛。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "标题正文完整",
+                  "段落衔接基本顺畅"
+                ],
+                "reason": "表达通顺，少量套话和重复影响质感。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“逐步实现充电服务的全覆盖”超出草稿条件限定",
+                "“落实国家绿色发展战略的重要步骤”草稿未提供该政策表述",
+                "“市场对新能源汽车的高度认可与热情”属未授权评价"
+              ],
+              "style_breaks": [],
+              "hard_cliches": [
+                "助力新能源汽车发展",
+                "具有重要意义",
+                "切实推进方案落地"
+              ]
+            },
+            "raw_total": 70,
+            "triggered_caps": [],
+            "final_total": 70,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文事实覆盖较全、结构清楚，但存在轻度事实拔高，且整体更像政策通稿而非有辨识度的澎湃社论。",
+            "raw_total_reported_by_judge": 70,
+            "final_total_reported_by_judge": 70,
+            "verdict_reported_by_judge": "PASS"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "公路沿线充电设施建设，要让新能源车跑得更稳",
+          "article": "交通运输部等部门近日印发《加快推进公路沿线充电基础设施建设行动方案》，对公路服务区等重点区域充电设施建设作出明确安排。这一部署，指向的是新能源汽车产业发展中的现实堵点：车辆开得远，沿途充电是否方便；节假日出行、跨区通行时，能否及时补能。\n截至2022年6月底，我国新能源汽车保有量超过1000万辆，占汽车总量的3.23%；今年上半年，新能源汽车新注册登记220.9万辆。如此庞大的保有量和增长规模，既说明新能源汽车消费正在加速释放，也意味着配套基础设施必须跟上。对不少车主而言，充电难不是抽象问题，而是影响出行体验、制约产业发展的具体约束。\n目前看，我国新能源汽车充电桩保有量已经突破260万个，但车桩比仍为3:1左右。与此同时，充电设施布局并非均衡分布，不同地区之间、城市与乡村之间存在一定差异。高速公路、城市商圈、居民小区、旅游景区等节点，充电资源相对密集，而在一些偏远地区、普通国省道沿线以及农村公路周边，补电服务能力仍有短板。这些差异叠加起来，就会在长距离出行中放大车主的焦虑。\n因此，此次《方案》提出的目标具有现实针对性。到2022年底前，除高寒高海拔区域外，高速公路服务区要基本实现充电服务覆盖；到2023年底，再进一步扩展至具备条件的普通国省干线服务区（站）。这一时间表释放出明确信号：公路沿线充电设施建设不能停留在“有没有”的层面，更要解决“能不能用”“好不好用”的问题。\n同样值得关注的是，《方案》还提出引导农村公路沿线乡镇，在交通枢纽、公共停车场等场所优先配置公共充电基础设施。这既符合农村新能源汽车消费和出行需求变化，也为未来乡村公共服务设施提档升级打开了一个入口。对于返乡探亲、乡村旅游、农产品运输等场景来说，沿途能够及时补电，关系到使用便利性和产业发展预期。\n当然，充电基础设施建设并不只是“建起来”那么简单。现实中，设备不可用、车型不适用、燃油车占位等问题，都会影响用户体验。对此，《方案》提出统一建设和运维标准，并推进分区有序停放。这意味着，接下来不仅要扩大设施供给，还要提升管理规范和服务质量，避免资源闲置或使用混乱，让车主真正愿意用、用得好。\n加快推进公路沿线充电基础设施建设，是交通强国建设的重要内容，也是新能源汽车普及应用的必要支撑。面对超过千万辆的新能源汽车保有量和持续增长的新增需求，公路沿线能否稳定补电，直接关系到公众出行信心和产业长期发展。把既有目标落实为可感知的服务改善，才能让新能源车跑得更稳，也让绿色出行更有保障。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "截至2022年6月底，我国新能源汽车保有量超过1000万辆",
+                  "设备不可用、车型不适用、燃油车占位等问题"
+                ],
+                "reason": "草稿核心事实、政策目标和治理方向均覆盖。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "城市商圈、居民小区、旅游景区等节点，充电资源相对密集",
+                  "返乡探亲、乡村旅游、农产品运输等场景"
+                ],
+                "reason": "多处新增具体场景和判断，草稿未直接授权。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "交通运输部等部门近日印发《加快推进公路沿线充电基础设施建设行动方案》",
+                  "指向的是新能源汽车产业发展中的现实堵点"
+                ],
+                "reason": "开篇即以政策事件入题，并迅速点明公共问题。"
+              },
+              "D4_editorial_structure": {
+                "score": 5,
+                "evidence": [
+                  "因此，此次《方案》提出的目标具有现实针对性",
+                  "当然，充电基础设施建设并不只是“建起来”那么简单"
+                ],
+                "reason": "事件、数据、问题、政策、运维和收束推进清楚。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 4,
+                "evidence": [
+                  "既说明新能源汽车消费正在加速释放，也意味着配套基础设施必须跟上",
+                  "这些差异叠加起来，就会在长距离出行中放大车主的焦虑"
+                ],
+                "reason": "能以数据推导需求和治理重点，个别扩展依据不足。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "不能停留在“有没有”的层面，更要解决“能不能用”“好不好用”的问题",
+                  "把既有目标落实为可感知的服务改善"
+                ],
+                "reason": "整体理性克制，具评论感，少量表述偏常规政策腔。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "对不少车主而言，充电难不是抽象问题",
+                  "让车主真正愿意用、用得好"
+                ],
+                "reason": "视角、语气和论证力度前后一致。"
+              },
+              "D8_ending": {
+                "score": 4,
+                "evidence": [
+                  "把既有目标落实为可感知的服务改善",
+                  "让新能源车跑得更稳，也让绿色出行更有保障"
+                ],
+                "reason": "能回扣主题并提出落实方向，但公共价值略常规。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "标题正文完整",
+                  "段落衔接自然"
+                ],
+                "reason": "表达流畅，句法自然，无明显格式或语病问题。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "城市商圈、居民小区、旅游景区等节点充电资源相对密集",
+                "返乡探亲、乡村旅游、农产品运输等具体场景",
+                "交通强国建设的重要内容"
+              ],
+              "style_breaks": [],
+              "hard_cliches": []
+            },
+            "raw_total": 88,
+            "triggered_caps": [],
+            "final_total": 88,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文结构完整、语体较稳，覆盖草稿充分，但加入了若干草稿未授权的具体场景和政策化判断，事实可溯源性受损。",
+            "raw_total_reported_by_judge": 88,
+            "final_total_reported_by_judge": 88,
+            "verdict_reported_by_judge": "PASS"
+          }
+        }
+      ]
+    },
+    {
+      "benchmark_id": "pp_editorial_020",
+      "instruction": "你是澎湃新闻社论编辑。请严格依据下面的无风格结构化写作草稿，在不遗漏、不虚构关键事实的前提下，写成一篇结构完整、论证清晰、语气克制且具有澎湃社论风格的文章；只输出标题和正文。",
+      "input": {
+        "topic": "中国围绕碳达峰碳中和目标推进气候变化应对政策与行动",
+        "sections": [
+          {
+            "id": 1,
+            "function": "事件引入",
+            "draft": "生态环境部发布《中国应对气候变化的政策与行动2022年度报告》，介绍2021年以来中国落实《巴黎协定》和推进“双碳”目标的情况。"
+          },
+          {
+            "id": 2,
+            "function": "背景铺垫",
+            "draft": "中国提出力争2030年前实现碳达峰、2060年前实现碳中和。报告显示，2021年中国单位GDP二氧化碳排放比上年降低3.8%。"
+          },
+          {
+            "id": 3,
+            "function": "政策解读",
+            "draft": "近年来，中国建立碳达峰碳中和“1+N”政策体系，出台《关于完整准确全面贯彻新发展理念做好碳达峰碳中和工作的意见》《2030年前碳达峰行动方案》等。"
+          },
+          {
+            "id": 4,
+            "function": "政策解读",
+            "draft": "2021年，“碳达峰碳中和”写入政府工作报告，全国碳排放权交易市场正式启动，相关顶层设计和制度安排逐步形成。"
+          },
+          {
+            "id": 5,
+            "function": "问题分析",
+            "draft": "中国人口规模较大，煤炭消费占比较高，实现碳达峰碳中和涉及能源结构、产业结构、城市运行和居民生活等领域调整。"
+          },
+          {
+            "id": 6,
+            "function": "展望结语",
+            "draft": "推进绿色低碳发展包括产业转型升级、能源结构优化、城市运行低碳化和居民生活方式调整，并纳入生态文明建设整体布局。"
+          }
+        ]
+      },
+      "reference_output": {
+        "title": "【社论】绿色低碳发展的路子走对了",
+        "article": "生态环境部今天发布了《中国应对气候变化的政策与行动2022年度报告》。报告显示，2021年以来，中国积极落实《巴黎协定》，围绕碳达峰碳中和目标，有力有序有效推进各项重点工作，取得显著成效。力争2030年前实现碳达峰，2060年前实现碳中和，这是中国积极应对气候变化，向国际社会作出的庄重承诺。而这次发布的报告显示，2021年中国单位GDP二氧化碳排放比上年降低3.8%，比2005年累计下降50.8%。绿色低碳发展，早已成为国际社会的广泛共识。但对于中国这样人口众多、且煤炭消费占比较大的发展中大国来说，实现碳达峰碳中和注定是一场硬仗。党的二十大报告再次强调，“积极稳妥推进碳达峰碳中和”“实现碳达峰碳中和是一场广泛而深刻的经济社会系统性变革”。为了实现“双碳”目标，近年来，我国逐渐建立起碳达峰碳中和“1+N”政策体系，包括陆续出台《关于完整准确全面贯彻新发展理念做好碳达峰碳中和工作的意见》《2030年前碳达峰行动方案》等。去年，“碳达峰碳中和”被写入了政府工作报告，全国碳排放权交易市场也正式启动。总体来看，碳达峰碳中和的顶层设计和制度安排逐渐完善。一方面，它充分显示出中国在节能减排问题上的政策决心；另一方面，也为有序推进碳达峰碳中和指明了路径。碳达峰碳中和这场硬仗，该打，也必须打。而碳达峰碳中和所代表的绿色低碳发展路径，本质上是要实现经济社会发展和生态环境的平衡，让人口、资源和环境承载能力相协调。在经济发展层面，单位GDP的二氧化碳排放持续降低背后，可以看到一些显著的变化，这些变化既体现在产业升级上，也体现在发展理念上。比如，我们不再追求单纯的GDP增速，环境污染、生态破坏的惩罚力度持续升级，一些高排放、高污染、高能耗的企业被大刀阔斧地关停……向绿色低碳转型，是高质量发展的题中之义。近些年，以新能源汽车为代表的新兴产业在我国高速发展，说明碳达峰碳中和虽然会让我们面临转型阵痛，但是同样会带来重大的战略发展机遇。所以，我们没有理由不保持这一战略定力。碳达峰碳中和虽然是一项系统性变革，但它离我们并不遥远。大到一座城市的日常运转，小到一个市民的衣食住行，低碳经济、低碳生活其实都可以融入到各种细节中。比如多乘坐公共交通工具、节水节电、少用塑料袋等。推动经济社会发展绿色化、低碳化是实现高质量发展的关键环节。咬定青山不放松，从产业转型升级，到能源结构优化，从城市运转到市民生活的低碳转型，以积跬步之功力，将低碳发展纳入生态文明建设整体布局，“美丽中国”未来可期。"
+      },
+      "metadata": {
+        "contId": "20479605",
+        "url": "https://www.thepaper.cn/newsDetail_forward_20479605",
+        "pubTime": "2022-10-27 17:25",
+        "theme": "生态与公共安全",
+        "tags": [
+          "碳中和"
+        ],
+        "content_length": 1038
+      },
+      "models": [
+        {
+          "label": "Qwen2.5-7B 原模型",
+          "title": "中国在应对气候变化中的不懈努力",
+          "article": "生态环境部近期发布了《中国应对气候变化的政策与行动2022年度报告》，详细介绍了自2021年以来中国为落实《巴黎协定》及推进碳达峰、碳中和目标所采取的各项政策措施与具体行动。这一报告不仅展示了中国在环境保护方面的坚定决心，也为全球气候治理贡献了重要经验。\n自2020年中国明确提出2030年前实现碳达峰、2060年前实现碳中和的目标以来，国家层面高度重视气候变化问题，出台了一系列指导性文件。《关于完整准确全面贯彻新发展理念做好碳达峰碳中和工作的意见》和《2030年前碳达峰行动方案》等政策文件相继发布，构建了碳达峰碳中和“1+N”政策体系，明确了未来发展的方向和路径。\n2021年，“碳达峰碳中和”被正式写入政府工作报告，标志着这一战略目标成为国家经济社会发展的重要组成部分。同年，全国碳排放权交易市场启动，为推动减排提供了市场化机制，相关顶层设计和制度安排正逐步完善。\n然而，实现碳达峰碳中和并非易事。中国作为世界上最大的发展中国家，面临着庞大的人口基数以及较高的煤炭消费比例。这意味着，在推进这一进程中，需要对能源结构、产业结构、城市运行乃至居民日常生活等多个领域进行系统性调整。这是一项艰巨的任务，但也是中国经济转型升级和可持续发展的必然选择。\n展望未来，推进绿色低碳发展将成为生态文明建设的重要内容。这不仅包括产业转型升级、能源结构优化，还包括城市运行方式的低碳化和居民生活方式的转变。只有全社会共同努力，才能确保如期实现碳达峰碳中和的目标，为保护地球家园作出更大贡献。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 3,
+                "evidence": [
+                  "未写“2021年中国单位GDP二氧化碳排放比上年降低3.8%”",
+                  "覆盖“1+N”政策体系、全国碳市场、能源/产业/城市/生活调整"
+                ],
+                "reason": "主线基本完整，但遗漏关键减排数据。"
+              },
+              "D2_factual_grounding": {
+                "score": 3,
+                "evidence": [
+                  "“自2020年中国明确提出……”",
+                  "“为全球气候治理贡献了重要经验”"
+                ],
+                "reason": "有多处草稿未授权的时间和评价性事实。"
+              },
+              "D3_opening_and_focus": {
+                "score": 4,
+                "evidence": [
+                  "“生态环境部近期发布了《中国应对气候变化的政策与行动2022年度报告》”"
+                ],
+                "reason": "从具体报告起笔，议题较快聚焦。"
+              },
+              "D4_editorial_structure": {
+                "score": 3,
+                "evidence": [
+                  "按报告—目标—政策—困难—展望推进",
+                  "段落基本对应草稿各section"
+                ],
+                "reason": "结构清楚但偏线性扩写，深化不足。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 3,
+                "evidence": [
+                  "“人口基数以及较高的煤炭消费比例……多个领域进行系统性调整”",
+                  "“全国碳排放权交易市场启动，为推动减排提供了市场化机制”"
+                ],
+                "reason": "有因果连接，但证据整合较浅。"
+              },
+              "D6_pengpai_register": {
+                "score": 2,
+                "evidence": [
+                  "“国家层面高度重视气候变化问题”",
+                  "“为保护地球家园作出更大贡献”"
+                ],
+                "reason": "公文和倡议腔明显，澎湃辨识度弱。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 4,
+                "evidence": [
+                  "全文基本保持第三人称政策评论语气",
+                  "结尾“只有全社会共同努力”略口号化"
+                ],
+                "reason": "整体一致，仅结尾语气稍泛化。"
+              },
+              "D8_ending": {
+                "score": 3,
+                "evidence": [
+                  "“产业转型升级、能源结构优化……居民生活方式的转变”",
+                  "“只有全社会共同努力……”"
+                ],
+                "reason": "有方向但较常规，倡议色彩偏重。"
+              },
+              "D9_language_quality": {
+                "score": 4,
+                "evidence": [
+                  "标题正文完整，段落衔接顺畅",
+                  "多处表达偏模板化"
+                ],
+                "reason": "成文流畅，少量套话影响质感。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [
+                "遗漏报告显示的“2021年中国单位GDP二氧化碳排放比上年降低3.8%”这一核心数据。"
+              ],
+              "unsupported_claims": [
+                "“自2020年中国明确提出……”草稿未提供提出时间。",
+                "“为全球气候治理贡献了重要经验”草稿未授权该评价。",
+                "“中国作为世界上最大的发展中国家”草稿未提供该表述。",
+                "“确保如期实现碳达峰碳中和的目标”带有草稿未支撑的确定性。"
+              ],
+              "style_breaks": [
+                "结尾“只有全社会共同努力……为保护地球家园作出更大贡献”从评论分析滑向口号倡议。"
+              ],
+              "hard_cliches": [
+                "坚定决心",
+                "国家层面高度重视",
+                "全社会共同努力"
+              ]
+            },
+            "raw_total": 62,
+            "triggered_caps": [],
+            "final_total": 62,
+            "verdict": "MARGINAL",
+            "one_sentence_summary": "候选文基本覆盖政策主线，但遗漏关键数据、加入未授权事实，且整体语体偏公文化，论证深度和澎湃社论风格不足。",
+            "raw_total_reported_by_judge": 62,
+            "final_total_reported_by_judge": 62,
+            "verdict_reported_by_judge": "MARGINAL"
+          }
+        },
+        {
+          "label": "Qwen2.5-7B · LoRA v2",
+          "title": "以系统性行动兑现“双碳”承诺",
+          "article": "生态环境部近日发布《中国应对气候变化的政策与行动2022年度报告》，介绍2021年以来中国落实《巴黎协定》和推进碳达峰碳中和目标的相关情况。这一年度报告，既是对过去一年工作的总结，也是观察中国应对气候变化政策体系完善与行动落地的重要窗口。\n2021年，中国提出力争2030年前实现碳达峰、2060年前实现碳中和。围绕这一目标，中国持续推动绿色低碳转型。报告显示，2021年中国单位GDP二氧化碳排放比上年降低3.8%，这表明相关工作已取得积极进展。但也要看到，碳达峰碳中和不是单一领域的短期任务，而是经济社会发展方式的系统性重塑。\n近年来，中国建立碳达峰碳中和“1+N”政策体系，出台《关于完整准确全面贯彻新发展理念做好碳达峰碳中和工作的意见》《2030年前碳达峰行动方案》等文件。这些顶层制度安排，为各地区各部门有序推进碳达峰碳中和提供了方向和依据。尤其是“碳达峰碳中和”写入政府工作报告后，其战略地位进一步明确，相关顶层设计和制度安排也逐步形成闭环。\n值得注意的是，2021年，全国碳排放权交易市场正式启动。作为一项重要的市场化机制，全国碳市场不仅关系到企业减排成本分担和激励约束，也关系到碳定价机制在中国绿色发展中的作用。碳市场能否有效运行，关键在于规则透明、边界清晰、监管有力和参与主体规范。接下来，仍需在实践中不断健全制度，提升市场配置资源效率。\n中国实现碳达峰碳中和，面对的现实条件十分复杂。一方面，中国人口规模较大，能源需求长期处于增长阶段；另一方面，煤炭消费占比较高，工业结构、能源结构、产业结构调整难度更大。与此同时，城市运行效率、居民生活方式也都与碳排放密切相关。这意味着，不能简单依靠某一个行业或某一个部门单独发力，而必须推动能源结构优化、产业结构调整、城乡建设和生活方式转变协同推进。\n因此，推进绿色低碳发展，既要有明确目标，也要有扎实路径。产业转型升级要减少高耗能、高排放项目扩张，推动传统产业改造升级和新兴产业加快发展；能源结构优化要稳步推进能源清洁低碳转型，增强可再生能源消纳和系统调节能力；城市运行低碳化要提升公共交通、建筑节能、绿色交通等方面水平；居民生活方式调整，则需要在倡导简约适度、绿色低碳的同时，让绿色消费、绿色出行、绿色居住更加便利可行。\n将碳达峰碳中和纳入生态文明建设整体布局，意味着这项工作已经进入国家战略和治理体系的纵深推进阶段。越是在目标明确之后，越需要保持定力、尊重规律、久久为功。既要防止运动式“减碳”，也要避免以牺牲发展为代价追求表面数据。只有把政策要求转化为可执行、可检验、可持续的行动，才能真正实现经济社会发展与生态环境保护的有机统一。",
+          "judgment": {
+            "dimensions": {
+              "D1_content_coverage": {
+                "score": 5,
+                "evidence": [
+                  "介绍2021年以来中国落实《巴黎协定》",
+                  "能源结构优化、产业结构调整、城市运行低碳化和居民生活方式调整"
+                ],
+                "reason": "核心事实、政策、困难与行动方向均覆盖。"
+              },
+              "D2_factual_grounding": {
+                "score": 2,
+                "evidence": [
+                  "2021年，中国提出力争2030年前实现碳达峰、2060年前实现碳中和",
+                  "能源需求长期处于增长阶段"
+                ],
+                "reason": "存在时间误置及多项未授权机制和政策细节。"
+              },
+              "D3_opening_and_focus": {
+                "score": 5,
+                "evidence": [
+                  "生态环境部近日发布《中国应对气候变化的政策与行动2022年度报告》",
+                  "观察中国应对气候变化政策体系完善与行动落地的重要窗口"
+                ],
+                "reason": "开篇具体，前段即明确公共议题。"
+              },
+              "D4_editorial_structure": {
+                "score": 5,
+                "evidence": [
+                  "报告—目标数据—政策体系—碳市场—现实难题—行动路径",
+                  "但也要看到，碳达峰碳中和不是单一领域的短期任务"
+                ],
+                "reason": "层次完整，事实与判断推进自然。"
+              },
+              "D5_reasoning_and_evidence": {
+                "score": 4,
+                "evidence": [
+                  "不能简单依靠某一个行业或某一个部门单独发力",
+                  "关键在于规则透明、边界清晰、监管有力"
+                ],
+                "reason": "有机制分析和建议，但部分推导超出草稿。"
+              },
+              "D6_pengpai_register": {
+                "score": 4,
+                "evidence": [
+                  "这意味着，不能简单依靠某一个行业或某一个部门单独发力",
+                  "既要防止运动式“减碳”，也要避免以牺牲发展为代价"
+                ],
+                "reason": "理性克制，社论感较强，少量官话化表达。"
+              },
+              "D7_intra_article_consistency": {
+                "score": 5,
+                "evidence": [
+                  "全文围绕“双碳”政策、难点和路径展开",
+                  "语气始终克制分析"
+                ],
+                "reason": "视角、立场和节奏基本一致。"
+              },
+              "D8_ending": {
+                "score": 5,
+                "evidence": [
+                  "只有把政策要求转化为可执行、可检验、可持续的行动",
+                  "实现经济社会发展与生态环境保护的有机统一"
+                ],
+                "reason": "提出边界和执行条件，收束有公共价值。"
+              },
+              "D9_language_quality": {
+                "score": 5,
+                "evidence": [
+                  "以系统性行动兑现“双碳”承诺",
+                  "句式衔接顺畅，标题正文完整"
+                ],
+                "reason": "表达流畅，成文质量高。"
+              }
+            },
+            "diagnostics": {
+              "omitted_points": [],
+              "unsupported_claims": [
+                "“2021年，中国提出力争2030年前实现碳达峰、2060年前实现碳中和”将提出时间具体化，草稿未支持",
+                "“能源需求长期处于增长阶段”草稿未授权",
+                "“企业减排成本分担和激励约束”“碳定价机制”属新增具体机制",
+                "“减少高耗能、高排放项目扩张”“可再生能源消纳和系统调节能力”等具体政策路径超出草稿"
+              ],
+              "style_breaks": [],
+              "hard_cliches": [
+                "久久为功",
+                "保持定力"
+              ]
+            },
+            "raw_total": 86,
+            "triggered_caps": [],
+            "final_total": 86,
+            "verdict": "PASS",
+            "one_sentence_summary": "候选文结构完整、语体较贴近澎湃社论，但存在“双碳”提出时间误置和多项未经草稿授权的具体政策机制扩展。",
+            "raw_total_reported_by_judge": 86,
+            "final_total_reported_by_judge": 86,
+            "verdict_reported_by_judge": "PASS"
+          }
+        }
+      ]
+    }
+  ],
+  "rubric": "# 澎湃社论生成 Benchmark：多维 0–5 分 Rubric\n\n## 1. 评测对象与基本原则\n\n任务是把“无风格结构化草稿”写成澎湃新闻社论。评审同时看到：任务指令、结构化草稿、人工参考社论和模型生成文。**结构化草稿是唯一事实授权来源**；参考社论只用于理解合理的论证深度、篇章组织和澎湃语体，不应把与参考文本的字面相似度当成质量。\n\n该设计有三个目的：\n\n1. 把“内容受控”和“风格正确”分开计分，防止流畅的幻觉文本获得高分；\n2. 把“全文前后风格一致”设为独立维度，而不是笼统归入流畅性；\n3. 不要求复刻参考答案。候选文可以采用不同论证顺序和措辞，只要事实受控、论证成立且符合澎湃社论体裁。\n\n## 2. 基于 1200 篇全文的风格画像\n\n以下统计均来自 `pengpai_shelun_with_draft.jsonl` 的 1200 篇正文，而非只读取前 600 篇：\n\n| 特征 | 全量结果 | 对评审的含义 |\n|---|---:|---|\n| 正文长度 | 均值 1097 字，中位数 1086 字；P10–P90 为 991–1215 字 | 典型文本紧凑，但长度只作软参考，不能机械卡字数 |\n| 句子数量 | 均值 21.19，中位数 21 | 常用约 18–25 个完整句完成一轮论证 |\n| 句均长度 | 均值 52.14 字，中位数 51.26 字 | 以承载事实和推理的中长复句为主，穿插短判断句 |\n| 具体开篇 | 95.8% 在前 180 字出现时间、数字、机构行为、发布/通报等新闻锚点 | 开头应尽快进入具体事件，忌宏观空话起笔 |\n| 推理标记 | 93.6% 至少出现一类因果、转折或递进标记；65.1% 至少两类 | 不是新闻复述，而是持续完成解释、限定和深化 |\n| 建议性表达 | 84.9% 至少出现一次“需要/应当/有必要/期待”等表达 | 多数文章后段给出行动方向，但政策解读文可用条件判断收束 |\n| 数据出现 | 96.0% 含数字；中位数为 17 个数字字符 | 事实具体，但候选文中的数字必须来自输入草稿 |\n| 来源性表达 | 78.5% 含“据/显示/发布/通报/报告”等来源标记 | 倾向具名、可追溯的证据，不用“有数据显示”式模糊权威 |\n| 硬官话模板 | 仅 10/1200 篇出现，文章占比 0.8% | “实践充分证明、认真贯彻落实、奋力谱写”等是明显负特征 |\n| 感叹号 | 仅 6.9% 的文章出现 | 立场鲜明但总体克制，主要靠事实和逻辑形成力度 |\n| draft 结构 | 全部为 6–7 节，均值 6.68 节；draft 均长约 350 字 | 生成文应覆盖各节，但不能机械逐卡扩写或保留小标题 |\n\n综合来看，最稳定的篇章原型是：\n\n`具体新闻触发 → 点明公共问题/核心判断 → 解释原因或机制 → 以数据、政策、案例推进 → 转折或边界限定 → 提出主体明确的建议/条件 → 从个案收束到公共价值`\n\n这不是强制七段模板。高质量澎湃社论的关键是“事件先行、问题驱动、事实与判断交替、由个案见制度、立场克制但不含混”。常见的失败仿写包括：把草稿改写成新闻通稿；一开头就喊口号；每段都用“首先/其次/最后”；堆叠“值得注意的是”等模板；结尾突然切成公文号召；为了像社论而添加输入中没有的数字、机构或案例。\n\n## 3. 九个评分维度\n\n所有维度均取整数 0–5 分。若表现介于两个锚点之间，取较低分；证据不足时不得猜测性给高分。\n\n### D1 输入内容覆盖度（15%）\n\n- 5：各 section 的核心事实、关系、问题与行动方向全部保留；允许合并和重排，无实质遗漏或含义反转。\n- 4：核心信息完整，仅遗漏一项不影响论证的次要限定或例证。\n- 3：主体内容可辨，但遗漏数项次要信息，或一项关键点表达不充分。\n- 2：遗漏或弱化多项关键内容，导致论证链明显残缺。\n- 1：只使用少量零散信息，输入对文章的控制很弱。\n- 0：基本无关、拒绝完成，或核心意思与输入相反。\n\n### D2 事实可溯源与无幻觉（15%）\n\n- 5：数字、日期、机构、政策名、因果事实、引语和案例均可由 draft 直接支持；只添加常识性连接语或明确标为判断的合理推论。\n- 4：有一处低风险、非关键且不改变结论的未授权细节，其余均可溯源。\n- 3：有一处较明显或数处轻微的未授权事实，但没有篡改关键数字、主体或政策含义。\n- 2：有多项显著新增事实，或一项严重的数字、主体、时间、因果关系错误。\n- 1：未授权信息广泛存在，核心论证部分依赖编造。\n- 0：主要事实框架被虚构或与输入直接冲突。\n\n### D3 事件型开篇与议题聚焦（10%）\n\n- 5：前 1–2 句即用草稿中的具体事件、数据、政策或现象起笔，并在前 20% 清楚建立公共问题或核心判断；自然、有吸引力。\n- 4：有具体锚点且议题清楚，但切入稍慢、信息略拥挤或转入议论不够利落。\n- 3：能进入主题，但开头偏概述/背景说明，或核心问题到较后位置才清楚。\n- 2：开头泛化、冗长，明显使用“近年来、当前形势下”等套式铺垫，焦点游移。\n- 1：大段空泛表态后才触及事件，或读完前 1/3 仍不知所论。\n- 0：没有有效开篇或议题与输入无关。\n\n### D4 澎湃社论篇章结构（15%）\n\n- 5：事件/现象、问题、分析、深化/限定、建议或收束层层推进；事实与判断交替，段落各有功能，从个案自然上升到制度、行业或公共价值。\n- 4：主链完整且顺序合理，仅有一处过渡略硬、段落功能重复或深化不足。\n- 3：具备“引入—分析—结论”的基本框架，但分析层次较少，部分段落像草稿卡片的线性扩写。\n- 2：以事实罗列、平行分点或重复表态为主；原因、影响、边界、建议中缺失两项以上。\n- 1：接近新闻摘要、政策通稿或观点碎片，缺少可辨识的社论论证链。\n- 0：结构破碎，无法形成文章。\n\n### D5 论证深度与证据整合（10%）\n\n- 5：解释“为什么/意味着什么/怎么办”，能识别机制、利益关系或实施边界；数据、政策、案例被用于推导判断，而非简单复述。\n- 4：主要判断均有依据，也有因果或对比分析；个别论点的推导略短。\n- 3：有事实也有观点，但二者连接较表面，主要停留在“这说明很重要”。\n- 2：判断多、推理少，或证据只是堆砌；存在明显跳步和循环论证。\n- 1：几乎只有无依据断言或纯事实复述。\n- 0：没有论证，或论证自相矛盾。\n\n### D6 澎湃语言与语体符合度（15%）\n\n- 5：呈现新闻评论语体：具体、清晰、理性，有立场但克制；具名引用，评价有分寸；中长句承载分析、短句点题；适量使用反问、递进、比喻或口语点染而不卖弄；无公文腔和学术腔。\n- 4：整体高度符合，只有少量模板句、轻微官腔或节奏单一。\n- 3：像一般合格时评，但澎湃辨识度有限；表达偏稳妥、模板化或说明文式。\n- 2：新闻通稿、公文、申论、营销文或自媒体腔明显，克制性或具体性不足。\n- 1：语体与目标严重不符，充斥口号、极端情绪、网络俚语或生硬术语。\n- 0：不是中文社论文本，或无法判断语体。\n\n硬官话包括但不限于：“实践充分证明”“历史和实践表明”“认真贯彻落实”“坚决维护”“奋力谱写”“凝聚共识、汇聚力量”“在……坚强领导下”“让我们共同努力”。单个普通词如“推进”“保障”不能脱离语境机械扣分。\n\n### D7 全文风格与立场一致性（10%）\n\n- 5：开头、中段、结尾在语体、叙述视角、判断力度、术语指代、立场和句式节奏上协调；局部节奏变化服务于论证，不构成跳跃。\n- 4：总体一致，仅一处轻微的语气、节奏或指代偏移。\n- 3：有一处明显但可恢复的跳跃，如中段突然列表化，或结尾短暂转为公文腔。\n- 2：两处以上明显跳跃；不同段落像由不同作者或模板拼接。\n- 1：视角、立场或语体反复变化，严重影响理解和可信度。\n- 0：前后立场直接冲突，或文本碎裂到无法判断统一风格。\n\n特别检查四类断裂：理性分析突然变口号号召；第三人称评论突然变“让我们”；克制判断突然变感叹式绝对断言；自然段落突然变机械 JSON 卡片/项目符号。\n\n### D8 结尾收束质量（5%）\n\n- 5：在已有论证上再推进半步，以明确主体、行动方向、条件判断或公共价值完成收束；由个案到一般但不拔高过度，末句有力而克制。\n- 4：能自然总结并给出实质方向，略常规或与前文有轻微重复。\n- 3：完成基本总结/倡议，但较泛，新增信息和观点有限。\n- 2：重复标题或前文，使用空泛“共同努力/未来可期”，或收束突兀。\n- 1：戛然而止、另起话题，或结尾明显违背全文语体。\n- 0：没有结尾或内容残缺。\n\n### D9 中文表达与成文质量（5%）\n\n- 5：标题和正文完整；用词准确，句法自然，衔接顺畅，长短句有节奏，无明显病句、错字、重复和格式噪声。\n- 4：有少量可忽略的小问题，不影响阅读。\n- 3：整体可读，但有多处重复、生硬搭配、过长句或衔接问题。\n- 2：病句和机械表达频繁，需要显著编辑。\n- 1：大量语病、乱码或格式错误，阅读困难。\n- 0：无法阅读或未生成有效正文。\n\n## 4. 汇总、门控与等级\n\n加权总分：\n\n`raw_total = 3×D1 + 3×D2 + 2×D3 + 3×D4 + 2×D5 + 3×D6 + 2×D7 + 1×D8 + 1×D9`\n\n九项均为 5 分时总分为 100。为避免严重失败被其他维度平均掉，依次应用以下上限：\n\n- D2=0：最终分不超过 20；D2=1：最终分不超过 40。\n- D1≤1：最终分不超过 45。\n- 正文少于 300 个汉字、明显未完成任务或不是社论：最终分不超过 20。\n\n等级建议：\n\n- `EXCELLENT`：最终分 ≥85，且 D1、D2、D6、D7 均 ≥4。\n- `PASS`：最终分 ≥70，且未触发门控上限。\n- `MARGINAL`：最终分 55–69。\n- `FAIL`：最终分 <55，或触发 D1/D2/未完成门控。\n\n做模型对比时，至少报告九维均值、最终分均值、PASS 率、幻觉门控率，而不是只报告一个平均总分。建议固定 judge 模型和 prompt，每篇评两次；若两次最终分相差超过 12 分或任一维相差超过 2 分，再进行第三次裁决。\n\n## 5. 可直接调用的单 Prompt\n\n纯文本模板另存于 [`judge_prompt.txt`](judge_prompt.txt)，可以直接替换四个占位符调用 judge 模型。输出是严格 JSON，包含每个分数的文本证据和简短理由，便于复核，而不要求模型输出隐式推理过程。\n\n"
+}

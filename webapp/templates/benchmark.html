@@ -1,0 +1,45 @@
+<section class="tab-panel" id="panel-benchmark">
+    <div class="card benchmark-block">
+        <div class="result-head"><h2>澎湃社论生成 · Rubric 评测</h2><span class="benchmark-badge">九维评分 · 100 题测试集</span></div>
+        <p class="hint">将无风格结构化草稿写成澎湃社论，从内容、事实、论证与文风九个维度评分。草稿是唯一事实授权来源；参考社论用于评审，不要求复刻原文。</p>
+        <div class="rubric-grid">
+            {% for dim in benchmark.dimensions %}
+            <div class="rubric-dimension">
+                <b>{{ dim.key[:2] }} · {{ dim.name }}</b><span class="benchmark-badge">权重 {{ dim.weight }}%</span>
+                <p>{{ dim.check }}</p>
+                <details class="benchmark-details"><summary>查看 0–5 分评分锚点</summary>
+                    <dl class="rubric-anchors">{% for anchor in dim.anchors %}<dt>{{ anchor.score }} 分</dt><dd>{{ anchor.description }}</dd>{% endfor %}</dl>
+                </details>
+            </div>
+            {% endfor %}
+        </div>
+        <p class="benchmark-note">九维均取整数 0–5 分。加权总分 = 3×D1 + 3×D2 + 2×D3 + 3×D4 + 2×D5 + 3×D6 + 2×D7 + D8 + D9，满分 100。D2=0 / 1 时总分上限为 20 / 40；D1≤1 时上限为 45；正文少于 300 个汉字、明显未完成或非社论时上限为 20。</p>
+        <p class="hint">等级：EXCELLENT 要求最终分≥85 且 D1、D2、D6、D7 均≥4；PASS 要求最终分≥70 且未触发上限；MARGINAL 为 55–69；FAIL 为低于55或触发 D1 / D2 / 未完成门控。案例得分读取已有 GPT-5.5 单轮评审记录，自动评分仍需结合人工判断。</p>
+    </div>
+    <div class="card benchmark-block benchmark-cases-intro">
+        <h2>10 个 Case · 训练前后文章对比</h2>
+        <p class="hint">训练前：Qwen2.5-7B-Instruct；训练后：同一基座 + 澎湃社论 LoRA v2。两者使用相同输入，展示已保存的生成全文与最终得分。</p>
+        <p class="hint">{{ benchmark.selection }} 得分为各篇成绩，不是整个 100 题测试集的平均分。</p>
+        <label class="field benchmark-search"><span>筛选 Case</span><input id="benchmark-search" type="search" placeholder="搜索题号、议题或类别" aria-label="筛选展示题"></label>
+        <p class="hint" id="benchmark-count" aria-live="polite">显示 10 / 10 个 Case</p>
+    </div>
+    {% for case in benchmark.cases %}
+    <article class="card benchmark-block benchmark-case" data-search="{{ case.benchmark_id }} {{ case.input.topic }} {{ case.metadata.theme }}">
+        <div class="result-head"><div><span class="benchmark-badge">Case {{ loop.index }} · {{ case.benchmark_id }}</span><h2 class="benchmark-case-title">{{ case.input.topic }}</h2><p class="hint">{{ case.metadata.theme }}</p></div>
+            <span class="benchmark-delta">{{ '%+d'|format(case.models[1].judgment.final_total - case.models[0].judgment.final_total) }} 分<span>训练后 − 训练前</span></span>
+        </div>
+        <div class="benchmark-comparison">
+            {% for model in case.models %}
+            <section class="benchmark-generation {{ 'generation-after' if loop.index == 2 else '' }}">
+                <div class="result-head"><div><span class="benchmark-model-state">{{ '训练后 · LoRA v2' if loop.index == 2 else '训练前 · Qwen2.5-7B-Instruct' }}</span><p class="hint">最终得分 / 100</p></div><span class="benchmark-score">{{ model.judgment.final_total }}<small>{{ model.judgment.verdict }}</small></span></div>
+                <div class="benchmark-dimension-scores" aria-label="九维得分，满分均为5分">{% for dim in benchmark.dimensions %}<span title="{{ dim.name }}">{{ dim.key[:2] }} · {{ dim.name }}<b>{{ model.judgment.dimensions[dim.key].score }} / 5</b></span>{% endfor %}</div>
+                {% if model.judgment.triggered_caps %}<p class="benchmark-note">触发评分上限：{{ model.judgment.triggered_caps|join('；') }}</p>{% endif %}
+                <h3 class="benchmark-article-title">{{ model.title }}</h3>
+                <div class="benchmark-prose benchmark-article">{{ model.article }}</div>
+                <details class="benchmark-details benchmark-score-reasons"><summary>查看本篇评分理由</summary><p class="hint">{{ model.judgment.one_sentence_summary }}</p>{% for dim in benchmark.dimensions %}<p><b>{{ dim.key[:2] }} {{ dim.name }} · {{ model.judgment.dimensions[dim.key].score }}/5：</b>{{ model.judgment.dimensions[dim.key].reason }}</p>{% endfor %}</details>
+            </section>
+            {% endfor %}
+        </div>
+    </article>
+    {% endfor %}
+</section>
