@@ -11,6 +11,10 @@
 
 两部分并列保存。应用配置与运行说明见 `xzy_ReportGenerate/README.md`。
 
+## 训练模型下载
+
+[Qwen2.5-7B-Instruct 澎湃社论文风 LoRA v2](https://github.com/TimelessXZY/report_generation/releases/tag/pengpai-lora-v2) 已作为 Release 附件提供，包含最终适配器及完整训练检查点。权重包分为六卷，下载后合并解压；具体步骤见 [模型下载与合并说明](report_gen/models/README.md)。使用时仍需另行准备 Qwen2.5-7B-Instruct 基础模型。
+
 ## 算法与实验资料
 
 - `report_gen/benchmark_opinion/`、`report_gen/benchmark_style/`：评测数据、评分标准、标注和结果。
