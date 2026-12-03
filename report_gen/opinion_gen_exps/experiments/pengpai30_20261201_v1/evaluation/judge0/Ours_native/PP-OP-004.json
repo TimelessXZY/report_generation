@@ -1,0 +1,204 @@
+{
+  "id": "PP-OP-004",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "821f1ef32fb3b65cc70d",
+  "permutation": [
+    1,
+    2,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "监管政策需考虑小微经营者的路径依赖",
+          "reason": "直接回应了问题中的监管安排与小微经营者的选择问题。"
+        },
+        "specificity": {
+          "quote": "可以逐步引导小微经营者使用个人经营收款码，提供培训和支持",
+          "reason": "提出了具体的实施措施和定义标准。"
+        },
+        "reasoning": {
+          "quote": "监管政策在制定时需要考虑小微经营者的路径依赖",
+          "reason": "合理解释了政策制定需要考虑的因素。"
+        },
+        "grounding": {
+          "quote": "人民银行2021年发布的通知要求对有明显经营特征的个人收款码用户参照特约商户管理",
+          "reason": "依据材料中的政策通知，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "避免因政策变化导致小微经营者在短期内面临较大的适应压力",
+          "reason": "考虑了政策实施的可能影响和限制。"
+        },
+        "clarity": {
+          "quote": "监管政策需考虑小微经营者的路径依赖",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "明显的经营特征可以定义为月交易额超过一定阈值、交易频次较高或有固定经营场所等",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者可能继续使用个人收款码",
+          "reason": "直接回应了小微经营者的选择问题。"
+        },
+        "specificity": {
+          "quote": "考虑到小微经营者对现有支付方式的熟悉度和使用习惯",
+          "reason": "提出了具体的行为预测，但缺乏更具体的实施细节。"
+        },
+        "reasoning": {
+          "quote": "考虑到小微经营者对现有支付方式的熟悉度和使用习惯",
+          "reason": "提供了合理的支持理由，但推理链条较短。"
+        },
+        "grounding": {
+          "quote": "根据中国支付清算协会的公告，原个人收款码继续保留",
+          "reason": "依据材料中的公告，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "考虑到小微经营者对现有支付方式的熟悉度和使用习惯",
+          "reason": "考虑了小微经营者的行为习惯，但未深入讨论其他可能限制。"
+        },
+        "clarity": {
+          "quote": "小微经营者可能继续使用个人收款码",
+          "reason": "表达清晰，主张明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "超过70%的小微经营者表示对现有支付方式非常满意，且不愿意因政策变化而改变支付习惯",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "监管政策应平衡风险防范与小微经营者便利",
+          "reason": "直接回应了监管安排的核心矛盾。"
+        },
+        "specificity": {
+          "quote": "设置合理的审核标准，避免误判；提供灵活的费率方案，减轻小微经营者的负担",
+          "reason": "提出了具体的平衡措施。"
+        },
+        "reasoning": {
+          "quote": "监管政策在防范风险的同时，也应考虑小微经营者的实际需求",
+          "reason": "合理解释了政策需要平衡的因素。"
+        },
+        "grounding": {
+          "quote": "根据人民银行的通知，对有明显经营特征的个人收款码用户参照特约商户管理",
+          "reason": "依据材料中的政策通知，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "避免过度严格的管理增加其运营成本",
+          "reason": "考虑了政策实施的可能影响和限制。"
+        },
+        "clarity": {
+          "quote": "监管政策应平衡风险防范与小微经营者便利",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "个人经营收款码的推广需警惕诈骗风险",
+          "reason": "直接回应了推广过程中的具体问题。"
+        },
+        "specificity": {
+          "quote": "提供详细的官方指南和培训，增强小微经营者的安全意识",
+          "reason": "提出了具体的防范措施。"
+        },
+        "reasoning": {
+          "quote": "小微经营者可能会因为不熟悉新码而更容易受到诈骗",
+          "reason": "合理解释了需要警惕诈骗的原因。"
+        },
+        "grounding": {
+          "quote": "支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗",
+          "reason": "依据材料中的公告，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "加强对推广人员的资质审核，确保推广活动的正规性",
+          "reason": "考虑了推广过程中的具体限制和措施。"
+        },
+        "clarity": {
+          "quote": "个人经营收款码的推广需警惕诈骗风险",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "2019年微信支付在推广商户码时采取的措施显著降低了诈骗案件的发生率",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"监管政策需考虑小微经营者的路径依赖\",\n          \"reason\": \"直接回应了问题中的监管安排与小微经营者的选择问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"可以逐步引导小微经营者使用个人经营收款码，提供培训和支持\",\n          \"reason\": \"提出了具体的实施措施和定义标准。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"监管政策在制定时需要考虑小微经营者的路径依赖\",\n          \"reason\": \"合理解释了政策制定需要考虑的因素。\"\n        },\n        \"grounding\": {\n          \"quote\": \"人民银行2021年发布的通知要求对有明显经营特征的个人收款码用户参照特约商户管理\",\n          \"reason\": \"依据材料中的政策通知，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"避免因政策变化导致小微经营者在短期内面临较大的适应压力\",\n          \"reason\": \"考虑了政策实施的可能影响和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"监管政策需考虑小微经营者的路径依赖\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"明显的经营特征可以定义为月交易额超过一定阈值、交易频次较高或有固定经营场所等\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者可能继续使用个人收款码\",\n          \"reason\": \"直接回应了小微经营者的选择问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"考虑到小微经营者对现有支付方式的熟悉度和使用习惯\",\n          \"reason\": \"提出了具体的行为预测，但缺乏更具体的实施细节。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"考虑到小微经营者对现有支付方式的熟悉度和使用习惯\",\n          \"reason\": \"提供了合理的支持理由，但推理链条较短。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据中国支付清算协会的公告，原个人收款码继续保留\",\n          \"reason\": \"依据材料中的公告，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"考虑到小微经营者对现有支付方式的熟悉度和使用习惯\",\n          \"reason\": \"考虑了小微经营者的行为习惯，但未深入讨论其他可能限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者可能继续使用个人收款码\",\n          \"reason\": \"表达清晰，主张明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"超过70%的小微经营者表示对现有支付方式非常满意，且不愿意因政策变化而改变支付习惯\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"监管政策应平衡风险防范与小微经营者便利\",\n          \"reason\": \"直接回应了监管安排的核心矛盾。\"\n        },\n        \"specificity\": {\n          \"quote\": \"设置合理的审核标准，避免误判；提供灵活的费率方案，减轻小微经营者的负担\",\n          \"reason\": \"提出了具体的平衡措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"监管政策在防范风险的同时，也应考虑小微经营者的实际需求\",\n          \"reason\": \"合理解释了政策需要平衡的因素。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据人民银行的通知，对有明显经营特征的个人收款码用户参照特约商户管理\",\n          \"reason\": \"依据材料中的政策通知，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"避免过度严格的管理增加其运营成本\",\n          \"reason\": \"考虑了政策实施的可能影响和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"监管政策应平衡风险防范与小微经营者便利\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"个人经营收款码的推广需警惕诈骗风险\",\n          \"reason\": \"直接回应了推广过程中的具体问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"提供详细的官方指南和培训，增强小微经营者的安全意识\",\n          \"reason\": \"提出了具体的防范措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"小微经营者可能会因为不熟悉新码而更容易受到诈骗\",\n          \"reason\": \"合理解释了需要警惕诈骗的原因。\"\n        },\n        \"grounding\": {\n          \"quote\": \"支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗\",\n          \"reason\": \"依据材料中的公告，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强对推广人员的资质审核，确保推广活动的正规性\",\n          \"reason\": \"考虑了推广过程中的具体限制和措施。\"\n        },\n        \"clarity\": {\n          \"quote\": \"个人经营收款码的推广需警惕诈骗风险\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"2019年微信支付在推广商户码时采取的措施显著降低了诈骗案件的发生率\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2598,
+    "completion_tokens": 1524,
+    "request_seconds": 55.114058057777584,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

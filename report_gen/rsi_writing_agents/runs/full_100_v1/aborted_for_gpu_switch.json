@@ -1,0 +1,5 @@
+{
+  "reason": "User explicitly requested pausing the background service and switching to GPU; no CPU outputs imported into GPU run.",
+  "saved_cpu_outputs": 0,
+  "new_run": "runs/full_100_gpu_v1"
+}

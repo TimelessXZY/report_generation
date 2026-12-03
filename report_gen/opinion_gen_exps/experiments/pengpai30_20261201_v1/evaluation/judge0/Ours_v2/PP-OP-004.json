@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-004",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "00f2bfa2f412e6e605cc",
+  "permutation": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者应评估收款码的额外功能与成本",
+          "reason": "直接回应了小微经营者如何选择收款码的问题，围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "个人经营收款码可能提供交易记录管理、客户关系维护、营销工具等功能",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "小微经营者在选择收款码时，应评估这些额外功能是否对其业务有实际帮助，同时考虑是否有额外成本",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "支付宝和微信支付公告，个人经营收款码增加经营相关功能，原有提现免费等服务继续",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "小微经营者应咨询支付机构了解具体的成本信息",
+          "reason": "指出一个实质相关的适用条件，但未深入讨论其他可能的限制。"
+        },
+        "clarity": {
+          "quote": "小微经营者在选择收款码时，应评估这些额外功能是否对其业务有实际帮助，同时考虑是否有额外成本",
+          "reason": "表达清楚、结构紧凑、指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "个人经营收款码增加经营相关功能，原有提现免费等服务继续",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者应明确远程收款监管差异",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "个人收款码不得用于远程非面对面收款，而商户码则没有此限制",
+          "reason": "给出准确、有辨识度的实质判断，关键对象和机制交代到位。"
+        },
+        "reasoning": {
+          "quote": "小微经营者应明确了解这些监管规则，特别是如何判断自身业务是否涉及远程非面对面收款",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据人民银行2021年发布的通知，个人收款码不得用于远程非面对面收款",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "小微经营者可以通过咨询法律顾问或行业专家来确定业务是否涉及远程非面对面收款",
+          "reason": "说清条件如何影响判断或措施范围，能兼顾重要利益关系。"
+        },
+        "clarity": {
+          "quote": "小微经营者应明确了解这些监管规则，特别是如何判断自身业务是否涉及远程非面对面收款",
+          "reason": "准确简洁，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "个人收款码不得用于远程非面对面收款",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者应通过官方渠道了解收款码详情",
+          "reason": "直接回应了小微经营者如何选择收款码的问题，围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "小微经营者在选择收款码时，应通过官方渠道获取信息",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，但具体内容点较少。"
+        },
+        "reasoning": {
+          "quote": "支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗",
+          "reason": "与时间、背景一致；具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "小微经营者在选择收款码时，应通过官方渠道获取信息",
+          "reason": "指出一个实质相关的适用条件，但未深入讨论其他可能的限制。"
+        },
+        "clarity": {
+          "quote": "小微经营者在选择收款码时，应通过官方渠道获取信息",
+          "reason": "表达清楚、结构紧凑、指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者应考虑收款码的使用限制对业务的影响",
+          "reason": "直接回应了小微经营者如何选择收款码的问题，围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "个人静态收款码原则上不得用于远程非面对面收款，确有需要的需实行白名单管理",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "小微经营者在选择收款码时，应考虑这一限制是否会影响其业务模式",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据人民银行的通知，个人静态收款码原则上不得用于远程非面对面收款",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "若小微经营者确需使用个人静态收款码进行远程收款，应了解白名单管理的具体流程和要求",
+          "reason": "说清条件如何影响判断或措施范围，能兼顾重要利益关系。"
+        },
+        "clarity": {
+          "quote": "小微经营者在选择收款码时，应考虑这一限制是否会影响其业务模式",
+          "reason": "准确简洁，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "个人静态收款码原则上不得用于远程非面对面收款",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者应评估收款码的额外功能与成本\",\n          \"reason\": \"直接回应了小微经营者如何选择收款码的问题，围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"个人经营收款码可能提供交易记录管理、客户关系维护、营销工具等功能\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"小微经营者在选择收款码时，应评估这些额外功能是否对其业务有实际帮助，同时考虑是否有额外成本\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"支付宝和微信支付公告，个人经营收款码增加经营相关功能，原有提现免费等服务继续\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"小微经营者应咨询支付机构了解具体的成本信息\",\n          \"reason\": \"指出一个实质相关的适用条件，但未深入讨论其他可能的限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者在选择收款码时，应评估这些额外功能是否对其业务有实际帮助，同时考虑是否有额外成本\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人经营收款码增加经营相关功能，原有提现免费等服务继续\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者应明确远程收款监管差异\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"个人收款码不得用于远程非面对面收款，而商户码则没有此限制\",\n          \"reason\": \"给出准确、有辨识度的实质判断，关键对象和机制交代到位。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"小微经营者应明确了解这些监管规则，特别是如何判断自身业务是否涉及远程非面对面收款\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据人民银行2021年发布的通知，个人收款码不得用于远程非面对面收款\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"小微经营者可以通过咨询法律顾问或行业专家来确定业务是否涉及远程非面对面收款\",\n          \"reason\": \"说清条件如何影响判断或措施范围，能兼顾重要利益关系。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者应明确了解这些监管规则，特别是如何判断自身业务是否涉及远程非面对面收款\",\n          \"reason\": \"准确简洁，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人收款码不得用于远程非面对面收款\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者应通过官方渠道了解收款码详情\",\n          \"reason\": \"直接回应了小微经营者如何选择收款码的问题，围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"小微经营者在选择收款码时，应通过官方渠道获取信息\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，但具体内容点较少。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"小微经营者在选择收款码时，应通过官方渠道获取信息\",\n          \"reason\": \"指出一个实质相关的适用条件，但未深入讨论其他可能的限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者在选择收款码时，应通过官方渠道获取信息\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者应考虑收款码的使用限制对业务的影响\",\n          \"reason\": \"直接回应了小微经营者如何选择收款码的问题，围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"个人静态收款码原则上不得用于远程非面对面收款，确有需要的需实行白名单管理\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"小微经营者在选择收款码时，应考虑这一限制是否会影响其业务模式\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据人民银行的通知，个人静态收款码原则上不得用于远程非面对面收款\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"若小微经营者确需使用个人静态收款码进行远程收款，应了解白名单管理的具体流程和要求\",\n          \"reason\": \"说清条件如何影响判断或措施范围，能兼顾重要利益关系。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者在选择收款码时，应考虑这一限制是否会影响其业务模式\",\n          \"reason\": \"准确简洁，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人静态收款码原则上不得用于远程非面对面收款\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2527,
+    "completion_tokens": 1780,
+    "request_seconds": 65.06248283013701,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

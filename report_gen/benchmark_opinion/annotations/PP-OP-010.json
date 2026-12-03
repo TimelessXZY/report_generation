@@ -1,0 +1,79 @@
+{
+  "id": "PP-OP-010",
+  "question": "如何看待加油机作弊获利巨大而行政罚款较低的现象？",
+  "background": "专项行动查处多起加油机作弊案件，其中一案没收违法所得800多万元，另罚款2000元。",
+  "background_source_sids": [
+    0,
+    1,
+    2
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-010-C1",
+      "perspective": "处罚相当",
+      "claim": "低额罚款与大量作弊及消费者损害不相称，难以体现过罚一致。",
+      "evidence_spans": [
+        {
+          "sid": 7,
+          "text": "这意味着作弊行为多达成千上万次，被侵害的消费者人数众多，且有些消费者可能被长期蒙骗，其社会危害性不言而喻。",
+          "start": 362,
+          "end": 415
+        },
+        {
+          "sid": 8,
+          "text": "而行政罚款仅有2000元，难以体现“过罚一致”的行政处罚原则。",
+          "start": 415,
+          "end": 446
+        },
+        {
+          "sid": 9,
+          "text": "需要指出的是，我国《行政处罚法》明确规定，“设定和实施行政处罚必须以事实为依据，与违法行为的事实、性质、情节以及社会危害程度相当”。",
+          "start": 446,
+          "end": 512
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-010-C2",
+      "perspective": "制度激励",
+      "claim": "应修订计量法规并提高违法成本，增强对逐利作弊的震慑。",
+      "evidence_spans": [
+        {
+          "sid": 10,
+          "text": "处以数目偏少的罚款，在现实中的确很难让受到巨大利益诱惑的不法分子悬崖勒马，也很难保护消费者的合法权益。",
+          "start": 512,
+          "end": 563
+        },
+        {
+          "sid": 11,
+          "text": "立法的目的，无非是剥夺行为人的违法能力、增加其违法成本，以此产生教育和震慑作用，避免他们一犯再犯，践踏法律红线。",
+          "start": 563,
+          "end": 619
+        },
+        {
+          "sid": 17,
+          "text": "面对不法分子在计量器具上大做文章、肆意侵犯消费者权益的现象，有必要修缮计量法规，适度调整罚款幅度，加重违法成本，从而有效遏制乱象滋生。",
+          "start": 824,
+          "end": 891
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-010-C3",
+      "perspective": "执法衔接",
+      "claim": "严重作弊案件不应仅靠行政处罚，还应加强行刑衔接。",
+      "evidence_spans": [
+        {
+          "sid": 18,
+          "text": "当然，行政处罚只是治理手段之一，监管部门不妨加强“行刑衔接”，对一些违法情节恶劣、违法后果严重的案件，加大刑罚打击力度。",
+          "start": 891,
+          "end": 951
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

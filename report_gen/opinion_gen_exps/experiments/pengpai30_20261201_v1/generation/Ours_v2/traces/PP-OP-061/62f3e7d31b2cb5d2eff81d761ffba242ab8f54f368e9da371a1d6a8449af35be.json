@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "request": {
+    "model": "Qwen/Qwen2.5-72B-Instruct",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是社论主编，负责写作规划。"
+      },
+      {
+        "role": "user",
+        "content": "你是内容规划编辑。最终表达交由文风控制器完成，此处只规划事实、论证与段落功能。请基于以下经过多角色博弈、事实核验后的聚类观点，生成社论写作计划。\n\n主题：情境日期：2024-04-24。问题：怎样让规范社会事务进校园真正减轻教师非教学负担？\n请基于给定材料提出有区别、可论证的观点，力争3—4条；证据不足可少提。区分事实、政策规定与推论，不编造数据、案例或实施成效；每条观点引用材料ID。\n\n聚类观点摘要：\n【topic】\n### 聚类观点总结\n\n#### 共同主题\n如何让规范社会事务进校园真正减轻教师非教学负担？\n\n#### 主要论点\n\n1. **建立跨部门协调机制，确保整合方案的科学性和可行性**\n   - 依据：《通知》要求对社会事务进校园的具体方案进行审核，并可根据工作实际进行整合（材料ID：topic_economic_expert_1）。\n   - 风险与限制：材料中未具体说明如何评估整合方案的科学性和可行性，以及如何解决不同事务之间的协调问题。如果这些细节不明确，整合方案可能难以有效实施。\n\n2. **制定科学的评估体系和统一的准入标准**\n   - 依据：《通知》提出系统摸排社会事务进校园情况，制定准入标准（材料ID：topic_economic_expert_2）。\n   - 风险与限制：材料中未详细说明如何建立科学的评估体系，这可能导致各地在执行时标准不一。缺乏统一的评估指标和专家评审机制，准入标准的科学合理性可能难以保证。\n\n3. **建立教师参与审核的明确流程和反馈机制**\n   - 依据：《通知》要求对社会事务进校园的具体方案进行审核，教师的参与可以更好地反映实际需求和教学经验（材料ID：topic_economic_expert_3）。\n   - 风险与限制：材料中未详细说明如何具体实施这些措施，以及如何确保教师意见的有效反馈和采纳。如果参与流程和反馈机制不健全，教师的意见可能无法充分反映在审核标准中。\n\n4. **明确审批报备制度的流程、机构设置及监督机制**\n   - 依据：《通知》明确要求建立社会事务进校园审批报备制度，严控省、市、县三级社会事务进校园总量，并建立白名单向社会公布（材料ID：topic_regional_expert_1）。\n   - 风险与限制：材料中未提供具体的执行细节，如审批流程、审批机构的设置等，这可能导致在实际操作中难以严格执行和保持透明度。缺乏独立监督机构和定期公开审批结果的机制，审批报备制度的效果可能大打折扣。\n\n#### 总结\n为了真正减轻教师的非教学负担，需要在社会事务进校园的规范过程中建立跨部门协调机制，确保整合方案的科学性和可行性；制定科学的评估体系和统一的准入标准，避免各地执行标准不一；建立教师参与审核的明确流程和反馈机制，确保教师的实际需求和教学经验得到充分考虑；明确审批报备制度的流程、机构设置及监督机制，确保制度的严格执行和透明度。这些措施的实施需要具体的细则和监督机制，以防止形式主义和执行不力的问题。\n\n额外约束（社论风格）：\n- title_hint 为简明议题标题，不强加媒体标题格式\n- sections 数量严格为 6 个，对应：切入段、事实铺陈、分析展开、问题张力、路径回应、收束展望\n- 每个 section 的 goal 须说明该段功能和事实边界，不新增来源外事实\n- 理性克制，不用大陆官媒口号和排比套语\n\n请只返回 JSON（不要添加任何额外文本）：\n{\n  \"title_hint\": \"建议标题\",\n  \"global_thesis\": \"全文核心主旨（1-2句）\",\n  \"sections\": [\n    {\n      \"id\": \"section_1\",\n      \"name\": \"章节名\",\n      \"goal\": \"章节评论功能\",\n      \"key_points\": [\"要点1\", \"要点2\"],\n      \"related_cluster_ids\": [\"cluster_0\"]\n    }\n  ]\n}"
+      }
+    ],
+    "temperature": 0.2,
+    "max_tokens": 4096,
+    "seed": 20261201
+  },
+  "response": {
+    "id": "01a22d791fb15547a89f8b1acd9f6606",
+    "object": "chat.completion",
+    "created": 1796059242,
+    "model": "Qwen/Qwen2.5-72B-Instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"title_hint\": \"规范社会事务进校园，切实减轻教师非教学负担\",\n  \"global_thesis\": \"为了真正减轻教师的非教学负担，需要在社会事务进校园的规范过程中建立科学、透明、有效的机制，确保各项措施的落实和监督。\",\n  \"sections\": [\n    {\n      \"id\": \"section_1\",\n      \"name\": \"背景介绍\",\n      \"goal\": \"简要介绍社会事务进校园的现状和《通知》的出台背景，引出问题。\",\n      \"key_points\": [\"社会事务频繁进校园，导致教师非教学负担加重\", \"《通知》出台，旨在规范社会事务进校园\"],\n      \"related_cluster_ids\": [\"topic_economic_expert_1\", \"topic_regional_expert_1\"]\n    },\n    {\n      \"id\": \"section_2\",\n      \"name\": \"事实铺陈\",\n      \"goal\": \"详细列举当前社会事务进校园的具体情况和教师的负担现状。\",\n      \"key_points\": [\"各类社会事务频繁进入校园，如各类检查、评比、活动等\", \"教师需花费大量时间处理非教学事务，影响教学质量\"],\n      \"related_cluster_ids\": [\"topic_economic_expert_1\", \"topic_economic_expert_2\", \"topic_economic_expert_3\"]\n    },\n    {\n      \"id\": \"section_3\",\n      \"name\": \"分析展开\",\n      \"goal\": \"分析当前规范措施的不足之处，探讨其原因。\",\n      \"key_points\": [\"缺乏跨部门协调机制，整合方案难以科学实施\", \"评估体系和准入标准不统一，执行标准不一\", \"教师参与审核的流程和反馈机制不健全\", \"审批报备制度缺乏具体执行细节和监督机制\"],\n      \"related_cluster_ids\": [\"topic_economic_expert_1\", \"topic_economic_expert_2\", \"topic_economic_expert_3\", \"topic_regional_expert_1\"]\n    },\n    {\n      \"id\": \"section_4\",\n      \"name\": \"问题张力\",\n      \"goal\": \"指出当前规范措施在实际操作中的主要问题和挑战。\",\n      \"key_points\": [\"不同部门之间的协调困难，整合方案难以落实\", \"评估体系和准入标准的科学性难以保证，导致形式主义\", \"教师意见无法有效反馈和采纳，参与审核流于形式\", \"审批报备制度透明度不足，监督机制缺失\"],\n      \"related_cluster_ids\": [\"topic_economic_expert_1\", \"topic_economic_expert_2\", \"topic_economic_expert_3\", \"topic_regional_expert_1\"]\n    },\n    {\n      \"id\": \"section_5\",\n      \"name\": \"路径回应\",\n      \"goal\": \"提出具体的改进措施，确保规范社会事务进校园真正减轻教师负担。\",\n      \"key_points\": [\"建立跨部门协调机制，确保整合方案的科学性和可行性（材料ID：topic_economic_expert_1）\", \"制定科学的评估体系和统一的准入标准，避免执行标准不一（材料ID：topic_economic_expert_2）\", \"建立教师参与审核的明确流程和反馈机制，确保教师意见被采纳（材料ID：topic_economic_expert_3）\", \"明确审批报备制度的流程、机构设置及监督机制，确保制度的严格执行和透明度（材料ID：topic_regional_expert_1）\"],\n      \"related_cluster_ids\": [\"topic_economic_expert_1\", \"topic_economic_expert_2\", \"topic_economic_expert_3\", \"topic_regional_expert_1\"]\n    },\n    {\n      \"id\": \"section_6\",\n      \"name\": \"收束展望\",\n      \"goal\": \"总结全文，展望未来改进的方向和可能的成效。\",\n      \"key_points\": [\"通过上述措施，可以有效规范社会事务进校园，减轻教师非教学负担\", \"期待各级教育部门和相关机构共同努力，推动这些措施的落实\"],\n      \"related_cluster_ids\": [\"topic_economic_expert_1\", \"topic_economic_expert_2\", \"topic_economic_expert_3\", \"topic_regional_expert_1\"]\n    }\n  ]\n}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 952,
+      "completion_tokens": 895,
+      "total_tokens": 1847,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 952
+    },
+    "system_fingerprint": ""
+  },
+  "attempts": [],
+  "elapsed_seconds": 46.71971574611962,
+  "finished_at": "2026-12-01T01:21:16+0800"
+}

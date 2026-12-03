@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-005",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "85913bfbd332ee2b61ae",
+  "permutation": [
+    1,
+    3,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "规范执法程序，减少企业应对成本",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "乱收费和乱检查行为中，很多问题源于执法程序不规范。例如，无处罚依据擅自设定罚款项目、检查主体无权限等。",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "规范执法程序可以减少企业因应对这些不规范行为而产生的额外成本，如法律咨询费、整改费用等。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "乱收费和乱检查行为中，很多问题源于执法程序不规范。例如，无处罚依据擅自设定罚款项目、检查主体无权限等。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "然而，规范程序的具体措施和实施效果需要进一步论证。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "规范执法程序，减少企业应对成本",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "无处罚依据擅自设定罚款项目、检查主体无权限等",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E01, PP-OP-005-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化监督责任，确保异地行政执法的规范性",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "具体措施包括设立独立的监督机构、定期开展执法检查、建立举报和投诉机制等，提高执法的公正性和透明度。",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "强化监督责任，确保异地行政执法的规范性，可以有效防止趋利性执法行为。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "强化监督责任，确保异地行政执法的规范性，可以有效防止趋利性执法行为。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "然而，监督机构的独立性和权威性如何保障，需要进一步论证。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "强化监督责任，确保异地行政执法的规范性",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "趋利性执法行为",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E03, PP-OP-005-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "统一行政裁量权基准，减少企业合规成本",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "同一行政执法部门的不同执法人员对同一执法事项的标准不一致，导致企业面临不确定性和额外的合规成本。",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "统一行政裁量权基准可以减少这种不确定性，使企业在面对不同执法人员时有明确的合规标准，从而降低合规成本和法律风险。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "同一行政执法部门的不同执法人员对同一执法事项的标准不一致，导致企业面临不确定性和额外的合规成本。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "然而，统一标准的制定和执行过程中可能存在挑战，具体效果需要进一步论证。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "统一行政裁量权基准，减少企业合规成本",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "同一行政执法部门的不同执法人员对同一执法事项的标准不一致",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立和完善柔性执法机制，优化执法理念",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "一些地方如上海和深圳龙华区已经探索了柔性执法机制，通过出台免罚或不罚清单，优化了执法理念，坚持执法和服务相结合。",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这些实践表明，柔性执法可以为企业营造良好的营商环境，减少不必要的行政执法负担。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "一些地方如上海和深圳龙华区已经探索了柔性执法机制，通过出台免罚或不罚清单，优化了执法理念，坚持执法和服务相结合。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "然而，这些措施的长期效果以及是否适用于其他地区需要进一步验证，同时需防止柔性执法被误解为企业逃避必要的法律责任。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "建立和完善柔性执法机制，优化执法理念",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一些地方如上海和深圳龙华区已经探索了柔性执法机制，通过出台免罚或不罚清单，优化了执法理念，坚持执法和服务相结合。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E06"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"规范执法程序，减少企业应对成本\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"乱收费和乱检查行为中，很多问题源于执法程序不规范。例如，无处罚依据擅自设定罚款项目、检查主体无权限等。\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"规范执法程序可以减少企业因应对这些不规范行为而产生的额外成本，如法律咨询费、整改费用等。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"乱收费和乱检查行为中，很多问题源于执法程序不规范。例如，无处罚依据擅自设定罚款项目、检查主体无权限等。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，规范程序的具体措施和实施效果需要进一步论证。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"规范执法程序，减少企业应对成本\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"无处罚依据擅自设定罚款项目、检查主体无权限等\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E01, PP-OP-005-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化监督责任，确保异地行政执法的规范性\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体措施包括设立独立的监督机构、定期开展执法检查、建立举报和投诉机制等，提高执法的公正性和透明度。\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"强化监督责任，确保异地行政执法的规范性，可以有效防止趋利性执法行为。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"强化监督责任，确保异地行政执法的规范性，可以有效防止趋利性执法行为。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，监督机构的独立性和权威性如何保障，需要进一步论证。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化监督责任，确保异地行政执法的规范性\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"趋利性执法行为\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E03, PP-OP-005-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"统一行政裁量权基准，减少企业合规成本\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"同一行政执法部门的不同执法人员对同一执法事项的标准不一致，导致企业面临不确定性和额外的合规成本。\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"统一行政裁量权基准可以减少这种不确定性，使企业在面对不同执法人员时有明确的合规标准，从而降低合规成本和法律风险。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"同一行政执法部门的不同执法人员对同一执法事项的标准不一致，导致企业面临不确定性和额外的合规成本。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，统一标准的制定和执行过程中可能存在挑战，具体效果需要进一步论证。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"统一行政裁量权基准，减少企业合规成本\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"同一行政执法部门的不同执法人员对同一执法事项的标准不一致\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立和完善柔性执法机制，优化执法理念\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"一些地方如上海和深圳龙华区已经探索了柔性执法机制，通过出台免罚或不罚清单，优化了执法理念，坚持执法和服务相结合。\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些实践表明，柔性执法可以为企业营造良好的营商环境，减少不必要的行政执法负担。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"一些地方如上海和深圳龙华区已经探索了柔性执法机制，通过出台免罚或不罚清单，优化了执法理念，坚持执法和服务相结合。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，这些措施的长期效果以及是否适用于其他地区需要进一步验证，同时需防止柔性执法被误解为企业逃避必要的法律责任。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立和完善柔性执法机制，优化执法理念\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一些地方如上海和深圳龙华区已经探索了柔性执法机制，通过出台免罚或不罚清单，优化了执法理念，坚持执法和服务相结合。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E06\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3049,
+    "completion_tokens": 1987,
+    "request_seconds": 71.74464894644916,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

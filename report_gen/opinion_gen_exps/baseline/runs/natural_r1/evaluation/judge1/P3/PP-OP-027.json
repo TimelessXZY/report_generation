@@ -1,0 +1,270 @@
+{
+  "id": "PP-OP-027",
+  "method": "P3",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "46cc9c941964523eed95",
+  "permutation": [
+    3,
+    0,
+    1,
+    4,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "多渠道宣传，确保政策透明度",
+          "reason": "直接回应了推广政策时需要提高群众知晓度的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "多渠道宣传，确保政策透明度",
+          "reason": "具体提出了电子显示屏、官方网站、官微、咨询台、宣传手册和视频教程等明确措施，内容具体且有辨识度。"
+        },
+        "reasoning": {
+          "quote": "为了提高群众对一次挂号多日有效政策的知晓度...",
+          "reason": "理由解释了宣传的必要性，并列举了多种渠道和方式，支持了结论，但未展开说明如何确保理解。"
+        },
+        "grounding": {
+          "quote": "为了提高群众对一次挂号多日有效政策的知晓度...",
+          "reason": "依据材料E06中提到的宣传要求，具体断言（如设立咨询台）虽未直接引用但符合材料精神，表述审慎。"
+        },
+        "boundaries": {
+          "quote": "多渠道宣传，确保政策透明度",
+          "reason": "指出了宣传的必要性，但未明确说明宣传的边界条件（如不同渠道的适用场景）或潜在风险。"
+        },
+        "clarity": {
+          "quote": "多渠道宣传，确保政策透明度",
+          "reason": "表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "医疗机构应通过多种渠道进行宣传，包括电子显示屏、官方网站、官微等",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-027-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "信息系统改造需明确测试标准和时间表",
+          "reason": "直接回应了推广政策时需要确保信息系统支持的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "信息系统改造需明确测试标准和时间表",
+          "reason": "具体提出了明确测试标准和时间表的要求，并举例说明可设定每周测试和反馈会议，内容具体。"
+        },
+        "reasoning": {
+          "quote": "为了确保一次挂号多日有效政策的顺利实施...",
+          "reason": "理由解释了明确测试标准和时间表的必要性，支持了结论，但未展开说明如何制定标准。"
+        },
+        "grounding": {
+          "quote": "为了确保一次挂号多日有效政策的顺利实施...",
+          "reason": "依据材料E02中提到的信息系统改造和测试要求，具体断言（如每周测试）虽未直接引用但符合材料精神，表述审慎。"
+        },
+        "boundaries": {
+          "quote": "信息系统改造需明确测试标准和时间表",
+          "reason": "指出了测试的必要性，但未明确说明测试的边界条件（如不同系统的差异）或潜在风险。"
+        },
+        "clarity": {
+          "quote": "信息系统改造需明确测试标准和时间表",
+          "reason": "表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "医疗机构完善院内“一次挂号管三天”就医流程，完成信息系统改造升级，进行稳定性、安全性测试",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-027-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "培训内容应具体化，包括模拟演练",
+          "reason": "直接回应了推广政策时需要确保医护人员理解操作的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "培训内容应具体化，包括模拟演练",
+          "reason": "具体提出了制定具体培训内容和模拟演练的要求，并举例说明可包括不同科室的协作场景，内容具体。"
+        },
+        "reasoning": {
+          "quote": "各医疗机构应制定具体的培训内容和方式...",
+          "reason": "理由解释了具体化和模拟演练的必要性，支持了结论，但未展开说明如何评估培训效果。"
+        },
+        "grounding": {
+          "quote": "各医疗机构应制定具体的培训内容和方式...",
+          "reason": "依据材料E04中提到的全员培训和首诊负责制要求，具体断言（如模拟演练）虽未直接引用但符合材料精神，表述审慎。"
+        },
+        "boundaries": {
+          "quote": "培训内容应具体化，包括模拟演练",
+          "reason": "指出了培训的必要性，但未明确说明培训的边界条件（如不同科室的差异）或潜在风险。"
+        },
+        "clarity": {
+          "quote": "培训内容应具体化，包括模拟演练",
+          "reason": "表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各医疗机构要加强对医护人员、导医、助医、志愿者等的全员培训",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-027-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立数据驱动的反馈机制，持续改进政策",
+          "reason": "直接回应了推广政策时需要持续优化的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "建立数据驱动的反馈机制，持续改进政策",
+          "reason": "具体提出了设置在线反馈表单和实时监控的要求，内容具体且有辨识度。"
+        },
+        "reasoning": {
+          "quote": "在政策实施过程中，医疗机构应建立数据驱动的反馈机制...",
+          "reason": "理由解释了反馈机制的必要性，并列举了具体措施，支持了结论，但未展开说明如何分析数据。"
+        },
+        "grounding": {
+          "quote": "在政策实施过程中，医疗机构应建立数据驱动的反馈机制...",
+          "reason": "依据材料E03和E06中提到的监测指标和宣传要求，具体断言（如在线反馈表单）虽未直接引用但符合材料精神，表述审慎。"
+        },
+        "boundaries": {
+          "quote": "建立数据驱动的反馈机制，持续改进政策",
+          "reason": "指出了反馈机制的必要性，并说明了如何通过数据分析发现问题和优化政策，兼顾了重要利益关系。"
+        },
+        "clarity": {
+          "quote": "建立数据驱动的反馈机制，持续改进政策",
+          "reason": "表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各地卫生健康部门开展现场调研、督促指导，了解群众反响，不断完善政策措施",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-027-E02"
+        },
+        {
+          "claim": "各医疗机构要做好门诊流程、分诊人员、挂号系统的准备，充分利用电子显示屏、官方网站、官微等媒体开展大力宣传",
+          "status": "supported",
+          "central": false,
+          "source": "PP-OP-027-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 4,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化预约流程，减少患者等待时间",
+          "reason": "直接回应了推广政策时需要提高诊疗效率的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "优化预约流程，减少患者等待时间",
+          "reason": "具体提出了分时段预约系统、自动匹配复诊号源、弹性排班和自助预约终端等明确措施，内容具体。"
+        },
+        "reasoning": {
+          "quote": "医疗机构应通过信息化平台和人工智能分诊，优化预约流程...",
+          "reason": "理由解释了优化预约流程的必要性，并列举了具体措施，支持了结论，但未展开说明如何评估效果。"
+        },
+        "grounding": {
+          "quote": "医疗机构应通过信息化平台和人工智能分诊，优化预约流程...",
+          "reason": "依据材料E03和E05中提到的监测指标和信息化支撑要求，具体断言（如自助预约终端）虽未直接引用但符合材料精神，表述审慎。"
+        },
+        "boundaries": {
+          "quote": "优化预约流程，减少患者等待时间",
+          "reason": "指出了优化预约流程的必要性，但未明确说明不同措施的实施边界条件或潜在风险。"
+        },
+        "clarity": {
+          "quote": "优化预约流程，减少患者等待时间",
+          "reason": "表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各医疗机构要重点关注门诊分时段预约诊疗率、回（复）诊预约率、回（复）诊患者预就诊占比、患者门诊满意度等监测指标",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-027-E03"
+        },
+        {
+          "claim": "对于诊断明确且因相同疾病就诊的复诊患者，探索通过互联网医院或预约诊疗平台，预约回（复）诊所需的检查检验",
+          "status": "supported",
+          "central": false,
+          "source": "PP-OP-027-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"多渠道宣传，确保政策透明度\",\n          \"reason\": \"直接回应了推广政策时需要提高群众知晓度的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"多渠道宣传，确保政策透明度\",\n          \"reason\": \"具体提出了电子显示屏、官方网站、官微、咨询台、宣传手册和视频教程等明确措施，内容具体且有辨识度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为了提高群众对一次挂号多日有效政策的知晓度...\",\n          \"reason\": \"理由解释了宣传的必要性，并列举了多种渠道和方式，支持了结论，但未展开说明如何确保理解。\"\n        },\n        \"grounding\": {\n          \"quote\": \"为了提高群众对一次挂号多日有效政策的知晓度...\",\n          \"reason\": \"依据材料E06中提到的宣传要求，具体断言（如设立咨询台）虽未直接引用但符合材料精神，表述审慎。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"多渠道宣传，确保政策透明度\",\n          \"reason\": \"指出了宣传的必要性，但未明确说明宣传的边界条件（如不同渠道的适用场景）或潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"多渠道宣传，确保政策透明度\",\n          \"reason\": \"表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"医疗机构应通过多种渠道进行宣传，包括电子显示屏、官方网站、官微等\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-027-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"信息系统改造需明确测试标准和时间表\",\n          \"reason\": \"直接回应了推广政策时需要确保信息系统支持的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"信息系统改造需明确测试标准和时间表\",\n          \"reason\": \"具体提出了明确测试标准和时间表的要求，并举例说明可设定每周测试和反馈会议，内容具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为了确保一次挂号多日有效政策的顺利实施...\",\n          \"reason\": \"理由解释了明确测试标准和时间表的必要性，支持了结论，但未展开说明如何制定标准。\"\n        },\n        \"grounding\": {\n          \"quote\": \"为了确保一次挂号多日有效政策的顺利实施...\",\n          \"reason\": \"依据材料E02中提到的信息系统改造和测试要求，具体断言（如每周测试）虽未直接引用但符合材料精神，表述审慎。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"信息系统改造需明确测试标准和时间表\",\n          \"reason\": \"指出了测试的必要性，但未明确说明测试的边界条件（如不同系统的差异）或潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"信息系统改造需明确测试标准和时间表\",\n          \"reason\": \"表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"医疗机构完善院内“一次挂号管三天”就医流程，完成信息系统改造升级，进行稳定性、安全性测试\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-027-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"培训内容应具体化，包括模拟演练\",\n          \"reason\": \"直接回应了推广政策时需要确保医护人员理解操作的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"培训内容应具体化，包括模拟演练\",\n          \"reason\": \"具体提出了制定具体培训内容和模拟演练的要求，并举例说明可包括不同科室的协作场景，内容具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"各医疗机构应制定具体的培训内容和方式...\",\n          \"reason\": \"理由解释了具体化和模拟演练的必要性，支持了结论，但未展开说明如何评估培训效果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"各医疗机构应制定具体的培训内容和方式...\",\n          \"reason\": \"依据材料E04中提到的全员培训和首诊负责制要求，具体断言（如模拟演练）虽未直接引用但符合材料精神，表述审慎。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"培训内容应具体化，包括模拟演练\",\n          \"reason\": \"指出了培训的必要性，但未明确说明培训的边界条件（如不同科室的差异）或潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"培训内容应具体化，包括模拟演练\",\n          \"reason\": \"表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各医疗机构要加强对医护人员、导医、助医、志愿者等的全员培训\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-027-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立数据驱动的反馈机制，持续改进政策\",\n          \"reason\": \"直接回应了推广政策时需要持续优化的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立数据驱动的反馈机制，持续改进政策\",\n          \"reason\": \"具体提出了设置在线反馈表单和实时监控的要求，内容具体且有辨识度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"在政策实施过程中，医疗机构应建立数据驱动的反馈机制...\",\n          \"reason\": \"理由解释了反馈机制的必要性，并列举了具体措施，支持了结论，但未展开说明如何分析数据。\"\n        },\n        \"grounding\": {\n          \"quote\": \"在政策实施过程中，医疗机构应建立数据驱动的反馈机制...\",\n          \"reason\": \"依据材料E03和E06中提到的监测指标和宣传要求，具体断言（如在线反馈表单）虽未直接引用但符合材料精神，表述审慎。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建立数据驱动的反馈机制，持续改进政策\",\n          \"reason\": \"指出了反馈机制的必要性，并说明了如何通过数据分析发现问题和优化政策，兼顾了重要利益关系。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立数据驱动的反馈机制，持续改进政策\",\n          \"reason\": \"表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各地卫生健康部门开展现场调研、督促指导，了解群众反响，不断完善政策措施\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-027-E02\"\n        },\n        {\n          \"claim\": \"各医疗机构要做好门诊流程、分诊人员、挂号系统的准备，充分利用电子显示屏、官方网站、官微等媒体开展大力宣传\",\n          \"status\": \"supported\",\n          \"central\": false,\n          \"source\": \"PP-OP-027-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 4,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化预约流程，减少患者等待时间\",\n          \"reason\": \"直接回应了推广政策时需要提高诊疗效率的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化预约流程，减少患者等待时间\",\n          \"reason\": \"具体提出了分时段预约系统、自动匹配复诊号源、弹性排班和自助预约终端等明确措施，内容具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"医疗机构应通过信息化平台和人工智能分诊，优化预约流程...\",\n          \"reason\": \"理由解释了优化预约流程的必要性，并列举了具体措施，支持了结论，但未展开说明如何评估效果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"医疗机构应通过信息化平台和人工智能分诊，优化预约流程...\",\n          \"reason\": \"依据材料E03和E05中提到的监测指标和信息化支撑要求，具体断言（如自助预约终端）虽未直接引用但符合材料精神，表述审慎。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化预约流程，减少患者等待时间\",\n          \"reason\": \"指出了优化预约流程的必要性，但未明确说明不同措施的实施边界条件或潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化预约流程，减少患者等待时间\",\n          \"reason\": \"表达简洁明了，措施和理由清晰，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各医疗机构要重点关注门诊分时段预约诊疗率、回（复）诊预约率、回（复）诊患者预就诊占比、患者门诊满意度等监测指标\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-027-E03\"\n        },\n        {\n          \"claim\": \"对于诊断明确且因相同疾病就诊的复诊患者，探索通过互联网医院或预约诊疗平台，预约回（复）诊所需的检查检验\",\n          \"status\": \"supported\",\n          \"central\": false,\n          \"source\": \"PP-OP-027-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3086,
+    "completion_tokens": 2484,
+    "request_seconds": 57.21576559264213,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

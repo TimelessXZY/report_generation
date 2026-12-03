@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-067",
+  "method": "B0",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "87f2094cc5f8544e2055",
+  "permutation": [
+    2,
+    0,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "确保HPV疫苗生产供应稳定是落实计划的基础",
+          "reason": "该观点直接回应了HPV疫苗纳入国家免疫规划的具体落实问题，抓住了确保疫苗供应稳定这一核心任务。"
+        },
+        "specificity": {
+          "quote": "确保HPV疫苗生产供应稳定是落实计划的基础",
+          "reason": "观点明确指出了疫苗生产供应稳定是落实计划的基础，并具体提到了工业和信息化部门、药监部门及各级疾控部门需加强生产供应监测。"
+        },
+        "reasoning": {
+          "quote": "为保证HPV疫苗的稳定供应，工业和信息化部门、药监部门及各级疾控部门需加强生产供应监测，解决生产过程中遇到的问题，确保疫苗生产稳定，同时药监部门要合理安排批签发资源，保证疫苗质量。",
+          "reason": "理由解释了为何生产供应稳定是基础，并列举了相关部门的具体职责和措施，形成了合理的支持链。"
+        },
+        "grounding": {
+          "quote": "确保HPV疫苗生产供应稳定是落实计划的基础",
+          "reason": "观点直接引用了材料E03，明确指出了相关部门需加强生产供应监测，确保疫苗生产稳定，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "确保HPV疫苗生产供应稳定是落实计划的基础",
+          "reason": "观点指出了生产供应稳定的重要性，但未详细讨论可能影响生产供应的具体条件或限制，如原材料短缺、技术瓶颈等。"
+        },
+        "clarity": {
+          "quote": "确保HPV疫苗生产供应稳定是落实计划的基础",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "工业和信息化部门、药监部门及各级疾控部门需加强生产供应监测",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担",
+          "reason": "该观点直接回应了HPV疫苗纳入国家免疫规划的价值问题，抓住了降低宫颈癌疾病负担这一核心目标。"
+        },
+        "specificity": {
+          "quote": "HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担",
+          "reason": "观点明确指出了HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担，但未具体说明如何降低或降低的程度。"
+        },
+        "reasoning": {
+          "quote": "根据《加速消除宫颈癌行动计划（2023—2030年）》的要求，将HPV疫苗纳入国家免疫规划，可以有效减少HPV感染导致的宫颈癌等疾病的发生率，提高公共卫生水平，满足群众健康需求。",
+          "reason": "理由解释了为何HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担，但未详细展开具体机制或数据支持。"
+        },
+        "grounding": {
+          "quote": "HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担",
+          "reason": "观点直接引用了材料E01，明确指出了HPV疫苗纳入国家免疫规划的目标是降低宫颈癌疾病负担，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担",
+          "reason": "观点未讨论HPV疫苗纳入国家免疫规划可能面临的挑战或限制，如疫苗供应不足、公众接受度等。"
+        },
+        "clarity": {
+          "quote": "HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "将HPV疫苗纳入国家免疫规划，可以有效减少HPV感染导致的宫颈癌等疾病的发生率",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "多部门协作是HPV疫苗纳入国家免疫规划的关键",
+          "reason": "该观点直接回应了HPV疫苗纳入国家免疫规划的落实问题，抓住了多部门协作这一关键因素。"
+        },
+        "specificity": {
+          "quote": "多部门协作是HPV疫苗纳入国家免疫规划的关键",
+          "reason": "观点明确指出了多部门协作是HPV疫苗纳入国家免疫规划的关键，并具体提到了疾控部门、教育、卫生健康等部门需密切合作。"
+        },
+        "reasoning": {
+          "quote": "通知明确指出，各级疾控部门需要与教育、卫生健康等部门密切合作，共同完成目标人群的摸底、疫苗需求统计、宣传教育、接种安排等工作，确保HPV疫苗接种计划顺利实施。",
+          "reason": "理由解释了为何多部门协作是关键，并列举了各部门的具体职责和合作内容，形成了合理的支持链。"
+        },
+        "grounding": {
+          "quote": "多部门协作是HPV疫苗纳入国家免疫规划的关键",
+          "reason": "观点直接引用了材料E02和E05，明确指出了各部门需密切合作，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "多部门协作是HPV疫苗纳入国家免疫规划的关键",
+          "reason": "观点指出了多部门协作的重要性，但未详细讨论可能影响协作的具体条件或限制，如部门间协调机制、资源分配等。"
+        },
+        "clarity": {
+          "quote": "多部门协作是HPV疫苗纳入国家免疫规划的关键",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各级疾控部门需要与教育、卫生健康等部门密切合作",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E02"
+        },
+        {
+          "claim": "共同完成目标人群的摸底、疫苗需求统计、宣传教育、接种安排等工作",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强HPV疫苗接种的宣传与教育是提高接种率的重要手段",
+          "reason": "该观点直接回应了HPV疫苗纳入国家免疫规划的落实问题，抓住了宣传与教育这一重要手段。"
+        },
+        "specificity": {
+          "quote": "加强HPV疫苗接种的宣传与教育是提高接种率的重要手段",
+          "reason": "观点明确指出了宣传与教育是提高接种率的重要手段，并具体提到了疾控部门、卫生健康、教育等部门需开展健康教育和宣传。"
+        },
+        "reasoning": {
+          "quote": "通知要求疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育，宣传HPV疫苗的保护作用，及时回应家长关切，这有助于提高公众对HPV疫苗接种重要性的认识，从而提高接种率。",
+          "reason": "理由解释了为何宣传与教育是重要手段，并列举了各部门的具体职责和措施，形成了合理的支持链。"
+        },
+        "grounding": {
+          "quote": "加强HPV疫苗接种的宣传与教育是提高接种率的重要手段",
+          "reason": "观点直接引用了材料E04，明确指出了各部门需开展健康教育和宣传，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "加强HPV疫苗接种的宣传与教育是提高接种率的重要手段",
+          "reason": "观点指出了宣传与教育的重要性，但未详细讨论可能影响宣传效果的具体条件或限制，如公众接受度、信息传播渠道等。"
+        },
+        "clarity": {
+          "quote": "加强HPV疫苗接种的宣传与教育是提高接种率的重要手段",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"确保HPV疫苗生产供应稳定是落实计划的基础\",\n          \"reason\": \"该观点直接回应了HPV疫苗纳入国家免疫规划的具体落实问题，抓住了确保疫苗供应稳定这一核心任务。\"\n        },\n        \"specificity\": {\n          \"quote\": \"确保HPV疫苗生产供应稳定是落实计划的基础\",\n          \"reason\": \"观点明确指出了疫苗生产供应稳定是落实计划的基础，并具体提到了工业和信息化部门、药监部门及各级疾控部门需加强生产供应监测。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为保证HPV疫苗的稳定供应，工业和信息化部门、药监部门及各级疾控部门需加强生产供应监测，解决生产过程中遇到的问题，确保疫苗生产稳定，同时药监部门要合理安排批签发资源，保证疫苗质量。\",\n          \"reason\": \"理由解释了为何生产供应稳定是基础，并列举了相关部门的具体职责和措施，形成了合理的支持链。\"\n        },\n        \"grounding\": {\n          \"quote\": \"确保HPV疫苗生产供应稳定是落实计划的基础\",\n          \"reason\": \"观点直接引用了材料E03，明确指出了相关部门需加强生产供应监测，确保疫苗生产稳定，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保HPV疫苗生产供应稳定是落实计划的基础\",\n          \"reason\": \"观点指出了生产供应稳定的重要性，但未详细讨论可能影响生产供应的具体条件或限制，如原材料短缺、技术瓶颈等。\"\n        },\n        \"clarity\": {\n          \"quote\": \"确保HPV疫苗生产供应稳定是落实计划的基础\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"工业和信息化部门、药监部门及各级疾控部门需加强生产供应监测\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担\",\n          \"reason\": \"该观点直接回应了HPV疫苗纳入国家免疫规划的价值问题，抓住了降低宫颈癌疾病负担这一核心目标。\"\n        },\n        \"specificity\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担\",\n          \"reason\": \"观点明确指出了HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担，但未具体说明如何降低或降低的程度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据《加速消除宫颈癌行动计划（2023—2030年）》的要求，将HPV疫苗纳入国家免疫规划，可以有效减少HPV感染导致的宫颈癌等疾病的发生率，提高公共卫生水平，满足群众健康需求。\",\n          \"reason\": \"理由解释了为何HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担，但未详细展开具体机制或数据支持。\"\n        },\n        \"grounding\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担\",\n          \"reason\": \"观点直接引用了材料E01，明确指出了HPV疫苗纳入国家免疫规划的目标是降低宫颈癌疾病负担，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担\",\n          \"reason\": \"观点未讨论HPV疫苗纳入国家免疫规划可能面临的挑战或限制，如疫苗供应不足、公众接受度等。\"\n        },\n        \"clarity\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划有助于降低宫颈癌疾病负担\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"将HPV疫苗纳入国家免疫规划，可以有效减少HPV感染导致的宫颈癌等疾病的发生率\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"多部门协作是HPV疫苗纳入国家免疫规划的关键\",\n          \"reason\": \"该观点直接回应了HPV疫苗纳入国家免疫规划的落实问题，抓住了多部门协作这一关键因素。\"\n        },\n        \"specificity\": {\n          \"quote\": \"多部门协作是HPV疫苗纳入国家免疫规划的关键\",\n          \"reason\": \"观点明确指出了多部门协作是HPV疫苗纳入国家免疫规划的关键，并具体提到了疾控部门、教育、卫生健康等部门需密切合作。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通知明确指出，各级疾控部门需要与教育、卫生健康等部门密切合作，共同完成目标人群的摸底、疫苗需求统计、宣传教育、接种安排等工作，确保HPV疫苗接种计划顺利实施。\",\n          \"reason\": \"理由解释了为何多部门协作是关键，并列举了各部门的具体职责和合作内容，形成了合理的支持链。\"\n        },\n        \"grounding\": {\n          \"quote\": \"多部门协作是HPV疫苗纳入国家免疫规划的关键\",\n          \"reason\": \"观点直接引用了材料E02和E05，明确指出了各部门需密切合作，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"多部门协作是HPV疫苗纳入国家免疫规划的关键\",\n          \"reason\": \"观点指出了多部门协作的重要性，但未详细讨论可能影响协作的具体条件或限制，如部门间协调机制、资源分配等。\"\n        },\n        \"clarity\": {\n          \"quote\": \"多部门协作是HPV疫苗纳入国家免疫规划的关键\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各级疾控部门需要与教育、卫生健康等部门密切合作\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E02\"\n        },\n        {\n          \"claim\": \"共同完成目标人群的摸底、疫苗需求统计、宣传教育、接种安排等工作\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强HPV疫苗接种的宣传与教育是提高接种率的重要手段\",\n          \"reason\": \"该观点直接回应了HPV疫苗纳入国家免疫规划的落实问题，抓住了宣传与教育这一重要手段。\"\n        },\n        \"specificity\": {\n          \"quote\": \"加强HPV疫苗接种的宣传与教育是提高接种率的重要手段\",\n          \"reason\": \"观点明确指出了宣传与教育是提高接种率的重要手段，并具体提到了疾控部门、卫生健康、教育等部门需开展健康教育和宣传。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通知要求疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育，宣传HPV疫苗的保护作用，及时回应家长关切，这有助于提高公众对HPV疫苗接种重要性的认识，从而提高接种率。\",\n          \"reason\": \"理由解释了为何宣传与教育是重要手段，并列举了各部门的具体职责和措施，形成了合理的支持链。\"\n        },\n        \"grounding\": {\n          \"quote\": \"加强HPV疫苗接种的宣传与教育是提高接种率的重要手段\",\n          \"reason\": \"观点直接引用了材料E04，明确指出了各部门需开展健康教育和宣传，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强HPV疫苗接种的宣传与教育是提高接种率的重要手段\",\n          \"reason\": \"观点指出了宣传与教育的重要性，但未详细讨论可能影响宣传效果的具体条件或限制，如公众接受度、信息传播渠道等。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强HPV疫苗接种的宣传与教育是提高接种率的重要手段\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2858,
+    "completion_tokens": 2142,
+    "request_seconds": 47.90559192094952,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

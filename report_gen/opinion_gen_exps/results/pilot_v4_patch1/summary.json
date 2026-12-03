@@ -1,0 +1,161 @@
+{
+  "methods": {
+    "B0": {
+      "n": 50,
+      "planned": 50,
+      "failures": 0,
+      "LF": 0.2857142857142857,
+      "LF_n": 49,
+      "LF_not_applicable": 1,
+      "ROUGE_L": 0.16068095702260393,
+      "mean_completion_tokens": 271.0,
+      "mean_prompt_tokens": 420.7,
+      "mean_calls": 1.0,
+      "mean_inference_seconds": 2.100339070209302,
+      "IF": {
+        "n": 50,
+        "counts": {
+          "lose": 31,
+          "tie": 19
+        },
+        "score": 0.19
+      },
+      "Quality": {
+        "n": 50,
+        "counts": {
+          "lose": 30,
+          "tie": 8,
+          "win": 12
+        },
+        "score": 0.32
+      },
+      "Overall": {
+        "n": 50,
+        "counts": {
+          "lose": 45,
+          "tie": 4,
+          "win": 1
+        },
+        "score": 0.06
+      }
+    },
+    "B1": {
+      "n": 50,
+      "planned": 50,
+      "failures": 0,
+      "LF": 0.4897959183673469,
+      "LF_n": 49,
+      "LF_not_applicable": 1,
+      "ROUGE_L": 0.15321662498392116,
+      "mean_completion_tokens": 2958.52,
+      "mean_prompt_tokens": 8210.04,
+      "mean_calls": 11.0,
+      "mean_inference_seconds": 33.363273523386255,
+      "IF": {
+        "n": 50,
+        "counts": {
+          "lose": 33,
+          "tie": 17
+        },
+        "score": 0.17
+      },
+      "Quality": {
+        "n": 50,
+        "counts": {
+          "lose": 31,
+          "win": 8,
+          "tie": 11
+        },
+        "score": 0.27
+      },
+      "Overall": {
+        "n": 50,
+        "counts": {
+          "lose": 42,
+          "tie": 6,
+          "win": 2
+        },
+        "score": 0.1
+      }
+    },
+    "B2": {
+      "n": 50,
+      "planned": 50,
+      "failures": 0,
+      "LF": 0.3469387755102041,
+      "LF_n": 49,
+      "LF_not_applicable": 1,
+      "ROUGE_L": 0.13805279723180586,
+      "mean_completion_tokens": 699.16,
+      "mean_prompt_tokens": 2436.98,
+      "mean_calls": 6.0,
+      "mean_inference_seconds": 5.62236660702154,
+      "IF": {
+        "n": 50,
+        "counts": {
+          "lose": 43,
+          "tie": 7
+        },
+        "score": 0.07
+      },
+      "Quality": {
+        "n": 50,
+        "counts": {
+          "lose": 38,
+          "win": 8,
+          "tie": 4
+        },
+        "score": 0.2
+      },
+      "Overall": {
+        "n": 50,
+        "counts": {
+          "lose": 48,
+          "tie": 2
+        },
+        "score": 0.02
+      }
+    },
+    "Ours": {
+      "n": 50,
+      "planned": 50,
+      "failures": 0,
+      "LF": 0.30612244897959184,
+      "LF_n": 49,
+      "LF_not_applicable": 1,
+      "ROUGE_L": 0.1462832849383789,
+      "mean_completion_tokens": 3249.34,
+      "mean_prompt_tokens": 22525.86,
+      "mean_calls": 30.0,
+      "mean_inference_seconds": 18.989446980993577,
+      "IF": {
+        "n": 50,
+        "counts": {
+          "lose": 40,
+          "tie": 10
+        },
+        "score": 0.1
+      },
+      "Quality": {
+        "n": 50,
+        "counts": {
+          "lose": 38,
+          "tie": 5,
+          "win": 7
+        },
+        "score": 0.19
+      },
+      "Overall": {
+        "n": 50,
+        "counts": {
+          "lose": 48,
+          "tie": 2
+        },
+        "score": 0.02
+      }
+    }
+  },
+  "external_judgments_received": 800,
+  "external_judgments_expected": 800,
+  "external_complete": true
+}

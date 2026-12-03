@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-005",
+  "method": "B1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "dab557843b114eec92c0",
+  "permutation": [
+    3,
+    2,
+    0,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善考核机制，杜绝趋利性执法",
+          "reason": "直接回应了问题中关于改善企业经营环境的核心需求，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "建立科学的考核体系，将执法效果和服务质量作为主要考核指标",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "通过完善考核机制，杜绝罚款收入与考核挂钩，可以有效防止趋利性执法",
+          "reason": "推理环节完整，理由足以支持结论，但未展开关键环节如如何确保考核体系的公正性。"
+        },
+        "grounding": {
+          "quote": "根据证据 [PP-OP-005-E03]",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "建立执法透明度机制，公开执法依据和结果，接受社会监督",
+          "reason": "指出了适用条件和限制，但未详细说明如何应对可能的阻力。"
+        },
+        "clarity": {
+          "quote": "完善考核机制，杜绝趋利性执法",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "规范检查程序，减少乱检查和乱查封",
+          "reason": "直接回应了问题中关于改善企业经营环境的核心需求。"
+        },
+        "specificity": {
+          "quote": "制定详细的检查和查封程序指南，明确操作步骤",
+          "reason": "主张具体，解释了实施安排，但未详细说明指南的具体内容。"
+        },
+        "reasoning": {
+          "quote": "通过规范行政执法程序，确保检查和查封行为有法定依据、按照规定程序进行",
+          "reason": "推理环节完整，理由足以支持结论，但未展开关键环节如如何确保程序指南的执行。"
+        },
+        "grounding": {
+          "quote": "根据证据 [PP-OP-005-E02]",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "加强监督检查，对违规行为进行严肃处理",
+          "reason": "指出了适用条件和限制，但未详细说明如何应对可能的执行不力。"
+        },
+        "clarity": {
+          "quote": "规范检查程序，减少乱检查和乱查封",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "明确违规收费法律责任，提高违法成本",
+          "reason": "直接回应了问题中关于改善企业经营环境的核心需求。"
+        },
+        "specificity": {
+          "quote": "设定明确的罚款标准，建立举报和投诉机制",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "通过修订《价格法》和出台《涉企收费违法违规行为处理办法》，明确违规收费行为的法律责任",
+          "reason": "推理严密且简洁，关键假设合理，结论强度与理由匹配。"
+        },
+        "grounding": {
+          "quote": "根据证据 [PP-OP-005-E05, PP-OP-005-E01]",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "定期开展专项检查",
+          "reason": "指出了适用条件和限制，但未详细说明如何应对可能的执行不力。"
+        },
+        "clarity": {
+          "quote": "明确违规收费法律责任，提高违法成本",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "推行柔性执法，优化执法理念",
+          "reason": "直接回应了问题中关于改善企业经营环境的核心需求。"
+        },
+        "specificity": {
+          "quote": "明确轻微违法行为的界定标准，制定免罚清单",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这些措施不仅减少了企业的负担，还提升了执法的公正性和透明度",
+          "reason": "推理环节完整，理由足以支持结论，但未展开关键环节如如何确保柔性执法的公正性。"
+        },
+        "grounding": {
+          "quote": "根据证据 [PP-OP-005-E06]",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "建立合规激励机制",
+          "reason": "指出了适用条件和限制，但未详细说明如何应对可能的执行不力。"
+        },
+        "clarity": {
+          "quote": "推行柔性执法，优化执法理念",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善考核机制，杜绝趋利性执法\",\n          \"reason\": \"直接回应了问题中关于改善企业经营环境的核心需求，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立科学的考核体系，将执法效果和服务质量作为主要考核指标\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过完善考核机制，杜绝罚款收入与考核挂钩，可以有效防止趋利性执法\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开关键环节如如何确保考核体系的公正性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据证据 [PP-OP-005-E03]\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建立执法透明度机制，公开执法依据和结果，接受社会监督\",\n          \"reason\": \"指出了适用条件和限制，但未详细说明如何应对可能的阻力。\"\n        },\n        \"clarity\": {\n          \"quote\": \"完善考核机制，杜绝趋利性执法\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"规范检查程序，减少乱检查和乱查封\",\n          \"reason\": \"直接回应了问题中关于改善企业经营环境的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"制定详细的检查和查封程序指南，明确操作步骤\",\n          \"reason\": \"主张具体，解释了实施安排，但未详细说明指南的具体内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过规范行政执法程序，确保检查和查封行为有法定依据、按照规定程序进行\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开关键环节如如何确保程序指南的执行。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据证据 [PP-OP-005-E02]\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强监督检查，对违规行为进行严肃处理\",\n          \"reason\": \"指出了适用条件和限制，但未详细说明如何应对可能的执行不力。\"\n        },\n        \"clarity\": {\n          \"quote\": \"规范检查程序，减少乱检查和乱查封\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"明确违规收费法律责任，提高违法成本\",\n          \"reason\": \"直接回应了问题中关于改善企业经营环境的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"设定明确的罚款标准，建立举报和投诉机制\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过修订《价格法》和出台《涉企收费违法违规行为处理办法》，明确违规收费行为的法律责任\",\n          \"reason\": \"推理严密且简洁，关键假设合理，结论强度与理由匹配。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据证据 [PP-OP-005-E05, PP-OP-005-E01]\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"定期开展专项检查\",\n          \"reason\": \"指出了适用条件和限制，但未详细说明如何应对可能的执行不力。\"\n        },\n        \"clarity\": {\n          \"quote\": \"明确违规收费法律责任，提高违法成本\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"推行柔性执法，优化执法理念\",\n          \"reason\": \"直接回应了问题中关于改善企业经营环境的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"明确轻微违法行为的界定标准，制定免罚清单\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施不仅减少了企业的负担，还提升了执法的公正性和透明度\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开关键环节如如何确保柔性执法的公正性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据证据 [PP-OP-005-E06]\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建立合规激励机制\",\n          \"reason\": \"指出了适用条件和限制，但未详细说明如何应对可能的执行不力。\"\n        },\n        \"clarity\": {\n          \"quote\": \"推行柔性执法，优化执法理念\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3227,
+    "completion_tokens": 1466,
+    "request_seconds": 49.45078764855862,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

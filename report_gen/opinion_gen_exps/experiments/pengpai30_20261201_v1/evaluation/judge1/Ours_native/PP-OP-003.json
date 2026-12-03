@@ -1,0 +1,247 @@
+{
+  "id": "PP-OP-003",
+  "method": "Ours_native",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "c95a67fa212bec47797b",
+  "permutation": [
+    1,
+    0,
+    2,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善犬只管理的法律体系",
+          "reason": "准确抓住了题目核心需求，主张和理由紧密对应给定情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "完善犬只管理的法律体系",
+          "reason": "主张具体，解释了关键影响机制（如明确‘特定人群’定义），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "最高人民法院发布的典型案例显示...",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实（案例）与建议（立法完善）。"
+        },
+        "grounding": {
+          "quote": "最高人民法院发布的典型案例显示...",
+          "reason": "与时间、背景一致；具体断言有可追溯支持（E01, E04），不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "通过立法和司法解释，明确更多具体的责任认定标准...",
+          "reason": "指出至少一个实质相关的适用条件（明确标准），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "完善犬只管理的法律体系...",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高人民法院发布的典型案例显示，动物造成危险不仅限于直接身体接触",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-003-E01"
+        },
+        {
+          "claim": "例如，某市法院在2021年审理的一起案件中，认定犬只的恐吓行为也属于致损情形",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        },
+        {
+          "claim": "当前法律体系中存在模糊性，例如对‘特定人群’的定义不够明确",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-003-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化养犬管理法规的执行力度",
+          "reason": "准确抓住了题目核心需求，主张和理由紧密对应给定情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "强化养犬管理法规的执行力度",
+          "reason": "主张具体，解释了关键影响机制（如增加执法力量、技术手段），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "尽管已有明确的养犬管理法规...",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实（案例违规）与建议（加强执行）。"
+        },
+        "grounding": {
+          "quote": "尽管已有明确的养犬管理法规...",
+          "reason": "与时间、背景一致；具体断言有可追溯支持（E02, E03），不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "同时，需要确保执法公正性...",
+          "reason": "指出至少一个实质相关的适用条件（公正性），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "强化养犬管理法规的执行力度...",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "案例中仍存在违规行为，导致犬只伤人事件",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-003-E02, PP-OP-003-E03"
+        },
+        {
+          "claim": "历史制度的延续性要求在现有法规基础上，加大执法力度和处罚力度",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强养犬登记制度的延续性和适应性改革",
+          "reason": "准确抓住了题目核心需求，主张和理由紧密对应给定情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "加强养犬登记制度的延续性和适应性改革",
+          "reason": "主张具体，解释了关键影响机制（如线上平台、社区服务中心），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据《城区养犬管理条例》和《养犬管理规定》...",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实（条例规定）与建议（适应性改革）。"
+        },
+        "grounding": {
+          "quote": "根据《城区养犬管理条例》和《养犬管理规定》...",
+          "reason": "与时间、背景一致；具体断言有可追溯支持（E03, E06），不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "仍需进一步适应城市发展的新需求...",
+          "reason": "说清条件/代价如何影响判断或措施范围（适应新需求），能兼顾重要利益关系。"
+        },
+        "clarity": {
+          "quote": "加强养犬登记制度的延续性和适应性改革...",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "重点管理区实行养犬登记制度，每户限养一只，并禁止烈性犬、大型犬",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-003-E03, PP-OP-003-E06"
+        },
+        {
+          "claim": "例如某市法院在2022年审理的一起犬只伤人案件中，明确指出养犬登记制度有助于减少犬只伤人事件的发生",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 2,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "发展宠物保险市场有助于降低犬只伤人纠纷的社会成本",
+          "reason": "直接回应问题中的具体对象或矛盾（犬只伤人纠纷），主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "发展宠物保险市场有助于降低犬只伤人纠纷的社会成本",
+          "reason": "明确说明谁/什么对象涉及何种判断（养犬人、经济保障），至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "通过发展宠物保险市场...",
+          "reason": "至少有一条合理的支持链（经济保障→责任意识→减少事件），但仍有未展开的关键环节（具体效果）。"
+        },
+        "grounding": {
+          "quote": "根据相关研究数据，宠物保险的覆盖率和理赔效率...",
+          "reason": "有若干无依据的确定性断言（覆盖率、理赔效率数据），明显削弱可信度。"
+        },
+        "boundaries": {
+          "quote": "发展宠物保险市场有助于降低犬只伤人纠纷的社会成本",
+          "reason": "指出至少一个实质相关的适用条件（经济保障），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "发展宠物保险市场有助于降低犬只伤人纠纷的社会成本...",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "根据相关研究数据，宠物保险的覆盖率和理赔效率在一些城市已经显示出积极的效果",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "例如某城市的宠物保险覆盖率达到了30%，理赔效率提高了50%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "某市的一项调查显示，宠物保险的普及率与犬只伤人事件的发生率呈负相关",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善犬只管理的法律体系\",\n          \"reason\": \"准确抓住了题目核心需求，主张和理由紧密对应给定情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"完善犬只管理的法律体系\",\n          \"reason\": \"主张具体，解释了关键影响机制（如明确‘特定人群’定义），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"最高人民法院发布的典型案例显示...\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实（案例）与建议（立法完善）。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高人民法院发布的典型案例显示...\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持（E01, E04），不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"通过立法和司法解释，明确更多具体的责任认定标准...\",\n          \"reason\": \"指出至少一个实质相关的适用条件（明确标准），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"完善犬只管理的法律体系...\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高人民法院发布的典型案例显示，动物造成危险不仅限于直接身体接触\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-003-E01\"\n        },\n        {\n          \"claim\": \"例如，某市法院在2021年审理的一起案件中，认定犬只的恐吓行为也属于致损情形\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        },\n        {\n          \"claim\": \"当前法律体系中存在模糊性，例如对‘特定人群’的定义不够明确\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-003-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化养犬管理法规的执行力度\",\n          \"reason\": \"准确抓住了题目核心需求，主张和理由紧密对应给定情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"强化养犬管理法规的执行力度\",\n          \"reason\": \"主张具体，解释了关键影响机制（如增加执法力量、技术手段），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"尽管已有明确的养犬管理法规...\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实（案例违规）与建议（加强执行）。\"\n        },\n        \"grounding\": {\n          \"quote\": \"尽管已有明确的养犬管理法规...\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持（E02, E03），不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"同时，需要确保执法公正性...\",\n          \"reason\": \"指出至少一个实质相关的适用条件（公正性），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化养犬管理法规的执行力度...\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"案例中仍存在违规行为，导致犬只伤人事件\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-003-E02, PP-OP-003-E03\"\n        },\n        {\n          \"claim\": \"历史制度的延续性要求在现有法规基础上，加大执法力度和处罚力度\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强养犬登记制度的延续性和适应性改革\",\n          \"reason\": \"准确抓住了题目核心需求，主张和理由紧密对应给定情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"加强养犬登记制度的延续性和适应性改革\",\n          \"reason\": \"主张具体，解释了关键影响机制（如线上平台、社区服务中心），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据《城区养犬管理条例》和《养犬管理规定》...\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实（条例规定）与建议（适应性改革）。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《城区养犬管理条例》和《养犬管理规定》...\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持（E03, E06），不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"仍需进一步适应城市发展的新需求...\",\n          \"reason\": \"说清条件/代价如何影响判断或措施范围（适应新需求），能兼顾重要利益关系。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强养犬登记制度的延续性和适应性改革...\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"重点管理区实行养犬登记制度，每户限养一只，并禁止烈性犬、大型犬\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-003-E03, PP-OP-003-E06\"\n        },\n        {\n          \"claim\": \"例如某市法院在2022年审理的一起犬只伤人案件中，明确指出养犬登记制度有助于减少犬只伤人事件的发生\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 2,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"发展宠物保险市场有助于降低犬只伤人纠纷的社会成本\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾（犬只伤人纠纷），主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"发展宠物保险市场有助于降低犬只伤人纠纷的社会成本\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断（养犬人、经济保障），至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过发展宠物保险市场...\",\n          \"reason\": \"至少有一条合理的支持链（经济保障→责任意识→减少事件），但仍有未展开的关键环节（具体效果）。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据相关研究数据，宠物保险的覆盖率和理赔效率...\",\n          \"reason\": \"有若干无依据的确定性断言（覆盖率、理赔效率数据），明显削弱可信度。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"发展宠物保险市场有助于降低犬只伤人纠纷的社会成本\",\n          \"reason\": \"指出至少一个实质相关的适用条件（经济保障），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"发展宠物保险市场有助于降低犬只伤人纠纷的社会成本...\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"根据相关研究数据，宠物保险的覆盖率和理赔效率在一些城市已经显示出积极的效果\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        },\n        {\n          \"claim\": \"例如某城市的宠物保险覆盖率达到了30%，理赔效率提高了50%\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        },\n        {\n          \"claim\": \"某市的一项调查显示，宠物保险的普及率与犬只伤人事件的发生率呈负相关\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3234,
+    "completion_tokens": 2101,
+    "request_seconds": 46.91950531862676,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

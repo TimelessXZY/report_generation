@@ -1,0 +1,229 @@
+{
+  "id": "PP-OP-084",
+  "method": "P2",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "b11a68e9d6b77aac117a",
+  "permutation": [
+    2,
+    3,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化阅读教育，培养少年儿童的终身阅读习惯",
+          "reason": "直接回应了问题中关于少年儿童阅读的具体对象，并提出了制度措施。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确提出了将阅读教育纳入学校课程体系、举办阅读活动和竞赛等具体措施。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由与结论之间的联系合理，解释了为什么这些措施能培养终身阅读习惯。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据《全民阅读促进条例》中关于少年儿童阅读计划的要求，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了教师和家长共同参与，但未充分讨论资源分配或实施难度等边界条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由易于理解，没有冗余或模糊之处。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "条例要求制定少年儿童阅读计划，推广阶梯阅读",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立全民阅读监测评估体系，确保政策效果",
+          "reason": "直接回应了问题中关于制度措施的需求，并提出了具体的评估体系。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "提出了建立监测评估体系、定期评估效果等具体措施，但未详细说明如何实施。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由与结论之间的联系合理，解释了为什么监测评估能确保政策效果。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据《全民阅读促进条例》中关于政府统筹协调和设施高效运行的要求，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了欠发达地区，但未充分讨论评估体系的实施成本或技术要求等边界条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由易于理解，没有冗余或模糊之处。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "政府加强对全民阅读促进工作的统筹协调，并确保设施和服务的高效运行",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E01"
+        },
+        {
+          "claim": "全民阅读设施管理单位应当根据全民阅读设施的功能、特点，向公众提供阅读、借阅、阅读指导、阅读能力培训等服务",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E02"
+        },
+        {
+          "claim": "违反本条例规定，地方各级人民政府和县级以上有关部门及其工作人员未履行全民阅读促进工作职责，侵占、挪用全民阅读经费，或者有其他滥用职权、玩忽职守、徇私舞弊行为的，由其上级机关或者监察机关责令限期改正；情节严重的，对负有责任的领导人员和直接责任人员依法给予处分",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "利用科技手段优化阅读体验，特别是针对特殊群体",
+          "reason": "直接回应了问题中关于制度措施的需求，并提出了针对特殊群体的具体措施。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确提出了开发阅读软件和智能辅助设备、利用大数据和人工智能技术等具体措施。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由与结论之间的联系合理，解释了为什么这些科技手段能优化阅读体验。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据《全民阅读促进条例》中关于为阅读障碍者和老年人提供无障碍阅读服务的要求，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了特殊群体，但未充分讨论科技手段的实施成本或技术普及等边界条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由易于理解，没有冗余或模糊之处。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "国家鼓励为阅读障碍者提供有声、大字、盲文、电子等无障碍格式版本的出版物，支持全民阅读无障碍设施建设",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "构建政府与社会协同的全民阅读支持网络",
+          "reason": "直接回应了问题中关于制度措施的需求，并提出了政府与社会协同的具体措施。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确提出了设立全民阅读基金、支持实体书店和文化产业创新项目、建立全民阅读志愿者体系等具体措施。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由与结论之间的联系合理，解释了为什么这些措施能构建支持网络。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据《全民阅读促进条例》中关于政府将全民阅读经费纳入预算、鼓励社会力量参与全民阅读服务的要求，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了偏远地区和特殊群体，但未充分讨论资源分配或实施难度等边界条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由易于理解，没有冗余或模糊之处。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "县级以上人民政府应当结合实际情况将全民阅读促进工作所需经费纳入本级预算",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E01"
+        },
+        {
+          "claim": "国家鼓励和支持社会力量通过兴办实体、资助项目、赞助活动、提供设施、捐赠出版物等多种方式，参与提供阅读服务",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化阅读教育，培养少年儿童的终身阅读习惯\",\n          \"reason\": \"直接回应了问题中关于少年儿童阅读的具体对象，并提出了制度措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确提出了将阅读教育纳入学校课程体系、举办阅读活动和竞赛等具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由与结论之间的联系合理，解释了为什么这些措施能培养终身阅读习惯。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据《全民阅读促进条例》中关于少年儿童阅读计划的要求，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了教师和家长共同参与，但未充分讨论资源分配或实施难度等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由易于理解，没有冗余或模糊之处。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"条例要求制定少年儿童阅读计划，推广阶梯阅读\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立全民阅读监测评估体系，确保政策效果\",\n          \"reason\": \"直接回应了问题中关于制度措施的需求，并提出了具体的评估体系。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"提出了建立监测评估体系、定期评估效果等具体措施，但未详细说明如何实施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由与结论之间的联系合理，解释了为什么监测评估能确保政策效果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据《全民阅读促进条例》中关于政府统筹协调和设施高效运行的要求，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了欠发达地区，但未充分讨论评估体系的实施成本或技术要求等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由易于理解，没有冗余或模糊之处。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"政府加强对全民阅读促进工作的统筹协调，并确保设施和服务的高效运行\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E01\"\n        },\n        {\n          \"claim\": \"全民阅读设施管理单位应当根据全民阅读设施的功能、特点，向公众提供阅读、借阅、阅读指导、阅读能力培训等服务\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E02\"\n        },\n        {\n          \"claim\": \"违反本条例规定，地方各级人民政府和县级以上有关部门及其工作人员未履行全民阅读促进工作职责，侵占、挪用全民阅读经费，或者有其他滥用职权、玩忽职守、徇私舞弊行为的，由其上级机关或者监察机关责令限期改正；情节严重的，对负有责任的领导人员和直接责任人员依法给予处分\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"利用科技手段优化阅读体验，特别是针对特殊群体\",\n          \"reason\": \"直接回应了问题中关于制度措施的需求，并提出了针对特殊群体的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确提出了开发阅读软件和智能辅助设备、利用大数据和人工智能技术等具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由与结论之间的联系合理，解释了为什么这些科技手段能优化阅读体验。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据《全民阅读促进条例》中关于为阅读障碍者和老年人提供无障碍阅读服务的要求，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了特殊群体，但未充分讨论科技手段的实施成本或技术普及等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由易于理解，没有冗余或模糊之处。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"国家鼓励为阅读障碍者提供有声、大字、盲文、电子等无障碍格式版本的出版物，支持全民阅读无障碍设施建设\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"构建政府与社会协同的全民阅读支持网络\",\n          \"reason\": \"直接回应了问题中关于制度措施的需求，并提出了政府与社会协同的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确提出了设立全民阅读基金、支持实体书店和文化产业创新项目、建立全民阅读志愿者体系等具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由与结论之间的联系合理，解释了为什么这些措施能构建支持网络。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据《全民阅读促进条例》中关于政府将全民阅读经费纳入预算、鼓励社会力量参与全民阅读服务的要求，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了偏远地区和特殊群体，但未充分讨论资源分配或实施难度等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由易于理解，没有冗余或模糊之处。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"县级以上人民政府应当结合实际情况将全民阅读促进工作所需经费纳入本级预算\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E01\"\n        },\n        {\n          \"claim\": \"国家鼓励和支持社会力量通过兴办实体、资助项目、赞助活动、提供设施、捐赠出版物等多种方式，参与提供阅读服务\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3075,
+    "completion_tokens": 1789,
+    "request_seconds": 41.266257957555354,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

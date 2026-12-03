@@ -1,0 +1,49 @@
+{
+  "id": "PP-OP-006",
+  "method": "Ours_v3",
+  "split": "dev",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "公共场所安装人脸识别设备需限定于公共安全必要区域",
+      "reasoning": "《人脸识别技术应用安全管理办法》明确规定，公共场所安装人脸识别设备必须是为了维护公共安全所必需，并且需要设置显著提示标识，同时禁止在宾馆客房、公共浴室等私密空间内部安装。这表明了对公共场所人脸识别设备安装位置的严格限制，以保护个人隐私。",
+      "evidence_ids": [
+        "PP-OP-006-E06"
+      ]
+    },
+    {
+      "claim": "企业应确保人脸信息的存储安全",
+      "reasoning": "根据《人脸识别技术应用安全管理办法》，企业必须将人脸信息存储于人脸识别设备内，不得通过互联网对外传输，且保存期限不得超过实现处理目的所必需的最短时间。这要求企业在存储人脸信息时采取严格的安全措施，以符合法规要求。",
+      "evidence_ids": [
+        "PP-OP-006-E04"
+      ]
+    },
+    {
+      "claim": "应用人脸识别技术应评估最小影响并充分告知个人",
+      "reasoning": "《人脸识别技术应用安全管理办法》指出，应用人脸识别技术处理人脸信息时，应当采取对个人权益影响最小的方式，并实施严格保护措施。同时，个人信息处理者需以显著方式、清晰易懂的语言向个人告知处理目的、方式及保存期限等信息，确保透明度。",
+      "evidence_ids": [
+        "PP-OP-006-E01",
+        "PP-OP-006-E02"
+      ]
+    }
+  ],
+  "base_artifact": "generation/Ours_v2/PP-OP-006.json",
+  "base_artifact_digest": "5b1b7ee0dbbee4c2a30d8e31f4b21f3249fca28af79d6f7f50b72d8cb048aee9",
+  "incremental_cost": {
+    "calls": 2,
+    "prompt_tokens": 3819,
+    "completion_tokens": 999,
+    "request_seconds": 218.53838592860848,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "cost": {
+    "calls": 32,
+    "prompt_tokens": 40436,
+    "completion_tokens": 9344,
+    "request_seconds": 1254.7414452498779,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 730.736196490936
+}

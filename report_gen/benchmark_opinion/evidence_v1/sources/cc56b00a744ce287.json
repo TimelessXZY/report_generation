@@ -1,0 +1,7 @@
+{
+  "source_id": "cc56b00a744ce287",
+  "requested_url": "https://www.hunan.gov.cn/zqt/zcsd/202210/t20221031_29111058.html",
+  "fetched_at": "2026-11-30T21:01:22+0800",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.hunan.gov.cn', port=443): Max retries exceeded with url: /zqt/zcsd/202210/t20221031_29111058.html (Caused by SSLError(SSLError(1, '[SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1000)')))"
+}

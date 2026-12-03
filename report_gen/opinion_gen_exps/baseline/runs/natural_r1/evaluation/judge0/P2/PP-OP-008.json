@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-008",
+  "method": "P2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "cf0a2102485735f8708d",
+  "permutation": [
+    1,
+    3,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化储粮技术，保障粮食质量与供应",
+          "reason": "直接回应了粮食生产和消费如何应对精细加工食品需求的问题，但未完全聚焦于精米精面的消费需求。"
+        },
+        "specificity": {
+          "quote": "通过优化粮食产后服务中心的服务，如提供清理、干燥、储存等专业服务，并推广科学储粮装具和新技术",
+          "reason": "具体说明了优化储粮技术的措施，但未详细说明如何直接满足精米精面的消费需求。"
+        },
+        "reasoning": {
+          "quote": "可以显著降低农户和国有粮库的储粮损失率，确保市场有更多高质量的粮食产品供应",
+          "reason": "逻辑合理，解释了优化储粮技术如何保障粮食供应，但未完全解释如何满足精米精面的需求。"
+        },
+        "grounding": {
+          "quote": "PP-OP-008-E02",
+          "reason": "依据材料中的具体数据和技术描述，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "确保市场有更多高质量的粮食产品供应",
+          "reason": "提到了供应保障，但未详细讨论技术推广的限制或潜在问题。"
+        },
+        "clarity": {
+          "quote": "通过优化粮食产后服务中心的服务，如提供清理、干燥、储存等专业服务",
+          "reason": "表达清晰，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "储粮损失从平均8%降至2%以内",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立评估机制，推动节粮减损",
+          "reason": "回应了粮食生产和消费如何应对精细加工食品需求的问题，但未完全聚焦于精米精面的消费需求。"
+        },
+        "specificity": {
+          "quote": "建立粮食损失浪费调查评估机制，定期开展数据汇总和分析评估",
+          "reason": "具体说明了评估机制的内容，但未详细说明如何直接满足精米精面的消费需求。"
+        },
+        "reasoning": {
+          "quote": "可以为政策制定提供科学依据，推动粮食全产业链的节粮减损工作",
+          "reason": "逻辑合理，解释了评估机制如何推动节粮减损，但未完全解释如何满足精米精面的需求。"
+        },
+        "grounding": {
+          "quote": "PP-OP-008-E06",
+          "reason": "依据材料中的具体政策描述，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "推动粮食全产业链的节粮减损工作",
+          "reason": "提到了节粮减损，但未详细讨论评估机制的实施限制或潜在问题。"
+        },
+        "clarity": {
+          "quote": "建立粮食损失浪费调查评估机制，定期开展数据汇总和分析评估",
+          "reason": "表达清晰，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "建立粮食损失浪费调查评估机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "倡导全谷物消费，促进健康饮食文化",
+          "reason": "准确抓住了精米精面消费需求的核心问题，提出了具体的应对措施。"
+        },
+        "specificity": {
+          "quote": "启动“国家全谷物行动计划”，发展全谷物产业，同时加强公众营养膳食科普知识的宣传",
+          "reason": "具体说明了倡导全谷物消费的措施，包括行动计划、产业发展和科普宣传。"
+        },
+        "reasoning": {
+          "quote": "可以逐步改变消费者过度追求精米白面的饮食习惯，减少对精细加工食品的依赖",
+          "reason": "逻辑严密，解释了倡导全谷物消费如何改变饮食习惯，减少对精米精面的依赖。"
+        },
+        "grounding": {
+          "quote": "PP-OP-008-E04, PP-OP-008-E05",
+          "reason": "依据材料中的具体政策描述和科普宣传内容，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "倡导营养均衡、科学文明的饮食习惯",
+          "reason": "提到了饮食习惯的改变，但未详细讨论实施过程中的潜在阻力或挑战。"
+        },
+        "clarity": {
+          "quote": "启动“国家全谷物行动计划”，发展全谷物产业",
+          "reason": "表达清晰，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "启动“国家全谷物行动计划”",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "适度加工与营养保留并重，满足市场需求",
+          "reason": "准确抓住了精米精面消费需求的核心问题，提出了具体的应对措施。"
+        },
+        "specificity": {
+          "quote": "国家正通过研发推广适度加工技术，如智能化改造和低温升碾米设备，以及制定科学加工标准",
+          "reason": "具体说明了适度加工技术的措施，包括技术研发、设备推广和标准制定。"
+        },
+        "reasoning": {
+          "quote": "来减少加工过程中的粮食损失和营养流失，同时满足消费者对精米精面等精细加工食品的需求",
+          "reason": "逻辑严密，解释了适度加工技术如何减少损失和营养流失，同时满足需求。"
+        },
+        "grounding": {
+          "quote": "PP-OP-008-E03, PP-OP-008-E04",
+          "reason": "依据材料中的具体技术描述和政策内容，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "适度加工技术的应用不仅提高了成品粮的出品率，还促进了副产品的高效利用",
+          "reason": "提到了技术应用的益处，但未详细讨论技术推广的限制或潜在问题。"
+        },
+        "clarity": {
+          "quote": "国家正通过研发推广适度加工技术，如智能化改造和低温升碾米设备",
+          "reason": "表达清晰，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "研发推广适度加工技术、升级设备，并制定科学加工标准",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化储粮技术，保障粮食质量与供应\",\n          \"reason\": \"直接回应了粮食生产和消费如何应对精细加工食品需求的问题，但未完全聚焦于精米精面的消费需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过优化粮食产后服务中心的服务，如提供清理、干燥、储存等专业服务，并推广科学储粮装具和新技术\",\n          \"reason\": \"具体说明了优化储粮技术的措施，但未详细说明如何直接满足精米精面的消费需求。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以显著降低农户和国有粮库的储粮损失率，确保市场有更多高质量的粮食产品供应\",\n          \"reason\": \"逻辑合理，解释了优化储粮技术如何保障粮食供应，但未完全解释如何满足精米精面的需求。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-008-E02\",\n          \"reason\": \"依据材料中的具体数据和技术描述，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保市场有更多高质量的粮食产品供应\",\n          \"reason\": \"提到了供应保障，但未详细讨论技术推广的限制或潜在问题。\"\n        },\n        \"clarity\": {\n          \"quote\": \"通过优化粮食产后服务中心的服务，如提供清理、干燥、储存等专业服务\",\n          \"reason\": \"表达清晰，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"储粮损失从平均8%降至2%以内\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立评估机制，推动节粮减损\",\n          \"reason\": \"回应了粮食生产和消费如何应对精细加工食品需求的问题，但未完全聚焦于精米精面的消费需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立粮食损失浪费调查评估机制，定期开展数据汇总和分析评估\",\n          \"reason\": \"具体说明了评估机制的内容，但未详细说明如何直接满足精米精面的消费需求。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以为政策制定提供科学依据，推动粮食全产业链的节粮减损工作\",\n          \"reason\": \"逻辑合理，解释了评估机制如何推动节粮减损，但未完全解释如何满足精米精面的需求。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-008-E06\",\n          \"reason\": \"依据材料中的具体政策描述，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"推动粮食全产业链的节粮减损工作\",\n          \"reason\": \"提到了节粮减损，但未详细讨论评估机制的实施限制或潜在问题。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立粮食损失浪费调查评估机制，定期开展数据汇总和分析评估\",\n          \"reason\": \"表达清晰，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"建立粮食损失浪费调查评估机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"倡导全谷物消费，促进健康饮食文化\",\n          \"reason\": \"准确抓住了精米精面消费需求的核心问题，提出了具体的应对措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"启动“国家全谷物行动计划”，发展全谷物产业，同时加强公众营养膳食科普知识的宣传\",\n          \"reason\": \"具体说明了倡导全谷物消费的措施，包括行动计划、产业发展和科普宣传。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以逐步改变消费者过度追求精米白面的饮食习惯，减少对精细加工食品的依赖\",\n          \"reason\": \"逻辑严密，解释了倡导全谷物消费如何改变饮食习惯，减少对精米精面的依赖。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-008-E04, PP-OP-008-E05\",\n          \"reason\": \"依据材料中的具体政策描述和科普宣传内容，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"倡导营养均衡、科学文明的饮食习惯\",\n          \"reason\": \"提到了饮食习惯的改变，但未详细讨论实施过程中的潜在阻力或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"启动“国家全谷物行动计划”，发展全谷物产业\",\n          \"reason\": \"表达清晰，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"启动“国家全谷物行动计划”\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"适度加工与营养保留并重，满足市场需求\",\n          \"reason\": \"准确抓住了精米精面消费需求的核心问题，提出了具体的应对措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国家正通过研发推广适度加工技术，如智能化改造和低温升碾米设备，以及制定科学加工标准\",\n          \"reason\": \"具体说明了适度加工技术的措施，包括技术研发、设备推广和标准制定。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"来减少加工过程中的粮食损失和营养流失，同时满足消费者对精米精面等精细加工食品的需求\",\n          \"reason\": \"逻辑严密，解释了适度加工技术如何减少损失和营养流失，同时满足需求。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-008-E03, PP-OP-008-E04\",\n          \"reason\": \"依据材料中的具体技术描述和政策内容，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"适度加工技术的应用不仅提高了成品粮的出品率，还促进了副产品的高效利用\",\n          \"reason\": \"提到了技术应用的益处，但未详细讨论技术推广的限制或潜在问题。\"\n        },\n        \"clarity\": {\n          \"quote\": \"国家正通过研发推广适度加工技术，如智能化改造和低温升碾米设备\",\n          \"reason\": \"表达清晰，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"研发推广适度加工技术、升级设备，并制定科学加工标准\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2865,
+    "completion_tokens": 1805,
+    "request_seconds": 60.33314572926611,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

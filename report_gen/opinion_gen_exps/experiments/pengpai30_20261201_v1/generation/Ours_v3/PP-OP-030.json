@@ -1,0 +1,49 @@
+{
+  "id": "PP-OP-030",
+  "method": "Ours_v3",
+  "split": "dev",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "三区管理政策动态调整需明确具体标准和频率",
+      "reasoning": "三区管理政策的动态调整基于初步筛查结果和风险研判，但具体标准和频率未明确，可能导致居民和社会管理者对政策变化的预期不稳定。",
+      "evidence_ids": [
+        "PP-OP-030-E01",
+        "PP-OP-030-E05"
+      ]
+    },
+    {
+      "claim": "三区管理政策保障特殊情况下居民的必要外出权利",
+      "reasoning": "封控区和管控区内因病就医等确需外出的人员，经社区同意后可以外出，但需全程做好个人防护并落实闭环管理。政策在严格防控的同时，考虑到了居民的必要需求。",
+      "evidence_ids": [
+        "PP-OP-030-E03"
+      ]
+    },
+    {
+      "claim": "分区调整需基于精准筛查结果",
+      "reasoning": "全市核酸筛查结果是分区调整的重要依据，确保筛查结果的准确性和及时性是支持分区调整科学性和有效性的前提。",
+      "evidence_ids": [
+        "PP-OP-030-E01"
+      ]
+    }
+  ],
+  "base_artifact": "generation/Ours_v2/PP-OP-030.json",
+  "base_artifact_digest": "331eebe79bc5516518ecca61ca94075ccaf3e8ccabb1dccbdb7a3783605f7809",
+  "incremental_cost": {
+    "calls": 2,
+    "prompt_tokens": 3711,
+    "completion_tokens": 930,
+    "request_seconds": 211.47119865752757,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "cost": {
+    "calls": 32,
+    "prompt_tokens": 40079,
+    "completion_tokens": 9402,
+    "request_seconds": 1457.5461986009032,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 818.6336259534582
+}

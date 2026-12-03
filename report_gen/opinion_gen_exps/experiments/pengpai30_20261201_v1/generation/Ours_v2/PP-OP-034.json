@@ -1,0 +1,896 @@
+{
+  "id": "PP-OP-034",
+  "method": "Ours_v2",
+  "split": "dev",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "优化复工达产政策需考虑执行障碍和反馈机制",
+      "reasoning": "优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费，从而降低企业的物流成本，提高运营效率。然而，政策执行中需考虑地方政府的执行力和企业的实际需求，确保措施有效落地。具体来说，可以通过建立地方政府执行情况的评估机制，确保政策不被地方利益干扰，同时设立企业反馈渠道，及时调整政策执行中的问题。",
+      "evidence_ids": [
+        "PP-OP-034-E03",
+        "PP-OP-034-E05"
+      ],
+      "role": "regional_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    },
+    {
+      "claim": "明确责任归属确保政策落实并建立责任追究机制",
+      "reasoning": "优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。这些措施的有效实施需要明确地方政府和相关部门的责任归属，确保政策不被地方利益干扰，真正惠及企业。具体措施包括建立责任追究机制，明确责任追究的标准、程序和后果，以及定期评估政策执行效果，确保政策目标的实现。",
+      "evidence_ids": [
+        "PP-OP-034-E03",
+        "PP-OP-034-E05"
+      ],
+      "role": "regional_expert",
+      "stance": "cautious",
+      "confidence": 0.7
+    },
+    {
+      "claim": "专项债使用需透明化以防止资金滥用",
+      "reasoning": "国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等。为确保这些资金不被滥用，地方政府应提高专项债使用的透明度，公开资金流向和使用效果，接受社会监督。否则，资金可能被用于低效项目，增加地方债务风险。",
+      "evidence_ids": [
+        "PP-OP-034-E01"
+      ],
+      "role": "security_expert",
+      "stance": "cautious",
+      "confidence": 0.75
+    },
+    {
+      "claim": "阶段性减征购置税需评估全面经济影响",
+      "reasoning": "阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者。这一措施可能刺激汽车消费需求，但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估。具体评估方法包括分析减税政策对整体经济活动的影响，以及监测其他行业在政策实施期间的资源分配情况。",
+      "evidence_ids": [
+        "PP-OP-034-E04"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "优化复工达产政策需考虑执行障碍和反馈机制",
+        "explanation": "优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费，从而降低企业的物流成本，提高运营效率。然而，政策执行中需考虑地方政府的执行力和企业的实际需求，确保措施有效落地。具体来说，可以通过建立地方政府执行情况的评估机制，确保政策不被地方利益干扰，同时设立企业反馈渠道，及时调整政策执行中的问题。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-034-E03",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）优化复工达产政策，完善对“白名单”企业服务。保障货运通畅，取消来自疫情低风险地区通行限制，一律取消不合理限高等规定和收费。客货运司机等在异地核酸检测，同等享受免费政策。增加1500亿元民航应急贷款，支持航空业发行2000亿元债券。有序增加国内国际客运航班，制定便利外企人员往来措施。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-034-E05",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）落实地方煤炭产量责任，调整煤矿核增产能政策，加快办理保供煤矿手续。再开工一批水电煤电等能源项目。做好失业保障、低保和困难群众救助等工作。视情及时启动社会救助和保障标准与物价上涨挂钩联动机制。会议强调，各地各部门要增强紧迫感，狠抓落实。有关部门要对一揽子措施尽快逐项细化并公布实施。国务院将对地方落实稳经济举措进行督查，地方政府要抓紧出台符合地方实际的稳经济政策。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "明确责任归属确保政策落实并建立责任追究机制",
+        "explanation": "优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。这些措施的有效实施需要明确地方政府和相关部门的责任归属，确保政策不被地方利益干扰，真正惠及企业。具体措施包括建立责任追究机制，明确责任追究的标准、程序和后果，以及定期评估政策执行效果，确保政策目标的实现。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-034-E03",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）优化复工达产政策，完善对“白名单”企业服务。保障货运通畅，取消来自疫情低风险地区通行限制，一律取消不合理限高等规定和收费。客货运司机等在异地核酸检测，同等享受免费政策。增加1500亿元民航应急贷款，支持航空业发行2000亿元债券。有序增加国内国际客运航班，制定便利外企人员往来措施。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-034-E05",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）落实地方煤炭产量责任，调整煤矿核增产能政策，加快办理保供煤矿手续。再开工一批水电煤电等能源项目。做好失业保障、低保和困难群众救助等工作。视情及时启动社会救助和保障标准与物价上涨挂钩联动机制。会议强调，各地各部门要增强紧迫感，狠抓落实。有关部门要对一揽子措施尽快逐项细化并公布实施。国务院将对地方落实稳经济举措进行督查，地方政府要抓紧出台符合地方实际的稳经济政策。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "专项债使用需透明化以防止资金滥用",
+        "explanation": "国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等。为确保这些资金不被滥用，地方政府应提高专项债使用的透明度，公开资金流向和使用效果，接受社会监督。否则，资金可能被用于低效项目，增加地方债务风险。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-034-E01",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）新华社北京5月23日电 日前，国务院总理李克强主持召开国务院常务会议，进一步部署稳经济一揽子措施，努力推动经济回归正常轨道、确保运行在合理区间。会议决定，实施6方面33项措施，主要包括：着力稳市场主体稳就业。在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元。将中小微企业、个体工商户和5个特困行业缓缴养老等三项社保费政策延至年底，并扩围至其他特困行业，预计今年缓缴3200亿元。将失业保险留工培训补助扩大至所有困难参保企业。对中小微企业吸纳高校毕业生的，加大扩岗补助等支持。各地要加大小微企业、个体工商户水电气费、房租等支持。今年专项债8月底前基本使用到位，支持范围扩大到新型基础设施等。国家融资担保基金再担保合作业务新增1万亿元以上。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "阶段性减征购置税需评估全面经济影响",
+        "explanation": "阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者。这一措施可能刺激汽车消费需求，但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估。具体评估方法包括分析减税政策对整体经济活动的影响，以及监测其他行业在政策实施期间的资源分配情况。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-034-E04",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）放宽汽车限购，阶段性减征部分乘用车购置税600亿元。因城施策支持刚性和改善性住房需求。优化审批，新开工一批水利特别是大型引水灌溉、交通、老旧小区改造、地下综合管廊等项目，引导银行提供规模性长期贷款。启动新一轮农村公路建设改造。支持发行3000亿元铁路建设债券。加大以工代赈力度。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点假设取消不合理的通行限制和收费能够直接降低物流成本并提高运营效率，但未提供具体数据或案例支持这一推论。此外，观点未考虑政策执行中的潜在障碍，如地方政府的执行力和企业的实际需求。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了明确责任归属的重要性，但未具体说明如何确保政策不被地方利益干扰，也未提供历史或国际经验作为参考。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点提出了‘白名单’企业服务应注重公平性的观点，但未详细阐述如何在实践中实现这一点，也未提供具体措施或标准来判断是否实现了公平。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为阶段性减征购置税有助于降低购车成本，但未评估这一措施对非购车消费者的影响，以及是否会导致其他行业资源的挤占。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点指出放宽汽车限购需考虑城市交通压力，但未提供具体数据支持交通基础设施承载能力的评估，也未提出如何平衡刺激消费与城市交通管理的具体建议。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为减征购置税和放宽限购需配套金融支持，但未具体说明金融支持的规模、方式和条件，也未评估这些金融支持措施可能带来的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点强调了金融支持工具需严格监管以避免信贷风险，但未提供监管的具体措施或标准，也未说明如何在实践中确保监管的有效性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提出了专项债使用需透明化以防止资金滥用的观点，但未具体说明透明化的标准和实现方式，也未提供如何确保地方政府遵守这些标准的机制。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点认为延期还本付息政策需审慎实施以避免长期金融风险，但未具体说明审慎评估的标准和方法，也未提供如何在实践中操作的具体建议。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于取消不合理通行限制和收费能够降低企业物流成本，提高运营效率。然而，材料[PP-OP-034-E03]中并未提供具体数据或案例来支持这一推论，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了明确责任归属的重要性，以确保政策落实。材料[PP-OP-034-E03]中提到需要优化复工达产政策，但没有具体提及责任归属的问题，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为减征购置税和放宽限购需配套金融支持，以确保消费者和企业有足够的资金支持购车需求。材料[PP-OP-034-E02]中确实提到了增加中小微企业贷款额度和延期还本付息政策，但没有直接证据表明这些金融支持措施与汽车消费刺激政策之间的必要联系，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点指出延期还本付息政策需审慎实施以避免长期金融风险。材料[PP-OP-034-E02]中提到支持银行年内延期还本付息，但没有提供关于如何评估企业和个人还款能力的具体指导或措施，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费，从而降低企业的物流成本，提高运营效率。然而，政策执行中需考虑地方政府的执行力和企业的实际需求，确保措施有效落地。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。这些措施的有效实施需要明确地方政府和相关部门的责任归属，确保政策不被地方利益干扰，真正惠及企业。具体措施包括建立责任追究机制和定期评估政策执行效果。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化复工达产政策和完善‘白名单’企业服务能够有效缓解部分企业的经营压力。但需要注意的是，这些措施应确保公平性，避免资源过度集中于少数企业，从而影响其他市场主体的生存和发展。具体措施包括设立透明的‘白名单’企业评选标准和监督机制，确保广泛市场主体的需求得到满足。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者。这一措施可能刺激汽车消费需求，但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "放宽汽车限购政策可能增加汽车销量，从而刺激汽车消费市场。然而，这一措施需要考虑城市交通基础设施的承载能力，避免因车辆数量激增导致交通拥堵和环境污染问题，影响居民生活质量。具体建议包括进行交通基础设施承载能力评估，并制定相应的交通管理措施。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "阶段性减征部分乘用车购置税600亿元和放宽汽车限购政策可以刺激汽车消费，但要实现这一效果，还需配套提供金融支持，如增加中小微企业贷款额度和延期还本付息政策，以确保消费者和企业有足够的资金支持购车需求。具体金融支持措施包括增加贷款额度、延长还款期限和降低贷款利率，同时需评估这些措施可能带来的金融风险。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国务院决定将普惠小微贷款支持工具额度和支持比例增加一倍，这有助于缓解中小微企业的资金压力，但同时也增加了银行的信贷风险。因此，必须加强对银行的监管，确保资金流向真正需要支持的企业，避免不良贷款增加。具体监管措施包括建立风险评估机制、定期审计和公开透明的资金流向报告。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国务院支持银行对中小微企业和个体工商户贷款、货车车贷、暂时遇困个人房贷消费贷等延期还本付息。这一措施短期内可以缓解企业的资金压力，但长期来看，如果延期时间过长或覆盖面过广，可能会导致银行资产质量下降，增加系统性金融风险。因此，政策实施过程中需审慎评估企业和个人的还款能力，具体措施包括建立还款能力评估标准、定期审查和动态调整延期政策。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了优化复工达产政策的重要性，但未提供具体案例或数据支持地方政府执行力不足的问题，也未详细说明如何确保措施有效落地。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点提出了明确责任归属的重要性，但缺乏具体案例或数据支持地方利益干扰政策实施的情况，且未说明如何建立责任追究机制和定期评估政策执行效果的具体方法。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点关注‘白名单’企业服务的公平性，但未提供具体数据或案例证明资源过度集中于少数企业的问题，也未详细说明如何设立透明的‘白名单’企业评选标准和监督机制。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点指出阶段性减征购置税可能带来的全面影响，但未提供具体数据或案例支持非购车消费者受影响或导致其他行业资源挤占的说法，也未提出评估全面影响的具体方法。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点强调了放宽汽车限购需评估交通压力，但未提供具体城市交通基础设施承载能力的数据或案例，也未详细说明如何制定相应的交通管理措施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提到配套金融支持需评估风险，但未提供具体数据或案例支持金融风险增加的论点，也未详细说明如何建立还款能力评估标准、定期审查和动态调整延期政策的具体措施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点指出加强金融支持工具监管的重要性，但未提供具体数据或案例支持银行信贷风险增加的论点，也未详细说明如何建立风险评估机制、定期审计和公开透明的资金流向报告的具体措施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点强调了专项债使用透明化的重要性，但未提供具体数据或案例支持资金可能被滥用的论点，也未详细说明如何提高专项债使用的透明度的具体方法。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提到审慎实施延期还本付息政策的重要性，但未提供具体数据或案例支持银行资产质量下降的论点，也未详细说明如何建立还款能力评估标准、定期审查和动态调整延期政策的具体措施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点中的‘取消来自疫情低风险地区的不合理通行限制和收费’的措施，虽然有助于降低物流成本，但未具体说明如何界定‘不合理’，以及如何在实际操作中避免一刀切的情况。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了明确责任归属的重要性，但未提供具体的责任追究机制如何运作的细节，例如，责任追究的标准、程序和后果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点指出阶段性减征购置税可能对非购车消费者产生影响，但未提供具体的证据或分析来支持这一推论，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提到审慎实施延期还本付息政策的重要性，但未详细说明‘还款能力评估标准’的具体内容，以及如何进行‘动态调整延期政策’，存在概念偷换和逻辑跳跃的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费，从而降低企业的物流成本，提高运营效率。然而，政策执行中需考虑地方政府的执行力和企业的实际需求，确保措施有效落地。具体来说，可以通过建立地方政府执行情况的评估机制，确保政策不被地方利益干扰，同时设立企业反馈渠道，及时调整政策执行中的问题。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。这些措施的有效实施需要明确地方政府和相关部门的责任归属，确保政策不被地方利益干扰，真正惠及企业。具体措施包括建立责任追究机制，明确责任追究的标准、程序和后果，以及定期评估政策执行效果，确保政策目标的实现。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化复工达产政策和完善‘白名单’企业服务能够有效缓解部分企业的经营压力。但需要注意的是，这些措施应确保公平性，避免资源过度集中于少数企业，从而影响其他市场主体的生存和发展。具体措施包括设立透明的‘白名单’企业评选标准，明确评选流程和标准，并建立监督机制，确保广泛市场主体的需求得到满足。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者。这一措施可能刺激汽车消费需求，但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估。具体评估方法包括分析减税政策对整体经济活动的影响，以及监测其他行业在政策实施期间的资源分配情况。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "放宽汽车限购政策可能增加汽车销量，从而刺激汽车消费市场。然而，这一措施需要考虑城市交通基础设施的承载能力，避免因车辆数量激增导致交通拥堵和环境污染问题，影响居民生活质量。具体建议包括进行城市交通基础设施承载能力评估，并制定相应的交通管理措施，如优化交通流量、增加公共交通投入等。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "阶段性减征部分乘用车购置税600亿元和放宽汽车限购政策可以刺激汽车消费，但要实现这一效果，还需配套提供金融支持，如增加中小微企业贷款额度和延期还本付息政策，以确保消费者和企业有足够的资金支持购车需求。具体金融支持措施包括增加贷款额度、延长还款期限和降低贷款利率，同时需评估这些措施可能带来的金融风险。评估方法包括建立还款能力评估标准，定期审查企业的财务状况，并根据实际情况动态调整延期政策。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国务院决定将普惠小微贷款支持工具额度和支持比例增加一倍，这有助于缓解中小微企业的资金压力，但同时也增加了银行的信贷风险。因此，必须加强对银行的监管，确保资金流向真正需要支持的企业，避免不良贷款增加。具体监管措施包括建立风险评估机制，定期审计银行的贷款发放情况，并公开透明的资金流向报告，接受社会监督。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国务院支持银行对中小微企业和个体工商户贷款、货车车贷、暂时遇困个人房贷消费贷等延期还本付息。这一措施短期内可以缓解企业的资金压力，但长期来看，如果延期时间过长或覆盖面过广，可能会导致银行资产质量下降，增加系统性金融风险。因此，政策实施过程中需审慎评估企业和个人的还款能力，具体措施包括建立还款能力评估标准，明确评估内容和方法，定期审查企业和个人的财务状况，并根据实际情况动态调整延期政策。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 未提供具体数据或案例支持推论",
+          "[A支持视角] 未详细说明如何界定‘不合理’通行限制和收费",
+          "[B质疑视角] 未提供具体数据或案例支持政策效果的推论",
+          "[B质疑视角] 未详细说明如何界定‘不合理’通行限制和收费"
+        ],
+        "revised_text": "优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费，从而可能降低企业的物流成本，提高运营效率。然而，政策执行中需考虑地方政府的执行力和企业的实际需求，确保措施有效落地。具体来说，可以通过建立地方政府执行情况的评估机制，确保政策不被地方利益干扰，同时设立企业反馈渠道，及时调整政策执行中的问题。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 缺乏具体案例或数据支持地方利益干扰政策实施的情况",
+          "[A支持视角] 未说明如何建立责任追究机制和定期评估政策执行效果的具体方法",
+          "[B质疑视角] 未具体说明如何确保政策不被地方利益干扰",
+          "[B质疑视角] 缺乏具体案例或数据支持地方利益干扰政策实施的情况",
+          "[B质疑视角] 未说明如何建立责任追究机制和定期评估政策执行效果的具体方法"
+        ],
+        "revised_text": "优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。这些措施的有效实施需要明确地方政府和相关部门的责任归属，以减少地方利益对政策的干扰。具体措施包括建立责任追究机制，明确责任追究的标准、程序和后果，以及定期评估政策执行效果，确保政策目标的实现。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 未提供具体数据或案例证明资源过度集中于少数企业的问题",
+          "[A支持视角] 未详细说明如何设立透明的‘白名单’企业评选标准和监督机制",
+          "[B质疑视角] 未提供具体数据或案例证明资源过度集中于少数企业的问题",
+          "[B质疑视角] 未详细说明如何设立透明的‘白名单’企业评选标准和监督机制"
+        ],
+        "revised_text": "优化复工达产政策和完善‘白名单’企业服务能够有效缓解部分企业的经营压力。但需要注意的是，这些措施应确保公平性，避免资源过度集中于少数企业，从而影响其他市场主体的生存和发展。具体措施包括设立透明的‘白名单’企业评选标准，明确评选流程和标准，并建立监督机制，确保广泛市场主体的需求得到满足。建议政府相关部门公开评选标准和流程，定期发布‘白名单’企业名单，并接受社会监督。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 未提供具体数据或案例支持非购车消费者受影响或导致其他行业资源挤占的说法",
+          "[B质疑视角] 未提供具体数据或案例支持非购车消费者受影响或导致其他行业资源挤占的说法"
+        ],
+        "revised_text": "阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者。这一措施可能刺激汽车消费需求，但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估。具体评估方法包括分析减税政策对整体经济活动的影响，以及监测其他行业在政策实施期间的资源分配情况。尽管目前缺乏具体数据支持，但考虑到经济政策的复杂性和多方面影响，进行全面评估是必要的。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.0/10, S=0.537, band=conditional",
+          "[A支持视角] 未提供具体数据支持交通基础设施承载能力的评估",
+          "[A支持视角] 未详细说明如何制定相应的交通管理措施",
+          "[B质疑视角] 未提供具体数据支持交通基础设施承载能力的评估",
+          "[B质疑视角] 未详细说明如何制定相应的交通管理措施"
+        ],
+        "revised_text": "放宽汽车限购政策可能增加汽车销量，从而刺激汽车消费市场。然而，这一措施需要考虑城市交通基础设施的承载能力，避免因车辆数量激增导致交通拥堵和环境污染问题，影响居民生活质量。具体建议包括进行城市交通基础设施承载能力评估，并制定相应的交通管理措施，如优化交通流量、增加公共交通投入等。建议相关部门在实施前进行详细的数据分析和案例研究，确保措施的可行性和有效性。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.0/10, S=0.537, band=conditional",
+          "[A支持视角] 未具体说明金融支持的规模、方式和条件",
+          "[A支持视角] 未提供具体数据或案例支持金融风险增加的论点",
+          "[B质疑视角] 未具体说明金融支持的规模、方式和条件",
+          "[B质疑视角] 未提供具体数据或案例支持金融风险增加的论点",
+          "[B质疑视角] 未详细说明如何建立还款能力评估标准、定期审查和动态调整延期政策的具体措施"
+        ],
+        "revised_text": "阶段性减征部分乘用车购置税600亿元和放宽汽车限购政策可以刺激汽车消费，但要实现这一效果，还需配套提供金融支持，如增加中小微企业贷款额度和延期还本付息政策，以确保消费者和企业有足够的资金支持购车需求。具体金融支持措施包括增加贷款额度、延长还款期限和降低贷款利率。同时，需评估这些措施可能带来的金融风险，建议建立还款能力评估标准，定期审查企业的财务状况，并根据实际情况动态调整延期政策。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 未提供具体监管措施或标准",
+          "[A支持视角] 未提供具体数据或案例支持银行信贷风险增加的论点",
+          "[B质疑视角] 未提供具体监管措施或标准",
+          "[B质疑视角] 未提供具体数据或案例支持银行信贷风险增加的论点"
+        ],
+        "revised_text": "国务院决定将普惠小微贷款支持工具额度和支持比例增加一倍，这有助于缓解中小微企业的资金压力，但同时也可能增加银行的信贷风险。因此，必须加强对银行的监管，确保资金流向真正需要支持的企业，避免不良贷款增加。具体监管措施建议包括建立风险评估机制，定期审计银行的贷款发放情况，并公开透明的资金流向报告，接受社会监督。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明透明化的标准和实现方式",
+          "[A支持视角] 未提供如何确保地方政府遵守这些标准的机制",
+          "[B质疑视角] 未具体说明透明化的标准和实现方式",
+          "[B质疑视角] 未提供如何确保地方政府遵守这些标准的机制"
+        ],
+        "revised_text": "国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等。为确保这些资金不被滥用，地方政府应提高专项债使用的透明度，例如通过定期公开资金流向和使用效果，接受社会监督。此外，应建立相应的监督机制，确保地方政府遵守透明化标准。否则，资金可能被用于低效项目，增加地方债务风险。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 未提供具体数据或案例支持银行资产质量下降的论点",
+          "[A支持视角] 未详细说明如何建立还款能力评估标准、定期审查和动态调整延期政策的具体措施",
+          "[B质疑视角] 未提供具体评估标准和方法",
+          "[B质疑视角] 未提供具体数据或案例支持银行资产质量下降的论点"
+        ],
+        "revised_text": "国务院支持银行对中小微企业和个体工商户贷款、货车车贷、暂时遇困个人房贷消费贷等延期还本付息。这一措施短期内可以缓解企业的资金压力，但长期来看，如果延期时间过长或覆盖面过广，可能会导致银行资产质量下降，增加系统性金融风险。因此，政策实施过程中需审慎评估企业和个人的还款能力，具体措施包括但不限于建立还款能力评估标准，明确评估内容和方法，定期审查企业和个人的财务状况，并根据实际情况动态调整延期政策。建议相关部门出台具体指导文件，确保政策执行的科学性和有效性。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 聚类观点总结\n\n#### 共同主题\n在经济下行和疫情冲击的背景下，政府推出的一揽子稳经济措施旨在帮助市场主体渡过难关。这些措施包括优化复工达产政策、明确责任归属、提高专项债使用的透明度以及阶段性减征部分乘用车购置税。然而，这些措施在执行过程中存在潜在障碍和风险，需要进一步优化和完善。\n\n#### 主要论点\n\n1. **优化复工达产政策需考虑执行障碍和反馈机制**（材料ID: topic_regional_expert_1）\n   - **证据依据**：国务院要求取消来自疫情低风险地区的不合理通行限制和收费，以保障货运通畅。这一措施有助于降低企业的物流成本，提高运营效率。\n   - **风险与限制**：政策执行中需考虑地方政府的执行力和企业的实际需求。建立地方政府执行情况的评估机制和企业反馈渠道，可以确保措施有效落地，避免地方利益干扰。\n\n2. **明确责任归属确保政策落实并建立责任追究机制**（材料ID: topic_regional_expert_2）\n   - **证据依据**：优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。明确地方政府和相关部门的责任归属，可以减少地方利益对政策的干扰。\n   - **风险与限制**：需要建立责任追究机制，明确责任追究的标准、程序和后果，并定期评估政策执行效果，确保政策目标的实现。缺乏具体措施和历史或国际经验参考，可能影响政策的有效性。\n\n3. **专项债使用需透明化以防止资金滥用**（材料ID: topic_security_expert_1）\n   - **证据依据**：国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等。提高专项债使用的透明度，通过定期公开资金流向和使用效果，接受社会监督，可以防止资金滥用。\n   - **风险与限制**：缺乏透明化标准和监督机制，资金可能被用于低效项目，增加地方债务风险。建立相应的监督机制是必要的，但具体实施细节需进一步明确。\n\n4. **阶段性减征购置税需评估全面经济影响**（材料ID: topic_economic_expert_1）\n   - **证据依据**：阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者。这一措施可能刺激汽车消费需求。\n   - **风险与限制**：需评估这一措施对非购车消费者的影响，以及是否会导致其他行业资源的挤占。尽管目前缺乏具体数据支持，但进行全面评估是必要的，以确保政策的多方面影响得到合理考虑。\n\n#### 总结\n一揽子稳经济措施在帮助市场主体渡过难关方面具有积极作用，但其有效实施需要克服执行障碍、明确责任归属、提高透明度和进行全面经济影响评估。这些措施的具体实施细节和监督机制需进一步完善，以确保政策目标的实现。",
+        "tweets": [
+          {
+            "id": "PP-OP-034-E01",
+            "content_id": "PP-OP-034-E01",
+            "text": "（资料日期：2022-05-24）新华社北京5月23日电 日前，国务院总理李克强主持召开国务院常务会议，进一步部署稳经济一揽子措施，努力推动经济回归正常轨道、确保运行在合理区间。会议决定，实施6方面33项措施，主要包括：着力稳市场主体稳就业。在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元。将中小微企业、个体工商户和5个特困行业缓缴养老等三项社保费政策延至年底，并扩围至其他特困行业，预计今年缓缴3200亿元。将失业保险留工培训补助扩大至所有困难参保企业。对中小微企业吸纳高校毕业生的，加大扩岗补助等支持。各地要加大小微企业、个体工商户水电气费、房租等支持。今年专项债8月底前基本使用到位，支持范围扩大到新型基础设施等。国家融资担保基金再担保合作业务新增1万亿元以上。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-034-E02",
+            "content_id": "PP-OP-034-E02",
+            "text": "（资料日期：2022-05-24）将今年普惠小微贷款支持工具额度和支持比例增加一倍。对中小微企业和个体工商户贷款、货车车贷、暂时遇困个人房贷消费贷，支持银行年内延期还本付息；汽车央企发放的900亿元商用货车贷款，要银企联动延期半年还本付息。将商业汇票承兑期限由1年缩短至6个月。推进平台企业合法合规境内外上市。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-034-E03",
+            "content_id": "PP-OP-034-E03",
+            "text": "（资料日期：2022-05-24）优化复工达产政策，完善对“白名单”企业服务。保障货运通畅，取消来自疫情低风险地区通行限制，一律取消不合理限高等规定和收费。客货运司机等在异地核酸检测，同等享受免费政策。增加1500亿元民航应急贷款，支持航空业发行2000亿元债券。有序增加国内国际客运航班，制定便利外企人员往来措施。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-034-E04",
+            "content_id": "PP-OP-034-E04",
+            "text": "（资料日期：2022-05-24）放宽汽车限购，阶段性减征部分乘用车购置税600亿元。因城施策支持刚性和改善性住房需求。优化审批，新开工一批水利特别是大型引水灌溉、交通、老旧小区改造、地下综合管廊等项目，引导银行提供规模性长期贷款。启动新一轮农村公路建设改造。支持发行3000亿元铁路建设债券。加大以工代赈力度。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-034-E05",
+            "content_id": "PP-OP-034-E05",
+            "text": "（资料日期：2022-05-24）落实地方煤炭产量责任，调整煤矿核增产能政策，加快办理保供煤矿手续。再开工一批水电煤电等能源项目。做好失业保障、低保和困难群众救助等工作。视情及时启动社会救助和保障标准与物价上涨挂钩联动机制。会议强调，各地各部门要增强紧迫感，狠抓落实。有关部门要对一揽子措施尽快逐项细化并公布实施。国务院将对地方落实稳经济举措进行督查，地方政府要抓紧出台符合地方实际的稳经济政策。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "稳经济措施需克服执行障碍与风险",
+      "global_thesis": "在经济下行和疫情冲击下，政府推出的一揽子稳经济措施具有积极意义，但其有效实施需要克服执行障碍、明确责任归属、提高透明度和进行全面经济影响评估。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景介绍",
+          "goal": "简要介绍当前经济形势和疫情冲击，引出政府推出的一揽子稳经济措施。",
+          "key_points": [
+            "2022年5月，经济下行压力增大，疫情对市场主体造成冲击。",
+            "政府推出多项稳经济措施，旨在帮助市场主体渡过难关。"
+          ],
+          "related_cluster_ids": [
+            "topic"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "政策概述",
+          "goal": "详细列出政府推出的一揽子稳经济措施，包括优化复工达产政策、明确责任归属、提高专项债使用的透明度以及阶段性减征部分乘用车购置税。",
+          "key_points": [
+            "优化复工达产政策，取消不合理的通行限制和收费。",
+            "提高专项债使用的透明度，支持新型基础设施建设。",
+            "阶段性减征部分乘用车购置税600亿元。"
+          ],
+          "related_cluster_ids": [
+            "topic"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "执行障碍与反馈机制",
+          "goal": "分析优化复工达产政策在执行过程中可能遇到的障碍，并提出建立反馈机制的必要性。",
+          "key_points": [
+            "国务院要求取消来自疫情低风险地区的不合理通行限制和收费。",
+            "政策执行需考虑地方政府的执行力和企业的实际需求。",
+            "建立地方政府执行情况的评估机制和企业反馈渠道。"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_1"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "责任归属与追究机制",
+          "goal": "探讨明确责任归属对政策落实的重要性，并提出建立责任追究机制的必要性。",
+          "key_points": [
+            "明确地方政府和相关部门的责任归属，减少地方利益对政策的干扰。",
+            "建立责任追究机制，明确责任追究的标准、程序和后果。",
+            "定期评估政策执行效果，确保政策目标的实现。"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_2"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "透明度与监督机制",
+          "goal": "分析专项债使用透明化的重要性，并提出建立监督机制的必要性。",
+          "key_points": [
+            "国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等。",
+            "提高专项债使用的透明度，通过定期公开资金流向和使用效果，接受社会监督。",
+            "建立相应的监督机制，防止资金滥用，降低地方债务风险。"
+          ],
+          "related_cluster_ids": [
+            "topic_security_expert_1"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "全面经济影响评估",
+          "goal": "评估阶段性减征购置税的全面经济影响，提出需要进行综合评估的必要性。",
+          "key_points": [
+            "阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本。",
+            "需评估这一措施对非购车消费者的影响，以及是否会导致其他行业资源的挤占。",
+            "进行全面评估，确保政策的多方面影响得到合理考虑。"
+          ],
+          "related_cluster_ids": [
+            "topic_economic_expert_1"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 35495,
+    "completion_tokens": 10506,
+    "request_seconds": 1489.6705515207723,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 815.1439579529688
+}

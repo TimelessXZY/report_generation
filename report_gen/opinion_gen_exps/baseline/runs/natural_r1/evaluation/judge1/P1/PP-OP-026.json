@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-026",
+  "method": "P1",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "897c8448eba9cec5b43f",
+  "permutation": [
+    1,
+    0,
+    2,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "集采扩围将增加药品和高值耗材的覆盖范围",
+          "reason": "直接回应题目关于集采扩围的问题，明确指出覆盖范围将扩大。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体说明了药品和高值耗材的覆盖范围将扩大，并引用了医保局提出的目标数字。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "引用医保局的目标作为理由，解释了为什么集采扩围会增加覆盖范围。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据医保局政策吹风会的具体目标（PP-OP-026-E02），事实准确且来源可靠。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了“目标”，暗示了这是计划中的扩围，但未明确说明当前实际覆盖范围或扩围的具体条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达简洁明了，直接陈述了观点和理由，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "集采扩围将增加药品和高值耗材的覆盖范围",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购显著降低药品价格",
+          "reason": "直接回应题目关于集采对患者和企业影响的问题，指出价格降低这一核心影响。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体说明了药品价格平均降幅达到53%，提供了量化数据。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "引用已开展集采的降价数据作为理由，解释了为什么集采能显著降低价格。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据医保局政策吹风会的具体数据（PP-OP-026-E01），事实准确且来源可靠。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了“平均降幅”，但未说明不同药品降幅差异、降价对企业的具体影响或长期效果。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，直接陈述了观点和理由，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "药品集中采购显著降低药品价格",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "医保基金预付30%有助于保障药款回款",
+          "reason": "回应了题目关于集采对企业影响的问题，指出医保预付对回款的作用。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体说明了医保基金预付30%这一措施，并解释了其对保障药款回款的作用。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "引用医保局介绍的措施作为理由，解释了为什么预付有助于保障回款。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据医保局政策吹风会的具体措施（PP-OP-026-E05），事实准确且来源可靠。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了“有助于”，但未说明预付比例是否足够、回款效率的具体提升程度或可能存在的问题。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，直接陈述了观点和理由，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "医保基金预付30%有助于保障药款回款",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "集采规则强调合理用药，避免机械做法",
+          "reason": "回应了题目关于集采对患者影响的问题，指出集采规则注重合理用药。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "指出了集采规则不赞成机械做法，强调合理用药，但未具体说明规则内容或如何保障合理用药。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "引用医保局在发布会上的表态作为理由，解释了为什么集采规则强调合理用药。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据医保局政策吹风会的具体表态（PP-OP-026-E06），事实准确且来源可靠。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了“避免机械做法”和“合理选择”，但未说明如何平衡降价与合理用药、如何监督合理用药。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达基本清晰，但“机械做法”和“合理选择”的表述略显笼统。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "集采规则强调合理用药，避免机械做法",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E06"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"集采扩围将增加药品和高值耗材的覆盖范围\",\n          \"reason\": \"直接回应题目关于集采扩围的问题，明确指出覆盖范围将扩大。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体说明了药品和高值耗材的覆盖范围将扩大，并引用了医保局提出的目标数字。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"引用医保局的目标作为理由，解释了为什么集采扩围会增加覆盖范围。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据医保局政策吹风会的具体目标（PP-OP-026-E02），事实准确且来源可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了“目标”，暗示了这是计划中的扩围，但未明确说明当前实际覆盖范围或扩围的具体条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达简洁明了，直接陈述了观点和理由，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"集采扩围将增加药品和高值耗材的覆盖范围\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购显著降低药品价格\",\n          \"reason\": \"直接回应题目关于集采对患者和企业影响的问题，指出价格降低这一核心影响。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体说明了药品价格平均降幅达到53%，提供了量化数据。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"引用已开展集采的降价数据作为理由，解释了为什么集采能显著降低价格。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据医保局政策吹风会的具体数据（PP-OP-026-E01），事实准确且来源可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了“平均降幅”，但未说明不同药品降幅差异、降价对企业的具体影响或长期效果。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，直接陈述了观点和理由，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"药品集中采购显著降低药品价格\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"医保基金预付30%有助于保障药款回款\",\n          \"reason\": \"回应了题目关于集采对企业影响的问题，指出医保预付对回款的作用。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体说明了医保基金预付30%这一措施，并解释了其对保障药款回款的作用。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"引用医保局介绍的措施作为理由，解释了为什么预付有助于保障回款。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据医保局政策吹风会的具体措施（PP-OP-026-E05），事实准确且来源可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了“有助于”，但未说明预付比例是否足够、回款效率的具体提升程度或可能存在的问题。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，直接陈述了观点和理由，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"医保基金预付30%有助于保障药款回款\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"集采规则强调合理用药，避免机械做法\",\n          \"reason\": \"回应了题目关于集采对患者影响的问题，指出集采规则注重合理用药。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了集采规则不赞成机械做法，强调合理用药，但未具体说明规则内容或如何保障合理用药。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"引用医保局在发布会上的表态作为理由，解释了为什么集采规则强调合理用药。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据医保局政策吹风会的具体表态（PP-OP-026-E06），事实准确且来源可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了“避免机械做法”和“合理选择”，但未说明如何平衡降价与合理用药、如何监督合理用药。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达基本清晰，但“机械做法”和“合理选择”的表述略显笼统。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"集采规则强调合理用药，避免机械做法\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E06\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2591,
+    "completion_tokens": 1555,
+    "request_seconds": 35.00252646859735,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

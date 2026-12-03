@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-092",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "fc7a14245f00cf87a6cf",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强融资保障，制定评估标准和优化流程",
+          "reason": "直接回应了如何通过融资支持民营经济的问题，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "制定评估标准和优化流程",
+          "reason": "提出了具体的实施措施，如评估标准和流程优化，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "有助于解决民营企业在融资过程中遇到的难题，降低融资成本，从而提高其投资信心。",
+          "reason": "提供了合理的支持链，解释了为什么这些措施能提高投资信心。"
+        },
+        "grounding": {
+          "quote": "政府将用好全国融资信用服务平台，加强重点项目融资和要素保障。",
+          "reason": "依据材料中的具体政策，没有编造或误用事实。"
+        },
+        "boundaries": {
+          "quote": "融资保障的具体实施细节和效果仍需进一步观察和评估",
+          "reason": "指出了实施中的不确定性，但未深入讨论具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "加强融资保障，制定评估标准和优化流程",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化投资环境需加强政策跟踪和监督",
+          "reason": "直接回应了如何通过政策执行优化投资环境的问题，与题目相关。"
+        },
+        "specificity": {
+          "quote": "需要建立有效的监督机制和执行力度保障",
+          "reason": "提出了具体的监督机制，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "优化投资环境不仅需要出台政策，还需要确保政策的有效执行和持续监督",
+          "reason": "提供了合理的支持链，解释了为什么监督机制重要。"
+        },
+        "grounding": {
+          "quote": "国家发改委强调投资环境要更加便利，并将推动配套政策出台实施，强化政策的跟踪落实。",
+          "reason": "依据材料中的具体政策，没有编造或误用事实。"
+        },
+        "boundaries": {
+          "quote": "地方政府的执行力和政策执行的监督机制可能影响政策的实际效果",
+          "reason": "指出了实施中的不确定性，但未深入讨论具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "优化投资环境需加强政策跟踪和监督",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "明确合作框架和权益保障，克服法律和执行障碍",
+          "reason": "直接回应了如何通过合作机制支持民营经济的问题，与题目相关。"
+        },
+        "specificity": {
+          "quote": "制定具体行动方案和实施细则",
+          "reason": "提出了具体的实施措施，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "必须明确合作框架和权益保障，如通过制定具体行动方案和实施细则，增强民营企业的信心和参与度。",
+          "reason": "提供了合理的支持链，解释了为什么这些措施能增强信心。"
+        },
+        "grounding": {
+          "quote": "地方将实施政府和社会资本合作新机制，以鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。",
+          "reason": "依据材料中的具体政策，没有编造或误用事实。"
+        },
+        "boundaries": {
+          "quote": "地方政府在制定具体行动方案和实施细则时可能面临法律框架的限制和执行力不足等挑战",
+          "reason": "指出了实施中的不确定性，但未深入讨论具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "明确合作框架和权益保障，克服法律和执行障碍",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "深化投融资体制改革，逐步降低制度性成本",
+          "reason": "直接回应了如何通过改革支持民营经济的问题，与题目相关。"
+        },
+        "specificity": {
+          "quote": "简化审批程序、降低制度性交易成本和提高市场准入透明度",
+          "reason": "提出了具体的改革方向，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "这些措施可以降低民营企业在投资过程中面临的制度性成本，提高其投资效率。",
+          "reason": "提供了合理的支持链，解释了为什么这些措施能提高效率。"
+        },
+        "grounding": {
+          "quote": "国家发改委提到深化投融资体制改革，优化营商环境，以更大的市场空间、更低的投资成本支撑更有效益的投资。",
+          "reason": "依据材料中的具体政策，没有编造或误用事实。"
+        },
+        "boundaries": {
+          "quote": "现有审批程序的复杂性和市场准入透明度的提升难度可能影响改革的实际效果",
+          "reason": "指出了实施中的不确定性，但未深入讨论具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "深化投融资体制改革，逐步降低制度性成本",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强融资保障，制定评估标准和优化流程\",\n          \"reason\": \"直接回应了如何通过融资支持民营经济的问题，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"制定评估标准和优化流程\",\n          \"reason\": \"提出了具体的实施措施，如评估标准和流程优化，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"有助于解决民营企业在融资过程中遇到的难题，降低融资成本，从而提高其投资信心。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么这些措施能提高投资信心。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府将用好全国融资信用服务平台，加强重点项目融资和要素保障。\",\n          \"reason\": \"依据材料中的具体政策，没有编造或误用事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"融资保障的具体实施细节和效果仍需进一步观察和评估\",\n          \"reason\": \"指出了实施中的不确定性，但未深入讨论具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强融资保障，制定评估标准和优化流程\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化投资环境需加强政策跟踪和监督\",\n          \"reason\": \"直接回应了如何通过政策执行优化投资环境的问题，与题目相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"需要建立有效的监督机制和执行力度保障\",\n          \"reason\": \"提出了具体的监督机制，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"优化投资环境不仅需要出台政策，还需要确保政策的有效执行和持续监督\",\n          \"reason\": \"提供了合理的支持链，解释了为什么监督机制重要。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国家发改委强调投资环境要更加便利，并将推动配套政策出台实施，强化政策的跟踪落实。\",\n          \"reason\": \"依据材料中的具体政策，没有编造或误用事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"地方政府的执行力和政策执行的监督机制可能影响政策的实际效果\",\n          \"reason\": \"指出了实施中的不确定性，但未深入讨论具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化投资环境需加强政策跟踪和监督\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"明确合作框架和权益保障，克服法律和执行障碍\",\n          \"reason\": \"直接回应了如何通过合作机制支持民营经济的问题，与题目相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"制定具体行动方案和实施细则\",\n          \"reason\": \"提出了具体的实施措施，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"必须明确合作框架和权益保障，如通过制定具体行动方案和实施细则，增强民营企业的信心和参与度。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么这些措施能增强信心。\"\n        },\n        \"grounding\": {\n          \"quote\": \"地方将实施政府和社会资本合作新机制，以鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。\",\n          \"reason\": \"依据材料中的具体政策，没有编造或误用事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"地方政府在制定具体行动方案和实施细则时可能面临法律框架的限制和执行力不足等挑战\",\n          \"reason\": \"指出了实施中的不确定性，但未深入讨论具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"明确合作框架和权益保障，克服法律和执行障碍\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"深化投融资体制改革，逐步降低制度性成本\",\n          \"reason\": \"直接回应了如何通过改革支持民营经济的问题，与题目相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"简化审批程序、降低制度性交易成本和提高市场准入透明度\",\n          \"reason\": \"提出了具体的改革方向，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施可以降低民营企业在投资过程中面临的制度性成本，提高其投资效率。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么这些措施能提高效率。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国家发改委提到深化投融资体制改革，优化营商环境，以更大的市场空间、更低的投资成本支撑更有效益的投资。\",\n          \"reason\": \"依据材料中的具体政策，没有编造或误用事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"现有审批程序的复杂性和市场准入透明度的提升难度可能影响改革的实际效果\",\n          \"reason\": \"指出了实施中的不确定性，但未深入讨论具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"深化投融资体制改革，逐步降低制度性成本\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2770,
+    "completion_tokens": 1514,
+    "request_seconds": 49.27906916756183,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

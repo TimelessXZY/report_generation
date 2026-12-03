@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-067",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "040ecc8d4d215b093c6a",
+  "permutation": [
+    0,
+    3,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强疫苗生产供应监测是保障政策实施的基础",
+          "reason": "直接回应了政策实施中的关键问题，即疫苗供应的稳定性。"
+        },
+        "specificity": {
+          "quote": "工业和信息化部门、药监部门及各级疾控部门需要加强HPV疫苗的生产供应监测",
+          "reason": "明确了具体的责任部门和行动，但未详细说明监测的具体方法。"
+        },
+        "reasoning": {
+          "quote": "这一步骤是政策实施的基础，因为只有充足的疫苗供应，才能满足大规模接种的需求。",
+          "reason": "提供了合理的支持链，解释了为什么疫苗供应监测是基础。"
+        },
+        "grounding": {
+          "quote": "工业和信息化部门、药监部门及各级疾控部门要加强HPV疫苗生产供应监测",
+          "reason": "依据材料PP-OP-067-E03，内容准确且与情境一致。"
+        },
+        "boundaries": {
+          "quote": "确保疫苗的稳定生产和及时供应",
+          "reason": "指出了政策实施的关键条件，但未详细讨论可能的供应中断风险。"
+        },
+        "clarity": {
+          "quote": "加强疫苗生产供应监测是保障政策实施的基础",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "健康教育和宣传是提高接种率的重要手段",
+          "reason": "直接回应了政策实施中的关键问题，即提高接种率。"
+        },
+        "specificity": {
+          "quote": "疾控部门会同卫生健康、教育等部门需要向目标人群及监护人开展健康教育和宣传",
+          "reason": "明确了具体的责任部门和行动，但未详细说明宣传的具体内容。"
+        },
+        "reasoning": {
+          "quote": "这种宣传和教育有助于提高公众对HPV疫苗重要性的认识，从而提高接种率",
+          "reason": "提供了合理的支持链，解释了为什么健康教育和宣传是重要手段。"
+        },
+        "grounding": {
+          "quote": "疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育、宣传接种保护作用",
+          "reason": "依据材料PP-OP-067-E04，内容准确且与情境一致。"
+        },
+        "boundaries": {
+          "quote": "及时回应家长关切",
+          "reason": "指出了政策实施的关键条件，但未详细讨论可能的家长疑虑。"
+        },
+        "clarity": {
+          "quote": "健康教育和宣传是提高接种率的重要手段",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "接种点设置与服务优化的成本效益",
+          "reason": "回应了政策实施中的关键问题，即接种服务的效率。"
+        },
+        "specificity": {
+          "quote": "合理设置接种点并提供预约、错峰等安排",
+          "reason": "明确了具体的行动，但未详细说明如何评估成本效益。"
+        },
+        "reasoning": {
+          "quote": "可以提高接种效率和服务质量，减少因接种不便导致的接种率下降",
+          "reason": "提供了合理的支持链，解释了为什么接种点设置与服务优化是重要的。"
+        },
+        "grounding": {
+          "quote": "综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排",
+          "reason": "依据材料PP-OP-067-E05，内容准确且与情境一致。"
+        },
+        "boundaries": {
+          "quote": "确保资源的有效利用",
+          "reason": "指出了政策实施的关键条件，但未详细讨论可能的资源限制。"
+        },
+        "clarity": {
+          "quote": "接种点设置与服务优化的成本效益",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化疫苗质量监督检查机制",
+          "reason": "直接回应了政策实施中的关键问题，即疫苗质量安全。"
+        },
+        "specificity": {
+          "quote": "药监部门需依法对生产、储存、运输等环节的疫苗质量进行监督检查",
+          "reason": "明确了具体的责任部门和行动，但未详细说明监督检查的具体方法。"
+        },
+        "reasoning": {
+          "quote": "这是防范疫苗质量问题的关键措施，有助于确保接种的安全性和有效性",
+          "reason": "提供了合理的支持链，解释了为什么质量监督检查是关键措施。"
+        },
+        "grounding": {
+          "quote": "药监部门要督促指导疫苗生产企业落实主体责任，加强质量管理体系建设",
+          "reason": "依据材料PP-OP-067-E06，内容准确且与情境一致。"
+        },
+        "boundaries": {
+          "quote": "确保疫苗在各个环节的质量安全",
+          "reason": "指出了政策实施的关键条件，但未详细讨论可能的质量风险。"
+        },
+        "clarity": {
+          "quote": "强化疫苗质量监督检查机制",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强疫苗生产供应监测是保障政策实施的基础\",\n          \"reason\": \"直接回应了政策实施中的关键问题，即疫苗供应的稳定性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"工业和信息化部门、药监部门及各级疾控部门需要加强HPV疫苗的生产供应监测\",\n          \"reason\": \"明确了具体的责任部门和行动，但未详细说明监测的具体方法。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这一步骤是政策实施的基础，因为只有充足的疫苗供应，才能满足大规模接种的需求。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么疫苗供应监测是基础。\"\n        },\n        \"grounding\": {\n          \"quote\": \"工业和信息化部门、药监部门及各级疾控部门要加强HPV疫苗生产供应监测\",\n          \"reason\": \"依据材料PP-OP-067-E03，内容准确且与情境一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保疫苗的稳定生产和及时供应\",\n          \"reason\": \"指出了政策实施的关键条件，但未详细讨论可能的供应中断风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强疫苗生产供应监测是保障政策实施的基础\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"健康教育和宣传是提高接种率的重要手段\",\n          \"reason\": \"直接回应了政策实施中的关键问题，即提高接种率。\"\n        },\n        \"specificity\": {\n          \"quote\": \"疾控部门会同卫生健康、教育等部门需要向目标人群及监护人开展健康教育和宣传\",\n          \"reason\": \"明确了具体的责任部门和行动，但未详细说明宣传的具体内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种宣传和教育有助于提高公众对HPV疫苗重要性的认识，从而提高接种率\",\n          \"reason\": \"提供了合理的支持链，解释了为什么健康教育和宣传是重要手段。\"\n        },\n        \"grounding\": {\n          \"quote\": \"疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育、宣传接种保护作用\",\n          \"reason\": \"依据材料PP-OP-067-E04，内容准确且与情境一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"及时回应家长关切\",\n          \"reason\": \"指出了政策实施的关键条件，但未详细讨论可能的家长疑虑。\"\n        },\n        \"clarity\": {\n          \"quote\": \"健康教育和宣传是提高接种率的重要手段\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"接种点设置与服务优化的成本效益\",\n          \"reason\": \"回应了政策实施中的关键问题，即接种服务的效率。\"\n        },\n        \"specificity\": {\n          \"quote\": \"合理设置接种点并提供预约、错峰等安排\",\n          \"reason\": \"明确了具体的行动，但未详细说明如何评估成本效益。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以提高接种效率和服务质量，减少因接种不便导致的接种率下降\",\n          \"reason\": \"提供了合理的支持链，解释了为什么接种点设置与服务优化是重要的。\"\n        },\n        \"grounding\": {\n          \"quote\": \"综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排\",\n          \"reason\": \"依据材料PP-OP-067-E05，内容准确且与情境一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保资源的有效利用\",\n          \"reason\": \"指出了政策实施的关键条件，但未详细讨论可能的资源限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"接种点设置与服务优化的成本效益\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化疫苗质量监督检查机制\",\n          \"reason\": \"直接回应了政策实施中的关键问题，即疫苗质量安全。\"\n        },\n        \"specificity\": {\n          \"quote\": \"药监部门需依法对生产、储存、运输等环节的疫苗质量进行监督检查\",\n          \"reason\": \"明确了具体的责任部门和行动，但未详细说明监督检查的具体方法。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这是防范疫苗质量问题的关键措施，有助于确保接种的安全性和有效性\",\n          \"reason\": \"提供了合理的支持链，解释了为什么质量监督检查是关键措施。\"\n        },\n        \"grounding\": {\n          \"quote\": \"药监部门要督促指导疫苗生产企业落实主体责任，加强质量管理体系建设\",\n          \"reason\": \"依据材料PP-OP-067-E06，内容准确且与情境一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保疫苗在各个环节的质量安全\",\n          \"reason\": \"指出了政策实施的关键条件，但未详细讨论可能的质量风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化疫苗质量监督检查机制\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2780,
+    "completion_tokens": 1470,
+    "request_seconds": 49.291709054261446,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

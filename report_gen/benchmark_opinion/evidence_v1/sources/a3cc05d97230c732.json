@@ -1,0 +1,7 @@
+{
+  "source_id": "a3cc05d97230c732",
+  "requested_url": "https://www.fangchan.com/policy/28/2022-08-03/6960506432261525701.html",
+  "fetched_at": "2026-11-30T21:01:33+0800",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.fangchan.com', port=443): Max retries exceeded with url: /policy/28/2022-08-03/6960506432261525701.html (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.fangchan.com'. (_ssl.c:1000)\")))"
+}

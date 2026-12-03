@@ -1,0 +1,10 @@
+{
+  "judge": "GPT-6 (current Codex assistant; exact API model/snapshot unavailable)",
+  "evaluation_date": "2026-11-23T14:35:44.269321+00:00",
+  "rubric": "arggenbench-b5-t25-t26-adapted-v1",
+  "mode": "manual structured judgments by current assistant, hidden method labels, not isolated blind evaluation",
+  "position_swap": "both orders, same assistant; not independent judges",
+  "human_review": false,
+  "judgments_completed": 64,
+  "limitations": "All dimensions and orders evaluated in one assistant conversation. Although files omit prior judgments and method labels, previous judgments remain in conversation context; this is not context-isolated reassessment."
+}

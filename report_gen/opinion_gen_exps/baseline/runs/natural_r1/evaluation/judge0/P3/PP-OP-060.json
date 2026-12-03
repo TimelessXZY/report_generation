@@ -1,0 +1,270 @@
+{
+  "id": "PP-OP-060",
+  "method": "P3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "3a937b1e92ea2d7a26fb",
+  "permutation": [
+    2,
+    1,
+    4,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "推进城中村和危旧房改造，增加住房供给",
+          "reason": "直接回应了房地产市场调整期如何支持市场稳定和住房需求的问题。"
+        },
+        "specificity": {
+          "quote": "住建部提出新增100万套城中村和危旧房改造计划，并支持通过货币化安置等方式实施。",
+          "reason": "主张具体，提到了具体的改造计划和实施方式。"
+        },
+        "reasoning": {
+          "quote": "这将改善居民居住条件，同时增加市场上的住房供给，缓解供需矛盾，促进房地产市场的健康发展。",
+          "reason": "理由充分，解释了改造计划如何支持市场稳定和住房需求。"
+        },
+        "grounding": {
+          "quote": "住建部提出新增100万套城中村和危旧房改造计划，并支持通过货币化安置等方式实施。",
+          "reason": "依据可靠，引用了材料中的具体政策。"
+        },
+        "boundaries": {
+          "quote": "具体步骤包括制定详细的改造计划和资金使用方案，确保项目按时推进。",
+          "reason": "提到了实施的具体步骤，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "推进城中村和危旧房改造，增加住房供给",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "住建部提出新增100万套城中村和危旧房改造计划",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "降低居民购房成本，减轻还贷压力",
+          "reason": "准确抓住了问题核心，直接回应了如何支持住房需求的问题。"
+        },
+        "specificity": {
+          "quote": "通过降低住房公积金贷款利率、住房贷款首付比例、存量贷款利率以及‘卖旧买新’换购住房的税费负担",
+          "reason": "主张具体，详细列出了降低购房成本的具体措施。"
+        },
+        "reasoning": {
+          "quote": "可以有效降低居民的购房成本和还贷压力，支持刚性和改善性住房需求，从而提高市场活跃度和稳定性。",
+          "reason": "推理严密，解释了措施如何支持住房需求和市场稳定。"
+        },
+        "grounding": {
+          "quote": "通过降低住房公积金贷款利率、住房贷款首付比例、存量贷款利率以及‘卖旧买新’换购住房的税费负担",
+          "reason": "依据可靠，引用了材料中的具体政策。"
+        },
+        "boundaries": {
+          "quote": "具体措施包括将住房贷款首付比例统一到15%，并降低存量贷款利率。",
+          "reason": "提到了具体措施，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "降低居民购房成本，减轻还贷压力",
+          "reason": "表达准确简洁，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "降低住房公积金贷款利率、住房贷款首付比例、存量贷款利率以及‘卖旧买新’换购住房的税费负担",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善土地、财税政策，推动房地产新模式",
+          "reason": "回应了如何支持市场稳定和住房需求的问题，但稍显宽泛。"
+        },
+        "specificity": {
+          "quote": "调整土地供应结构，增加公共住房用地，以及优化税收政策，鼓励长期持有房产。",
+          "reason": "主张具体，提到了具体的政策调整方向。"
+        },
+        "reasoning": {
+          "quote": "这将从多个方面支持市场稳定和住房需求，通过综合政策手段，优化房地产市场的结构和质量，确保长期健康发展。",
+          "reason": "理由充分，解释了政策调整如何支持市场稳定和住房需求。"
+        },
+        "grounding": {
+          "quote": "根据中央政治局会议部署，完善土地、财税、金融等政策，推动构建房地产发展新模式。",
+          "reason": "依据可靠，引用了材料中的具体政策。"
+        },
+        "boundaries": {
+          "quote": "具体措施包括调整土地供应结构，增加公共住房用地，以及优化税收政策，鼓励长期持有房产。",
+          "reason": "提到了具体措施，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "完善土地、财税政策，推动房地产新模式",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "根据中央政治局会议部署，完善土地、财税、金融等政策，推动构建房地产发展新模式。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化贷款管理，提高资金使用效率，严格监管",
+          "reason": "回应了如何支持市场稳定和住房需求的问题，但稍显技术性。"
+        },
+        "specificity": {
+          "quote": "金融监管总局提出对符合标准条件的房地产项目实施‘白名单’管理，银行按项目建设进度及时发放贷款，并适度下放审批权限。",
+          "reason": "主张具体，提到了具体的贷款管理措施。"
+        },
+        "reasoning": {
+          "quote": "这将优化贷款管理流程，提高资金使用效率，支持符合条件的项目提前实施。同时，资金用途仍受监管，确保资金安全，避免金融风险。",
+          "reason": "理由充分，解释了措施如何支持项目实施和资金安全。"
+        },
+        "grounding": {
+          "quote": "金融监管总局提出对符合标准条件的房地产项目实施‘白名单’管理，银行按项目建设进度及时发放贷款，并适度下放审批权限。",
+          "reason": "依据可靠，引用了材料中的具体政策。"
+        },
+        "boundaries": {
+          "quote": "具体措施包括建立透明的‘白名单’筛选标准和定期审计机制。",
+          "reason": "提到了具体措施和监管机制，考虑了资金安全的边界。"
+        },
+        "clarity": {
+          "quote": "优化贷款管理，提高资金使用效率，严格监管",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "金融监管总局提出对符合标准条件的房地产项目实施‘白名单’管理",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E03"
+        },
+        {
+          "claim": "银行按项目建设进度及时发放贷款，并适度下放审批权限",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E03"
+        },
+        {
+          "claim": "资金用途仍受监管",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 4,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "赋予城市政府调控自主权，灵活应对市场变化",
+          "reason": "回应了如何支持市场稳定和住房需求的问题，但稍显宽泛。"
+        },
+        "specificity": {
+          "quote": "城市政府应根据当地实际情况，调整或取消限购、限售、限价等限制性措施",
+          "reason": "主张具体，提到了具体的调控措施。"
+        },
+        "reasoning": {
+          "quote": "这将有助于释放市场活力，促进供需平衡，确保政策的有效性和针对性。",
+          "reason": "理由充分，解释了调控自主权如何支持市场稳定和住房需求。"
+        },
+        "grounding": {
+          "quote": "城市政府应根据当地实际情况，调整或取消限购、限售、限价等限制性措施",
+          "reason": "依据可靠，引用了材料中的具体政策。"
+        },
+        "boundaries": {
+          "quote": "例如，高库存城市可以取消限售，低库存城市可以降低首付比例。",
+          "reason": "提到了具体措施，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "赋予城市政府调控自主权，灵活应对市场变化",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "城市政府应根据当地实际情况，调整或取消限购、限售、限价等限制性措施",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"推进城中村和危旧房改造，增加住房供给\",\n          \"reason\": \"直接回应了房地产市场调整期如何支持市场稳定和住房需求的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"住建部提出新增100万套城中村和危旧房改造计划，并支持通过货币化安置等方式实施。\",\n          \"reason\": \"主张具体，提到了具体的改造计划和实施方式。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将改善居民居住条件，同时增加市场上的住房供给，缓解供需矛盾，促进房地产市场的健康发展。\",\n          \"reason\": \"理由充分，解释了改造计划如何支持市场稳定和住房需求。\"\n        },\n        \"grounding\": {\n          \"quote\": \"住建部提出新增100万套城中村和危旧房改造计划，并支持通过货币化安置等方式实施。\",\n          \"reason\": \"依据可靠，引用了材料中的具体政策。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"具体步骤包括制定详细的改造计划和资金使用方案，确保项目按时推进。\",\n          \"reason\": \"提到了实施的具体步骤，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"推进城中村和危旧房改造，增加住房供给\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"住建部提出新增100万套城中村和危旧房改造计划\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"降低居民购房成本，减轻还贷压力\",\n          \"reason\": \"准确抓住了问题核心，直接回应了如何支持住房需求的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过降低住房公积金贷款利率、住房贷款首付比例、存量贷款利率以及‘卖旧买新’换购住房的税费负担\",\n          \"reason\": \"主张具体，详细列出了降低购房成本的具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以有效降低居民的购房成本和还贷压力，支持刚性和改善性住房需求，从而提高市场活跃度和稳定性。\",\n          \"reason\": \"推理严密，解释了措施如何支持住房需求和市场稳定。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通过降低住房公积金贷款利率、住房贷款首付比例、存量贷款利率以及‘卖旧买新’换购住房的税费负担\",\n          \"reason\": \"依据可靠，引用了材料中的具体政策。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"具体措施包括将住房贷款首付比例统一到15%，并降低存量贷款利率。\",\n          \"reason\": \"提到了具体措施，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"降低居民购房成本，减轻还贷压力\",\n          \"reason\": \"表达准确简洁，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"降低住房公积金贷款利率、住房贷款首付比例、存量贷款利率以及‘卖旧买新’换购住房的税费负担\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善土地、财税政策，推动房地产新模式\",\n          \"reason\": \"回应了如何支持市场稳定和住房需求的问题，但稍显宽泛。\"\n        },\n        \"specificity\": {\n          \"quote\": \"调整土地供应结构，增加公共住房用地，以及优化税收政策，鼓励长期持有房产。\",\n          \"reason\": \"主张具体，提到了具体的政策调整方向。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将从多个方面支持市场稳定和住房需求，通过综合政策手段，优化房地产市场的结构和质量，确保长期健康发展。\",\n          \"reason\": \"理由充分，解释了政策调整如何支持市场稳定和住房需求。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据中央政治局会议部署，完善土地、财税、金融等政策，推动构建房地产发展新模式。\",\n          \"reason\": \"依据可靠，引用了材料中的具体政策。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"具体措施包括调整土地供应结构，增加公共住房用地，以及优化税收政策，鼓励长期持有房产。\",\n          \"reason\": \"提到了具体措施，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"完善土地、财税政策，推动房地产新模式\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"根据中央政治局会议部署，完善土地、财税、金融等政策，推动构建房地产发展新模式。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化贷款管理，提高资金使用效率，严格监管\",\n          \"reason\": \"回应了如何支持市场稳定和住房需求的问题，但稍显技术性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"金融监管总局提出对符合标准条件的房地产项目实施‘白名单’管理，银行按项目建设进度及时发放贷款，并适度下放审批权限。\",\n          \"reason\": \"主张具体，提到了具体的贷款管理措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将优化贷款管理流程，提高资金使用效率，支持符合条件的项目提前实施。同时，资金用途仍受监管，确保资金安全，避免金融风险。\",\n          \"reason\": \"理由充分，解释了措施如何支持项目实施和资金安全。\"\n        },\n        \"grounding\": {\n          \"quote\": \"金融监管总局提出对符合标准条件的房地产项目实施‘白名单’管理，银行按项目建设进度及时发放贷款，并适度下放审批权限。\",\n          \"reason\": \"依据可靠，引用了材料中的具体政策。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"具体措施包括建立透明的‘白名单’筛选标准和定期审计机制。\",\n          \"reason\": \"提到了具体措施和监管机制，考虑了资金安全的边界。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化贷款管理，提高资金使用效率，严格监管\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"金融监管总局提出对符合标准条件的房地产项目实施‘白名单’管理\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E03\"\n        },\n        {\n          \"claim\": \"银行按项目建设进度及时发放贷款，并适度下放审批权限\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E03\"\n        },\n        {\n          \"claim\": \"资金用途仍受监管\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 4,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"赋予城市政府调控自主权，灵活应对市场变化\",\n          \"reason\": \"回应了如何支持市场稳定和住房需求的问题，但稍显宽泛。\"\n        },\n        \"specificity\": {\n          \"quote\": \"城市政府应根据当地实际情况，调整或取消限购、限售、限价等限制性措施\",\n          \"reason\": \"主张具体，提到了具体的调控措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将有助于释放市场活力，促进供需平衡，确保政策的有效性和针对性。\",\n          \"reason\": \"理由充分，解释了调控自主权如何支持市场稳定和住房需求。\"\n        },\n        \"grounding\": {\n          \"quote\": \"城市政府应根据当地实际情况，调整或取消限购、限售、限价等限制性措施\",\n          \"reason\": \"依据可靠，引用了材料中的具体政策。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"例如，高库存城市可以取消限售，低库存城市可以降低首付比例。\",\n          \"reason\": \"提到了具体措施，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"赋予城市政府调控自主权，灵活应对市场变化\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"城市政府应根据当地实际情况，调整或取消限购、限售、限价等限制性措施\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2706,
+    "completion_tokens": 2374,
+    "request_seconds": 81.46585254184902,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

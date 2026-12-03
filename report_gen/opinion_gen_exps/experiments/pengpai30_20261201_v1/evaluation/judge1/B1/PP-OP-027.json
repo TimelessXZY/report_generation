@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-027",
+  "method": "B1",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "717675d98f8da67b1ee1",
+  "permutation": [
+    1,
+    0,
+    2,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强医护人员培训提高诊疗质量",
+          "reason": "直接回应了推广一次挂号多日有效政策时需要考虑的医护人员培训问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确指出需要加强医护人员、导医、助医、志愿者的培训，并具体提到培训内容应包括首诊负责制和诊间预约服务，有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了资料[PP-OP-027-E04]，解释了培训如何保障诊疗质量和连续性，推理链基本完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据来自资料[PP-OP-027-E04]，事实和推断区分清楚，支持程度与表述强度匹配。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了培训的重要性，但未明确说明培训可能面临的资源限制或时间成本等边界条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各医疗机构应加强对医护人员、导医、助医、志愿者等的全员培训",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-027-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善信息系统确保政策顺利实施",
+          "reason": "直接回应了推广一次挂号多日有效政策时需要考虑的信息系统问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确指出需要完成信息系统改造升级、进行测试和试运行，并提到具体措施如多轮测试和数据安全保护，有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了资料[PP-OP-027-E02]，解释了信息系统如何提高挂号和复诊效率，推理链基本完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据来自资料[PP-OP-027-E02]，事实和推断区分清楚，支持程度与表述强度匹配。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了信息系统的重要性，但未明确说明系统升级可能面临的成本或技术挑战等边界条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "医疗机构需在5月7日以后完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-027-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高群众知晓度和政策透明度",
+          "reason": "直接回应了推广一次挂号多日有效政策时需要考虑的群众知晓度问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确指出需要利用电子显示屏、官方网站、官微等媒体宣传，并安排导医指引和一站式服务，有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了资料[PP-OP-027-E06]，解释了如何提高群众知晓度和政策透明度，推理链基本完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据来自资料[PP-OP-027-E06]，事实和推断区分清楚，支持程度与表述强度匹配。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了提高知晓度的重要性，但未明确说明可能面临的宣传资源限制或效果评估等边界条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各地各单位应及时做好政策解读，提高群众知晓度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-027-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "合理安排检验检查项目提高效率",
+          "reason": "直接回应了推广一次挂号多日有效政策时需要考虑的检验检查效率问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确指出需要加强患者流量监测、统筹调配人力资源、实行弹性排班，并提到利用信息化平台，有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了资料[PP-OP-027-E05]，解释了如何提高检验检查效率，推理链基本完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据来自资料[PP-OP-027-E05]，事实和推断区分清楚，支持程度与表述强度匹配。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了合理安排检验检查的重要性，但未明确说明可能面临的资源限制或技术挑战等边界条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各医疗机构应加强患者流量监测，统筹调配人力资源，实行弹性排班，合理安排各类检验检查项目",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-027-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强医护人员培训提高诊疗质量\",\n          \"reason\": \"直接回应了推广一次挂号多日有效政策时需要考虑的医护人员培训问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出需要加强医护人员、导医、助医、志愿者的培训，并具体提到培训内容应包括首诊负责制和诊间预约服务，有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了资料[PP-OP-027-E04]，解释了培训如何保障诊疗质量和连续性，推理链基本完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据来自资料[PP-OP-027-E04]，事实和推断区分清楚，支持程度与表述强度匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了培训的重要性，但未明确说明培训可能面临的资源限制或时间成本等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各医疗机构应加强对医护人员、导医、助医、志愿者等的全员培训\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-027-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善信息系统确保政策顺利实施\",\n          \"reason\": \"直接回应了推广一次挂号多日有效政策时需要考虑的信息系统问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出需要完成信息系统改造升级、进行测试和试运行，并提到具体措施如多轮测试和数据安全保护，有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了资料[PP-OP-027-E02]，解释了信息系统如何提高挂号和复诊效率，推理链基本完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据来自资料[PP-OP-027-E02]，事实和推断区分清楚，支持程度与表述强度匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了信息系统的重要性，但未明确说明系统升级可能面临的成本或技术挑战等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"医疗机构需在5月7日以后完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-027-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高群众知晓度和政策透明度\",\n          \"reason\": \"直接回应了推广一次挂号多日有效政策时需要考虑的群众知晓度问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出需要利用电子显示屏、官方网站、官微等媒体宣传，并安排导医指引和一站式服务，有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了资料[PP-OP-027-E06]，解释了如何提高群众知晓度和政策透明度，推理链基本完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据来自资料[PP-OP-027-E06]，事实和推断区分清楚，支持程度与表述强度匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了提高知晓度的重要性，但未明确说明可能面临的宣传资源限制或效果评估等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各地各单位应及时做好政策解读，提高群众知晓度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-027-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"合理安排检验检查项目提高效率\",\n          \"reason\": \"直接回应了推广一次挂号多日有效政策时需要考虑的检验检查效率问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出需要加强患者流量监测、统筹调配人力资源、实行弹性排班，并提到利用信息化平台，有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了资料[PP-OP-027-E05]，解释了如何提高检验检查效率，推理链基本完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据来自资料[PP-OP-027-E05]，事实和推断区分清楚，支持程度与表述强度匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了合理安排检验检查的重要性，但未明确说明可能面临的资源限制或技术挑战等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各医疗机构应加强患者流量监测，统筹调配人力资源，实行弹性排班，合理安排各类检验检查项目\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-027-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3071,
+    "completion_tokens": 1670,
+    "request_seconds": 40.48891630675644,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

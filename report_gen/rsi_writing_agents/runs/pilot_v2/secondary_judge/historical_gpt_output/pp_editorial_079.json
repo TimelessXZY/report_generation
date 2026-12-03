@@ -1,0 +1,78 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "草稿各section核心事实、关系、问题与行动方向全部保留，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实（数据、政策、案例）均受草稿支持，未发现未授权细节或编造。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以市场监管总局召回数据具体起笔，前段即点明安全监管紧迫性议题。"
+        ],
+        "reason": "开篇具体，前20%清楚建立问题与判断，自然有吸引力。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "从数据引入→背景与问题→政策演进→新制度解读→案例举证→企业责任与建议→收束，层层推进。"
+        ],
+        "reason": "引入、问题、分析、深化、建议/收束完整，事实判断交替，个案自然上升。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "解释报告制度意义、监管目标、企业责任，证据支持推导，分析机制与边界。"
+        ],
+        "reason": "能解释为什么、意味着什么、怎么办，证据真正支持观点推导。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、有立场且克制，句式有节奏，无公文/学术腔，符合澎湃语体。"
+        ],
+        "reason": "新闻评论语体鲜明，具体理性、克制，句式有节奏，无目标负特征。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、力度、立场和节奏协调，无跳跃或拼接感。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "结尾从制度完善收束到产业成熟必须补上的一课，有实质方向与公共价值。"
+        ],
+        "reason": "在论证上推进半步，以明确方向/公共价值克制收束。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确、句法自然、衔接顺畅、节奏良好，无格式噪声。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，论证清晰结构完整，语言理性克制，完全符合澎湃社论风格与质量标准。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_079"
+}

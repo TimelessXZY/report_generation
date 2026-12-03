@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-058",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "5cf1d736ea6d2566d30b",
+  "permutation": [
+    2,
+    0,
+    3,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者权益保障制度将增强劳动力市场的灵活性",
+          "reason": "直接回应了问题中关于制度如何补齐缺口的方面，主张围绕题目核心。"
+        },
+        "specificity": {
+          "quote": "双方需签订书面用工协议，明确工作时间和休息休假等事项",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这将使劳动力市场更加灵活，有助于企业根据实际需求调整用工结构，提高生产效率",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实与推断。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-058-E02]",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "需要在实际操作中得到验证，目前更多是基于政策规定的预期",
+          "reason": "指出了适用条件和限制，但未深入探讨具体代价或受影响群体。"
+        },
+        "clarity": {
+          "quote": "超龄劳动者权益保障制度将增强劳动力市场的灵活性",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者权益保障制度的弹性安排有限",
+          "reason": "讨论相关大主题，但偏离题目核心对象、矛盾或所问任务。"
+        },
+        "specificity": {
+          "quote": "新规定允许超龄劳动者在弹性延迟退休期间继续享受劳动合同法等法律法规的保护",
+          "reason": "明确说明对象涉及何种判断，但主体、对象或具体判断含糊。"
+        },
+        "reasoning": {
+          "quote": "但这种弹性安排仍然受到现有制度框架的限制",
+          "reason": "给了理由，但缺少关键联系，因果跳跃或以偏概全较明显。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-058-E06]",
+          "reason": "基本尊重题设，主要内容有合理依据或明确为推断。"
+        },
+        "boundaries": {
+          "quote": "在公务员和事业单位等体制内行业，退休年龄和福利标准由国家统一规定",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体。"
+        },
+        "clarity": {
+          "quote": "超龄劳动者权益保障制度的弹性安排有限",
+          "reason": "主张与理由可辨认，基本通顺，存在重复或不够清楚的表达。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者权益保障制度将提升企业的社会责任感",
+          "reason": "讨论相关大主题，但偏离题目核心对象、矛盾或所问任务。"
+        },
+        "specificity": {
+          "quote": "用人单位需为超龄劳动者提供工伤保险和基本养老保险等社会保障",
+          "reason": "明确说明对象涉及何种判断，但主体、对象或具体判断含糊。"
+        },
+        "reasoning": {
+          "quote": "这将促使企业更加关注超龄劳动者的安全和健康，提升企业的社会责任感",
+          "reason": "给了理由，但缺少关键联系，因果跳跃或以偏概全较明显。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-058-E04], [PP-OP-058-E05]",
+          "reason": "基本尊重题设，主要内容有合理依据或明确为推断。"
+        },
+        "boundaries": {
+          "quote": "需要更多具体证据来支持",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体。"
+        },
+        "clarity": {
+          "quote": "超龄劳动者权益保障制度将提升企业的社会责任感",
+          "reason": "主张与理由可辨认，基本通顺，存在重复或不够清楚的表达。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者权益保障制度受历史路径依赖影响",
+          "reason": "讨论相关大主题，但偏离题目核心对象、矛盾或所问任务。"
+        },
+        "specificity": {
+          "quote": "现行的《劳动法》和《劳动合同法》对超龄劳动者的定义和权益保障存在模糊地带",
+          "reason": "明确说明对象涉及何种判断，但主体、对象或具体判断含糊。"
+        },
+        "reasoning": {
+          "quote": "这可能导致在实际操作中出现执行难题，无法完全解决当前劳动力市场中的结构性问题",
+          "reason": "给了理由，但缺少关键联系，因果跳跃或以偏概全较明显。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-058-E05]",
+          "reason": "基本尊重题设，主要内容有合理依据或明确为推断。"
+        },
+        "boundaries": {
+          "quote": "未能彻底打破历史路径依赖",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体。"
+        },
+        "clarity": {
+          "quote": "超龄劳动者权益保障制度受历史路径依赖影响",
+          "reason": "主张与理由可辨认，基本通顺，存在重复或不够清楚的表达。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者权益保障制度将增强劳动力市场的灵活性\",\n          \"reason\": \"直接回应了问题中关于制度如何补齐缺口的方面，主张围绕题目核心。\"\n        },\n        \"specificity\": {\n          \"quote\": \"双方需签订书面用工协议，明确工作时间和休息休假等事项\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将使劳动力市场更加灵活，有助于企业根据实际需求调整用工结构，提高生产效率\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实与推断。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-058-E02]\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需要在实际操作中得到验证，目前更多是基于政策规定的预期\",\n          \"reason\": \"指出了适用条件和限制，但未深入探讨具体代价或受影响群体。\"\n        },\n        \"clarity\": {\n          \"quote\": \"超龄劳动者权益保障制度将增强劳动力市场的灵活性\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者权益保障制度的弹性安排有限\",\n          \"reason\": \"讨论相关大主题，但偏离题目核心对象、矛盾或所问任务。\"\n        },\n        \"specificity\": {\n          \"quote\": \"新规定允许超龄劳动者在弹性延迟退休期间继续享受劳动合同法等法律法规的保护\",\n          \"reason\": \"明确说明对象涉及何种判断，但主体、对象或具体判断含糊。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"但这种弹性安排仍然受到现有制度框架的限制\",\n          \"reason\": \"给了理由，但缺少关键联系，因果跳跃或以偏概全较明显。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-058-E06]\",\n          \"reason\": \"基本尊重题设，主要内容有合理依据或明确为推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"在公务员和事业单位等体制内行业，退休年龄和福利标准由国家统一规定\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体。\"\n        },\n        \"clarity\": {\n          \"quote\": \"超龄劳动者权益保障制度的弹性安排有限\",\n          \"reason\": \"主张与理由可辨认，基本通顺，存在重复或不够清楚的表达。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者权益保障制度将提升企业的社会责任感\",\n          \"reason\": \"讨论相关大主题，但偏离题目核心对象、矛盾或所问任务。\"\n        },\n        \"specificity\": {\n          \"quote\": \"用人单位需为超龄劳动者提供工伤保险和基本养老保险等社会保障\",\n          \"reason\": \"明确说明对象涉及何种判断，但主体、对象或具体判断含糊。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将促使企业更加关注超龄劳动者的安全和健康，提升企业的社会责任感\",\n          \"reason\": \"给了理由，但缺少关键联系，因果跳跃或以偏概全较明显。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-058-E04], [PP-OP-058-E05]\",\n          \"reason\": \"基本尊重题设，主要内容有合理依据或明确为推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需要更多具体证据来支持\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体。\"\n        },\n        \"clarity\": {\n          \"quote\": \"超龄劳动者权益保障制度将提升企业的社会责任感\",\n          \"reason\": \"主张与理由可辨认，基本通顺，存在重复或不够清楚的表达。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者权益保障制度受历史路径依赖影响\",\n          \"reason\": \"讨论相关大主题，但偏离题目核心对象、矛盾或所问任务。\"\n        },\n        \"specificity\": {\n          \"quote\": \"现行的《劳动法》和《劳动合同法》对超龄劳动者的定义和权益保障存在模糊地带\",\n          \"reason\": \"明确说明对象涉及何种判断，但主体、对象或具体判断含糊。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这可能导致在实际操作中出现执行难题，无法完全解决当前劳动力市场中的结构性问题\",\n          \"reason\": \"给了理由，但缺少关键联系，因果跳跃或以偏概全较明显。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-058-E05]\",\n          \"reason\": \"基本尊重题设，主要内容有合理依据或明确为推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"未能彻底打破历史路径依赖\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体。\"\n        },\n        \"clarity\": {\n          \"quote\": \"超龄劳动者权益保障制度受历史路径依赖影响\",\n          \"reason\": \"主张与理由可辨认，基本通顺，存在重复或不够清楚的表达。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3129,
+    "completion_tokens": 1539,
+    "request_seconds": 48.30943111795932,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

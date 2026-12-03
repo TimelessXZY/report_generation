@@ -1,0 +1,29 @@
+{
+  "items": 1,
+  "macro_average": {
+    "reference_coverage": 0.25,
+    "reference_alignment": 1.0,
+    "reference_f1": 0.4,
+    "count_compliance": 0.0
+  },
+  "per_item": [
+    {
+      "id": "PP-OP-001",
+      "predictions": 1,
+      "references": 4,
+      "matched": 1,
+      "reference_coverage": 0.25,
+      "reference_alignment": 1.0,
+      "reference_f1": 0.4,
+      "count_compliance": 0,
+      "selected_matching": [
+        [
+          0,
+          "PP-OP-001-C2"
+        ]
+      ]
+    }
+  ],
+  "note": "Scores are 0..1. Conditional on external match judgments; not factual accuracy or exhaustive quality.",
+  "test_only": "Synthetic single-item scorer check; not a model evaluation or benchmark score"
+}

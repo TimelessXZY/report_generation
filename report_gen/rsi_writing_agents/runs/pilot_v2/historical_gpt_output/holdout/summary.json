@@ -1,0 +1,36 @@
+{
+  "count": 10,
+  "mean": 94.3,
+  "min": 88,
+  "max": 100,
+  "dimensions": {
+    "D1_content_coverage": 4.4,
+    "D2_factual_grounding": 5,
+    "D3_opening_and_focus": 5,
+    "D4_editorial_structure": 4.6,
+    "D5_reasoning_and_evidence": 4.4,
+    "D6_pengpai_register": 4.7,
+    "D7_intra_article_consistency": 5,
+    "D8_ending": 4.4,
+    "D9_language_quality": 5
+  },
+  "diagnostics": {
+    "unsupported_claims": {
+      "flagged": 0,
+      "mentions": 0
+    },
+    "omitted_points": {
+      "flagged": 6,
+      "mentions": 6
+    },
+    "style_breaks": {
+      "flagged": 0,
+      "mentions": 0
+    },
+    "hard_cliches": {
+      "flagged": 2,
+      "mentions": 2
+    }
+  },
+  "patch_status_counts": {}
+}

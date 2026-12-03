@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-028",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "e0e6c9da1b9f4e213975",
+  "permutation": [
+    2,
+    0,
+    3,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "住房保障和生活条件支持是留住优师计划师范生的关键",
+          "reason": "直接回应了问题中关于定向培养教师长期成效依赖什么的核心需求。"
+        },
+        "specificity": {
+          "quote": "各地需加强履约就业的优师计划师范生周转宿舍建设，并将符合条件的师范生纳入当地住房保障范围。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这些措施能够显著降低师范生在欠发达地区任教的生活成本，提高其长期任教的意愿和稳定性。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "各地要加强履约就业的优师计划师范生周转宿舍建设，将符合条件的优师计划师范生纳入当地住房保障范围。",
+          "reason": "与材料内容一致，有明确依据。"
+        },
+        "boundaries": {
+          "quote": "这些措施能够显著降低师范生在欠发达地区任教的生活成本，提高其长期任教的意愿和稳定性。",
+          "reason": "指出了适用条件，但未提及可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "住房保障和生活条件支持是留住优师计划师范生的关键",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各地需加强履约就业的优师计划师范生周转宿舍建设，并将符合条件的师范生纳入当地住房保障范围。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财政支持的稳定性影响定向培养教师的长期履约率",
+          "reason": "直接回应了问题中关于定向培养教师长期成效依赖什么的核心需求。"
+        },
+        "specificity": {
+          "quote": "优师计划师范生在校期间享受免除学费、住宿费和生活费补助。中央财政和地方财政分别承担教育部直属师范大学和地方师范院校的培养费用。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "财政支持的稳定性和充足性直接影响师范生的培养质量和履约任教的意愿。如果财政支持不稳定或不足，可能导致培养条件下降，影响师范生的长期履约率。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "优师计划师范生在校学习期间免除学费，免缴住宿费，并补助生活费。中央财政参照师范生公费教育补助标准，根据教育部直属师范大学每年实际录取优师计划师范生人数，按年度拨付相关经费并将优师专项培养情况作为中央高校有关专项资金分配参考因素。",
+          "reason": "与材料内容一致，有明确依据。"
+        },
+        "boundaries": {
+          "quote": "财政支持的稳定性和充足性直接影响师范生的培养质量和履约任教的意愿。",
+          "reason": "指出了适用条件，但未提及可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "财政支持的稳定性影响定向培养教师的长期履约率",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优师计划师范生在校期间享受免除学费、住宿费和生活费补助。中央财政和地方财政分别承担教育部直属师范大学和地方师范院校的培养费用。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "地方政府需承担履约就业的保障责任",
+          "reason": "回应了问题中关于定向培养教师长期成效依赖什么的相关方面。"
+        },
+        "specificity": {
+          "quote": "省级教育行政部门需确保优师计划师范生覆盖本省所有定向县，并做好各项入职条件保障。",
+          "reason": "明确说明了主体和对象，但具体判断较为含糊。"
+        },
+        "reasoning": {
+          "quote": "这些措施有助于提高师范生在定向县任教的意愿和稳定性，但具体影响还需更多具体证据支持。",
+          "reason": "给了理由，但缺少关键联系，因果跳跃较明显。"
+        },
+        "grounding": {
+          "quote": "省级教育行政部门要会同有关部门加强统筹协调，严格管理，落实计划，做好师范生履约就业的各项入职条件保障，确保优师计划师范生覆盖本省（区、市）所有定向县。",
+          "reason": "与材料内容一致，但依据较为泛泛。"
+        },
+        "boundaries": {
+          "quote": "这些措施有助于提高师范生在定向县任教的意愿和稳定性，但具体影响还需更多具体证据支持。",
+          "reason": "指出了适用条件，但未提及可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "地方政府需承担履约就业的保障责任",
+          "reason": "表达清楚，主张和理由可辨认。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "省级教育行政部门需确保优师计划师范生覆盖本省所有定向县，并做好各项入职条件保障。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "职后专业发展支持对长期成效至关重要",
+          "reason": "直接回应了问题中关于定向培养教师长期成效依赖什么的核心需求。"
+        },
+        "specificity": {
+          "quote": "各地各校需重视并支持优师计划师范生职后专业发展工作，优先安排他们参加“国培计划”等各级教师培训项目。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "持续的专业发展支持有助于提升师范生的教学能力和职业满意度，从而增强其在定向县长期任教的意愿和效果。如果缺乏职后支持，师范生可能会因职业发展受限而选择离开定向县。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "各地各校要重视并支持优师计划师范生职后专业发展工作。优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目，以及访学交流、教学技能竞赛等活动。",
+          "reason": "与材料内容一致，有明确依据。"
+        },
+        "boundaries": {
+          "quote": "持续的专业发展支持有助于提升师范生的教学能力和职业满意度，从而增强其在定向县长期任教的意愿和效果。",
+          "reason": "指出了适用条件，但未提及可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "职后专业发展支持对长期成效至关重要",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各地各校需重视并支持优师计划师范生职后专业发展工作，优先安排他们参加“国培计划”等各级教师培训项目。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"住房保障和生活条件支持是留住优师计划师范生的关键\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效依赖什么的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"各地需加强履约就业的优师计划师范生周转宿舍建设，并将符合条件的师范生纳入当地住房保障范围。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施能够显著降低师范生在欠发达地区任教的生活成本，提高其长期任教的意愿和稳定性。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"各地要加强履约就业的优师计划师范生周转宿舍建设，将符合条件的优师计划师范生纳入当地住房保障范围。\",\n          \"reason\": \"与材料内容一致，有明确依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些措施能够显著降低师范生在欠发达地区任教的生活成本，提高其长期任教的意愿和稳定性。\",\n          \"reason\": \"指出了适用条件，但未提及可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"住房保障和生活条件支持是留住优师计划师范生的关键\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各地需加强履约就业的优师计划师范生周转宿舍建设，并将符合条件的师范生纳入当地住房保障范围。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财政支持的稳定性影响定向培养教师的长期履约率\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效依赖什么的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优师计划师范生在校期间享受免除学费、住宿费和生活费补助。中央财政和地方财政分别承担教育部直属师范大学和地方师范院校的培养费用。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"财政支持的稳定性和充足性直接影响师范生的培养质量和履约任教的意愿。如果财政支持不稳定或不足，可能导致培养条件下降，影响师范生的长期履约率。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划师范生在校学习期间免除学费，免缴住宿费，并补助生活费。中央财政参照师范生公费教育补助标准，根据教育部直属师范大学每年实际录取优师计划师范生人数，按年度拨付相关经费并将优师专项培养情况作为中央高校有关专项资金分配参考因素。\",\n          \"reason\": \"与材料内容一致，有明确依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"财政支持的稳定性和充足性直接影响师范生的培养质量和履约任教的意愿。\",\n          \"reason\": \"指出了适用条件，但未提及可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"财政支持的稳定性影响定向培养教师的长期履约率\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优师计划师范生在校期间享受免除学费、住宿费和生活费补助。中央财政和地方财政分别承担教育部直属师范大学和地方师范院校的培养费用。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"地方政府需承担履约就业的保障责任\",\n          \"reason\": \"回应了问题中关于定向培养教师长期成效依赖什么的相关方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"省级教育行政部门需确保优师计划师范生覆盖本省所有定向县，并做好各项入职条件保障。\",\n          \"reason\": \"明确说明了主体和对象，但具体判断较为含糊。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有助于提高师范生在定向县任教的意愿和稳定性，但具体影响还需更多具体证据支持。\",\n          \"reason\": \"给了理由，但缺少关键联系，因果跳跃较明显。\"\n        },\n        \"grounding\": {\n          \"quote\": \"省级教育行政部门要会同有关部门加强统筹协调，严格管理，落实计划，做好师范生履约就业的各项入职条件保障，确保优师计划师范生覆盖本省（区、市）所有定向县。\",\n          \"reason\": \"与材料内容一致，但依据较为泛泛。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些措施有助于提高师范生在定向县任教的意愿和稳定性，但具体影响还需更多具体证据支持。\",\n          \"reason\": \"指出了适用条件，但未提及可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"地方政府需承担履约就业的保障责任\",\n          \"reason\": \"表达清楚，主张和理由可辨认。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"省级教育行政部门需确保优师计划师范生覆盖本省所有定向县，并做好各项入职条件保障。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"职后专业发展支持对长期成效至关重要\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效依赖什么的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"各地各校需重视并支持优师计划师范生职后专业发展工作，优先安排他们参加“国培计划”等各级教师培训项目。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"持续的专业发展支持有助于提升师范生的教学能力和职业满意度，从而增强其在定向县长期任教的意愿和效果。如果缺乏职后支持，师范生可能会因职业发展受限而选择离开定向县。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"各地各校要重视并支持优师计划师范生职后专业发展工作。优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目，以及访学交流、教学技能竞赛等活动。\",\n          \"reason\": \"与材料内容一致，有明确依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"持续的专业发展支持有助于提升师范生的教学能力和职业满意度，从而增强其在定向县长期任教的意愿和效果。\",\n          \"reason\": \"指出了适用条件，但未提及可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"职后专业发展支持对长期成效至关重要\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各地各校需重视并支持优师计划师范生职后专业发展工作，优先安排他们参加“国培计划”等各级教师培训项目。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3119,
+    "completion_tokens": 1992,
+    "request_seconds": 60.14397278893739,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

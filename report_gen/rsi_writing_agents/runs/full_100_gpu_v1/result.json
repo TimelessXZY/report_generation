@@ -1,0 +1,149 @@
+{
+  "count": 100,
+  "fresh_lora": true,
+  "judge_model": "Qwen/Qwen2.5-72B-Instruct",
+  "summaries": {
+    "lora": {
+      "count": 100,
+      "mean": 92.69,
+      "min": 80,
+      "max": 100,
+      "dimensions": {
+        "D1_content_coverage": 4.19,
+        "D2_factual_grounding": 4.93,
+        "D3_opening_and_focus": 4.98,
+        "D4_editorial_structure": 4.45,
+        "D5_reasoning_and_evidence": 4.33,
+        "D6_pengpai_register": 4.69,
+        "D7_intra_article_consistency": 4.99,
+        "D8_ending": 4.32,
+        "D9_language_quality": 4.99
+      },
+      "diagnostics": {
+        "unsupported_claims": {
+          "flagged": 3,
+          "mentions": 3
+        },
+        "omitted_points": {
+          "flagged": 78,
+          "mentions": 90
+        },
+        "style_breaks": {
+          "flagged": 1,
+          "mentions": 1
+        },
+        "hard_cliches": {
+          "flagged": 21,
+          "mentions": 25
+        }
+      }
+    },
+    "harness": {
+      "count": 100,
+      "mean": 92.54,
+      "min": 85,
+      "max": 100,
+      "dimensions": {
+        "D1_content_coverage": 4.13,
+        "D2_factual_grounding": 4.92,
+        "D3_opening_and_focus": 5,
+        "D4_editorial_structure": 4.42,
+        "D5_reasoning_and_evidence": 4.34,
+        "D6_pengpai_register": 4.73,
+        "D7_intra_article_consistency": 5,
+        "D8_ending": 4.26,
+        "D9_language_quality": 5
+      },
+      "diagnostics": {
+        "unsupported_claims": {
+          "flagged": 4,
+          "mentions": 4
+        },
+        "omitted_points": {
+          "flagged": 81,
+          "mentions": 92
+        },
+        "style_breaks": {
+          "flagged": 0,
+          "mentions": 0
+        },
+        "hard_cliches": {
+          "flagged": 19,
+          "mentions": 22
+        }
+      }
+    },
+    "gpt": {
+      "count": 100,
+      "mean": 95.49,
+      "min": 86,
+      "max": 100,
+      "dimensions": {
+        "D1_content_coverage": 4.38,
+        "D2_factual_grounding": 4.98,
+        "D3_opening_and_focus": 4.99,
+        "D4_editorial_structure": 4.76,
+        "D5_reasoning_and_evidence": 4.48,
+        "D6_pengpai_register": 4.91,
+        "D7_intra_article_consistency": 5,
+        "D8_ending": 4.46,
+        "D9_language_quality": 5
+      },
+      "diagnostics": {
+        "unsupported_claims": {
+          "flagged": 0,
+          "mentions": 0
+        },
+        "omitted_points": {
+          "flagged": 60,
+          "mentions": 66
+        },
+        "style_breaks": {
+          "flagged": 0,
+          "mentions": 0
+        },
+        "hard_cliches": {
+          "flagged": 7,
+          "mentions": 7
+        }
+      }
+    }
+  },
+  "harness_vs_fresh_lora": {
+    "n": 100,
+    "delta": -0.15,
+    "bootstrap_95": [
+      -0.86,
+      0.54
+    ],
+    "wins": 14,
+    "ties": 69,
+    "losses": 17,
+    "scope": "item resampling only; excludes judge/generation variability"
+  },
+  "harness_vs_static_gpt": {
+    "n": 100,
+    "delta": -2.95,
+    "bootstrap_95": [
+      -3.96,
+      -1.9
+    ],
+    "wins": 18,
+    "ties": 22,
+    "losses": 60,
+    "scope": "item resampling only; excludes judge/generation variability"
+  },
+  "patch_status_counts": {
+    "accepted": 60,
+    "patch_rejected": 29,
+    "verification_rejected": 9,
+    "audit_rejected": 1,
+    "no_change": 1
+  },
+  "articles_changed": 60,
+  "caveats": [
+    "New judge scale; do not subtract historical 87.70/93.00.",
+    "Includes previous development topics; descriptive all-benchmark result, not untouched test.",
+    "Editor and primary judge use the same model; factual errors can escape verification."
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "PP-OP-029",
+  "question": "医疗保障立法推进生育保险扩面和基金合并建账，应如何实现有效保障？",
+  "background": "2026年4月，医疗保障法草案拟进入二审，涉及生育保险扩大覆盖和与职工医保基金合并建账、分账核算。这里讨论当时的草案。",
+  "background_source_sids": [
+    0,
+    7
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-029-C1",
+      "perspective": "覆盖公平",
+      "claim": "生育保险应突破单位职工范围，将灵活就业及新业态从业者纳入保障。",
+      "evidence_spans": [
+        {
+          "sid": 5,
+          "text": "草案直面痛点，推出两大关键举措：一是稳步扩面，打破以往主要覆盖单位职工的局限，将灵活就业人员、新业态从业者等纳入保障网。",
+          "start": 285,
+          "end": 345
+        },
+        {
+          "sid": 6,
+          "text": "这意味着无数个体工商户、自由职业者将平等享受生育医疗报销与津贴，彻底破解“生育无保障”的困境，消除后顾之忧。",
+          "start": 345,
+          "end": 399
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-029-C2",
+      "perspective": "管理效率",
+      "claim": "合并建账应简化流程、降低成本，同时保证待遇足额发放、不缩水。",
+      "evidence_spans": [
+        {
+          "sid": 7,
+          "text": "二是优化基金管理，明确生育保险基金与职工基本医疗保险基金合并建账、分账核算。",
+          "start": 399,
+          "end": 437
+        },
+        {
+          "sid": 8,
+          "text": "此举并非简单合并，而是通过简化流程、降低企业成本，同时确保待遇足额发放，实现“参保更便捷、待遇不缩水”。",
+          "start": 437,
+          "end": 489
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-029-C3",
+      "perspective": "区域协同",
+      "claim": "应通过医疗医保医药协同及省级统筹改善服务，减少区域保障差异。",
+      "evidence_spans": [
+        {
+          "sid": 9,
+          "text": "生育保险要真正发挥作用，离不开“三医协同”的深层支撑。",
+          "start": 489,
+          "end": 516
+        },
+        {
+          "sid": 10,
+          "text": "草案立足医疗、医保、医药协同发展，为生育医疗服务提质减负提供法律依据；同时落实基本医保省级统筹，完善参保长效机制，统一待遇标准。",
+          "start": 516,
+          "end": 580
+        },
+        {
+          "sid": 11,
+          "text": "这将有效破解区域间保障不均衡问题，确保扩面举措落地见效，让不同群体的生育红利公平兑现。",
+          "start": 580,
+          "end": 623
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-029-C4",
+      "perspective": "基金安全",
+      "claim": "扩面须配套收支平衡、应急和反骗保监管，保障资金用途和制度持续运行。",
+      "evidence_spans": [
+        {
+          "sid": 12,
+          "text": "基金安全是政策生命线。",
+          "start": 623,
+          "end": 634
+        },
+        {
+          "sid": 13,
+          "text": "此次修订强化了基金使用监管，明确要求统筹地区建立收支平衡及应急处置机制，严厉震慑欺诈骗保。",
+          "start": 634,
+          "end": 679
+        },
+        {
+          "sid": 14,
+          "text": "这确保了合并建账后的资金专款专用，每一分钱都精准用于生育医疗与津贴发放，为制度的可持续运行筑牢防线。",
+          "start": 679,
+          "end": 729
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

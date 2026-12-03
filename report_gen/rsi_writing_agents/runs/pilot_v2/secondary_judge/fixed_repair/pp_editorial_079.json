@@ -1,0 +1,78 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "各section核心事实、关系、问题与行动方向全部保留，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实均受草稿支持，仅增加连接语与合理判断，无幻觉。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以总局数据具体起笔，前段即点明安全议题"
+        ],
+        "reason": "事件型开篇，前20%清楚建立问题与判断，自然有吸引力。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "引入→问题→分析→深化→建议层层推进，个案自然上升"
+        ],
+        "reason": "事实判断交替，篇章结构完整，层层推进，符合澎湃社论典型结构。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "解释报告制度意义、分析安全全链条治理、提出企业主动作为"
+        ],
+        "reason": "论证深入，能分析机制与边界，证据有效支持推导。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、有立场且克制，句式有节奏，无公文腔"
+        ],
+        "reason": "新闻评论语体鲜明，符合澎湃社论语言风格。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、力度、立场和节奏协调一致。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "结尾以‘安全与效率的竞争’收束，明确公共价值与方向"
+        ],
+        "reason": "在论证上推进半步，以明确主体和公共价值克制收束。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确，句法自然，衔接顺畅，节奏良好。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，论证结构清晰深入，语言风格高度符合澎湃社论要求，是一篇优秀的生成结果。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_079"
+}

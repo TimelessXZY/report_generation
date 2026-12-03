@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-092",
+  "method": "P1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "8f92a40f2f6ff9f26b7d",
+  "permutation": [
+    1,
+    2,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "民间投资在全部投资中占据重要地位，需鼓励其参与重大工程。",
+          "reason": "直接回应了如何扩大民间投资的问题，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "民间投资占全部投资的比重超过50%，因此政府将指导地方实施新的政府和社会资本合作机制，鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。",
+          "reason": "明确了民间投资的比例和具体措施，但措施描述较为泛泛。"
+        },
+        "reasoning": {
+          "quote": "民间投资占全部投资的比重超过50%，因此政府将指导地方实施新的政府和社会资本合作机制，鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。",
+          "reason": "理由充分支持结论，解释了为什么需要鼓励民间投资参与重大工程。"
+        },
+        "grounding": {
+          "quote": "民间投资占全部投资的比重超过50%",
+          "reason": "依据材料PP-OP-092-E02，数据可靠。"
+        },
+        "boundaries": {
+          "quote": "政府将指导地方实施新的政府和社会资本合作机制",
+          "reason": "提到了具体措施，但未深入讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "民间投资在全部投资中占据重要地位，需鼓励其参与重大工程。",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "民间投资占全部投资的比重超过50%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-092-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化投资方向、要素配置和投资环境是关键措施。",
+          "reason": "直接回应了如何扩大民间投资的问题，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持；提高要素配置效率，让用地、用能等要素跟着好项目走；改善投资环境，优化营商环境，降低投资成本。",
+          "reason": "具体说明了三个关键措施，内容实质性强。"
+        },
+        "reasoning": {
+          "quote": "政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持；提高要素配置效率，让用地、用能等要素跟着好项目走；改善投资环境，优化营商环境，降低投资成本。",
+          "reason": "理由充分支持结论，解释了为什么这些措施是关键。"
+        },
+        "grounding": {
+          "quote": "政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持",
+          "reason": "依据材料PP-OP-092-E03，内容可靠。"
+        },
+        "boundaries": {
+          "quote": "改善投资环境，优化营商环境，降低投资成本",
+          "reason": "提到了具体措施，但未深入讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "优化投资方向、要素配置和投资环境是关键措施。",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-092-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "发改委正制定具体行动方案，推动政策落地。",
+          "reason": "直接回应了如何扩大民间投资的问题，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施。这将通过改革办法和市场化举措，统筹硬投资和软制度建设，确保政策的有效落实。",
+          "reason": "具体说明了发改委的行动方案，内容实质性强。"
+        },
+        "reasoning": {
+          "quote": "发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施。这将通过改革办法和市场化举措，统筹硬投资和软制度建设，确保政策的有效落实。",
+          "reason": "理由充分支持结论，解释了为什么制定行动方案是必要的。"
+        },
+        "grounding": {
+          "quote": "发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施",
+          "reason": "依据材料PP-OP-092-E05，内容可靠。"
+        },
+        "boundaries": {
+          "quote": "这将通过改革办法和市场化举措，统筹硬投资和软制度建设",
+          "reason": "提到了具体措施，但未深入讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "发改委正制定具体行动方案，推动政策落地。",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-092-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府将通过多种方式增加投资规模，引导民间投资。",
+          "reason": "直接回应了如何扩大民间投资的问题，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "根据《政府工作报告》和计划报告，政府将通过提质、扩量并举的方式，扩大中央预算内投资和地方政府专项债券规模，以引导金融机构加大融资支持力度，从而带动民间投资。",
+          "reason": "明确了政府的具体措施，但措施描述较为泛泛。"
+        },
+        "reasoning": {
+          "quote": "根据《政府工作报告》和计划报告，政府将通过提质、扩量并举的方式，扩大中央预算内投资和地方政府专项债券规模，以引导金融机构加大融资支持力度，从而带动民间投资。",
+          "reason": "理由充分支持结论，解释了为什么增加投资规模能引导民间投资。"
+        },
+        "grounding": {
+          "quote": "政府将通过提质、扩量并举的方式，扩大中央预算内投资和地方政府专项债券规模",
+          "reason": "依据材料PP-OP-092-E01，内容可靠。"
+        },
+        "boundaries": {
+          "quote": "以引导金融机构加大融资支持力度，从而带动民间投资",
+          "reason": "提到了具体措施，但未深入讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "政府将通过多种方式增加投资规模，引导民间投资。",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "政府将通过提质、扩量并举的方式，扩大中央预算内投资和地方政府专项债券规模",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-092-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"民间投资在全部投资中占据重要地位，需鼓励其参与重大工程。\",\n          \"reason\": \"直接回应了如何扩大民间投资的问题，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"民间投资占全部投资的比重超过50%，因此政府将指导地方实施新的政府和社会资本合作机制，鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。\",\n          \"reason\": \"明确了民间投资的比例和具体措施，但措施描述较为泛泛。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"民间投资占全部投资的比重超过50%，因此政府将指导地方实施新的政府和社会资本合作机制，鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。\",\n          \"reason\": \"理由充分支持结论，解释了为什么需要鼓励民间投资参与重大工程。\"\n        },\n        \"grounding\": {\n          \"quote\": \"民间投资占全部投资的比重超过50%\",\n          \"reason\": \"依据材料PP-OP-092-E02，数据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"政府将指导地方实施新的政府和社会资本合作机制\",\n          \"reason\": \"提到了具体措施，但未深入讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"民间投资在全部投资中占据重要地位，需鼓励其参与重大工程。\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"民间投资占全部投资的比重超过50%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-092-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化投资方向、要素配置和投资环境是关键措施。\",\n          \"reason\": \"直接回应了如何扩大民间投资的问题，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持；提高要素配置效率，让用地、用能等要素跟着好项目走；改善投资环境，优化营商环境，降低投资成本。\",\n          \"reason\": \"具体说明了三个关键措施，内容实质性强。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持；提高要素配置效率，让用地、用能等要素跟着好项目走；改善投资环境，优化营商环境，降低投资成本。\",\n          \"reason\": \"理由充分支持结论，解释了为什么这些措施是关键。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持\",\n          \"reason\": \"依据材料PP-OP-092-E03，内容可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"改善投资环境，优化营商环境，降低投资成本\",\n          \"reason\": \"提到了具体措施，但未深入讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化投资方向、要素配置和投资环境是关键措施。\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-092-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"发改委正制定具体行动方案，推动政策落地。\",\n          \"reason\": \"直接回应了如何扩大民间投资的问题，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施。这将通过改革办法和市场化举措，统筹硬投资和软制度建设，确保政策的有效落实。\",\n          \"reason\": \"具体说明了发改委的行动方案，内容实质性强。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施。这将通过改革办法和市场化举措，统筹硬投资和软制度建设，确保政策的有效落实。\",\n          \"reason\": \"理由充分支持结论，解释了为什么制定行动方案是必要的。\"\n        },\n        \"grounding\": {\n          \"quote\": \"发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施\",\n          \"reason\": \"依据材料PP-OP-092-E05，内容可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这将通过改革办法和市场化举措，统筹硬投资和软制度建设\",\n          \"reason\": \"提到了具体措施，但未深入讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"发改委正制定具体行动方案，推动政策落地。\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-092-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府将通过多种方式增加投资规模，引导民间投资。\",\n          \"reason\": \"直接回应了如何扩大民间投资的问题，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"根据《政府工作报告》和计划报告，政府将通过提质、扩量并举的方式，扩大中央预算内投资和地方政府专项债券规模，以引导金融机构加大融资支持力度，从而带动民间投资。\",\n          \"reason\": \"明确了政府的具体措施，但措施描述较为泛泛。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据《政府工作报告》和计划报告，政府将通过提质、扩量并举的方式，扩大中央预算内投资和地方政府专项债券规模，以引导金融机构加大融资支持力度，从而带动民间投资。\",\n          \"reason\": \"理由充分支持结论，解释了为什么增加投资规模能引导民间投资。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府将通过提质、扩量并举的方式，扩大中央预算内投资和地方政府专项债券规模\",\n          \"reason\": \"依据材料PP-OP-092-E01，内容可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"以引导金融机构加大融资支持力度，从而带动民间投资\",\n          \"reason\": \"提到了具体措施，但未深入讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府将通过多种方式增加投资规模，引导民间投资。\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"政府将通过提质、扩量并举的方式，扩大中央预算内投资和地方政府专项债券规模\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-092-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2593,
+    "completion_tokens": 1926,
+    "request_seconds": 69.16394470725209,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

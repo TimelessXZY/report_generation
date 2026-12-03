@@ -1,0 +1,106 @@
+[
+  {
+    "ours": "Ours_native",
+    "baseline": "P1",
+    "metric": "best_Q",
+    "difference": -0.23958333333333334,
+    "ci95": [
+      -0.35416666666666674,
+      -0.12152777777777773
+    ],
+    "n": 24,
+    "win_questions": 5,
+    "tie_questions": 3
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "P2",
+    "metric": "best_Q",
+    "difference": -0.21527777777777776,
+    "ci95": [
+      -0.35763888888888884,
+      -0.08333333333333337
+    ],
+    "n": 24,
+    "win_questions": 6,
+    "tie_questions": 3
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "P3",
+    "metric": "best_Q",
+    "difference": -0.1527777777777777,
+    "ci95": [
+      -0.28472222222222215,
+      -0.03472222222222208
+    ],
+    "n": 24,
+    "win_questions": 6,
+    "tie_questions": 5
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "P4",
+    "metric": "best_Q",
+    "difference": 0.923611111111111,
+    "ci95": [
+      0.21180555555555558,
+      1.663194444444444
+    ],
+    "n": 24,
+    "win_questions": 11,
+    "tie_questions": 2
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "P1",
+    "metric": "best_Q",
+    "difference": -0.18055555555555547,
+    "ci95": [
+      -0.24305555555555544,
+      -0.12499999999999979
+    ],
+    "n": 24,
+    "win_questions": 2,
+    "tie_questions": 3
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "P2",
+    "metric": "best_Q",
+    "difference": -0.15624999999999992,
+    "ci95": [
+      -0.26744791666666673,
+      -0.05894097222222249
+    ],
+    "n": 24,
+    "win_questions": 7,
+    "tie_questions": 0
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "P3",
+    "metric": "best_Q",
+    "difference": -0.09374999999999988,
+    "ci95": [
+      -0.2013888888888888,
+      0.010416666666666817
+    ],
+    "n": 24,
+    "win_questions": 8,
+    "tie_questions": 2
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "P4",
+    "metric": "best_Q",
+    "difference": 0.9826388888888888,
+    "ci95": [
+      0.30199652777777786,
+      1.701388888888889
+    ],
+    "n": 24,
+    "win_questions": 9,
+    "tie_questions": 5
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "name": "Ours_v2",
+  "changes": [
+    "public-policy role specialization without directional worldview bias",
+    "persona preview includes all provided paragraphs",
+    "up to 3 complementary roles for 4-6 paragraphs",
+    "later experts see previous full claims",
+    "revision sees original evidence and can align title/citations",
+    "payoff 85% internal evidence/reasoning + 15% reference coverage; no self-confidence/stance/role bonus",
+    "no reference => excluded"
+  ],
+  "selection": "native threshold, lexical dedup and role-aware top4 retained",
+  "development_ids": [
+    "PP-OP-003",
+    "PP-OP-006",
+    "PP-OP-030",
+    "PP-OP-034",
+    "PP-OP-061",
+    "PP-OP-077"
+  ],
+  "test_ids": [
+    "PP-OP-004",
+    "PP-OP-005",
+    "PP-OP-008",
+    "PP-OP-010",
+    "PP-OP-013",
+    "PP-OP-015",
+    "PP-OP-018",
+    "PP-OP-026",
+    "PP-OP-027",
+    "PP-OP-028",
+    "PP-OP-035",
+    "PP-OP-039",
+    "PP-OP-051",
+    "PP-OP-057",
+    "PP-OP-058",
+    "PP-OP-060",
+    "PP-OP-064",
+    "PP-OP-067",
+    "PP-OP-076",
+    "PP-OP-079",
+    "PP-OP-083",
+    "PP-OP-084",
+    "PP-OP-085",
+    "PP-OP-092"
+  ],
+  "test_scores_used_for_design": false,
+  "code_hashes": {
+    "llm_judge.py": "ce96cd20f549003af7e8c3e848bd2ba398053203650ae50109880b038e893de9",
+    "fact_judge.py": "ac659455bb7167887c33b3d49be1479444438d103f2d21d0475cd0945d35c742",
+    "payoff.py": "5c8f9e40f8afd71bc2c1b22c3c2b5029749d9b32b190e67c63dc8be6d978c34a",
+    "metrics.py": "f1aa296e169c692656924472e342c11fa26cc4ae630a450b8887f0c8362cf535",
+    "roles.py": "767972c10611068f1dc87aabc1944a224fe5b74317a4dcce4fe26aabdbad2e41",
+    "__init__.py": "64fedbda68ffc721acdde8a4b04dd10dc753fce76d8ed37a20ece33163c19671",
+    "debate.py": "c58e1e4e06464b16c2bcc3d217648a36ff4e700928c5990c7f520be712a53606",
+    "persona.py": "97521279190f9e1c4f98782a67b65d4ba6d6a0fcde5d00000288463d0d7c9144",
+    "workflow.py": "74cd56ce0eb796b85ff892df446be78637cbb8a1488ce7e6437aed3f687aa9b8",
+    "models.py": "ccdd574f3420d295e123f84b0e29abfcd3be0e5a969edd42b4c6023ac9dcd242",
+    "rag_context.py": "17e17555532e0b08e13e66ba3626e05a189d4cd74a85fd0ce3398e1714abb6d9",
+    "rhetoric.py": "64e3ee5d3f217b6c20a5590cb1246b26e706cb86a46d5a460132d49e9c75ff68"
+  }
+}

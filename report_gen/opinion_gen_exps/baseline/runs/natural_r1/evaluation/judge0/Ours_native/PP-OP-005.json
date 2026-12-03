@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-005",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "d0ce79d196c877b3d4b4",
+  "permutation": [
+    3,
+    0,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "柔性执法机制有助于优化企业经营环境，促进区域经济增长",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "一些地方如上海和深圳龙华区探索的柔性执法机制，通过出台免罚或不罚清单，为企业提供了更加宽松和合理的执法环境。",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "这些措施在一定程度上减少了企业的不必要成本，但具体效果和如何促进区域经济增长的机制需要进一步评估和研究。",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-005-E06]，这些措施在一定程度上减少了企业的不必要成本。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "但具体效果和如何促进区域经济增长的机制需要进一步评估和研究。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "柔性执法机制有助于优化企业经营环境，促进区域经济增长",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一些地方如上海和深圳龙华区探索的柔性执法机制，通过出台免罚或不罚清单，为企业提供了更加宽松和合理的执法环境。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化外部监督，确保执法公正",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "应强化外部监督，如引入第三方评估机构，确保执法行为的公正性和透明度。",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "乱收费和乱检查行为的普遍存在表明，内部监督机制可能不足以遏制这些行为。",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-005-E01]和[PP-OP-005-E02]，应强化外部监督，如引入第三方评估机构，确保执法行为的公正性和透明度。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "第三方评估机构的具体运作方式和监督效果需要进一步明确，以确保其有效性和可行性。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "强化外部监督，确保执法公正",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "乱收费和乱检查行为的普遍存在表明，内部监督机制可能不足以遏制这些行为。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E01, PP-OP-005-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善长效法治机制，提高制度刚性",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "推动价格法的修订和出台涉企收费违法违规行为处理办法，明确法律责任和提高违法成本，可以有效震慑违规收费行为。",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "现有法律体系在执行过程中存在监管不严、处罚力度不足的问题，修订法律和出台处理办法将有助于构建更加完善的监管法规体系，减少企业因制度不健全而产生的适应成本。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-005-E05]，现有法律体系在执行过程中存在监管不严、处罚力度不足的问题。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "同时，需加强执法监督和培训，确保法律修订和新法规的有效实施，避免地方保护主义等问题。",
+          "reason": "说清条件/代价如何影响判断或措施范围，能兼顾重要利益关系。"
+        },
+        "clarity": {
+          "quote": "完善长效法治机制，提高制度刚性",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "现有法律体系在执行过程中存在监管不严、处罚力度不足的问题。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "规范行政执法可降低企业非生产性成本，提高投资回报率",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "乱收费、乱罚款和乱检查等行为显著增加了企业的非生产性成本，影响了企业的正常运营和盈利能力。",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "这些行为确实增加了企业的非生产性成本，但具体增加的幅度和规范行政执法后投资回报率的提高需要进一步研究和数据支持。",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-005-E01]和[PP-OP-005-E02]，这些行为确实增加了企业的非生产性成本。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "但具体增加的幅度和规范行政执法后投资回报率的提高需要进一步研究和数据支持。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "规范行政执法可降低企业非生产性成本，提高投资回报率",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "乱收费、乱罚款和乱检查等行为显著增加了企业的非生产性成本，影响了企业的正常运营和盈利能力。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E01, PP-OP-005-E02"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"柔性执法机制有助于优化企业经营环境，促进区域经济增长\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"一些地方如上海和深圳龙华区探索的柔性执法机制，通过出台免罚或不罚清单，为企业提供了更加宽松和合理的执法环境。\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施在一定程度上减少了企业的不必要成本，但具体效果和如何促进区域经济增长的机制需要进一步评估和研究。\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-005-E06]，这些措施在一定程度上减少了企业的不必要成本。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"但具体效果和如何促进区域经济增长的机制需要进一步评估和研究。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"柔性执法机制有助于优化企业经营环境，促进区域经济增长\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一些地方如上海和深圳龙华区探索的柔性执法机制，通过出台免罚或不罚清单，为企业提供了更加宽松和合理的执法环境。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化外部监督，确保执法公正\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"应强化外部监督，如引入第三方评估机构，确保执法行为的公正性和透明度。\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"乱收费和乱检查行为的普遍存在表明，内部监督机制可能不足以遏制这些行为。\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-005-E01]和[PP-OP-005-E02]，应强化外部监督，如引入第三方评估机构，确保执法行为的公正性和透明度。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"第三方评估机构的具体运作方式和监督效果需要进一步明确，以确保其有效性和可行性。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化外部监督，确保执法公正\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"乱收费和乱检查行为的普遍存在表明，内部监督机制可能不足以遏制这些行为。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E01, PP-OP-005-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善长效法治机制，提高制度刚性\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"推动价格法的修订和出台涉企收费违法违规行为处理办法，明确法律责任和提高违法成本，可以有效震慑违规收费行为。\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"现有法律体系在执行过程中存在监管不严、处罚力度不足的问题，修订法律和出台处理办法将有助于构建更加完善的监管法规体系，减少企业因制度不健全而产生的适应成本。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-005-E05]，现有法律体系在执行过程中存在监管不严、处罚力度不足的问题。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"同时，需加强执法监督和培训，确保法律修订和新法规的有效实施，避免地方保护主义等问题。\",\n          \"reason\": \"说清条件/代价如何影响判断或措施范围，能兼顾重要利益关系。\"\n        },\n        \"clarity\": {\n          \"quote\": \"完善长效法治机制，提高制度刚性\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"现有法律体系在执行过程中存在监管不严、处罚力度不足的问题。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"规范行政执法可降低企业非生产性成本，提高投资回报率\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"乱收费、乱罚款和乱检查等行为显著增加了企业的非生产性成本，影响了企业的正常运营和盈利能力。\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些行为确实增加了企业的非生产性成本，但具体增加的幅度和规范行政执法后投资回报率的提高需要进一步研究和数据支持。\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-005-E01]和[PP-OP-005-E02]，这些行为确实增加了企业的非生产性成本。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"但具体增加的幅度和规范行政执法后投资回报率的提高需要进一步研究和数据支持。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"规范行政执法可降低企业非生产性成本，提高投资回报率\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"乱收费、乱罚款和乱检查等行为显著增加了企业的非生产性成本，影响了企业的正常运营和盈利能力。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E01, PP-OP-005-E02\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3131,
+    "completion_tokens": 2052,
+    "request_seconds": 60.788197910413146,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

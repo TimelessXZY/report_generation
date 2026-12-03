@@ -1,0 +1,14 @@
+{
+  "code/setup.py": "81e8b29960f3683e73230275565ca99856142149b411a0e78cec925c447fb43e",
+  "code/generate.py": "bec187a132f242f9a6bbce38e90fb76506a0e80434399f8fb3e2959d1b5ba08f",
+  "code/summarize.py": "1d0c9eaf1b5517d6a530c516383c76cf4a4489c637216310839903cc8b1c6e46",
+  "code/evaluate.py": "3fecbcf6ab9894dd9c1423d14a38e6f04ce9485f31f87968c6c8ad02f6406a79",
+  "code/orchestrate.py": "8fda709c1cc787865ddbf90d26eda2b24c1705a4648927ce45ed5ee8db56d903",
+  "code/common.py": "36dbb1d353146437c14dad625a9b0872c728793caefa9a3576893469444d0f16",
+  "code/analyze.py": "d0e3b87ab5813dd5be23d4490ec369fb4dff53935fbce807593f3909371a23f8",
+  "code/adapters.py": "3bf083216cb3a051ee9b14a714e1b58c9643c4cf0c321663eb5d0d50e20661fb",
+  "code/run_ours.py": "51ea6fcfc42d754d62025be4fbf6dc183d1e71ea72b4577af869d25d244400f4",
+  "code/test_adapters.py": "cbcb9fe69412e6da7270595e40d172ad7641c982b5ab201d74163ce4af439959",
+  "code/test_transport_and_writer.py": "74e56521f70b5a3162e1747fd815eea5a93c6207d8b5a61d340fa1a984ee55f1",
+  "code/token_transport.py": "00a0750021b2894a393aa934cb892a30ac7a147cae772a7b8bb37650b648778e"
+}

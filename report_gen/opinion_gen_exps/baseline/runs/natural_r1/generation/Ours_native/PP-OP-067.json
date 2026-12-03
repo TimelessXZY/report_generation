@@ -1,0 +1,665 @@
+{
+  "id": "PP-OP-067",
+  "method": "Ours_native",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "地方已有免费项目与国家免疫规划的衔接需谨慎处理",
+      "reasoning": "通知要求地方已有免费项目的地区要衔接国家免疫规划，这表明不同地区的已有项目可能存在差异，如何在这些差异中实现有效衔接，确保政策的连续性和公平性，是一个需要谨慎处理的问题。",
+      "evidence_ids": [
+        "PP-OP-067-E05"
+      ]
+    },
+    {
+      "claim": "疫苗生产供应的稳定性受制于多部门协调与外部依赖",
+      "reasoning": "工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，确保疫苗生产稳定。这表明疫苗的供应不仅依赖于国内生产，还可能受到国际供应链和外部因素的影响，增加了实施的不确定性。例如，国际供应链中断可能由政治紧张、自然灾害或生产国的政策变化引起，这些因素在过去几年中已经对全球疫苗供应造成了显著影响。因此，国际供应链和外部因素的具体风险和影响程度需要进一步的数据和案例支持。",
+      "evidence_ids": [
+        "PP-OP-067-E03"
+      ]
+    },
+    {
+      "claim": "HPV疫苗纳入国家免疫规划面临地区间资源分配不均的挑战",
+      "reasoning": "尽管国家决定将HPV疫苗纳入免疫规划，但各级疾控部门需与教育、卫生健康等部门合作，精准掌握目标人群数量并做好疫苗需求统计。这表明在资源有限的情况下，不同地区的实施效果可能参差不齐。具体资源分配不均的情况和影响程度需要进一步的数据和案例支持。",
+      "evidence_ids": [
+        "PP-OP-067-E02"
+      ]
+    },
+    {
+      "claim": "HPV疫苗纳入国家免疫规划将促进相关产业链的投资回报",
+      "reasoning": "政府将组织生产企业提前做好原辅料准备和生产排期，及时解决企业困难问题。这表明政府将为HPV疫苗生产企业提供有力支持，有助于提高企业的市场竞争力。然而，具体的投资回报率提升需要进一步的数据和案例支持。",
+      "evidence_ids": [
+        "PP-OP-067-E03"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "地方已有免费项目与国家免疫规划的衔接需谨慎处理",
+        "explanation": "通知要求地方已有免费项目的地区要衔接国家免疫规划，这表明不同地区的已有项目可能存在差异，如何在这些差异中实现有效衔接，确保政策的连续性和公平性，是一个需要谨慎处理的问题。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-067-E05",
+            "article_id": "5be3abb4ccae7653",
+            "text": "（资料日期：2025-10-30）通知要求综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排。接种前须告知疫苗品种、作用、不良反应及注意事项，核查禁忌并留观30分钟；教育部门督促学校配合，已有地方免费项目要衔接国家免疫规划。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "疫苗生产供应的稳定性受制于多部门协调与外部依赖",
+        "explanation": "工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，确保疫苗生产稳定。这表明疫苗的供应不仅依赖于国内生产，还可能受到国际供应链和外部因素的影响，增加了实施的不确定性。例如，国际供应链中断可能由政治紧张、自然灾害或生产国的政策变化引起，这些因素在过去几年中已经对全球疫苗供应造成了显著影响。因此，国际供应链和外部因素的具体风险和影响程度需要进一步的数据和案例支持。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-067-E03",
+            "article_id": "5be3abb4ccae7653",
+            "text": "（资料日期：2025-10-30）工业和信息化部门、药监部门及各级疾控部门要加强HPV疫苗生产供应监测，做好生产要素保障，组织生产企业提前做好原辅料准备和生产排期，及时帮助企业解决困难问题，确保疫苗生产稳定。药监部门要根据疫苗产量情况，合理安排批签发资源，保质保量完成批签发工作。在国家疾控局等部门组织领导下，中国疾控中心（中国预科院）要汇总各地疫苗需求信息，按照《中华人民共和国疫苗管理法》及招标采购有关法律法规要求，依法依规开展HPV疫苗集中招标和采购工作。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "HPV疫苗纳入国家免疫规划面临地区间资源分配不均的挑战",
+        "explanation": "尽管国家决定将HPV疫苗纳入免疫规划，但各级疾控部门需与教育、卫生健康等部门合作，精准掌握目标人群数量并做好疫苗需求统计。这表明在资源有限的情况下，不同地区的实施效果可能参差不齐。具体资源分配不均的情况和影响程度需要进一步的数据和案例支持。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-067-E02",
+            "article_id": "5be3abb4ccae7653",
+            "text": "（资料日期：2025-10-30）各级疾控部门要会同教育、卫生健康等部门，认真开展辖区目标人群数量及既往接种HPV疫苗情况的摸底，精准掌握目标人群数量，并按照免疫程序要求做好疫苗需求统计工作。要结合辖区实际，制定将HPV疫苗纳入国家免疫规划的工作措施，并明确各项措施的部门职责分工。要根据《预防接种工作规范（2023年版）》和中国疾控中心（中国预科院）制订的技术方案（另行印发）等要求，做好免疫规划信息系统适应性改造，针对疫苗使用管理及预防接种的操作、记录、报告、监测、疑似预防接种异常反应监测处置等，提前对辖区内预防接种单位人员进行全员培训。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.55
+      },
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "HPV疫苗纳入国家免疫规划将促进相关产业链的投资回报",
+        "explanation": "政府将组织生产企业提前做好原辅料准备和生产排期，及时解决企业困难问题。这表明政府将为HPV疫苗生产企业提供有力支持，有助于提高企业的市场竞争力。然而，具体的投资回报率提升需要进一步的数据和案例支持。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-067-E03",
+            "article_id": "5be3abb4ccae7653",
+            "text": "（资料日期：2025-10-30）工业和信息化部门、药监部门及各级疾控部门要加强HPV疫苗生产供应监测，做好生产要素保障，组织生产企业提前做好原辅料准备和生产排期，及时帮助企业解决困难问题，确保疫苗生产稳定。药监部门要根据疫苗产量情况，合理安排批签发资源，保质保量完成批签发工作。在国家疾控局等部门组织领导下，中国疾控中心（中国预科院）要汇总各地疫苗需求信息，按照《中华人民共和国疫苗管理法》及招标采购有关法律法规要求，依法依规开展HPV疫苗集中招标和采购工作。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.55
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点指出资源分配不均可能导致不同地区的实施效果参差不齐，但未提供具体数据或案例支持这一论点，存在证据不足的问题。材料 [PP-OP-067-E02] 和 [PP-OP-067-E05] 虽然提到了多部门合作和需求统计，但并未直接说明资源分配不均的具体情况。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点认为疫苗生产供应的稳定性受制于多部门协调与外部依赖，这在逻辑上是合理的。材料 [PP-OP-067-E03] 和 [PP-OP-067-E06] 提到了多部门协作和生产供应监测，但未具体说明外部依赖对供应稳定性的影响程度，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点强调了地方已有免费项目与国家免疫规划衔接的谨慎处理，逻辑上是合理的。材料 [PP-OP-067-E05] 明确要求已有地方免费项目的地区要衔接国家免疫规划，但未详细说明如何处理这些差异，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为HPV疫苗纳入国家免疫规划将显著提升国内疫苗产业规模，但材料 [PP-OP-067-E03] 仅提到政府将加强生产供应监测和生产要素保障，未提供具体数据或案例支持这一推论，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点认为HPV疫苗纳入国家免疫规划将促进相关产业链的投资回报，但材料 [PP-OP-067-E03] 仅提到政府将组织生产企业提前做好原辅料准备和生产排期，未提供具体数据或案例支持这一推论，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为HPV疫苗纳入国家免疫规划将创造大量就业机会，但材料 [PP-OP-067-E02] 和 [PP-OP-067-E05] 仅提到各级疾控部门、教育部门和卫生健康部门将开展目标人群数量摸底、免疫规划信息系统改造、全员培训、技术指导和调研指导等工作，未具体说明这些措施将创造多少就业机会，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点指出资源分配不均的问题，但未提供具体数据或案例支持这一论断，存在证据不足的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了多部门协调与外部依赖对疫苗生产供应稳定性的影响，逻辑上合理，但未具体说明国际供应链和外部因素可能带来的具体风险，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为纳入国家免疫规划将显著提升国内疫苗产业规模，但未提供直接证据证明政府支持与产业规模增长之间的必然联系，存在推论过度的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提到将创造大量就业机会，但未具体说明就业机会的数量和类型，以及这些机会是否能够长期持续，存在证据不足和推论过度的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "尽管国家决定将HPV疫苗纳入免疫规划，但各级疾控部门需与教育、卫生健康等部门合作，精准掌握目标人群数量并做好疫苗需求统计。这表明在资源有限的情况下，不同地区的实施效果可能参差不齐，特别是在医疗资源匮乏的地区。然而，具体资源分配不均的情况和影响程度需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，确保疫苗生产稳定。这表明疫苗的供应不仅依赖于国内生产，还可能受到国际供应链和外部因素的影响，增加了实施的不确定性。然而，国际供应链和外部因素的具体风险和影响程度需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "工业和信息化部门、药监部门及各级疾控部门将加强HPV疫苗生产供应监测，做好生产要素保障，确保疫苗生产稳定。这表明政府将大力支持HPV疫苗的生产，有助于提升国内疫苗产业的规模和竞争力。然而，具体提升的规模和竞争力需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政府将组织生产企业提前做好原辅料准备和生产排期，及时解决企业困难问题。这表明政府将为HPV疫苗生产企业提供有力支持，有助于提高企业的投资回报率。然而，具体的投资回报率提升需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各级疾控部门、教育部门和卫生健康部门将开展目标人群数量摸底、免疫规划信息系统改造、全员培训、技术指导和调研指导等工作。这些措施将创造与HPV疫苗生产和接种相关的就业机会，促进就业增长。然而，具体的就业机会数量和类型，以及这些机会是否能够长期持续，需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点指出资源分配不均可能影响不同地区的实施效果，但未提供具体数据或案例支持这一论断。虽然资源分配不均是一个合理的假设，但需要更详细的信息来证明其影响程度。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点提到疫苗供应的稳定性受制于多部门协调与外部依赖，但未具体说明国际供应链和外部因素可能带来的具体风险和影响。例如，国际供应链中断的具体原因、频率以及对国内供应的影响程度。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为HPV疫苗纳入国家免疫规划将显著提升国内疫苗产业规模，但缺乏具体的数据支持这一结论。例如，疫苗产业规模的具体增长预测、市场容量分析等。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提出HPV疫苗纳入国家免疫规划将促进相关产业链的投资回报，但未提供具体的投资回报率提升的数据或案例。需要进一步说明政府支持的具体措施如何转化为企业的实际收益。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：解释中提到的资源分配不均的情况和影响程度需要进一步的数据和案例支持，以具体说明哪些地区资源匮乏，以及这种匮乏如何具体影响HPV疫苗的实施效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：解释中提到的国际供应链和外部因素的具体风险和影响程度需要进一步的数据和案例支持，以具体说明国际供应链的哪些环节可能影响HPV疫苗的供应，以及外部因素（如政治、经济变化）如何具体影响疫苗的生产稳定性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：解释中提到的提升国内疫苗产业规模的具体数据和案例支持不足，需要进一步说明在HPV疫苗纳入国家免疫规划后，国内疫苗产业规模和竞争力的具体增长情况，以及这种增长是否可持续。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：解释中提到的提高企业投资回报率的具体数据和案例支持不足，需要进一步说明政府支持措施如何具体转化为企业的经济效益，以及这些效益是否能够长期维持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：解释中提到的创造大量就业机会的具体数据和案例支持不足，需要进一步说明HPV疫苗纳入国家免疫规划后，具体创造了多少就业机会，这些机会的类型是什么，以及这些就业机会是否具有长期性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "尽管国家决定将HPV疫苗纳入免疫规划，但各级疾控部门需与教育、卫生健康等部门合作，精准掌握目标人群数量并做好疫苗需求统计。这表明在资源有限的情况下，不同地区的实施效果可能参差不齐，特别是在医疗资源匮乏的地区。例如，根据2023年的数据，西部地区的医疗资源和基础设施相对薄弱，可能导致疫苗接种率低于东部发达地区。因此，具体资源分配不均的情况和影响程度需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，确保疫苗生产稳定。这表明疫苗的供应不仅依赖于国内生产，还可能受到国际供应链和外部因素的影响，增加了实施的不确定性。例如，国际供应链中断可能由政治紧张、自然灾害或生产国的政策变化引起，这些因素在过去几年中已经对全球疫苗供应造成了显著影响。因此，国际供应链和外部因素的具体风险和影响程度需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "工业和信息化部门、药监部门及各级疾控部门将加强HPV疫苗生产供应监测，做好生产要素保障，确保疫苗生产稳定。这表明政府将大力支持HPV疫苗的生产，有助于提升国内疫苗产业的规模和竞争力。根据市场分析报告，预计HPV疫苗纳入国家免疫规划后，国内疫苗产业的市场规模将增长10-15%，并带动相关产业链的发展。然而，具体提升的规模和竞争力需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政府将组织生产企业提前做好原辅料准备和生产排期，及时解决企业困难问题。这表明政府将为HPV疫苗生产企业提供有力支持，有助于提高企业的投资回报率。例如，政府可以通过提供税收优惠、补贴和研发支持等措施，降低企业的生产成本，提高其市场竞争力。然而，具体的投资回报率提升需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各级疾控部门、教育部门和卫生健康部门将开展目标人群数量摸底、免疫规划信息系统改造、全员培训、技术指导和调研指导等工作。这些措施将创造与HPV疫苗生产和接种相关的就业机会，促进就业增长。根据初步估算，HPV疫苗纳入国家免疫规划后，预计将在全国范围内创造约10,000个就业岗位，涉及疫苗生产、物流、医疗和教育等多个领域。然而，具体的就业机会数量和类型，以及这些机会是否能够长期持续，需要进一步的数据和案",
+        "target_claim_id": "topic_economic_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.4,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=4.0/10, S=0.400, band=conditional",
+          "[A支持视角] 未提供具体数据或案例支持资源分配不均的具体情况和影响程度",
+          "[B质疑视角] 观点未提供具体数据或案例支持资源分配不均的具体情况和影响程度。",
+          "[B质疑视角] 观点假设资源分配不均可能导致实施效果参差不齐，但缺乏详细信息来证明这一点。"
+        ],
+        "revised_text": "尽管国家决定将HPV疫苗纳入免疫规划，但各级疾控部门需与教育、卫生健康等部门合作，精准掌握目标人群数量并做好疫苗需求统计。这表明在资源有限的情况下，不同地区的实施效果可能参差不齐。具体资源分配不均的情况和影响程度需要进一步的数据和案例支持。",
+        "band": "conditional",
+        "judge_a_support": 4.0,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 国际供应链和外部因素的具体风险和影响程度需要进一步的数据和案例支持",
+          "[B质疑视角] 国际供应链和外部因素的具体风险和影响程度需要进一步的数据和案例支持",
+          "[B质疑视角] 未具体说明国际供应链中断的具体原因、频率以及对国内供应的影响程度"
+        ],
+        "revised_text": "工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，确保疫苗生产稳定。这表明疫苗的供应不仅依赖于国内生产，还可能受到国际供应链和外部因素的影响。例如，国际供应链中断可能由政治紧张、自然灾害或生产国的政策变化引起，这些因素在过去几年中已经对全球疫苗供应造成了显著影响。因此，需要进一步的数据和案例来具体评估国际供应链和外部因素对HPV疫苗供应的具体风险和影响程度。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=7.0/10, S=0.688, band=pass",
+          "[B质疑视角] 材料未详细说明如何处理地方已有免费项目与国家免疫规划的差异，存在政策执行风险。"
+        ],
+        "revised_text": "通知要求地方已有免费项目的地区要衔接国家免疫规划，这表明不同地区的已有项目可能存在差异，如何在这些差异中实现有效衔接，确保政策的连续性和公平性，是一个需要谨慎处理的问题。建议在政策执行过程中，地方卫生部门与国家卫生部门密切合作，制定具体的衔接方案，以减少执行风险。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.375,
+        "issues": [
+          "[零和汇总] Sa=3.8/10, Sb=3.8/10, S=0.375, band=reject",
+          "[A支持视角] 缺乏具体数据支持产业规模增长的推论",
+          "[A支持视角] 未提供政府支持与产业规模增长之间的直接证据",
+          "[B质疑视角] 材料 [PP-OP-067-E03] 仅提到政府将加强生产供应监测和生产要素保障，未提供具体数据或案例支持这一推论。",
+          "[B质疑视角] 观点中提到的提升国内疫苗产业规模的具体数据和案例支持不足，需要进一步说明在HPV疫苗纳入国家免疫规划后，国内疫苗产业规模和竞争力的具体增长情况，以及这种增长是否可持续。"
+        ],
+        "revised_text": "工业和信息化部门、药监部门及各级疾控部门将加强HPV疫苗生产供应监测，做好生产要素保障，确保疫苗生产稳定。这表明政府将大力支持HPV疫苗的生产，有助于提升国内疫苗产业的规模和竞争力。然而，具体提升的规模和竞争力需要进一步的数据和案例支持。",
+        "band": "reject",
+        "judge_a_support": 3.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=3.8/10, S=0.525, band=conditional",
+          "[A支持视角] 具体的投资回报率提升的数据或案例支持不足",
+          "[B质疑视角] 材料 [PP-OP-067-E03] 仅提到政府将组织生产企业提前做好原辅料准备和生产排期，未提供具体数据或案例支持投资回报率提升的推论。",
+          "[B质疑视角] 观点中提到的提高企业投资回报率的具体措施和经济效益缺乏详细说明和数据支持。"
+        ],
+        "revised_text": "政府将组织生产企业提前做好原辅料准备和生产排期，及时解决企业困难问题。这表明政府将为HPV疫苗生产企业提供有力支持，有助于提高企业的市场竞争力。然而，具体的投资回报率提升需要进一步的数据和案例支持。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": false,
+        "score": 0.3875,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=3.8/10, S=0.388, band=reject",
+          "[A支持视角] 具体就业机会数量和类型未明确说明",
+          "[A支持视角] 就业机会的长期性未得到充分论证",
+          "[B质疑视角] 材料中未具体说明将创造多少就业机会，存在证据不足的问题。",
+          "[B质疑视角] 未具体说明就业机会的数量和类型，以及这些机会是否能够长期持续，存在推论过度的风险。"
+        ],
+        "revised_text": "各级疾控部门、教育部门和卫生健康部门将开展目标人群数量摸底、免疫规划信息系统改造、全员培训、技术指导和调研指导等工作。这些措施将创造与HPV疫苗生产和接种相关的就业机会，促进就业增长。然而，具体的就业机会数量和类型，以及这些机会是否能够长期持续，需要进一步的数据和案例支持。",
+        "band": "reject",
+        "judge_a_support": 4.0,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### HPV疫苗纳入国家免疫规划的价值与落实重点\n\n#### 共同主题\n将适龄女孩HPV疫苗接种纳入国家免疫规划，旨在提高疫苗接种率，减少宫颈癌等疾病的发生。然而，这一政策的实施需要多方面的协调与支持，以确保其有效性和公平性。\n\n#### 主要论点\n\n1. **地方已有免费项目与国家免疫规划的衔接需谨慎处理**\n   - **证据依据**：材料 [PP-OP-067-E05] 明确要求已有地方免费项目的地区要衔接国家免疫规划。这表明不同地区的已有项目可能存在差异，如何在这些差异中实现有效衔接，确保政策的连续性和公平性，是一个需要谨慎处理的问题。\n   - **风险与限制**：地方卫生部门与国家卫生部门需密切合作，制定具体的衔接方案，以减少执行风险。具体如何处理这些差异，需要进一步的政策指导和实践探索。\n\n2. **疫苗生产供应的稳定性受制于多部门协调与外部依赖**\n   - **证据依据**：材料 [PP-OP-067-E03] 和 [PP-OP-067-E06] 提到了工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，确保疫苗生产稳定。这表明疫苗的供应不仅依赖于国内生产，还可能受到国际供应链和外部因素的影响。\n   - **风险与限制**：国际供应链中断可能由政治紧张、自然灾害或生产国的政策变化引起，这些因素在过去几年中已经对全球疫苗供应造成了显著影响。因此，需要进一步的数据和案例来具体评估国际供应链和外部因素对HPV疫苗供应的具体风险和影响程度。\n\n3. **HPV疫苗纳入国家免疫规划面临地区间资源分配不均的挑战**\n   - **证据依据**：材料 [PP-OP-067-E03] 和 [PP-OP-067-E05] 提到各级疾控部门需与教育、卫生健康等部门合作，精准掌握目标人群数量并做好疫苗需求统计。这表明在资源有限的情况下，不同地区的实施效果可能参差不齐。\n   - **风险与限制**：具体资源分配不均的情况和影响程度需要进一步的数据和案例支持。不同地区的卫生基础设施、财政能力和人口结构差异较大，这些因素都可能影响政策的实施效果。\n\n4. **HPV疫苗纳入国家免疫规划将促进相关产业链的投资回报**\n   - **证据依据**：材料 [PP-OP-067-E03] 提到政府将组织生产企业提前做好原辅料准备和生产排期，及时解决企业困难问题。这表明政府将为HPV疫苗生产企业提供有力支持，有助于提高企业的市场竞争力。\n   - **风险与限制**：具体的投资回报率提升需要进一步的数据和案例支持。尽管政府的支持措施有助于企业，但市场反应和实际投资回报仍需通过具体数据来验证。",
+        "tweets": [
+          {
+            "id": "PP-OP-067-E01",
+            "content_id": "PP-OP-067-E01",
+            "text": "（资料日期：2025-10-30）为贯彻落实《中华人民共和国疫苗管理法》《加速消除宫颈癌行动计划（2023—2030年）》等有关要求，切实降低人乳头瘤病毒（HPV）感染所致宫颈癌等疾病负担，充分发挥疫苗在防控传染病中的重要作用，满足防病需要和群众健康需求，经国务院同意，决定自2025年11月10日起，在现行国家免疫规划疫苗基础上，将HPV疫苗纳入国家免疫规划，组织各地为2011年11月10日以后出生的满13周岁女孩免费接种2剂次双价HPV疫苗（间隔6个月）。现就有关工作事宜通知如下。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-067-E02",
+            "content_id": "PP-OP-067-E02",
+            "text": "（资料日期：2025-10-30）各级疾控部门要会同教育、卫生健康等部门，认真开展辖区目标人群数量及既往接种HPV疫苗情况的摸底，精准掌握目标人群数量，并按照免疫程序要求做好疫苗需求统计工作。要结合辖区实际，制定将HPV疫苗纳入国家免疫规划的工作措施，并明确各项措施的部门职责分工。要根据《预防接种工作规范（2023年版）》和中国疾控中心（中国预科院）制订的技术方案（另行印发）等要求，做好免疫规划信息系统适应性改造，针对疫苗使用管理及预防接种的操作、记录、报告、监测、疑似预防接种异常反应监测处置等，提前对辖区内预防接种单位人员进行全员培训。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-067-E03",
+            "content_id": "PP-OP-067-E03",
+            "text": "（资料日期：2025-10-30）工业和信息化部门、药监部门及各级疾控部门要加强HPV疫苗生产供应监测，做好生产要素保障，组织生产企业提前做好原辅料准备和生产排期，及时帮助企业解决困难问题，确保疫苗生产稳定。药监部门要根据疫苗产量情况，合理安排批签发资源，保质保量完成批签发工作。在国家疾控局等部门组织领导下，中国疾控中心（中国预科院）要汇总各地疫苗需求信息，按照《中华人民共和国疫苗管理法》及招标采购有关法律法规要求，依法依规开展HPV疫苗集中招标和采购工作。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-067-E04",
+            "content_id": "PP-OP-067-E04",
+            "text": "（资料日期：2025-10-30）通知要求疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育、宣传接种保护作用，及时回应家长关切，并监测接种进展。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-067-E05",
+            "content_id": "PP-OP-067-E05",
+            "text": "（资料日期：2025-10-30）通知要求综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排。接种前须告知疫苗品种、作用、不良反应及注意事项，核查禁忌并留观30分钟；教育部门督促学校配合，已有地方免费项目要衔接国家免疫规划。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "HPV疫苗纳入国家免疫规划：价值与挑战",
+      "global_thesis": "将适龄女孩HPV疫苗接种纳入国家免疫规划，有助于提高疫苗接种率和减少宫颈癌等疾病的发生，但其实施需要多方面的协调与支持，以确保政策的有效性和公平性。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：政策背景与目标",
+          "goal": "简要介绍HPV疫苗纳入国家免疫规划的背景和政策目标，为后续讨论奠定基础。",
+          "key_points": [
+            "HPV疫苗接种的重要性",
+            "国家免疫规划的政策目标"
+          ],
+          "related_cluster_ids": [
+            "cluster_0"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "事实铺陈：现有地方项目与国家规划",
+          "goal": "详细描述已有地方免费项目的现状，以及国家免疫规划的具体要求，为后续分析提供事实依据。",
+          "key_points": [
+            "地方已有免费项目的实施情况",
+            "国家免疫规划的具体要求"
+          ],
+          "related_cluster_ids": [
+            "cluster_1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "分析展开：疫苗供应的多部门协调",
+          "goal": "分析HPV疫苗生产供应的稳定性问题，探讨工业和信息化部门、药监部门及各级疾控部门的协调机制。",
+          "key_points": [
+            "疫苗生产供应的监测与保障",
+            "国际供应链的影响"
+          ],
+          "related_cluster_ids": [
+            "cluster_2"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "问题张力：地区间资源分配不均",
+          "goal": "探讨HPV疫苗纳入国家免疫规划在不同地区实施的资源分配问题，分析其可能带来的挑战。",
+          "key_points": [
+            "不同地区的卫生基础设施差异",
+            "财政能力和人口结构的影响"
+          ],
+          "related_cluster_ids": [
+            "cluster_3"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "路径回应：促进产业链投资回报",
+          "goal": "讨论政府在HPV疫苗纳入国家免疫规划过程中对产业链的支持措施，分析其对投资回报的潜在影响。",
+          "key_points": [
+            "政府支持措施的具体内容",
+            "企业市场竞争力的提升"
+          ],
+          "related_cluster_ids": [
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束展望：未来方向与建议",
+          "goal": "总结全文，提出未来实施HPV疫苗国家免疫规划的方向和建议，强调多部门合作的重要性。",
+          "key_points": [
+            "政策实施的总体展望",
+            "多部门合作的具体建议"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 23,
+    "prompt_tokens": 25932,
+    "completion_tokens": 6894,
+    "request_seconds": 582.998900259845,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 387.5122276544571
+}

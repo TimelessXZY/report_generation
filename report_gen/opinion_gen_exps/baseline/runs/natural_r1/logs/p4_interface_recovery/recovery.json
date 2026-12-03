@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-01T11:21:27+0800",
+  "stopped_own_pids": [
+    1696331,
+    1696563
+  ],
+  "reason": "P4 intermediate output conflicted with final opinions schema. Stop development scheduler before correcting adapter. Successful P1/P2/P3 calls remain cached, unchanged algorithms. In-flight unrecorded cost may exist.",
+  "quality_scores_inspected": false
+}

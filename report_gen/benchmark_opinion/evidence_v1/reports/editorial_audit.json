@@ -1,0 +1,1395 @@
+[
+  {
+    "id": "PP-OP-001",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32992256",
+    "source_id": "185977c4b4416afe",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-04-17 16:42"
+  },
+  {
+    "id": "PP-OP-002",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_27706884",
+    "source_id": "159981696a1898c9",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2024-06-12 17:06"
+  },
+  {
+    "id": "PP-OP-003",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_26273718",
+    "source_id": "dfba4ec1b2b57564",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "民法典"
+    ],
+    "date": "2024-02-05 17:16"
+  },
+  {
+    "id": "PP-OP-004",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_16820482",
+    "source_id": "3b670b825d91d410",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "中国人民银行关于加强支付受理终端及相关业务管理的通知"
+    ],
+    "date": "2022-02-23 19:05"
+  },
+  {
+    "id": "PP-OP-005",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30860792",
+    "source_id": "ca6abfa2d799e763",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2025-05-22 18:15"
+  },
+  {
+    "id": "PP-OP-006",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30474442",
+    "source_id": "099fdc9618f3b98c",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "人脸识别技术应用安全管理办法",
+      "办法"
+    ],
+    "date": "2025-03-24 17:18"
+  },
+  {
+    "id": "PP-OP-007",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_26944010",
+    "source_id": "7ccc624393906411",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "最高人民法院关于适用<中华人民共和国民法典>婚姻家庭编的解释（二）（征求意见稿）",
+      "民法典",
+      "婚姻法",
+      "继承法"
+    ],
+    "date": "2024-04-07 17:34"
+  },
+  {
+    "id": "PP-OP-008",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_23042560",
+    "source_id": "1613d8bb597f8cf5",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2023-05-11 17:44"
+  },
+  {
+    "id": "PP-OP-009",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_28480964",
+    "source_id": "d1e0187adf24d817",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "关于审理食品药品惩罚性赔偿纠纷案件适用法律若干问题的解释",
+      "解释",
+      "食品安全法",
+      "消费者权益保护法"
+    ],
+    "date": "2024-08-21 17:33"
+  },
+  {
+    "id": "PP-OP-010",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_27481913",
+    "source_id": "880b063c90b7082f",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "计量法实施细则",
+      "行政处罚法",
+      "计量法"
+    ],
+    "date": "2024-05-23 18:23"
+  },
+  {
+    "id": "PP-OP-011",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_31991705",
+    "source_id": "65c5d8eaad20cb1e",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2025-11-18 18:17"
+  },
+  {
+    "id": "PP-OP-012",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30595017",
+    "source_id": "fab622fda5020671",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2025-04-08 17:12"
+  },
+  {
+    "id": "PP-OP-013",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_20278743",
+    "source_id": "10c898130c50bb27",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "上海市交通发展白皮书"
+    ],
+    "date": "2022-10-13 17:45"
+  },
+  {
+    "id": "PP-OP-014",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_33062384",
+    "source_id": "7f631176d205146d",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-04-27 17:09"
+  },
+  {
+    "id": "PP-OP-015",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30542957",
+    "source_id": "3f2ad488281cf224",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "公共安全视频图像信息系统管理条例",
+      "条例"
+    ],
+    "date": "2025-04-01 17:07"
+  },
+  {
+    "id": "PP-OP-016",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_29497177",
+    "source_id": "39de531b7b45da1d",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "民法典",
+      "民法通则"
+    ],
+    "date": "2024-11-29 17:52"
+  },
+  {
+    "id": "PP-OP-017",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32916569",
+    "source_id": "75fa7158ef3dbe7f",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-04-07 16:55"
+  },
+  {
+    "id": "PP-OP-018",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_14954354",
+    "source_id": "bafbee5c64219051",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2021-10-18 17:36"
+  },
+  {
+    "id": "PP-OP-019",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_19197799",
+    "source_id": "3a41f9be0f2efe1d",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "治安管理处罚法",
+      "中华人民共和国民法典",
+      "反跟踪骚扰法"
+    ],
+    "date": "2022-07-27 18:02"
+  },
+  {
+    "id": "PP-OP-020",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30809705",
+    "source_id": "578716d0e2ff2b57",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "深圳经济特区个人破产条例"
+    ],
+    "date": "2025-05-13 17:05"
+  },
+  {
+    "id": "PP-OP-021",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_33182534",
+    "source_id": "858329c52b581c31",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-05-15 17:14"
+  },
+  {
+    "id": "PP-OP-022",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32659760",
+    "source_id": "e828c0f3f9cc38f4",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-02-26 17:30"
+  },
+  {
+    "id": "PP-OP-023",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_21032660",
+    "source_id": "9500c337eed936b1",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "城市儿童友好空间建设导则（试行）",
+      "导则"
+    ],
+    "date": "2022-12-05 17:07"
+  },
+  {
+    "id": "PP-OP-024",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_17999447",
+    "source_id": "dff9cbcd81382886",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "政府工作报告"
+    ],
+    "date": "2022-05-09 17:56"
+  },
+  {
+    "id": "PP-OP-025",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_15270161",
+    "source_id": "a5ff6d210bbb702e",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2021-11-08 06:10"
+  },
+  {
+    "id": "PP-OP-026",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_16658565",
+    "source_id": "6d483418f30b8a2a",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "国家组织药品集中采购和使用试点方案"
+    ],
+    "date": "2022-02-11 17:51"
+  },
+  {
+    "id": "PP-OP-027",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_27285220",
+    "source_id": "cf2e6066fbf700d4",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [
+      "医院工作制度与人员岗位职责",
+      "医疗机构门诊质量管理暂行规定"
+    ],
+    "date": "2024-05-07 17:05"
+  },
+  {
+    "id": "PP-OP-028",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_19836637",
+    "source_id": "6d801e327433b526",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2022-09-09 18:29"
+  },
+  {
+    "id": "PP-OP-029",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_33043781",
+    "source_id": "694988bcb56172b5",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-04-24 16:56"
+  },
+  {
+    "id": "PP-OP-030",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_17556514",
+    "source_id": "9caf92c9c099ee8e",
+    "online_status": "fetched",
+    "title_match": true,
+    "body_match_ignoring_whitespace": true,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2022-04-11 17:32"
+  },
+  {
+    "id": "PP-OP-031",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_33106169",
+    "source_id": "905f0b6a26214b84",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-05-07 17:21"
+  },
+  {
+    "id": "PP-OP-032",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_19783938",
+    "source_id": "546d12225f1a711b",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "反家暴法",
+      "专项行动实施方案",
+      "公务员法",
+      "公职人员实施家庭暴力应承担哪些纪法责任",
+      "政务处分法"
+    ],
+    "date": "2022-09-06 17:52"
+  },
+  {
+    "id": "PP-OP-033",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_28360481",
+    "source_id": "2f059786db92d2a2",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "民法典·物权编",
+      "最高人民法院关于人民法院网络司法拍卖若干问题的规定"
+    ],
+    "date": "2024-08-09 17:26"
+  },
+  {
+    "id": "PP-OP-034",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_18242914",
+    "source_id": "75307c381d974e16",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2022-05-24 17:42"
+  },
+  {
+    "id": "PP-OP-035",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30416233",
+    "source_id": "4828e856a1a795bd",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "提振消费专项行动方案",
+      "方案"
+    ],
+    "date": "2025-03-17 17:06"
+  },
+  {
+    "id": "PP-OP-036",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_23406430",
+    "source_id": "71bc8b0407a5e511",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "个人信息保护法"
+    ],
+    "date": "2023-06-08 17:15"
+  },
+  {
+    "id": "PP-OP-037",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_28011548",
+    "source_id": "05458f94800b9e0f",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "互联网金融贷款催收业务指引",
+      "催收业务指引"
+    ],
+    "date": "2024-07-09 17:54"
+  },
+  {
+    "id": "PP-OP-038",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30730000",
+    "source_id": "e4bf481a4c244b81",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "决定",
+      "环境保护法",
+      "长江保护法",
+      "黄河保护法",
+      "大气污染防治法",
+      "水污染防治法"
+    ],
+    "date": "2025-04-27 18:21"
+  },
+  {
+    "id": "PP-OP-039",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_27224666",
+    "source_id": "f4c35aa5a0ed6314",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于办理减刑、假释案件审查财产性判项执行问题的规定",
+      "规定",
+      "刑法"
+    ],
+    "date": "2024-04-30 17:11"
+  },
+  {
+    "id": "PP-OP-040",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_22463702",
+    "source_id": "cbc755715030e6d2",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "饭店业信用等级评价规范",
+      "规范",
+      "反食品浪费法",
+      "粮食节约行动方案",
+      "餐饮分餐制服务指南",
+      "餐饮业供应链管理指南",
+      "外卖餐品信息描述规范",
+      "绿色餐饮经营与管理"
+    ],
+    "date": "2023-03-27 17:15"
+  },
+  {
+    "id": "PP-OP-041",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_31015340",
+    "source_id": "e4fcd3e6907da117",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "2024年全球电竞运动行业发展报告",
+      "报告",
+      "加快推进服务业扩大开放综合试点工作方案",
+      "关于支持游戏出海的若干措施",
+      "关于促进北京市游戏电竞行业高质量发展的支持办法（暂行）",
+      "上海市支持游戏电竞产业健康发展三年行动方案（2024-2026）",
+      "黑神话：悟空",
+      "王者荣耀",
+      "原神"
+    ],
+    "date": "2025-06-20 16:56"
+  },
+  {
+    "id": "PP-OP-042",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_20562060",
+    "source_id": "861082de5086b85c",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于开展完整社区建设试点工作的通知",
+      "关于印发“十四五”国家老龄事业发展和养老服务体系规划的通知"
+    ],
+    "date": "2022-11-02 17:00"
+  },
+  {
+    "id": "PP-OP-043",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_28530348",
+    "source_id": "72ab64ddfa14ddc2",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于坚决纠治部分地方基层搞“新形象工程”问题的工作提示",
+      "共产党员"
+    ],
+    "date": "2024-08-26 17:58"
+  },
+  {
+    "id": "PP-OP-044",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_26967263",
+    "source_id": "9c59e778ee7fa887",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2024-04-09 16:45"
+  },
+  {
+    "id": "PP-OP-045",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_18354974",
+    "source_id": "66679ea78e38c149",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2022-05-31 17:14"
+  },
+  {
+    "id": "PP-OP-046",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_17519700",
+    "source_id": "5de65142b3c56ad7",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于进一步强化金融支持防控新型冠状病毒感染肺炎疫情的通知"
+    ],
+    "date": "2022-04-08 18:12"
+  },
+  {
+    "id": "PP-OP-047",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_31624444",
+    "source_id": "d279c44b08733bb5",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于扩大服务消费的若干政策措施",
+      "提振消费专项行动方案"
+    ],
+    "date": "2025-09-17 17:07"
+  },
+  {
+    "id": "PP-OP-048",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_27534147",
+    "source_id": "d140ee00f0d84c34",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "新时代推动中部地区加快崛起的若干政策措施",
+      "防范化解金融风险问责规定（试行）",
+      "建设高标准市场体系行动方案",
+      "金融稳定法"
+    ],
+    "date": "2024-05-28 17:08"
+  },
+  {
+    "id": "PP-OP-049",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_31822705",
+    "source_id": "737e1ade3adc12d1",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2025-10-22 11:38"
+  },
+  {
+    "id": "PP-OP-050",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_31009275",
+    "source_id": "b6eea5edca29747f",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于进一步保障和改善民生 着力解决群众急难愁盼的意见"
+    ],
+    "date": "2025-06-19 17:01"
+  },
+  {
+    "id": "PP-OP-051",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_25898683",
+    "source_id": "76754a2d0a1c6245",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2024-01-04 17:14"
+  },
+  {
+    "id": "PP-OP-052",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32129950",
+    "source_id": "208478525b46f094",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于进一步深化税收征管改革的意见",
+      "微短剧行业依法纳税倡议书"
+    ],
+    "date": "2025-12-08 17:02"
+  },
+  {
+    "id": "PP-OP-053",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_19313992",
+    "source_id": "554663bff961caee",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于加强中小学幼儿园安全风险防控体系建设的意见",
+      "关于进一步加强校园安全防范工作的紧急通知"
+    ],
+    "date": "2022-08-04 17:49"
+  },
+  {
+    "id": "PP-OP-054",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30435852",
+    "source_id": "c0e2c24d09a79d6e",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2025-03-19 17:07"
+  },
+  {
+    "id": "PP-OP-055",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_15350069",
+    "source_id": "88f43fbdd7241198",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "中共中央关于党的百年奋斗重大成就和历史经验的决议",
+      "决议"
+    ],
+    "date": "2021-11-12 18:06"
+  },
+  {
+    "id": "PP-OP-056",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32063066",
+    "source_id": "d444e81a2da33146",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "四川省人口与计划生育条例"
+    ],
+    "date": "2025-11-28 17:05"
+  },
+  {
+    "id": "PP-OP-057",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32310359",
+    "source_id": "d97d468a0f332f3b",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "上海市加快打造国际一流营商环境行动方案（2026年）"
+    ],
+    "date": "2026-01-04 14:00"
+  },
+  {
+    "id": "PP-OP-058",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_33236651",
+    "source_id": "d250c70e30ca7e12",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "超龄劳动者基本权益保障暂行规定",
+      "超龄打工人：难以认定的工伤",
+      "“超龄打工人”站在零工十字路口"
+    ],
+    "date": "2026-05-26 18:04"
+  },
+  {
+    "id": "PP-OP-059",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_26479580",
+    "source_id": "3733bcdf0837e555",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2024-02-27 17:09"
+  },
+  {
+    "id": "PP-OP-060",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_29063773",
+    "source_id": "050e1314bf8a1b93",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2024-10-17 18:11"
+  },
+  {
+    "id": "PP-OP-061",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_27147303",
+    "source_id": "1033c821d29a604f",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "通知",
+      "关于减轻中小学教师负担进一步营造教育教学良好环境的若干意见",
+      "关于禁止向学校摊派与教育教学无关的“涨粉”“评比”“推销”等指令性任务的通知",
+      "深化党和国家机构改革方案"
+    ],
+    "date": "2024-04-24 17:19"
+  },
+  {
+    "id": "PP-OP-062",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_25292877",
+    "source_id": "1c59e4f3fca434dc",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于启动第一批公共领域车辆全面电动化先行区试点的通知"
+    ],
+    "date": "2023-11-14 17:41"
+  },
+  {
+    "id": "PP-OP-063",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_21147717",
+    "source_id": "8c5e77a67174d01e",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "新冠重点人群健康服务工作方案",
+      "关于进一步做好当前孕产妇和儿童健康管理与医疗服务保障工作的通知"
+    ],
+    "date": "2022-12-13 18:00"
+  },
+  {
+    "id": "PP-OP-064",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_27960712",
+    "source_id": "88cf27f2f90aa2a4",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "人工智能全球治理上海宣言",
+      "上海宣言",
+      "全球人工智能治理倡议"
+    ],
+    "date": "2024-07-04 18:48"
+  },
+  {
+    "id": "PP-OP-065",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_28257956",
+    "source_id": "59c73d02cef3d244",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "公平竞争审查条例"
+    ],
+    "date": "2024-07-31 17:29"
+  },
+  {
+    "id": "PP-OP-066",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_33503222",
+    "source_id": "03a52600e103364d",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "商标法"
+    ],
+    "date": "2026-07-02 17:14"
+  },
+  {
+    "id": "PP-OP-067",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_31859719",
+    "source_id": "e0ced5d42de587f6",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于进一步保障和改善民生 着力解决群众急难愁盼的意见"
+    ],
+    "date": "2025-10-31 16:58"
+  },
+  {
+    "id": "PP-OP-068",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_25938237",
+    "source_id": "9609f7e64d735f8a",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "繁花",
+      "爱情神话",
+      "爱情神话2",
+      "拼桌"
+    ],
+    "date": "2024-01-08 17:42"
+  },
+  {
+    "id": "PP-OP-069",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_31533631",
+    "source_id": "c941159b29995f9d",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2025-09-03 15:10"
+  },
+  {
+    "id": "PP-OP-070",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_19291625",
+    "source_id": "e4cd1db9b8793fef",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于印发促进房地产业平稳健康发展的实施意见的通知",
+      "关于发展共有产权住房的指导意见（征求意见稿）"
+    ],
+    "date": "2022-08-03 18:03"
+  },
+  {
+    "id": "PP-OP-071",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_17281811",
+    "source_id": "59d9f7b0200a8ee0",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2022-03-24 17:34"
+  },
+  {
+    "id": "PP-OP-072",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_18112721",
+    "source_id": "4be141701b648263",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "加力帮扶中小微企业纾困解难若干措施"
+    ],
+    "date": "2022-05-16 17:39"
+  },
+  {
+    "id": "PP-OP-073",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_20078346",
+    "source_id": "51b029995382e1de",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2022-09-27 17:34"
+  },
+  {
+    "id": "PP-OP-074",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30320468",
+    "source_id": "8266f9b140560b51",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2025-03-06 18:01"
+  },
+  {
+    "id": "PP-OP-075",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_21787472",
+    "source_id": "ad4e9d1d34f180d1",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "消费者权益保护法"
+    ],
+    "date": "2023-02-03 17:20"
+  },
+  {
+    "id": "PP-OP-076",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_28789549",
+    "source_id": "7ec0a77679d3dabc",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于对食品生产经营企业内部举报人举报实施奖励的公告",
+      "公告",
+      "市场监管领域重大违法行为举报奖励暂行办法"
+    ],
+    "date": "2024-09-19 17:05"
+  },
+  {
+    "id": "PP-OP-077",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_27851035",
+    "source_id": "56e5a099159ddf8c",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2024-06-25 17:46"
+  },
+  {
+    "id": "PP-OP-078",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_31769756",
+    "source_id": "d732cd25071ac643",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2025-10-13 16:51"
+  },
+  {
+    "id": "PP-OP-079",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_31785293",
+    "source_id": "b7b9bfe66343c4a1",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于治理价格无序竞争维护良好市场价格秩序的公告"
+    ],
+    "date": "2025-10-15 17:03"
+  },
+  {
+    "id": "PP-OP-080",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_25528489",
+    "source_id": "86465c7da5e7b6ba",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2023-12-04 17:12"
+  },
+  {
+    "id": "PP-OP-081",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32925945",
+    "source_id": "c6c4e0b3337427f1",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-04-08 17:23"
+  },
+  {
+    "id": "PP-OP-082",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_26843750",
+    "source_id": "84f7b8c0d669c757",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "关于加强助产服务管理的通知",
+      "通知"
+    ],
+    "date": "2024-03-28 17:05"
+  },
+  {
+    "id": "PP-OP-083",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32880398",
+    "source_id": "9e92144637bc6616",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "意见",
+      "关于做好2026年高校毕业生等青年就业工作的通知"
+    ],
+    "date": "2026-04-02 17:02"
+  },
+  {
+    "id": "PP-OP-084",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32195123",
+    "source_id": "95950e4ecbe8e5d9",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "全民阅读促进条例",
+      "条例"
+    ],
+    "date": "2025-12-17 17:01"
+  },
+  {
+    "id": "PP-OP-085",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30148828",
+    "source_id": "582fdeefe529b7c8",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "全国统一大市场建设指引（试行）"
+    ],
+    "date": "2025-02-13 17:51"
+  },
+  {
+    "id": "PP-OP-086",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32649765",
+    "source_id": "2e95078a39b587b0",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-02-24 17:18"
+  },
+  {
+    "id": "PP-OP-087",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_16152862",
+    "source_id": "2e772c60215ad259",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "中华人民共和国民法典",
+      "民法典",
+      "反映离婚冷静期制度实施以来存在的问题及对策建议"
+    ],
+    "date": "2022-01-05 17:15"
+  },
+  {
+    "id": "PP-OP-088",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_28974227",
+    "source_id": "2bee8a73b9fe5e72",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2024-10-09 17:58"
+  },
+  {
+    "id": "PP-OP-089",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_15496645",
+    "source_id": "8a0bc3f165531732",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "知识产权强国建设纲要（2021－2035年）"
+    ],
+    "date": "2021-11-22 17:36"
+  },
+  {
+    "id": "PP-OP-090",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32162128",
+    "source_id": "39324629b131902e",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2025-12-12 16:11"
+  },
+  {
+    "id": "PP-OP-091",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_22749273",
+    "source_id": "026ad600482d6552",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2023-04-18 18:01"
+  },
+  {
+    "id": "PP-OP-092",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_26576027",
+    "source_id": "0028f10bd430af19",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2024-03-06 18:27"
+  },
+  {
+    "id": "PP-OP-093",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32698598",
+    "source_id": "8435c4407844d641",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2026-03-04 17:21"
+  },
+  {
+    "id": "PP-OP-094",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_19882352",
+    "source_id": "25612d15fa6f858c",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2022-09-13 17:35"
+  },
+  {
+    "id": "PP-OP-095",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32582733",
+    "source_id": "634750c2f5be4b31",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "金石录"
+    ],
+    "date": "2026-02-11 16:03"
+  },
+  {
+    "id": "PP-OP-096",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_30879292",
+    "source_id": "5db933acbfaacf1e",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "共产党宣言"
+    ],
+    "date": "2025-05-26 17:11"
+  },
+  {
+    "id": "PP-OP-097",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_23313406",
+    "source_id": "d9acbcc87ba2f58f",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "民法典",
+      "个人信息保护法",
+      "网络安全法",
+      "刑法"
+    ],
+    "date": "2023-06-01 17:05"
+  },
+  {
+    "id": "PP-OP-098",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_23101940",
+    "source_id": "aee34c8a5bebc1a5",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2023-05-16 17:32"
+  },
+  {
+    "id": "PP-OP-099",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_26391616",
+    "source_id": "b837d26561eda97b",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [],
+    "date": "2024-02-19 18:21"
+  },
+  {
+    "id": "PP-OP-100",
+    "local_found": true,
+    "local_url": "https://www.thepaper.cn/newsDetail_forward_32423701",
+    "source_id": "20aafd71b7005514",
+    "online_status": "unusable",
+    "title_match": false,
+    "body_match_ignoring_whitespace": false,
+    "body_links": [],
+    "cited_documents": [
+      "国务院关于修改<全国年节及纪念日放假办法>的决定"
+    ],
+    "date": "2026-01-20 17:00"
+  }
+]

@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-051",
+  "method": "P2",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "a0b6bd444d30b780303c",
+  "permutation": [
+    1,
+    3,
+    0,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "安全教育与培训自查，确保假期安全",
+          "reason": "直接回应了治理寒假变相学科培训时确保学生安全的核心问题，与题目情境紧密相关。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确指出了安全自查、安全巡查和安全专项检查等具体措施，以及对学生进行安全教育，内容具体且有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了为何需要安全自查和巡查，以及安全教育的重要性，形成了合理的支持链。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E03中关于安全自查、巡查和专项检查的要求，事实依据准确且可靠。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了安全自查和巡查，但未详细说明可能存在的其他安全风险或限制条件，如不同地区安全标准的差异。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，措施和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "寒假前，各地需联合消防、救援等部门督促培训机构进行全面的安全自查自纠，确保营业期间每2小时开展不少于1次的安全巡查，并至少进行1次安全专项检查。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "家庭与学校合作，规划有益假期",
+          "reason": "回应了如何让孩子获得更有意义的假期的问题，与题目情境相关，但未直接涉及治理变相学科培训。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "提出了家庭与学校合作、社区建立支持网络等具体方向，但缺乏具体的行动方案或判断。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了合作模式的好处，但未详细说明如何确保活动的安全性和教育性。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E05中关于引导家长理性看待校外培训和社区支持的内容，事实依据可靠。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了合作模式的好处，但未讨论可能存在的合作障碍或限制条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，主张和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "通过倡议书、消费提醒、家访等方式，引导家长理性看待校外培训",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "智能监管与社区联动，杜绝违规培训",
+          "reason": "直接回应了治理寒假变相学科培训的问题，与题目情境紧密相关。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "提出了智能监控体系和社区举报热线等具体措施，内容具体且有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了为何需要智能监控和社区联动，形成了合理的支持链。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E01、E02和E05中的相关内容，但智能监控体系的具体技术细节未在材料中提及，部分依据缺口。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了智能监控和社区举报，但未详细说明可能存在的隐私保护或技术限制。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，措施和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "教育部要求各地教育部门联合相关部门，通过制定详细的工作方案和采取‘四不两直’、‘日查+夜查’等方式，全面排查和严查变相违规培训行为。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E01, PP-OP-051-E02"
+        },
+        {
+          "claim": "社区可设立举报热线，与教育部门形成联动机制",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "科技与文化融合，创新假期活动",
+          "reason": "回应了如何让孩子获得更有意义的假期的问题，与题目情境相关，但未直接涉及治理变相学科培训。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "提出了虚拟现实体验传统节日等具体活动，内容具体且有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了为何需要科技与文化融合的活动，但未详细说明如何实施这些活动。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E05中关于组织学生参与文化传承活动的内容，事实依据可靠。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到了科技与文化融合的活动，但未讨论可能存在的资源限制或技术门槛。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "教育部鼓励利用春节等传统佳节，组织学生参与文化传承活动",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"安全教育与培训自查，确保假期安全\",\n          \"reason\": \"直接回应了治理寒假变相学科培训时确保学生安全的核心问题，与题目情境紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出了安全自查、安全巡查和安全专项检查等具体措施，以及对学生进行安全教育，内容具体且有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了为何需要安全自查和巡查，以及安全教育的重要性，形成了合理的支持链。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E03中关于安全自查、巡查和专项检查的要求，事实依据准确且可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了安全自查和巡查，但未详细说明可能存在的其他安全风险或限制条件，如不同地区安全标准的差异。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，措施和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"寒假前，各地需联合消防、救援等部门督促培训机构进行全面的安全自查自纠，确保营业期间每2小时开展不少于1次的安全巡查，并至少进行1次安全专项检查。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"家庭与学校合作，规划有益假期\",\n          \"reason\": \"回应了如何让孩子获得更有意义的假期的问题，与题目情境相关，但未直接涉及治理变相学科培训。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"提出了家庭与学校合作、社区建立支持网络等具体方向，但缺乏具体的行动方案或判断。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了合作模式的好处，但未详细说明如何确保活动的安全性和教育性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E05中关于引导家长理性看待校外培训和社区支持的内容，事实依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了合作模式的好处，但未讨论可能存在的合作障碍或限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"通过倡议书、消费提醒、家访等方式，引导家长理性看待校外培训\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"智能监管与社区联动，杜绝违规培训\",\n          \"reason\": \"直接回应了治理寒假变相学科培训的问题，与题目情境紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"提出了智能监控体系和社区举报热线等具体措施，内容具体且有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了为何需要智能监控和社区联动，形成了合理的支持链。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E01、E02和E05中的相关内容，但智能监控体系的具体技术细节未在材料中提及，部分依据缺口。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了智能监控和社区举报，但未详细说明可能存在的隐私保护或技术限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，措施和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"教育部要求各地教育部门联合相关部门，通过制定详细的工作方案和采取‘四不两直’、‘日查+夜查’等方式，全面排查和严查变相违规培训行为。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E01, PP-OP-051-E02\"\n        },\n        {\n          \"claim\": \"社区可设立举报热线，与教育部门形成联动机制\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"科技与文化融合，创新假期活动\",\n          \"reason\": \"回应了如何让孩子获得更有意义的假期的问题，与题目情境相关，但未直接涉及治理变相学科培训。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"提出了虚拟现实体验传统节日等具体活动，内容具体且有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了为何需要科技与文化融合的活动，但未详细说明如何实施这些活动。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E05中关于组织学生参与文化传承活动的内容，事实依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到了科技与文化融合的活动，但未讨论可能存在的资源限制或技术门槛。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"教育部鼓励利用春节等传统佳节，组织学生参与文化传承活动\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2979,
+    "completion_tokens": 1644,
+    "request_seconds": 39.45971269719303,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

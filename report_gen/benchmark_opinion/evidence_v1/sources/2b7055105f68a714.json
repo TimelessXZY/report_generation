@@ -1,0 +1,39 @@
+{
+  "source_id": "2b7055105f68a714",
+  "requested_url": "https://wjw.jiangsu.gov.cn/art/2024/5/7/art_49499_11238006.html",
+  "fetched_at": "2026-11-30T21:01:20+0800",
+  "status": "unusable",
+  "final_url": "https://wjw.jiangsu.gov.cn/art/2024/5/7/art_49499_11238006.html",
+  "http_status": 403,
+  "sha256": "2312715b1914a7cc3a8e6cae0e2d0f0bf1e652faebf48c576d4d6bf5b2fd25c9",
+  "title": "",
+  "body_links": [
+    {
+      "label": "",
+      "url": "https://wjw.jiangsu.gov.cn/art/2024/5/7/art_49499_11238006.html"
+    },
+    {
+      "label": "",
+      "url": "https://wjw.jiangsu.gov.cn/art/2024/5/7/art_49499_11238006.html"
+    },
+    {
+      "label": "查看详情",
+      "url": "https://wjw.jiangsu.gov.cn/art/2024/5/7/art_49499_11238006.html"
+    },
+    {
+      "label": "反馈误报",
+      "url": "https://wjw.jiangsu.gov.cn/art/2024/5/7/art_49499_11238006.html"
+    }
+  ],
+  "text": "当前网址：\n客户端特征：\n拦截时间：\n本次事件ID\n如果您是网站管理员，请登录知道创宇云防御\n查看详情\n或者\n反馈误报\nclient:\n, server: c84a5e4, time:",
+  "paragraphs": [
+    {
+      "pid": 4,
+      "text": "如果您是网站管理员，请登录知道创宇云防御"
+    },
+    {
+      "pid": 9,
+      "text": ", server: c84a5e4, time:"
+    }
+  ]
+}

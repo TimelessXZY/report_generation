@@ -1,0 +1,14 @@
+{
+  "screened": 100,
+  "retained": 30,
+  "rejected": 70,
+  "reference_claims": 108,
+  "used_sources": 36,
+  "evidence_paragraphs": 165,
+  "min_input_characters": 320,
+  "median_input_characters": 1206.5,
+  "max_input_characters": 1594,
+  "max_paragraph_characters": 394,
+  "model_runs": 0,
+  "review_status": "assistant reviewed; independent human review pending"
+}

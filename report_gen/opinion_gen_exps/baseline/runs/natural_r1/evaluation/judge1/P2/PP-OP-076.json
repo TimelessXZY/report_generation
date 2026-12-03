@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-076",
+  "method": "P2",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "c1cf18c90626a78995e8",
+  "permutation": [
+    1,
+    0,
+    2,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化多渠道举报体系，确保信息传递的安全与高效",
+          "reason": "直接回应了如何让员工愿意发声的问题，聚焦于举报渠道的优化，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确提出了匿名热线、在线平台和实体举报箱等具体渠道，并强调安全与高效，内容具体且有辨识度。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了多渠道体系如何减少员工顾虑，支持了结论，但未展开渠道如何具体运作的细节。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据[PP-OP-076-E02]中市场监督管理部门指导企业建立多渠道举报体系的规定，支持充分且准确。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了渠道的保密性，但未明确说明不同渠道的适用场景或潜在限制，如匿名渠道可能带来的信息核实难度。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达简洁明了，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门应指导企业建立多渠道举报体系",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "实施定期食品安全培训，提升员工识别与报告能力",
+          "reason": "直接回应了如何让员工愿意发声的问题，通过提升能力间接促进举报，与题目相关。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体，说明了培训内容（识别与报告能力）和目的（理解重要性、积极参与），但未说明培训频率或形式。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了培训如何提升识别和报告能力，支持了结论，但未说明如何将识别能力转化为实际举报行为。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据[PP-OP-076-E06]中企业建立内部风险化解制度的要求，支持合理，但未直接提及培训。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "未考虑培训成本、员工参与度以及培训效果评估等限制条件，也未说明培训可能带来的其他影响。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "企业应结合“日管控、周排查、月调度”工作机制，建立食品质量安全风险内部化解制度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "设立专项奖励基金，即时奖励查证属实的举报",
+          "reason": "直接回应了如何让员工愿意发声的问题，聚焦于奖励机制，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体，提出了设立专项基金、即时奖励、物质和精神奖励等具体措施，内容具体且有辨识度。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了奖励如何激励员工，支持了结论，但未说明如何平衡奖励力度与财政承受能力。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据[PP-OP-076-E03]和[PP-OP-076-E04]中关于奖励机制的规定，支持充分且准确。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了奖励的即时性，但未明确说明奖励的金额范围、发放流程以及可能存在的滥用风险。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达简洁明了，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "对符合奖励条件的内部举报人应当予以奖励",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E03"
+        },
+        {
+          "claim": "可适当提高奖励标准",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "严格保护举报人隐私，防止任何形式的打击报复",
+          "reason": "直接回应了如何让员工愿意发声的问题，聚焦于保护举报人，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体，明确提出了保护个人信息、建立反打击报复政策等具体措施，内容具体且有辨识度。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了保护措施如何鼓励员工发声，支持了结论，但未展开说明如何具体执行反打击报复政策。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据[PP-OP-076-E05]中关于保护举报人隐私和反打击报复的明确规定，支持充分且准确。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了保护隐私和反打击报复的重要性，并说明保护措施是鼓励员工发声的基础，对关键条件和权衡处理充分。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达简洁明了，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门应当按照《办法》有关规定加强对内部举报人个人信息的保护",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E05"
+        },
+        {
+          "claim": "企业不得以解除、变更劳动合同或者其他方式对内部举报人进行打击报复",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化多渠道举报体系，确保信息传递的安全与高效\",\n          \"reason\": \"直接回应了如何让员工愿意发声的问题，聚焦于举报渠道的优化，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确提出了匿名热线、在线平台和实体举报箱等具体渠道，并强调安全与高效，内容具体且有辨识度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了多渠道体系如何减少员工顾虑，支持了结论，但未展开渠道如何具体运作的细节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据[PP-OP-076-E02]中市场监督管理部门指导企业建立多渠道举报体系的规定，支持充分且准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了渠道的保密性，但未明确说明不同渠道的适用场景或潜在限制，如匿名渠道可能带来的信息核实难度。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达简洁明了，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门应指导企业建立多渠道举报体系\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"实施定期食品安全培训，提升员工识别与报告能力\",\n          \"reason\": \"直接回应了如何让员工愿意发声的问题，通过提升能力间接促进举报，与题目相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体，说明了培训内容（识别与报告能力）和目的（理解重要性、积极参与），但未说明培训频率或形式。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了培训如何提升识别和报告能力，支持了结论，但未说明如何将识别能力转化为实际举报行为。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据[PP-OP-076-E06]中企业建立内部风险化解制度的要求，支持合理，但未直接提及培训。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"未考虑培训成本、员工参与度以及培训效果评估等限制条件，也未说明培训可能带来的其他影响。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚，结构紧凑，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"企业应结合“日管控、周排查、月调度”工作机制，建立食品质量安全风险内部化解制度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"设立专项奖励基金，即时奖励查证属实的举报\",\n          \"reason\": \"直接回应了如何让员工愿意发声的问题，聚焦于奖励机制，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体，提出了设立专项基金、即时奖励、物质和精神奖励等具体措施，内容具体且有辨识度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了奖励如何激励员工，支持了结论，但未说明如何平衡奖励力度与财政承受能力。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据[PP-OP-076-E03]和[PP-OP-076-E04]中关于奖励机制的规定，支持充分且准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了奖励的即时性，但未明确说明奖励的金额范围、发放流程以及可能存在的滥用风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达简洁明了，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"对符合奖励条件的内部举报人应当予以奖励\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E03\"\n        },\n        {\n          \"claim\": \"可适当提高奖励标准\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"严格保护举报人隐私，防止任何形式的打击报复\",\n          \"reason\": \"直接回应了如何让员工愿意发声的问题，聚焦于保护举报人，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体，明确提出了保护个人信息、建立反打击报复政策等具体措施，内容具体且有辨识度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了保护措施如何鼓励员工发声，支持了结论，但未展开说明如何具体执行反打击报复政策。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据[PP-OP-076-E05]中关于保护举报人隐私和反打击报复的明确规定，支持充分且准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了保护隐私和反打击报复的重要性，并说明保护措施是鼓励员工发声的基础，对关键条件和权衡处理充分。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达简洁明了，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门应当按照《办法》有关规定加强对内部举报人个人信息的保护\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E05\"\n        },\n        {\n          \"claim\": \"企业不得以解除、变更劳动合同或者其他方式对内部举报人进行打击报复\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3044,
+    "completion_tokens": 1762,
+    "request_seconds": 39.45459714811295,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

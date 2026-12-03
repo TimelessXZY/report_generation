@@ -1,0 +1,14 @@
+{
+  "version": "arggenbench-b5-t25-t26-adapted-v1",
+  "prompts": {
+    "IF": "You are an expert in argumentation theory. Compare which argument better fulfills the purpose and every requirement of the instruction (topic, stance, audience, style, strategy, key points). Ignore length. Do not let logical coherence, persuasiveness or clarity affect this judgment. Return pair_id, dimension, winner (A/B/tie), and a short specific reason.",
+    "Quality": "You are an expert in argumentation theory. Compare argument quality: logical coherence, persuasiveness, comprehensiveness of content coverage, clarity of language, and structure. Return pair_id, dimension, winner (A/B/tie), and a short specific reason."
+  },
+  "differences": [
+    "GPT-6 current assistant instead of GPT-4.1",
+    "A/B/tie JSON rather than Argument 1/2/Equally text",
+    "Public data has no separate requirements fields; use full original instruction",
+    "Current session is label-hidden evaluation, not isolated blinded evaluation"
+  ],
+  "source_pdf_sha256": "51f72fc44f27b9798d29609e8a6a6a0fa8704f93d82037c5fc0329dd21c96a08"
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+  "executable": "/home/admin2024/repos/xzy_ReportGenerate/.venv/bin/python",
+  "packages": {
+    "requests": "2.32.3",
+    "numpy": "1.24.3",
+    "torch": "2.5.1",
+    "sentence-transformers": "4.1.0",
+    "transformers": "4.56.2"
+  }
+}

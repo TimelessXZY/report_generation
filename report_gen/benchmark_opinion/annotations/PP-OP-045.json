@@ -1,0 +1,107 @@
+{
+  "id": "PP-OP-045",
+  "question": "疫情背景下组织高考，应怎样切实保障考生权益？",
+  "background": "2022年全国高考报名1193万人，除上海延期外统考即将举行，部分考生备考及返乡受疫情影响。",
+  "background_source_sids": [
+    1,
+    2,
+    9,
+    11,
+    14
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-045-C1",
+      "perspective": "精准帮扶",
+      "claim": "关爱应落实到考生具体困难，帮助滞留及困难群体应考尽考。",
+      "evidence_spans": [
+        {
+          "sid": 13,
+          "text": "对考生的关心关爱不能流于表面，要走近每一名考生，问问他们有什么实际难题需要解决。",
+          "start": 323,
+          "end": 363
+        },
+        {
+          "sid": 16,
+          "text": "要在严格执行防控政策的基础上，精准化解各个考生群体的困难，才能实现应考尽考。",
+          "start": 437,
+          "end": 475
+        },
+        {
+          "sid": 17,
+          "text": "国务院副总理孙春兰近日在检查高考准备工作时强调，一定要创造条件让考生考前返校得到老师的指导，帮助他们把身心调整到最佳状态；要为残疾考生等困难群体提供便利。",
+          "start": 475,
+          "end": 552
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-045-C2",
+      "perspective": "心理支持",
+      "claim": "备考支持还应包括心理疏导与人文关怀，帮助考生调整身心状态。",
+      "evidence_spans": [
+        {
+          "sid": 12,
+          "text": "正因如此，他们需要疏导，需要鼓励，也需要实打实的帮扶，让一束束光照进他们的心里。",
+          "start": 283,
+          "end": 323
+        },
+        {
+          "sid": 18,
+          "text": "在具体落实过程中，要切实为他们排忧解难，除了帮助考生学习备考外，还要加强心理疏导和人文关怀，最大程度帮助考生以稳健的心态发挥出最佳水平。",
+          "start": 552,
+          "end": 620
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-045-C3",
+      "perspective": "防疫组织",
+      "claim": "应配足人员物资和应急预案，兼顾考试正常进行与防止传播。",
+      "evidence_spans": [
+        {
+          "sid": 21,
+          "text": "疫情中的高考千头万绪，不能忙中出错。",
+          "start": 711,
+          "end": 729
+        },
+        {
+          "sid": 22,
+          "text": "从考务人员做好核酸检测，到配齐配足防疫人员和物资，再到设置应急预案等，一个都不能少。",
+          "start": 729,
+          "end": 771
+        },
+        {
+          "sid": 23,
+          "text": "不因疫情影响高考、不因高考引发疫情传播，这是底线要求。",
+          "start": 771,
+          "end": 798
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-045-C4",
+      "perspective": "考试公平",
+      "claim": "试卷安全、反作弊到录取各环节都需细致管理，疫情中也不能放松公平公正。",
+      "evidence_spans": [
+        {
+          "sid": 24,
+          "text": "公平公正和安全是高考工作的生命线，疫情之下也不能有丝毫松懈。",
+          "start": 798,
+          "end": 828
+        },
+        {
+          "sid": 25,
+          "text": "无论试卷运送、保管的安全保卫，还是开展打击作弊专项行动，乃至其后的阅卷、志愿填报、招生录取等工作，每一个环节都不能掉链子，每一步工作都必须细之又细。",
+          "start": 828,
+          "end": 902
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

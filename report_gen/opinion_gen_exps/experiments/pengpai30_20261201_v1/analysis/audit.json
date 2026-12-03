@@ -1,0 +1,127 @@
+{
+  "hash_checks": [
+    {
+      "file": "data/native_inputs.jsonl",
+      "match": true
+    },
+    {
+      "file": "data/EVIDENCE_README.md",
+      "match": true
+    },
+    {
+      "file": "data/gold.jsonl",
+      "match": true
+    },
+    {
+      "file": "data/screening_100.jsonl",
+      "match": true
+    },
+    {
+      "file": "data/inputs.jsonl",
+      "match": true
+    },
+    {
+      "file": "data/provenance.jsonl",
+      "match": true
+    },
+    {
+      "file": "data/source_manifest.json",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/llm_judge.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/fact_judge.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/payoff.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/metrics.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/roles.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/__init__.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/debate.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/persona.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/workflow.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/models.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/rag_context.py",
+      "match": true
+    },
+    {
+      "file": "source/project/modules/agentic_report/rhetoric.py",
+      "match": true
+    }
+  ],
+  "external_quote_flags": 819,
+  "all_frozen_hashes_match": true,
+  "call_counts": {
+    "generation/B2": {
+      "ok": 180,
+      "prompt_tokens": 190735,
+      "completion_tokens": 44714
+    },
+    "generation/Ours_v3": {
+      "ok": 12,
+      "prompt_tokens": 20637,
+      "completion_tokens": 5924
+    },
+    "generation/Ours_v2": {
+      "ok": 879,
+      "prompt_tokens": 1057894,
+      "completion_tokens": 260166
+    },
+    "generation/Ours_native": {
+      "ok": 692,
+      "prompt_tokens": 801716,
+      "completion_tokens": 233481
+    },
+    "generation/B0": {
+      "ok": 30,
+      "prompt_tokens": 27518,
+      "completion_tokens": 12301
+    },
+    "generation/B1": {
+      "ok": 328,
+      "prompt_tokens": 626971,
+      "completion_tokens": 270342
+    },
+    "evaluation/judge1": {
+      "ok": 157,
+      "prompt_tokens": 459582,
+      "completion_tokens": 328254
+    },
+    "evaluation/judge0": {
+      "ok": 156,
+      "prompt_tokens": 448733,
+      "completion_tokens": 282301
+    }
+  },
+  "native_internal_judge_default_paths": [],
+  "length_terminated_calls": [],
+  "transport_429_logged": 45
+}

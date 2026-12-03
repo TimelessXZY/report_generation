@@ -1,0 +1,80 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 4,
+        "evidence": [
+          "取消初三、高三年级以外的区域性或跨校统考",
+          "日常考试减少，并不意味着评价消失"
+        ],
+        "reason": "漏了一项次要信息：部分学校改为学校命题。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实均受草稿支持。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "2025年12月，教育部印发《关于进一步加强中小学日常考试管理的通知》"
+        ],
+        "reason": "前1-2句具体起笔，前20%清楚建立问题。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [],
+        "reason": "结构完整，层次分明，符合澎湃社论结构。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 4,
+        "evidence": [
+          "对学生而言，统考意味着成绩排名、学习压力",
+          "日常考试减少，并不意味着评价消失"
+        ],
+        "reason": "主要判断有依据，个别推导略短。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [],
+        "reason": "语言具体、清晰、理性，符合澎湃社论风格。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文风格、立场一致，无明显跳跃。"
+      },
+      "D8_ending": {
+        "score": 4,
+        "evidence": [
+          "只有让日常评价回到教学本身，才能真正减轻学生负担，也让教育评价回到应有的方向。"
+        ],
+        "reason": "自然收束，有实质方向但略常规。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "用词准确、句法自然、衔接顺畅。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [
+        "部分学校改为学校命题"
+      ],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 94,
+    "triggered_caps": [],
+    "final_total": 94,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "教育部要求减少日常考试频次，取消非毕业年级区域性或跨校统考，旨在减轻学生学业负担，需完善配套措施。",
+    "raw_total_reported_by_judge": 88,
+    "final_total_reported_by_judge": 88,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "Qwen/Qwen2.5-72B-Instruct",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_091"
+}

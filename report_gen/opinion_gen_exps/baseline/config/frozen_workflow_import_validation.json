@@ -1,0 +1,14 @@
+{
+  "project": {
+    "returncode": 0,
+    "workflow_path": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/experiments/pengpai30_20261201_v1/source/project/modules/agentic_report/workflow.py",
+    "expected_path": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/experiments/pengpai30_20261201_v1/source/project/modules/agentic_report/workflow.py",
+    "passed": true
+  },
+  "improved": {
+    "returncode": 0,
+    "workflow_path": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/experiments/pengpai30_20261201_v1/source/improved/modules/agentic_report/workflow.py",
+    "expected_path": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/experiments/pengpai30_20261201_v1/source/improved/modules/agentic_report/workflow.py",
+    "passed": true
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "PP-OP-041",
+  "question": "如何理解游戏出海和电竞产业发展对城市的多方面意义？",
+  "background": "2025年，多地发布支持游戏出海和电竞产业政策。全球电竞行业报告将上海列于城市影响力榜首。",
+  "background_source_sids": [
+    0,
+    3,
+    5,
+    6
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-041-C1",
+      "perspective": "数字贸易",
+      "claim": "游戏作为服务贸易具有拓展空间，可为城市经济带来新的增长动力。",
+      "evidence_spans": [
+        {
+          "sid": 12,
+          "text": "游戏创新、游戏出海已成为贸易发展的“必答题”，也是城市在数字时代的新动力所在。",
+          "start": 713,
+          "end": 752
+        },
+        {
+          "sid": 13,
+          "text": "——从行业营收上看，中国自主研发游戏海外收入在2024年达到185.57亿美元，同比增长13.39%。",
+          "start": 752,
+          "end": 803
+        },
+        {
+          "sid": 14,
+          "text": "在国际货物贸易摩擦加剧的背景下，游戏作为服务贸易有更多的突破空间，游戏正在激活数字贸易新动能，为城市经济注入新的增长极。",
+          "start": 803,
+          "end": 863
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-041-C2",
+      "perspective": "技术创新",
+      "claim": "电竞的技术需求可促进数字企业创新，并向工业仿真等领域输出技术。",
+      "evidence_spans": [
+        {
+          "sid": 15,
+          "text": "——从技术升级上看，电竞产业的技术需求（如AI对话、虚拟现实）正倒逼数字经济企业加速创新。",
+          "start": 863,
+          "end": 908
+        },
+        {
+          "sid": 16,
+          "text": "源于游戏行业的AIGC内容生成技术，已向工业仿真、数字孪生等领域输出，形成新质生产力。",
+          "start": 908,
+          "end": 951
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-041-C3",
+      "perspective": "文化传播",
+      "claim": "游戏中的中国文化元素能形成全球化叙事，增强中华文化国际影响力。",
+      "evidence_spans": [
+        {
+          "sid": 17,
+          "text": "——从文化输出上看，游戏出海让“中国风”吹向世界，不断增强中华文化国际影响力。",
+          "start": 951,
+          "end": 990
+        },
+        {
+          "sid": 18,
+          "text": "《黑神话：悟空》在全球掀起“东方美学”热潮，《王者荣耀》国际服引进了敦煌壁画、川剧变脸等元素，《原神》的“璃月地区”向世界演绎中国山水之美：中国游戏正在书写属于自己的全球化叙事。",
+          "start": 990,
+          "end": 1079
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-041-C4",
+      "perspective": "融合消费",
+      "claim": "赛事和线下体验空间能够带动消费及文旅商体展融合。",
+      "evidence_spans": [
+        {
+          "sid": 10,
+          "text": "去年，上海成为全球首个举办三大国际顶尖电竞赛事的城市，众多顶级电竞赛事正向上海聚集。",
+          "start": 590,
+          "end": 632
+        },
+        {
+          "sid": 11,
+          "text": "今年2月，黄浦世博园区内的上海KPL电竞中心正式对外开放，与“无畏竞技场”仅一墙之隔，共同打造线下沉浸式体验空间，电竞热潮正在带动全域消费、文旅商体展的融合发展。",
+          "start": 632,
+          "end": 713
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

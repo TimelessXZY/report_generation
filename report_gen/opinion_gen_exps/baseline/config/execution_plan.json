@@ -1,0 +1,22 @@
+{
+  "updated_at": "2026-12-01T11:45:45+0800",
+  "reason": "User explicitly requested no three repetitions",
+  "active_runs": [
+    "natural_r1"
+  ],
+  "cancelled_runs": [
+    "natural_r2",
+    "natural_r3"
+  ],
+  "methods": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "Ours_native",
+    "Ours_v2"
+  ],
+  "generation_total": 180,
+  "judgment_total": 360,
+  "frozen_config_note": "Historical repeats=3 in frozen experiment.json is superseded by this scheduling plan. Algorithm and inference settings unchanged."
+}

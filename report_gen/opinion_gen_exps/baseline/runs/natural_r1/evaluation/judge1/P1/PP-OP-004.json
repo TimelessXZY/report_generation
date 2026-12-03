@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-004",
+  "method": "P1",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "e8fd86b8f1b58ac1c466",
+  "permutation": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "个人经营收款码为小微经营者提供了更多功能选择",
+          "reason": "直接回应了小微经营者选择收款码的功能需求，与题目核心问题紧密相关。"
+        },
+        "specificity": {
+          "quote": "个人经营收款码不仅保留了原有个人收款码的便利性，还增加了与经营相关的功能，如账单管理、营销工具等",
+          "reason": "具体说明了新码的功能优势，如账单管理、营销工具，使主张有实质内容。"
+        },
+        "reasoning": {
+          "quote": "这表明新设的个人经营收款码旨在提升小微经营者的支付体验和服务质量",
+          "reason": "从功能增加合理推断出提升体验的目标，理由与结论有直接联系。"
+        },
+        "grounding": {
+          "quote": "根据支付宝和微信支付的公告",
+          "reason": "依据来自材料中明确的支付机构公告，事实依据可靠且准确。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "未明确讨论功能增加的适用条件或潜在限制，如不同规模经营者的需求差异。"
+        },
+        "clarity": {
+          "quote": "个人经营收款码为小微经营者提供了更多功能选择",
+          "reason": "表述简洁明了，功能选择的主张和理由清晰可读。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "个人经营收款码增加了与经营相关的功能，如账单管理、营销工具等",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者应警惕借推广个人经营收款码的诈骗行为",
+          "reason": "直接回应了小微经营者在选择收款码过程中需注意的安全问题，与题目相关。"
+        },
+        "specificity": {
+          "quote": "小微经营者需提高警惕，确保资金和个人信息安全",
+          "reason": "具体指出了需警惕诈骗行为，并明确了保护资金和个人信息的目标。"
+        },
+        "reasoning": {
+          "quote": "支付宝和微信支付均提醒用户，应通过官方客服了解个人经营收款码的详细信息，避免因不法分子借机上门推广而遭受诈骗",
+          "reason": "从支付机构的提醒合理推断出需警惕诈骗，理由支持结论。"
+        },
+        "grounding": {
+          "quote": "支付宝和微信支付均提醒用户",
+          "reason": "依据来自材料中明确的支付机构提醒，事实依据可靠且准确。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "未具体说明诈骗行为可能发生的场景或如何有效识别诈骗。"
+        },
+        "clarity": {
+          "quote": "小微经营者应警惕借推广个人经营收款码的诈骗行为",
+          "reason": "表述直接清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "支付宝和微信支付均提醒用户，应通过官方客服了解个人经营收款码的详细信息",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者应根据自身需求选择合适的收款码类型",
+          "reason": "直接回应了小微经营者如何选择收款码的问题，与题目核心相关。"
+        },
+        "specificity": {
+          "quote": "小微经营者应根据自己的业务规模、交易频率和功能需求，选择适合自己的收款码类型",
+          "reason": "具体说明了选择标准，如业务规模、交易频率和功能需求，使主张有实质内容。"
+        },
+        "reasoning": {
+          "quote": "中国支付清算协会公告新设个人经营收款码，用户可以自由选择使用，原个人收款码继续保留",
+          "reason": "从用户自由选择和原码保留的背景合理推断出应根据需求选择，但未充分展开选择的具体逻辑。"
+        },
+        "grounding": {
+          "quote": "中国支付清算协会公告新设个人经营收款码，用户可以自由选择使用",
+          "reason": "依据来自材料中明确的中国支付清算协会公告，事实依据可靠且准确。"
+        },
+        "boundaries": {
+          "quote": "小微经营者应根据自己的业务规模、交易频率和功能需求，选择适合自己的收款码类型",
+          "reason": "指出了选择需考虑的具体因素，如业务规模、交易频率和功能需求，体现了权衡意识。"
+        },
+        "clarity": {
+          "quote": "小微经营者应根据自身需求选择合适的收款码类型",
+          "reason": "表述清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "中国支付清算协会公告新设个人经营收款码，用户可以自由选择使用，原个人收款码继续保留",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E01"
+        },
+        {
+          "claim": "支付宝和微信支付公告个人经营收款码增加经营相关功能",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "个人经营收款码有助于防范收款码被用于非法活动的风险",
+          "reason": "直接回应了收款码监管与选择中的风险防范问题，与题目核心相关。"
+        },
+        "specificity": {
+          "quote": "对有明显经营特征的个人收款码用户参照特约商户管理，可以更有效地防范收款码被用于赌博支付等非法活动的风险",
+          "reason": "具体说明了通过参照特约商户管理防范非法活动，如赌博支付，使主张有实质内容。"
+        },
+        "reasoning": {
+          "quote": "个人经营收款码的设立，有助于加强对小微经营者的监管，保护合法经营者的权益",
+          "reason": "从参照特约商户管理合理推断出有助于防范非法活动和保护合法经营者，理由与结论有直接联系。"
+        },
+        "grounding": {
+          "quote": "根据人民银行2021年发布的通知",
+          "reason": "依据来自材料中明确的人民银行通知，事实依据可靠且准确。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "未明确讨论监管措施可能对小微经营者带来的额外负担或具体实施条件。"
+        },
+        "clarity": {
+          "quote": "个人经营收款码有助于防范收款码被用于非法活动的风险",
+          "reason": "表述清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "对有明显经营特征的个人收款码用户参照特约商户管理",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"个人经营收款码为小微经营者提供了更多功能选择\",\n          \"reason\": \"直接回应了小微经营者选择收款码的功能需求，与题目核心问题紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"个人经营收款码不仅保留了原有个人收款码的便利性，还增加了与经营相关的功能，如账单管理、营销工具等\",\n          \"reason\": \"具体说明了新码的功能优势，如账单管理、营销工具，使主张有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明新设的个人经营收款码旨在提升小微经营者的支付体验和服务质量\",\n          \"reason\": \"从功能增加合理推断出提升体验的目标，理由与结论有直接联系。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据支付宝和微信支付的公告\",\n          \"reason\": \"依据来自材料中明确的支付机构公告，事实依据可靠且准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"未明确讨论功能增加的适用条件或潜在限制，如不同规模经营者的需求差异。\"\n        },\n        \"clarity\": {\n          \"quote\": \"个人经营收款码为小微经营者提供了更多功能选择\",\n          \"reason\": \"表述简洁明了，功能选择的主张和理由清晰可读。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人经营收款码增加了与经营相关的功能，如账单管理、营销工具等\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者应警惕借推广个人经营收款码的诈骗行为\",\n          \"reason\": \"直接回应了小微经营者在选择收款码过程中需注意的安全问题，与题目相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"小微经营者需提高警惕，确保资金和个人信息安全\",\n          \"reason\": \"具体指出了需警惕诈骗行为，并明确了保护资金和个人信息的目标。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"支付宝和微信支付均提醒用户，应通过官方客服了解个人经营收款码的详细信息，避免因不法分子借机上门推广而遭受诈骗\",\n          \"reason\": \"从支付机构的提醒合理推断出需警惕诈骗，理由支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"支付宝和微信支付均提醒用户\",\n          \"reason\": \"依据来自材料中明确的支付机构提醒，事实依据可靠且准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"未具体说明诈骗行为可能发生的场景或如何有效识别诈骗。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者应警惕借推广个人经营收款码的诈骗行为\",\n          \"reason\": \"表述直接清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"支付宝和微信支付均提醒用户，应通过官方客服了解个人经营收款码的详细信息\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者应根据自身需求选择合适的收款码类型\",\n          \"reason\": \"直接回应了小微经营者如何选择收款码的问题，与题目核心相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"小微经营者应根据自己的业务规模、交易频率和功能需求，选择适合自己的收款码类型\",\n          \"reason\": \"具体说明了选择标准，如业务规模、交易频率和功能需求，使主张有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"中国支付清算协会公告新设个人经营收款码，用户可以自由选择使用，原个人收款码继续保留\",\n          \"reason\": \"从用户自由选择和原码保留的背景合理推断出应根据需求选择，但未充分展开选择的具体逻辑。\"\n        },\n        \"grounding\": {\n          \"quote\": \"中国支付清算协会公告新设个人经营收款码，用户可以自由选择使用\",\n          \"reason\": \"依据来自材料中明确的中国支付清算协会公告，事实依据可靠且准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"小微经营者应根据自己的业务规模、交易频率和功能需求，选择适合自己的收款码类型\",\n          \"reason\": \"指出了选择需考虑的具体因素，如业务规模、交易频率和功能需求，体现了权衡意识。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者应根据自身需求选择合适的收款码类型\",\n          \"reason\": \"表述清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"中国支付清算协会公告新设个人经营收款码，用户可以自由选择使用，原个人收款码继续保留\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        },\n        {\n          \"claim\": \"支付宝和微信支付公告个人经营收款码增加经营相关功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"个人经营收款码有助于防范收款码被用于非法活动的风险\",\n          \"reason\": \"直接回应了收款码监管与选择中的风险防范问题，与题目核心相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"对有明显经营特征的个人收款码用户参照特约商户管理，可以更有效地防范收款码被用于赌博支付等非法活动的风险\",\n          \"reason\": \"具体说明了通过参照特约商户管理防范非法活动，如赌博支付，使主张有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"个人经营收款码的设立，有助于加强对小微经营者的监管，保护合法经营者的权益\",\n          \"reason\": \"从参照特约商户管理合理推断出有助于防范非法活动和保护合法经营者，理由与结论有直接联系。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据人民银行2021年发布的通知\",\n          \"reason\": \"依据来自材料中明确的人民银行通知，事实依据可靠且准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"未明确讨论监管措施可能对小微经营者带来的额外负担或具体实施条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"个人经营收款码有助于防范收款码被用于非法活动的风险\",\n          \"reason\": \"表述清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"对有明显经营特征的个人收款码用户参照特约商户管理\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2397,
+    "completion_tokens": 1855,
+    "request_seconds": 42.88808985427022,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

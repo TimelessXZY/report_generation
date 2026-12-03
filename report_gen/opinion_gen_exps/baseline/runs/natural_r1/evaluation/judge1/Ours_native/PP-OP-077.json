@@ -1,0 +1,229 @@
+{
+  "id": "PP-OP-077",
+  "method": "Ours_native",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "0d2603c741cb895e5846",
+  "permutation": [
+    3,
+    0,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 2,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "跨国犯罪网络的适应性需国际合作应对",
+          "reason": "观点直接回应了新型成瘾物质伪装为日常产品的风险，并指出需要国际合作应对，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "跨国犯罪网络的适应性和创新性",
+          "reason": "明确指出了新型成瘾物质伪装的背景是跨国犯罪网络的适应性和创新性，但未具体说明如何应对。"
+        },
+        "reasoning": {
+          "quote": "仅靠一国之力难以有效遏制，需要加强国际间的合作与信息共享",
+          "reason": "给出了合理的支持链，解释了为什么需要国际合作，但未展开具体合作机制。"
+        },
+        "grounding": {
+          "quote": "根据国际刑警组织2023年的报告",
+          "reason": "引用了国际刑警组织的报告作为依据，但具体案例和数据支持尚需进一步研究，依据缺口较大。"
+        },
+        "boundaries": {
+          "quote": "需要加强国际间的合作与信息共享",
+          "reason": "指出了国际合作的重要性，但未具体说明合作的具体形式和实施步骤，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "跨国犯罪网络的适应性和创新性",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "跨国犯罪网络在新型成瘾物质的伪装和流通中扮演了重要角色",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 2,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制度约束需强化以应对新型成瘾物质",
+          "reason": "观点直接回应了新型成瘾物质的风险，并指出需要强化制度约束，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "应进一步强化相关法律法规，例如提高非法销售笑气的刑罚力度，增加对违法企业的罚款金额",
+          "reason": "给出了准确、有辨识度的实质判断，关键对象和机制/条件交代到位，具体说明了如何强化制度约束。"
+        },
+        "reasoning": {
+          "quote": "根据国家禁毒委员会2022年的数据，近年来笑气的非法销售案件数量显著上升",
+          "reason": "给出了合理的支持链，解释了为什么需要强化制度约束，但未展开具体效果验证。"
+        },
+        "grounding": {
+          "quote": "根据国家禁毒委员会2022年的数据",
+          "reason": "引用了国家禁毒委员会的数据作为依据，但具体数据未在材料中提供，依据缺口较大。"
+        },
+        "boundaries": {
+          "quote": "提高刑罚力度和罚款金额的效果需要通过试点项目和后续评估来验证",
+          "reason": "指出了强化制度约束的必要性，但未具体说明如何验证效果，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "制度约束需强化以应对新型成瘾物质",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气在2015年已被列入危险化学品目录",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        },
+        {
+          "claim": "近年来笑气的非法销售案件数量显著上升",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "禁毒监管应避免对合法化学品产业造成过度冲击",
+          "reason": "观点直接回应了新型成瘾物质的风险，并指出禁毒监管应避免对合法化学品产业造成过度冲击，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "通过风险评估和分类管理，确保监管措施既有效又合理",
+          "reason": "给出了准确、有辨识度的实质判断，关键对象和机制/条件交代到位，具体说明了如何避免过度冲击。"
+        },
+        "reasoning": {
+          "quote": "过度监管可能导致合法企业面临不必要的经营障碍，影响其正常运作和市场竞争力",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "一氧化二氮（笑气）被列入危险化学品目录，但其在食品、医疗等行业有合法用途",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "禁毒工作应精准施策，例如通过风险评估和分类管理",
+          "reason": "说清条件/代价如何影响判断或措施范围，能兼顾重要利益关系。"
+        },
+        "clarity": {
+          "quote": "禁毒监管应避免对合法化学品产业造成过度冲击",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一氧化二氮（笑气）被列入危险化学品目录",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        },
+        {
+          "claim": "笑气在食品、医疗等行业有合法用途",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 2,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "路径依赖导致监管滞后需打破",
+          "reason": "观点直接回应了新型成瘾物质的风险，并指出需要打破路径依赖，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "需打破这种路径依赖，及时更新监管措施，例如建立快速反应机制",
+          "reason": "明确说明了如何打破路径依赖，但未具体说明如何建立快速反应机制。"
+        },
+        "reasoning": {
+          "quote": "犯罪分子利用了制度和监管的路径依赖，导致监管滞后",
+          "reason": "给出了合理的支持链，解释了为什么需要打破路径依赖，但未展开具体路径依赖的表现。"
+        },
+        "grounding": {
+          "quote": "根据国家药品监督管理局2023年的报告",
+          "reason": "引用了国家药品监督管理局的报告作为依据，但具体报告内容未在材料中提供，依据缺口较大。"
+        },
+        "boundaries": {
+          "quote": "需打破这种路径依赖，及时更新监管措施",
+          "reason": "指出了打破路径依赖的必要性，但未具体说明如何更新监管措施，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "路径依赖导致监管滞后需打破",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一氧化二氮（笑气）被包装成吸气球、奶油气弹",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        },
+        {
+          "claim": "这种伪装趋势在多个地区已呈现普遍性",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 2,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"跨国犯罪网络的适应性需国际合作应对\",\n          \"reason\": \"观点直接回应了新型成瘾物质伪装为日常产品的风险，并指出需要国际合作应对，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"跨国犯罪网络的适应性和创新性\",\n          \"reason\": \"明确指出了新型成瘾物质伪装的背景是跨国犯罪网络的适应性和创新性，但未具体说明如何应对。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"仅靠一国之力难以有效遏制，需要加强国际间的合作与信息共享\",\n          \"reason\": \"给出了合理的支持链，解释了为什么需要国际合作，但未展开具体合作机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据国际刑警组织2023年的报告\",\n          \"reason\": \"引用了国际刑警组织的报告作为依据，但具体案例和数据支持尚需进一步研究，依据缺口较大。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需要加强国际间的合作与信息共享\",\n          \"reason\": \"指出了国际合作的重要性，但未具体说明合作的具体形式和实施步骤，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"跨国犯罪网络的适应性和创新性\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"跨国犯罪网络在新型成瘾物质的伪装和流通中扮演了重要角色\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 2,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制度约束需强化以应对新型成瘾物质\",\n          \"reason\": \"观点直接回应了新型成瘾物质的风险，并指出需要强化制度约束，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"应进一步强化相关法律法规，例如提高非法销售笑气的刑罚力度，增加对违法企业的罚款金额\",\n          \"reason\": \"给出了准确、有辨识度的实质判断，关键对象和机制/条件交代到位，具体说明了如何强化制度约束。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据国家禁毒委员会2022年的数据，近年来笑气的非法销售案件数量显著上升\",\n          \"reason\": \"给出了合理的支持链，解释了为什么需要强化制度约束，但未展开具体效果验证。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据国家禁毒委员会2022年的数据\",\n          \"reason\": \"引用了国家禁毒委员会的数据作为依据，但具体数据未在材料中提供，依据缺口较大。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提高刑罚力度和罚款金额的效果需要通过试点项目和后续评估来验证\",\n          \"reason\": \"指出了强化制度约束的必要性，但未具体说明如何验证效果，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"制度约束需强化以应对新型成瘾物质\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气在2015年已被列入危险化学品目录\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        },\n        {\n          \"claim\": \"近年来笑气的非法销售案件数量显著上升\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"禁毒监管应避免对合法化学品产业造成过度冲击\",\n          \"reason\": \"观点直接回应了新型成瘾物质的风险，并指出禁毒监管应避免对合法化学品产业造成过度冲击，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过风险评估和分类管理，确保监管措施既有效又合理\",\n          \"reason\": \"给出了准确、有辨识度的实质判断，关键对象和机制/条件交代到位，具体说明了如何避免过度冲击。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"过度监管可能导致合法企业面临不必要的经营障碍，影响其正常运作和市场竞争力\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"一氧化二氮（笑气）被列入危险化学品目录，但其在食品、医疗等行业有合法用途\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"禁毒工作应精准施策，例如通过风险评估和分类管理\",\n          \"reason\": \"说清条件/代价如何影响判断或措施范围，能兼顾重要利益关系。\"\n        },\n        \"clarity\": {\n          \"quote\": \"禁毒监管应避免对合法化学品产业造成过度冲击\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一氧化二氮（笑气）被列入危险化学品目录\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        },\n        {\n          \"claim\": \"笑气在食品、医疗等行业有合法用途\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 2,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"路径依赖导致监管滞后需打破\",\n          \"reason\": \"观点直接回应了新型成瘾物质的风险，并指出需要打破路径依赖，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"需打破这种路径依赖，及时更新监管措施，例如建立快速反应机制\",\n          \"reason\": \"明确说明了如何打破路径依赖，但未具体说明如何建立快速反应机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"犯罪分子利用了制度和监管的路径依赖，导致监管滞后\",\n          \"reason\": \"给出了合理的支持链，解释了为什么需要打破路径依赖，但未展开具体路径依赖的表现。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据国家药品监督管理局2023年的报告\",\n          \"reason\": \"引用了国家药品监督管理局的报告作为依据，但具体报告内容未在材料中提供，依据缺口较大。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需打破这种路径依赖，及时更新监管措施\",\n          \"reason\": \"指出了打破路径依赖的必要性，但未具体说明如何更新监管措施，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"路径依赖导致监管滞后需打破\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一氧化二氮（笑气）被包装成吸气球、奶油气弹\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        },\n        {\n          \"claim\": \"这种伪装趋势在多个地区已呈现普遍性\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2895,
+    "completion_tokens": 1990,
+    "request_seconds": 45.66212806478143,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

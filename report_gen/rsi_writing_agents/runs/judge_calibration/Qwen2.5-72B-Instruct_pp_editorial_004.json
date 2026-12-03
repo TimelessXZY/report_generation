@@ -1,0 +1,84 @@
+{
+  "dimensions": {
+    "D1_content_coverage": {
+      "score": 4,
+      "evidence": [
+        "11月15日9时30分许，北京证券交易所鸣钟开市。",
+        "开市首日，10只新股开盘上涨并触发临时停牌。"
+      ],
+      "reason": "漏掉了证监会主席易会满的直接引语。"
+    },
+    "D2_factual_grounding": {
+      "score": 5,
+      "evidence": [
+        "11月15日9时30分许，北京证券交易所鸣钟开市。",
+        "开市首日，10只新股开盘上涨并触发临时停牌。"
+      ],
+      "reason": "所有具体事实均受草稿支持。"
+    },
+    "D3_opening_and_focus": {
+      "score": 5,
+      "evidence": [
+        "11月15日9时30分许，北京证券交易所鸣钟开市。"
+      ],
+      "reason": "前1-2句具体起笔，前20%清楚建立问题。"
+    },
+    "D4_editorial_structure": {
+      "score": 5,
+      "evidence": [
+        "北交所开市是一个新的起点。",
+        "把制度优势转化为市场功能，把监管规范转化为企业信心，把投资者保护落实到日常运行之中。"
+      ],
+      "reason": "结构完整，层次分明，符合澎湃社论结构。"
+    },
+    "D5_reasoning_and_evidence": {
+      "score": 4,
+      "evidence": [
+        "这些特征提示人们，北交所的服务对象并非一般意义上的大公司或传统行业。",
+        "北交所需要在提高信息披露质量的同时，兼顾降低相关主体成本。"
+      ],
+      "reason": "主要判断有依据，个别推导略短。"
+    },
+    "D6_pengpai_register": {
+      "score": 5,
+      "evidence": [
+        "资本市场服务中小企业，不只是为企业提供融资通道，更是在支持一批处于成长阶段、具有创新潜力的企业跨越规模、治理和合规能力的瓶颈。"
+      ],
+      "reason": "语言具体、清晰、理性，符合澎湃社论语体。"
+    },
+    "D7_intra_article_consistency": {
+      "score": 5,
+      "evidence": [],
+      "reason": "全文风格、立场一致，无明显跳跃。"
+    },
+    "D8_ending": {
+      "score": 4,
+      "evidence": [
+        "北交所开市是一个新的起点。",
+        "把制度优势转化为市场功能，把监管规范转化为企业信心，把投资者保护落实到日常运行之中。"
+      ],
+      "reason": "自然收束，有实质方向但略常规。"
+    },
+    "D9_language_quality": {
+      "score": 5,
+      "evidence": [],
+      "reason": "用词准确，句法自然，衔接顺畅。"
+    }
+  },
+  "diagnostics": {
+    "omitted_points": [
+      "证监会主席易会满的直接引语"
+    ],
+    "unsupported_claims": [],
+    "style_breaks": [],
+    "hard_cliches": []
+  },
+  "raw_total": 94,
+  "triggered_caps": [],
+  "final_total": 94,
+  "verdict": "EXCELLENT",
+  "one_sentence_summary": "北交所开市，服务创新型中小企业，需在制度建设上兼顾信息披露质量与成本控制。",
+  "raw_total_reported_by_judge": 88,
+  "final_total_reported_by_judge": 88,
+  "verdict_reported_by_judge": "EXCELLENT"
+}

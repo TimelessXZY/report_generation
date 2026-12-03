@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-026",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "2c26a79cfd967973a6f5",
+  "permutation": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购扩围需建立多层次的监督机制",
+          "reason": "直接回应了药品集中采购扩围的问题，主张围绕监督机制展开。"
+        },
+        "specificity": {
+          "quote": "建立多层次的监督机制，包括药监部门的全覆盖监督检查、医疗机构的反馈机制以及社会公众的监督",
+          "reason": "主张具体，提出了多层次监督的具体内容。"
+        },
+        "reasoning": {
+          "quote": "现有的监督机制在一定程度上能够确保药品的稳定供应，但还需建立多层次的监督机制",
+          "reason": "理由合理，解释了为什么需要多层次的监督机制。"
+        },
+        "grounding": {
+          "quote": "医保局组织中标企业每月报送集采药品的生产、销售和库存数据，动态掌握供应情况",
+          "reason": "依据材料中的事实支持主张。"
+        },
+        "boundaries": {
+          "quote": "还需建立多层次的监督机制",
+          "reason": "指出了监督机制的扩展需求，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "药品集中采购扩围需建立多层次的监督机制",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "医保局组织中标企业每月报送集采药品的生产、销售和库存数据",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购扩围将影响药企的盈利模式和产品策略并需采取应对措施",
+          "reason": "直接回应了药品集中采购扩围对药企的影响问题。"
+        },
+        "specificity": {
+          "quote": "药企需要调整其成本结构和定价策略，以适应新的市场环境",
+          "reason": "主张具体，提出了药企需要采取的具体措施。"
+        },
+        "reasoning": {
+          "quote": "药品集中采购扩围可能导致药品价格大幅下降，从而影响药企的盈利模式",
+          "reason": "理由合理，解释了价格下降对药企的影响。"
+        },
+        "grounding": {
+          "quote": "已开展的六批药品集采覆盖234种药品，平均价格降幅达到53%",
+          "reason": "依据材料中的事实支持主张。"
+        },
+        "boundaries": {
+          "quote": "长期来看，药企可能会减少对低利润产品的投资，转而聚焦高利润或创新产品",
+          "reason": "指出了可能的长期影响，但未深入讨论短期或中期的权衡。"
+        },
+        "clarity": {
+          "quote": "药品集中采购扩围将影响药企的盈利模式和产品策略并需采取应对措施",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "已开展的六批药品集采覆盖234种药品，平均价格降幅达到53%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购扩围将通过具体机制降低药品价格并解决供应问题",
+          "reason": "准确抓住了问题的核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "按品种竞争格局设置带量比例和协议期，以及采购需求由医疗机构依据历史使用和实际需求申报",
+          "reason": "主张具体，解释了价格下降的具体机制。"
+        },
+        "reasoning": {
+          "quote": "药品集中采购机制在降低药品价格方面具有显著效果",
+          "reason": "推理严密，关键假设合理。"
+        },
+        "grounding": {
+          "quote": "已开展的六批药品集采覆盖234种药品，平均价格降幅达到53%",
+          "reason": "依据使用准确且克制，事实与主张充分匹配。"
+        },
+        "boundaries": {
+          "quote": "医保局将通过组织中标企业每月报送集采药品的生产、销售和库存数据，动态掌握供应情况",
+          "reason": "指出了解决供应问题的具体措施，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "药品集中采购扩围将通过具体机制降低药品价格并解决供应问题",
+          "reason": "表达准确简洁，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "已开展的六批药品集采覆盖234种药品，平均价格降幅达到53%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E01"
+        },
+        {
+          "claim": "医保局将通过组织中标企业每月报送集采药品的生产、销售和库存数据，动态掌握供应情况",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购扩围需保障临床用药的合理性",
+          "reason": "直接回应了药品集中采购扩围对临床用药的影响问题。"
+        },
+        "specificity": {
+          "quote": "确保医疗机构能够根据患者的实际需求合理选择药品",
+          "reason": "主张明确，但具体措施较少。"
+        },
+        "reasoning": {
+          "quote": "药品集中采购扩围在降低成本的同时，还需确保医疗机构能够根据患者的实际需求合理选择药品",
+          "reason": "理由合理，但推理环节较少。"
+        },
+        "grounding": {
+          "quote": "医保局明确表示不赞成要求先用完中选产品才能使用其他产品的机械做法",
+          "reason": "依据材料中的事实支持主张。"
+        },
+        "boundaries": {
+          "quote": "避免一刀切的做法影响医疗质量",
+          "reason": "指出了可能的负面影响，但未深入讨论具体条件或权衡。"
+        },
+        "clarity": {
+          "quote": "药品集中采购扩围需保障临床用药的合理性",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "医保局明确表示不赞成要求先用完中选产品才能使用其他产品的机械做法",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E06"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购扩围需建立多层次的监督机制\",\n          \"reason\": \"直接回应了药品集中采购扩围的问题，主张围绕监督机制展开。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立多层次的监督机制，包括药监部门的全覆盖监督检查、医疗机构的反馈机制以及社会公众的监督\",\n          \"reason\": \"主张具体，提出了多层次监督的具体内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"现有的监督机制在一定程度上能够确保药品的稳定供应，但还需建立多层次的监督机制\",\n          \"reason\": \"理由合理，解释了为什么需要多层次的监督机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"医保局组织中标企业每月报送集采药品的生产、销售和库存数据，动态掌握供应情况\",\n          \"reason\": \"依据材料中的事实支持主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"还需建立多层次的监督机制\",\n          \"reason\": \"指出了监督机制的扩展需求，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购扩围需建立多层次的监督机制\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"医保局组织中标企业每月报送集采药品的生产、销售和库存数据\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购扩围将影响药企的盈利模式和产品策略并需采取应对措施\",\n          \"reason\": \"直接回应了药品集中采购扩围对药企的影响问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"药企需要调整其成本结构和定价策略，以适应新的市场环境\",\n          \"reason\": \"主张具体，提出了药企需要采取的具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"药品集中采购扩围可能导致药品价格大幅下降，从而影响药企的盈利模式\",\n          \"reason\": \"理由合理，解释了价格下降对药企的影响。\"\n        },\n        \"grounding\": {\n          \"quote\": \"已开展的六批药品集采覆盖234种药品，平均价格降幅达到53%\",\n          \"reason\": \"依据材料中的事实支持主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"长期来看，药企可能会减少对低利润产品的投资，转而聚焦高利润或创新产品\",\n          \"reason\": \"指出了可能的长期影响，但未深入讨论短期或中期的权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购扩围将影响药企的盈利模式和产品策略并需采取应对措施\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"已开展的六批药品集采覆盖234种药品，平均价格降幅达到53%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购扩围将通过具体机制降低药品价格并解决供应问题\",\n          \"reason\": \"准确抓住了问题的核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"按品种竞争格局设置带量比例和协议期，以及采购需求由医疗机构依据历史使用和实际需求申报\",\n          \"reason\": \"主张具体，解释了价格下降的具体机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"药品集中采购机制在降低药品价格方面具有显著效果\",\n          \"reason\": \"推理严密，关键假设合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"已开展的六批药品集采覆盖234种药品，平均价格降幅达到53%\",\n          \"reason\": \"依据使用准确且克制，事实与主张充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"医保局将通过组织中标企业每月报送集采药品的生产、销售和库存数据，动态掌握供应情况\",\n          \"reason\": \"指出了解决供应问题的具体措施，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购扩围将通过具体机制降低药品价格并解决供应问题\",\n          \"reason\": \"表达准确简洁，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"已开展的六批药品集采覆盖234种药品，平均价格降幅达到53%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E01\"\n        },\n        {\n          \"claim\": \"医保局将通过组织中标企业每月报送集采药品的生产、销售和库存数据，动态掌握供应情况\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购扩围需保障临床用药的合理性\",\n          \"reason\": \"直接回应了药品集中采购扩围对临床用药的影响问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"确保医疗机构能够根据患者的实际需求合理选择药品\",\n          \"reason\": \"主张明确，但具体措施较少。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"药品集中采购扩围在降低成本的同时，还需确保医疗机构能够根据患者的实际需求合理选择药品\",\n          \"reason\": \"理由合理，但推理环节较少。\"\n        },\n        \"grounding\": {\n          \"quote\": \"医保局明确表示不赞成要求先用完中选产品才能使用其他产品的机械做法\",\n          \"reason\": \"依据材料中的事实支持主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"避免一刀切的做法影响医疗质量\",\n          \"reason\": \"指出了可能的负面影响，但未深入讨论具体条件或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购扩围需保障临床用药的合理性\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"医保局明确表示不赞成要求先用完中选产品才能使用其他产品的机械做法\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E06\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2800,
+    "completion_tokens": 1793,
+    "request_seconds": 86.3359446208924,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

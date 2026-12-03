@@ -1,0 +1,51 @@
+{
+  "id": "PP-OP-061",
+  "method": "Ours_v3",
+  "split": "dev",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "整合社会事务需评估方案科学性与可行性",
+      "reasoning": "《通知》要求对社会事务进校园的具体方案进行审核，并可根据工作实际进行整合。为确保整合方案的科学性和可行性，需要对方案进行实际审核和评估，解决不同事务之间的协调问题。这有助于提升进校园活动的质量，减少形式主义。",
+      "evidence_ids": [
+        "PP-OP-061-E02",
+        "PP-OP-061-E04"
+      ]
+    },
+    {
+      "claim": "准入标准需建立科学评估体系",
+      "reasoning": "《通知》提出系统摸排社会事务进校园情况，制定准入标准。为确保准入标准的科学合理性，需要建立科学的评估体系，确保标准的有效筛选功能。这有助于筛选出真正有助于教育教学的社会事务，减轻教师负担。",
+      "evidence_ids": [
+        "PP-OP-061-E02",
+        "PP-OP-061-E04"
+      ]
+    },
+    {
+      "claim": "审批报备制度需明确流程与监督机制",
+      "reasoning": "《通知》明确要求建立社会事务进校园审批报备制度，严控省、市、县三级社会事务进校园总量，并建立白名单向社会公布。为确保这一制度的严格执行和透明度，需要明确审批流程和审批机构的设置，加强监督和问责机制。这有助于减少随意进入校园的社会事务，减轻教师的非教学负担。",
+      "evidence_ids": [
+        "PP-OP-061-E01",
+        "PP-OP-061-E02"
+      ]
+    }
+  ],
+  "base_artifact": "generation/Ours_v2/PP-OP-061.json",
+  "base_artifact_digest": "2afc941489afb9d4a9c501e8779182023ab21e72fdc51f0e144a944bdc41e9b2",
+  "incremental_cost": {
+    "calls": 2,
+    "prompt_tokens": 2817,
+    "completion_tokens": 909,
+    "request_seconds": 41.69877736084163,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "cost": {
+    "calls": 25,
+    "prompt_tokens": 26726,
+    "completion_tokens": 8510,
+    "request_seconds": 1245.365976586938,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 731.6965775927529
+}

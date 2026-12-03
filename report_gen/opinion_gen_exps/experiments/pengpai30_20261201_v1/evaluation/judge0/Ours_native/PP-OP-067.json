@@ -1,0 +1,197 @@
+{
+  "id": "PP-OP-067",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "a0e8df29714b78a139e3",
+  "permutation": [
+    0,
+    3,
+    1,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "地区经济差异将影响HPV疫苗接种的普及率",
+          "reason": "直接回应了政策实施中的具体问题，围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "国家可以考虑设立专项基金，加大对西部地区的财政支持",
+          "reason": "提出了具体的措施和建议，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "地区经济差异可能导致疫苗接种资源的分配不均，进而影响政策的实施效果",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据国家统计局2023年的数据，西部地区的公共卫生支出仅为东部地区的60%",
+          "reason": "有具体数据支持，但数据来源未在材料中明确。"
+        },
+        "boundaries": {
+          "quote": "国家可以考虑设立专项基金，加大对西部地区的财政支持",
+          "reason": "考虑了政策实施中的关键条件和限制。"
+        },
+        "clarity": {
+          "quote": "地区经济差异将影响HPV疫苗接种的普及率",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "西部地区的公共卫生支出仅为东部地区的60%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "HPV疫苗纳入国家免疫规划将带动相关产业链的投资增长",
+          "reason": "直接回应了政策实施中的具体问题，围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "通过集中招标和采购，降低疫苗生产企业的成本，提高其市场竞争力",
+          "reason": "提出了具体的机制和建议，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "这些措施将为疫苗产业链提供稳定的市场需求，吸引更多的投资，促进产业链上下游企业的发展",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "药监部门将合理安排批签发资源，确保HPV疫苗的生产质量",
+          "reason": "与材料中的信息一致，有合理依据。"
+        },
+        "boundaries": {
+          "quote": "国家可以出台相关政策，鼓励金融机构为疫苗生产企业提供低息贷款",
+          "reason": "考虑了政策实施中的关键条件和限制，但未深入讨论潜在风险。"
+        },
+        "clarity": {
+          "quote": "HPV疫苗纳入国家免疫规划将带动相关产业链的投资增长",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "历史路径依赖可能影响政策执行的一致性",
+          "reason": "直接回应了政策实施中的具体问题，围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "国家可以提供标准化的指导文件和技术支持，加强地区间的交流和合作",
+          "reason": "提出了具体的措施和建议，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "不同地区的历史路径依赖可能导致政策执行的一致性问题",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "已有地方免费项目的衔接工作需要与国家免疫规划相协调",
+          "reason": "与材料中的信息一致，有合理依据。"
+        },
+        "boundaries": {
+          "quote": "国家可以提供标准化的指导文件和技术支持，加强地区间的交流和合作",
+          "reason": "考虑了政策实施中的关键条件和限制。"
+        },
+        "clarity": {
+          "quote": "历史路径依赖可能影响政策执行的一致性",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "医疗资源分配不均将导致接种效率低下",
+          "reason": "直接回应了政策实施中的具体问题，围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "国家可以采取措施增加西部地区的医疗资源，如通过培训和引进更多医疗专业人员",
+          "reason": "提出了具体的措施和建议，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "医疗资源分配不均的地区可能难以有效组织和管理接种工作，导致接种效率低下和目标人群覆盖率不足",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据《中国卫生统计年鉴》2022年的数据，东部地区的医疗资源密度（每千人医生数）是西部地区的1.5倍",
+          "reason": "有具体数据支持，但数据来源未在材料中明确。"
+        },
+        "boundaries": {
+          "quote": "国家可以采取措施增加西部地区的医疗资源，如通过培训和引进更多医疗专业人员",
+          "reason": "考虑了政策实施中的关键条件和限制。"
+        },
+        "clarity": {
+          "quote": "医疗资源分配不均将导致接种效率低下",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "东部地区的医疗资源密度（每千人医生数）是西部地区的1.5倍",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"地区经济差异将影响HPV疫苗接种的普及率\",\n          \"reason\": \"直接回应了政策实施中的具体问题，围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国家可以考虑设立专项基金，加大对西部地区的财政支持\",\n          \"reason\": \"提出了具体的措施和建议，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"地区经济差异可能导致疫苗接种资源的分配不均，进而影响政策的实施效果\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据国家统计局2023年的数据，西部地区的公共卫生支出仅为东部地区的60%\",\n          \"reason\": \"有具体数据支持，但数据来源未在材料中明确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"国家可以考虑设立专项基金，加大对西部地区的财政支持\",\n          \"reason\": \"考虑了政策实施中的关键条件和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"地区经济差异将影响HPV疫苗接种的普及率\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"西部地区的公共卫生支出仅为东部地区的60%\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划将带动相关产业链的投资增长\",\n          \"reason\": \"直接回应了政策实施中的具体问题，围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过集中招标和采购，降低疫苗生产企业的成本，提高其市场竞争力\",\n          \"reason\": \"提出了具体的机制和建议，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施将为疫苗产业链提供稳定的市场需求，吸引更多的投资，促进产业链上下游企业的发展\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"药监部门将合理安排批签发资源，确保HPV疫苗的生产质量\",\n          \"reason\": \"与材料中的信息一致，有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"国家可以出台相关政策，鼓励金融机构为疫苗生产企业提供低息贷款\",\n          \"reason\": \"考虑了政策实施中的关键条件和限制，但未深入讨论潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划将带动相关产业链的投资增长\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"历史路径依赖可能影响政策执行的一致性\",\n          \"reason\": \"直接回应了政策实施中的具体问题，围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国家可以提供标准化的指导文件和技术支持，加强地区间的交流和合作\",\n          \"reason\": \"提出了具体的措施和建议，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"不同地区的历史路径依赖可能导致政策执行的一致性问题\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"已有地方免费项目的衔接工作需要与国家免疫规划相协调\",\n          \"reason\": \"与材料中的信息一致，有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"国家可以提供标准化的指导文件和技术支持，加强地区间的交流和合作\",\n          \"reason\": \"考虑了政策实施中的关键条件和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"历史路径依赖可能影响政策执行的一致性\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"医疗资源分配不均将导致接种效率低下\",\n          \"reason\": \"直接回应了政策实施中的具体问题，围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国家可以采取措施增加西部地区的医疗资源，如通过培训和引进更多医疗专业人员\",\n          \"reason\": \"提出了具体的措施和建议，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"医疗资源分配不均的地区可能难以有效组织和管理接种工作，导致接种效率低下和目标人群覆盖率不足\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《中国卫生统计年鉴》2022年的数据，东部地区的医疗资源密度（每千人医生数）是西部地区的1.5倍\",\n          \"reason\": \"有具体数据支持，但数据来源未在材料中明确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"国家可以采取措施增加西部地区的医疗资源，如通过培训和引进更多医疗专业人员\",\n          \"reason\": \"考虑了政策实施中的关键条件和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"医疗资源分配不均将导致接种效率低下\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"东部地区的医疗资源密度（每千人医生数）是西部地区的1.5倍\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3083,
+    "completion_tokens": 1537,
+    "request_seconds": 46.59792039915919,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

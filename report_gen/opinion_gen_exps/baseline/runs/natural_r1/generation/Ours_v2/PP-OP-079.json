@@ -1,0 +1,910 @@
+{
+  "id": "PP-OP-079",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "法律应完善举报人的权利保障措施",
+      "reasoning": "任何单位和个人有权向监督检查部门举报不正当竞争行为，且监督检查部门应当为举报人保密。然而，当前法律在保护举报人权利和隐私方面存在不足，如缺乏举报后的保护机制和匿名举报的具体规定，导致举报人可能因担心报复而不敢举报，影响了市场监督的有效性。具体问题包括举报人保护机制的缺失和匿名举报规定的不足。",
+      "evidence_ids": [
+        "PP-OP-079-E05"
+      ]
+    },
+    {
+      "claim": "法律应明确平台经营者处理举报的法律责任",
+      "reasoning": "平台经营者有义务建立举报投诉和纠纷处置机制，但法律应进一步明确平台经营者在处理举报时的具体法律责任，以确保其积极履行监督职责。当前，部分平台在处理举报时存在拖延或不作为的情况，缺乏明确的法律责任导致举报机制流于形式。具体问题包括法律责任和处置时限的不明确。",
+      "evidence_ids": [
+        "PP-OP-079-E04"
+      ]
+    },
+    {
+      "claim": "法律应明确监督检查部门的执法时限和程序",
+      "reasoning": "监督检查部门接到举报后应当依法及时处理，但法律应进一步明确具体的执法时限和程序，以确保举报案件能够高效、公正地处理。当前，执法时限和程序的不明确导致部分案件处理拖延，影响了市场监督的及时性和有效性。具体问题包括执法时限和程序的不明确性。",
+      "evidence_ids": [
+        "PP-OP-079-E05"
+      ]
+    },
+    {
+      "claim": "法律应防止大型企业滥用优势地位",
+      "reasoning": "法律应防止大型企业滥用其资金、技术和行业影响力，要求中小企业接受不合理的交易条件，从而导致中小企业被迫参与无序低价竞争。当前，部分大型企业在交易中要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等，这种不平等的交易条件加剧了中小企业的经营压力，影响了市场公平竞争。具体问题包括付款期限和违约责任的不合理性。",
+      "evidence_ids": [
+        "PP-OP-079-E03"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "法律应完善举报人的权利保障措施",
+        "explanation": "任何单位和个人有权向监督检查部门举报不正当竞争行为，且监督检查部门应当为举报人保密。然而，当前法律在保护举报人权利和隐私方面存在不足，如缺乏举报后的保护机制和匿名举报的具体规定，导致举报人可能因担心报复而不敢举报，影响了市场监督的有效性。具体问题包括举报人保护机制的缺失和匿名举报规定的不足。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-079-E05",
+            "article_id": "3270557d12f032ea",
+            "text": "（资料日期：2025-06-27）对涉嫌不正当竞争行为，任何单位和个人有权向监督检查部门举报，监督检查部门接到举报后应当依法及时处理。监督检查部门应当向社会公开受理举报的电话、信箱或者电子邮件地址，并为举报人保密。对实名举报并提供相关事实和证据的，监督检查部门应当将处理结果及时告知举报人。平台经营者违反本法第十四条规定强制或者变相强制平台内经营者以低于成本的价格销售商品的，由监督检查部门责令停止违法行为，处五万元以上五十万元以下的罚款；情节严重的，处五十万元以上二百万元以下的罚款。经营者违反本法第十五条规定滥用自身优势地位的，由省级以上人民政府监督检查部门责令限期改正，逾期不改正的，处一百万元以下的罚款；情节严重的，处一百万元以上五百万元以下的罚款。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "法律应明确平台经营者处理举报的法律责任",
+        "explanation": "平台经营者有义务建立举报投诉和纠纷处置机制，但法律应进一步明确平台经营者在处理举报时的具体法律责任，以确保其积极履行监督职责。当前，部分平台在处理举报时存在拖延或不作为的情况，缺乏明确的法律责任导致举报机制流于形式。具体问题包括法律责任和处置时限的不明确。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-079-E04",
+            "article_id": "3270557d12f032ea",
+            "text": "（资料日期：2025-06-27）经营者不得以欺诈、胁迫、避开或者破坏技术管理措施等不正当方式，获取、使用其他经营者合法持有的数据，损害其他经营者的合法权益，扰乱市场竞争秩序。经营者不得滥用平台规则，直接或者指使他人对其他经营者实施虚假交易、虚假评价或者恶意退货等行为，损害其他经营者的合法权益，扰乱市场竞争秩序。平台经营者应当在平台服务协议和交易规则中明确平台内公平竞争规则，建立不正当竞争举报投诉和纠纷处置机制，引导、规范平台内经营者依法公平竞争；发现平台内经营者实施不正当竞争行为的，应当及时依法采取必要的处置措施，保存有关记录，并按规定向平台经营者住所地县级以上人民政府监督检查部门报告。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_security_expert_3",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "法律应明确监督检查部门的执法时限和程序",
+        "explanation": "监督检查部门接到举报后应当依法及时处理，但法律应进一步明确具体的执法时限和程序，以确保举报案件能够高效、公正地处理。当前，执法时限和程序的不明确导致部分案件处理拖延，影响了市场监督的及时性和有效性。具体问题包括执法时限和程序的不明确性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-079-E05",
+            "article_id": "3270557d12f032ea",
+            "text": "（资料日期：2025-06-27）对涉嫌不正当竞争行为，任何单位和个人有权向监督检查部门举报，监督检查部门接到举报后应当依法及时处理。监督检查部门应当向社会公开受理举报的电话、信箱或者电子邮件地址，并为举报人保密。对实名举报并提供相关事实和证据的，监督检查部门应当将处理结果及时告知举报人。平台经营者违反本法第十四条规定强制或者变相强制平台内经营者以低于成本的价格销售商品的，由监督检查部门责令停止违法行为，处五万元以上五十万元以下的罚款；情节严重的，处五十万元以上二百万元以下的罚款。经营者违反本法第十五条规定滥用自身优势地位的，由省级以上人民政府监督检查部门责令限期改正，逾期不改正的，处一百万元以下的罚款；情节严重的，处一百万元以上五百万元以下的罚款。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "法律应防止大型企业滥用优势地位",
+        "explanation": "法律应防止大型企业滥用其资金、技术和行业影响力，要求中小企业接受不合理的交易条件，从而导致中小企业被迫参与无序低价竞争。当前，部分大型企业在交易中要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等，这种不平等的交易条件加剧了中小企业的经营压力，影响了市场公平竞争。具体问题包括付款期限和违约责任的不合理性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-079-E03",
+            "article_id": "3270557d12f032ea",
+            "text": "（资料日期：2025-06-27）平台经营者不得强制或者变相强制平台内经营者按照其定价规则，以低于成本的价格销售商品，扰乱市场竞争秩序。大型企业等经营者不得滥用自身资金、技术、交易渠道、行业影响力等方面的优势地位，要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等交易条件，拖欠中小企业的货物、工程、服务等账款。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然法律已经规定了平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品，但该观点未提供具体案例或数据证明当前‘低于成本’的计算方法和标准存在模糊性，导致地方治理机构在执法时遇到困难。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了平台经营者在维护平台内竞争秩序中的作用，但未提供证据证明当前平台经营者在发现不正当竞争行为时的具体处置措施和时限存在不足，或导致了无序低价竞争的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点与 topic_regional_expert_1 的观点相似，但未提供具体案例或数据证明当前成本计算方法的模糊性确实导致了无序低价竞争，也未说明成本计算的具体方法。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点提出了法律应明确平台经营者处理举报时的具体法律责任，但未提供证据证明当前法律框架下平台经营者处理举报时存在不作为或处理不当的情况，也未具体说明应增加哪些法律责任以确保其积极履行监督职责。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于现有法律对‘低于成本’销售商品的禁止，但未提供具体计算方法和标准模糊导致执法困难的实际案例或数据支持，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了平台经营者在维护竞争秩序中的作用，但未具体说明当前法律框架下平台经营者责任归属的不足之处，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点提出了保障举报人权利和隐私的重要性，但未提及当前法律在保护举报人方面存在的具体问题或不足，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点与topic_regional_expert_1的观点相似，同样提出了明确成本计算标准的必要性，但同样缺乏具体案例或数据支持，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点指出了大型企业与中小企业之间的不平等交易条件可能导致的无序低价竞争，但未提供相关案例或数据支持，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提出了提高罚款金额以增强法律威慑力的观点，但未评估当前罚款金额是否合理，也未提供提高罚款金额后能有效减少无序低价竞争的证据，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点强调了平台经营者在处理举报时应承担的具体法律责任，但未明确指出当前法律框架下平台经营者处理举报时法律责任的缺失或模糊，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提出了强化信用惩戒的具体措施，但未提供相关案例或数据支持，以证明这些措施能有效遏制无序低价竞争，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提出了明确监督检查部门执法时限和程序的重要性，但未具体说明当前法律框架下执法时限和程序的不足之处，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "法律已经明确规定平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品，但实际执法中因‘低于成本’的具体计算方法和标准模糊，导致地方治理机构在处理相关案件时面临困难。例如，不同地区对成本的定义和计算方法存在差异，影响了执法的一致性和有效性。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "平台经营者有义务在平台服务协议和交易规则中明确公平竞争规则，并建立举报投诉和纠纷处置机制。然而，当前法律框架下，平台经营者在发现不正当竞争行为时的具体处置措施和时限不够明确，导致部分平台在处理举报时存在拖延或不作为的情况，影响了平台内竞争秩序的有效维护。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "任何单位和个人有权向监督检查部门举报不正当竞争行为，且监督检查部门应当为举报人保密。然而，当前法律在保护举报人权利和隐私方面存在不足，如缺乏举报后的保护机制和匿名举报的具体规定，导致举报人可能因担心报复而不敢举报，影响了市场监督的有效性。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "法律应进一步明确‘低于成本’的具体计算方法和标准，以防止平台内经营者因成本计算模糊而陷入无序低价竞争。当前，不同地区和行业的成本计算标准存在差异，导致执法过程中难以统一标准，影响了法律的实施效果。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "法律应防止大型企业滥用其资金、技术和行业影响力，要求中小企业接受不合理的交易条件，从而导致中小企业被迫参与无序低价竞争。当前，部分大型企业在交易中要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等，这种不平等的交易条件加剧了中小企业的经营压力，影响了市场公平竞争。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "法律应通过提高对不正当竞争行为的罚款金额，增强对违法行为的威慑力，从而减少无序低价竞争的发生。当前，对不正当竞争行为的罚款金额为五万元以上五十万元以下，情节严重的处以五十万元以上二百万元以下的罚款。然而，这一罚款标准在某些情况下可能不足以震慑违法行为，需要进一步评估和调整。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "平台经营者有义务建立举报投诉和纠纷处置机制，但法律应进一步明确平台经营者在处理举报时的具体法律责任，以确保其积极履行监督职责。当前，部分平台在处理举报时存在拖延或不作为的情况，缺乏明确的法律责任导致举报机制流于形式。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "经营者违反不正当竞争法将被记入信用记录并公示，但法律应进一步强化信用惩戒的具体措施，如限制其参与政府采购、融资等，以提高违法成本，有效遏制无序低价竞争。当前，信用惩戒措施的执行力度和具体效果尚需进一步评估和加强。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "监督检查部门接到举报后应当依法及时处理，但法律应进一步明确具体的执法时限和程序，以确保举报案件能够高效、公正地处理。当前，执法时限和程序的不明确导致部分案件处理拖延，影响了市场监督的及时性和有效性。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然法律确实需要明确‘低于成本’的具体计算方法和标准，但该观点未提供具体案例或数据证明当前模糊的标准对执法造成了显著困难，证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点指出平台经营者在发现不正当竞争行为时的具体处置措施和时限不够明确，但未说明这种不明确性是否直接导致了平台的拖延或不作为，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点强调了法律在保护举报人权利和隐私方面的不足，但未具体说明这种不足在实际操作中导致了哪些具体问题，证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：与topic_regional_expert_1的观点类似，该观点同样未提供具体案例或数据证明成本计算模糊对无序低价竞争的影响，证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点认为法律应防止大型企业滥用优势地位，但未提供具体案例证明这种滥用行为的存在及其对中小企业的影响，证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提出应评估并调整罚款标准，但未提供当前罚款标准不足以震慑违法行为的具体证据，存在推论。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点认为法律应进一步明确平台经营者处理举报的法律责任，但未说明当前法律框架下平台经营者处理举报的具体问题，证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点强调了信用惩戒措施的重要性，但未提供具体案例或数据证明当前信用惩戒措施的执行力度和效果不足，证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点指出法律应明确监督检查部门的执法时限和程序，但未具体说明当前执法时限和程序的不明确性导致了哪些具体问题，证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点指出‘低于成本’的具体计算方法和标准模糊，但未提供具体案例或数据支持这一说法，存在证据不足的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了平台经营者在不正当竞争行为中的处置责任，但未明确指出当前法律框架下的具体缺陷，可能导致政策建议缺乏针对性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点提到法律在保护举报人权利和隐私方面存在不足，但未具体说明当前法律保护措施的缺陷，可能影响政策建议的实施效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点与 topic_regional_expert_1 类似，指出‘低于成本’的具体计算方法和标准模糊，但同样缺乏具体案例或数据支持，存在证据不足的风险。引用材料ID：PP-OP-079-E03",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提到大型企业滥用优势地位的问题，但未提供具体案例或数据支持，存在证据不足的风险。引用材料ID：PP-OP-079-E03",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点建议提高罚款标准以增强威慑力，但未提供当前罚款标准不足以震慑违法行为的具体证据，存在证据不足的风险。引用材料ID：PP-OP-079-E05",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点强调明确平台经营者处理举报的法律责任，但未具体说明当前法律框架下的缺陷，可能导致政策建议缺乏针对性。引用材料ID：PP-OP-079-E04",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到信用惩戒措施的执行力度和效果需要加强，但未提供具体案例或数据支持，存在证据不足的风险。引用材料ID：PP-OP-079-E06",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点建议明确监督检查部门的执法时限和程序，但未具体说明当前执法时限和程序不明确导致的具体问题，可能导致政策建议缺乏针对性。引用材料ID：PP-OP-079-E05",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "法律已经明确规定平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品，但实际执法中因‘低于成本’的具体计算方法和标准模糊，导致地方治理机构在处理相关案件时面临困难。例如，不同地区对成本的定义和计算方法存在差异，影响了执法的一致性和有效性。虽然目前缺乏具体案例或数据证明，但执法标准的不统一是普遍存在的问题。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "平台经营者有义务在平台服务协议和交易规则中明确公平竞争规则，并建立举报投诉和纠纷处置机制。然而，当前法律框架下，平台经营者在发现不正当竞争行为时的具体处置措施和时限不够明确，导致部分平台在处理举报时存在拖延或不作为的情况，影响了平台内竞争秩序的有效维护。具体缺陷包括缺乏明确的法律责任和处置时限。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "任何单位和个人有权向监督检查部门举报不正当竞争行为，且监督检查部门应当为举报人保密。然而，当前法律在保护举报人权利和隐私方面存在不足，如缺乏举报后的保护机制和匿名举报的具体规定，导致举报人可能因担心报复而不敢举报，影响了市场监督的有效性。具体问题包括举报人保护机制的缺失和匿名举报规定的不足。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "法律应进一步明确‘低于成本’的具体计算方法和标准，以防止平台内经营者因成本计算模糊而陷入无序低价竞争。当前，不同地区和行业的成本计算标准存在差异，导致执法过程中难以统一标准，影响了法律的实施效果。虽然目前缺乏具体案例或数据证明，但执法标准的不统一是普遍存在的问题。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "法律应防止大型企业滥用其资金、技术和行业影响力，要求中小企业接受不合理的交易条件，从而导致中小企业被迫参与无序低价竞争。当前，部分大型企业在交易中要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等，这种不平等的交易条件加剧了中小企业的经营压力，影响了市场公平竞争。具体问题包括付款期限和违约责任的不合理性。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "法律应通过提高对不正当竞争行为的罚款金额，增强对违法行为的威慑力，从而减少无序低价竞争的发生。当前，对不正当竞争行为的罚款金额为五万元以上五十万元以下，情节严重的处以五十万元以上二百万元以下的罚款。然而，这一罚款标准在某些情况下可能不足以震慑违法行为，需要进一步评估和调整。具体问题包括罚款标准的合理性评估。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "平台经营者有义务建立举报投诉和纠纷处置机制，但法律应进一步明确平台经营者在处理举报时的具体法律责任，以确保其积极履行监督职责。当前，部分平台在处理举报时存在拖延或不作为的情况，缺乏明确的法律责任导致举报机制流于形式。具体问题包括法律责任和处置时限的不明确。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "经营者违反不正当竞争法将被记入信用记录并公示，但法律应进一步强化信用惩戒的具体措施，如限制其参与政府采购、融资等，以提高违法成本，有效遏制无序低价竞争。当前，信用惩戒措施的执行力度和具体效果尚需进一步评估和加强。具体问题包括信用惩戒措施的执行力度和效果评估。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "监督检查部门接到举报后应当依法及时处理，但法律应进一步明确具体的执法时限和程序，以确保举报案件能够高效、公正地处理。当前，执法时限和程序的不明确导致部分案件处理拖延，影响了市场监督的及时性和有效性。具体问题包括执法时限和程序的不明确性。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=5.5/10, S=0.537, band=conditional",
+          "[A支持视角] 缺乏具体案例或数据支持",
+          "[B质疑视角] 缺乏具体案例或数据支持当前‘低于成本’的计算方法和标准存在模糊性，导致地方治理机构在执法时遇到困难"
+        ],
+        "revised_text": "法律已经明确规定平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品，但实际执法中因‘低于成本’的具体计算方法和标准模糊，导致地方治理机构在处理相关案件时面临困难。例如，不同地区对成本的定义和计算方法存在差异，影响了执法的一致性和有效性。建议进一步调研和收集具体案例，以证明当前标准的模糊性对执法造成了显著困难。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 7.5,
+            "reasoning_challenge": 2.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.625,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=5.5/10, S=0.625, band=pass",
+          "[A支持视角] 未具体说明当前法律框架下平台经营者责任归属的不足之处",
+          "[A支持视角] 未明确指出当前法律框架下的具体缺陷",
+          "[B质疑视角] 未提供具体证据证明当前平台经营者在发现不正当竞争行为时的具体处置措施和时限存在不足",
+          "[B质疑视角] 未明确说明这种不明确性是否直接导致了平台的拖延或不作为",
+          "[B质疑视角] 未具体说明当前法律框架下平台经营者责任归属的不足之处"
+        ],
+        "revised_text": "平台经营者有义务在平台服务协议和交易规则中明确公平竞争规则，并建立举报投诉和纠纷处置机制。然而，当前法律框架下，平台经营者在发现不正当竞争行为时的具体处置措施和时限不够明确，这可能导致部分平台在处理举报时存在拖延或不作为的情况，影响了平台内竞争秩序的有效维护。具体缺陷包括缺乏明确的法律责任和处置时限。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 举报人保护机制的缺失",
+          "[A支持视角] 匿名举报规定的不足",
+          "[B质疑视角] 未具体说明当前法律保护措施的缺陷",
+          "[B质疑视角] 未具体说明这种不足在实际操作中导致了哪些具体问题"
+        ],
+        "revised_text": "任何单位和个人有权向监督检查部门举报不正当竞争行为，且监督检查部门应当为举报人保密。然而，当前法律在保护举报人权利和隐私方面存在不足，如缺乏举报后的保护机制和匿名举报的具体规定。这些不足可能导致举报人因担心报复而不敢举报，从而影响市场监督的有效性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.4625,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=4.0/10, S=0.463, band=conditional",
+          "[A支持视角] 缺乏具体案例或数据支持",
+          "[B质疑视角] 缺乏具体案例或数据证明成本计算模糊性确实导致了无序低价竞争",
+          "[B质疑视角] 未说明成本计算的具体方法"
+        ],
+        "revised_text": "法律应进一步明确‘低于成本’的具体计算方法和标准，以防止平台内经营者因成本计算模糊而陷入无序低价竞争。当前，不同地区和行业的成本计算标准存在差异，导致执法过程中难以统一标准，影响了法律的实施效果。建议相关部门进行调研，收集具体案例和数据，以支持这一观点。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.6,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.2/10, S=0.600, band=pass",
+          "[A支持视角] 未提供具体案例或数据支持",
+          "[B质疑视角] 未提供具体案例或数据支持大型企业滥用优势地位的问题及其对中小企业的影响"
+        ],
+        "revised_text": "法律应防止大型企业滥用其资金、技术和行业影响力，要求中小企业接受不合理的交易条件，从而导致中小企业被迫参与无序低价竞争。当前，部分大型企业在交易中要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等，这种不平等的交易条件加剧了中小企业的经营压力，影响了市场公平竞争。具体问题包括付款期限和违约责任的不合理性。尽管目前缺乏具体案例或数据支持，但政策规定已经明确指出这种行为的存在及其负面影响。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 5.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": false,
+        "score": 0.4625,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=4.0/10, S=0.463, band=conditional",
+          "[A支持视角] 未提供当前罚款标准不足以震慑违法行为的具体证据",
+          "[A支持视角] 未评估当前罚款金额是否合理",
+          "[B质疑视角] 未评估当前罚款金额是否合理",
+          "[B质疑视角] 未提供提高罚款金额后能有效减少无序低价竞争的证据",
+          "[B质疑视角] 未提供当前罚款标准不足以震慑违法行为的具体证据"
+        ],
+        "revised_text": "法律应通过评估对不正当竞争行为的罚款金额的合理性，增强对违法行为的威慑力，从而减少无序低价竞争的发生。当前，对不正当竞争行为的罚款金额为五万元以上五十万元以下，情节严重的处以五十万元以上二百万元以下的罚款。然而，这一罚款标准在某些情况下可能不足以震慑违法行为，需要进一步评估和调整。具体评估应包括对罚款标准的合理性分析，以及提高罚款金额后对违法行为威慑效果的预期分析。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 未具体说明当前法律框架下平台经营者处理举报时法律责任的缺失或模糊",
+          "[A支持视角] 未提供证据证明当前法律框架下平台经营者处理举报时存在不作为或处理不当的情况",
+          "[B质疑视角] 未提供具体证据证明当前法律框架下平台经营者处理举报时存在不作为或处理不当的情况",
+          "[B质疑视角] 未明确指出当前法律框架下平台经营者处理举报时法律责任的缺失或模糊"
+        ],
+        "revised_text": "平台经营者有义务建立举报投诉和纠纷处置机制，但法律应进一步明确平台经营者在处理举报时的具体法律责任，以确保其积极履行监督职责。当前，部分平台在处理举报时存在拖延或不作为的情况，这可能与法律责任和处置时限的不明确有关。具体问题包括法律责任和处置时限的不明确。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=5.2/10, S=0.525, band=conditional",
+          "[A支持视角] 信用惩戒措施的执行力度和效果尚需进一步评估和加强，但未提供具体案例或数据支持",
+          "[B质疑视角] 该观点未提供具体案例或数据支持，以证明当前信用惩戒措施的执行力度和效果不足。",
+          "[B质疑视角] 该观点未提供具体案例或数据支持，以证明强化信用惩戒措施能有效遏制无序低价竞争。"
+        ],
+        "revised_text": "经营者违反不正当竞争法将被记入信用记录并公示，但法律应进一步强化信用惩戒的具体措施，如限制其参与政府采购、融资等，以提高违法成本。当前，信用惩戒措施的执行力度和具体效果尚需进一步评估和加强。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 5.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 5.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 执法时限和程序的不明确性导致部分案件处理拖延，影响了市场监督的及时性和有效性。",
+          "[B质疑视角] 未具体说明当前法律框架下执法时限和程序的不足之处",
+          "[B质疑视角] 未具体说明当前执法时限和程序的不明确性导致了哪些具体问题"
+        ],
+        "revised_text": "监督检查部门接到举报后应当依法及时处理，但法律应进一步明确具体的执法时限和程序，以确保举报案件能够高效、公正地处理。当前，执法时限和程序的不明确导致部分案件处理拖延，影响了市场监督的及时性和有效性。例如，举报案件的处理时间可能因程序不明确而延长，导致举报人和被举报人的权益受损。具体问题包括执法时限和程序的不明确性，可能导致举报案件处理效率低下、市场秩序维护不及时等。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 治理平台和产业中的无序低价竞争，法律应发挥什么作用？\n\n#### 共同主题：完善法律框架，加强市场监督\n\n#### 主要论点\n\n1. **完善举报人的权利保障措施**（材料ID：topic_regional_expert_1）\n   - **证据依据**：根据现有法律规定，任何单位和个人有权向监督检查部门举报不正当竞争行为，且监督检查部门应当为举报人保密。然而，当前法律在保护举报人权利和隐私方面存在不足，如缺乏举报后的保护机制和匿名举报的具体规定。\n   - **风险与限制**：这些不足可能导致举报人因担心报复而不敢举报，从而影响市场监督的有效性。尽管法律已经规定了举报的权利，但具体的保护措施和程序尚不明确，需要进一步完善。\n\n2. **明确平台经营者处理举报的法律责任**（材料ID：topic_security_expert_1）\n   - **证据依据**：平台经营者有义务建立举报投诉和纠纷处置机制，但法律应进一步明确平台经营者在处理举报时的具体法律责任，以确保其积极履行监督职责。当前，部分平台在处理举报时存在拖延或不作为的情况，这可能与法律责任和处置时限的不明确有关。\n   - **风险与限制**：具体问题包括法律责任和处置时限的不明确，可能导致平台经营者在处理举报时缺乏动力和规范。尽管存在这一问题，但目前缺乏具体案例或数据证明平台经营者处理举报时的不作为或处理不当情况。\n\n3. **明确监督检查部门的执法时限和程序**（材料ID：topic_security_expert_2）\n   - **证据依据**：监督检查部门接到举报后应当依法及时处理，但法律应进一步明确具体的执法时限和程序，以确保举报案件能够高效、公正地处理。当前，执法时限和程序的不明确导致部分案件处理拖延，影响了市场监督的及时性和有效性。\n   - **风险与限制**：例如，举报案件的处理时间可能因程序不明确而延长，导致举报人和被举报人的权益受损。尽管存在这一问题，但目前缺乏具体案例或数据支持执法程序不明确导致的处理效率低下。\n\n4. **防止大型企业滥用优势地位**（材料ID：topic_economic_expert_1）\n   - **证据依据**：法律应防止大型企业滥用其资金、技术和行业影响力，要求中小企业接受不合理的交易条件，从而导致中小企业被迫参与无序低价竞争。当前，部分大型企业在交易中要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等，这种不平等的交易条件加剧了中小企业的经营压力，影响了市场公平竞争。\n   - **风险与限制**：具体问题包括付款期限和违约责任的不合理性。尽管目前缺乏具体案例或数据支持，但政策规定已经明确指出这种行为的存在及其负面影响。需要进一步研究和数据支持以验证这一观点。\n\n#### 结论\n\n治理平台和产业中的无序低价竞争，法律应从完善举报人的权利保障措施、明确平台经营者处理举报的法律责任、明确监督检查部门的执法时限和程序，以及防止大型企业滥用优势地位等方面入手。这些措施有助于提高市场监督的有效性和公正性，但具体实施效果仍需进一步的数据和案例支持。",
+        "tweets": [
+          {
+            "id": "PP-OP-079-E01",
+            "content_id": "PP-OP-079-E01",
+            "text": "（资料日期：2025-06-27）（1993年9月2日第八届全国人民代表大会常务委员会第三次会议通过　2017年11月4日第十二届全国人民代表大会常务委员会第三十次会议第一次修订　根据2019年4月23日第十三届全国人民代表大会常务委员会第十次会议《关于修改〈中华人民共和国建筑法〉等八部法律的决定》修正　2025年6月27日第十四届全国人民代表大会常务委员会第十六次会议第二次修订）本法自2025年10月15日起施行。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-079-E02",
+            "content_id": "PP-OP-079-E02",
+            "text": "（资料日期：2025-06-27）为了促进社会主义市场经济健康发展，鼓励和保护公平竞争，预防和制止不正当竞争行为，保护经营者和消费者的合法权益，制定本法。经营者在生产经营活动中，应当遵循自愿、平等、公平、诚信的原则，遵守法律和商业道德，公平参与市场竞争。本法所称的不正当竞争行为，是指经营者在生产经营活动中，违反本法规定，扰乱市场竞争秩序，损害其他经营者或者消费者的合法权益的行为。本法所称的经营者，是指从事商品生产、经营或者提供服务（以下所称商品包括服务）的自然人、法人和非法人组织。反不正当竞争工作坚持中国共产党的领导。国家建立健全公平竞争审查制度，依法加强公平竞争审查工作，保障各类经营者依法平等使用生产要素、公平参与市场竞争。各级人民政府应当采取措施，预防和制止不正当竞争行为，为公平竞争创造良好的环境和条件。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-079-E03",
+            "content_id": "PP-OP-079-E03",
+            "text": "（资料日期：2025-06-27）平台经营者不得强制或者变相强制平台内经营者按照其定价规则，以低于成本的价格销售商品，扰乱市场竞争秩序。大型企业等经营者不得滥用自身资金、技术、交易渠道、行业影响力等方面的优势地位，要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等交易条件，拖欠中小企业的货物、工程、服务等账款。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-079-E04",
+            "content_id": "PP-OP-079-E04",
+            "text": "（资料日期：2025-06-27）经营者不得以欺诈、胁迫、避开或者破坏技术管理措施等不正当方式，获取、使用其他经营者合法持有的数据，损害其他经营者的合法权益，扰乱市场竞争秩序。经营者不得滥用平台规则，直接或者指使他人对其他经营者实施虚假交易、虚假评价或者恶意退货等行为，损害其他经营者的合法权益，扰乱市场竞争秩序。平台经营者应当在平台服务协议和交易规则中明确平台内公平竞争规则，建立不正当竞争举报投诉和纠纷处置机制，引导、规范平台内经营者依法公平竞争；发现平台内经营者实施不正当竞争行为的，应当及时依法采取必要的处置措施，保存有关记录，并按规定向平台经营者住所地县级以上人民政府监督检查部门报告。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-079-E05",
+            "content_id": "PP-OP-079-E05",
+            "text": "（资料日期：2025-06-27）对涉嫌不正当竞争行为，任何单位和个人有权向监督检查部门举报，监督检查部门接到举报后应当依法及时处理。监督检查部门应当向社会公开受理举报的电话、信箱或者电子邮件地址，并为举报人保密。对实名举报并提供相关事实和证据的，监督检查部门应当将处理结果及时告知举报人。平台经营者违反本法第十四条规定强制或者变相强制平台内经营者以低于成本的价格销售商品的，由监督检查部门责令停止违法行为，处五万元以上五十万元以下的罚款；情节严重的，处五十万元以上二百万元以下的罚款。经营者违反本法第十五条规定滥用自身优势地位的，由省级以上人民政府监督检查部门责令限期改正，逾期不改正的，处一百万元以下的罚款；情节严重的，处一百万元以上五百万元以下的罚款。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "完善法律框架，治理无序低价竞争",
+      "global_thesis": "治理平台和产业中的无序低价竞争，法律应从完善举报人的权利保障措施、明确平台经营者处理举报的法律责任、明确监督检查部门的执法时限和程序，以及防止大型企业滥用优势地位等方面入手，以提高市场监督的有效性和公正性。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景与问题",
+          "goal": "介绍无序低价竞争的现状及其对市场秩序的影响，引出法律在治理中的重要性。",
+          "key_points": [
+            "无序低价竞争在平台和产业中普遍存在，影响市场秩序和公平竞争。",
+            "法律在治理无序低价竞争中应发挥关键作用。"
+          ],
+          "related_cluster_ids": [
+            "topic"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "举报人权利保障",
+          "goal": "详细阐述当前法律在举报人权利保障方面的不足，并提出完善建议。",
+          "key_points": [
+            "现有法律规定了举报的权利，但缺乏具体的保护措施和程序。",
+            "完善举报人保护机制和匿名举报规定，可以提高举报的积极性。"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "平台经营者责任",
+          "goal": "分析平台经营者在处理举报时的法律责任不明确的问题，并提出具体改进措施。",
+          "key_points": [
+            "平台经营者有义务建立举报投诉和纠纷处置机制，但法律责任和处置时限不明确。",
+            "明确平台经营者的法律责任和处置时限，可以确保其积极履行监督职责。"
+          ],
+          "related_cluster_ids": [
+            "topic_security_expert_1"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "监督检查部门执法",
+          "goal": "探讨监督检查部门在执法时限和程序方面的不足，并提出改进方案。",
+          "key_points": [
+            "监督检查部门接到举报后应依法及时处理，但执法时限和程序不明确。",
+            "明确执法时限和程序，可以提高举报案件的处理效率和公正性。"
+          ],
+          "related_cluster_ids": [
+            "topic_security_expert_2"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "防止大型企业滥用优势",
+          "goal": "分析大型企业在交易中滥用优势地位的问题，并提出法律应如何防止。",
+          "key_points": [
+            "大型企业可能要求中小企业接受不合理的交易条件，加剧无序低价竞争。",
+            "法律应防止大型企业滥用优势地位，保护中小企业的合法权益。"
+          ],
+          "related_cluster_ids": [
+            "topic_economic_expert_1"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "展望与建议",
+          "goal": "总结全文观点，提出具体的法律完善建议，并展望未来治理效果。",
+          "key_points": [
+            "完善举报人保护机制、平台经营者责任、监督检查部门执法程序和防止大型企业滥用优势地位，是治理无序低价竞争的关键。",
+            "这些措施的实施效果需要进一步的数据和案例支持，以确保其有效性和公正性。"
+          ],
+          "related_cluster_ids": [
+            "topic"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 37635,
+    "completion_tokens": 10246,
+    "request_seconds": 681.5426552006975,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 474.6057710573077
+}

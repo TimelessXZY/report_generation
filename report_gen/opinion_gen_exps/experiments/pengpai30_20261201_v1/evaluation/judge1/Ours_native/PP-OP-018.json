@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-018",
+  "method": "Ours_native",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "722eb304c4eb297f8242",
+  "permutation": [
+    2,
+    1,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "高技术制造业应继续获得政策支持",
+          "reason": "直接回应了经济增速放缓背景下如何支持特定产业的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "高技术制造业应继续获得政策支持",
+          "reason": "明确指出支持对象（高技术制造业）和行动方向（政策支持），并引用具体数据（20.1%增长）作为依据。"
+        },
+        "reasoning": {
+          "quote": "前三季度高技术制造业增加值同比增长20.1%，快于全部规模以上工业，显示出该行业在经济增速放缓背景下仍具有较强的增长潜力。",
+          "reason": "理由通过数据对比（20.1% vs 全部工业）解释了支持该行业的合理性，但未展开政策如何具体支持。"
+        },
+        "grounding": {
+          "quote": "前三季度高技术制造业增加值同比增长20.1%，快于全部规模以上工业",
+          "reason": "依据来自材料E02，数据准确且与时间背景一致，未将推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "应继续加大政策支持和投资力度",
+          "reason": "未明确指出政策支持的具体条件或潜在风险（如财政压力），但未作绝对化断言。"
+        },
+        "clarity": {
+          "quote": "高技术制造业应继续获得政策支持",
+          "reason": "表达简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "前三季度高技术制造业增加值同比增长20.1%，快于全部规模以上工业",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-018-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "三季度经济增速放缓主要受历史基数效应影响",
+          "reason": "准确抓住了题目核心问题（增速放缓原因），主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "三季度经济增速放缓主要受历史基数效应影响",
+          "reason": "明确指出了增速放缓的原因（历史基数效应），但未具体说明其他可能因素。"
+        },
+        "reasoning": {
+          "quote": "根据国家统计局发布会介绍，2021年三季度GDP同比增长4.9%，环比保持增长。同比增速放缓主要是由于上年同期基数抬升。",
+          "reason": "理由通过数据（4.9%同比增速）和官方解释（基数效应）支持结论，但未深入分析其他影响因素。"
+        },
+        "grounding": {
+          "quote": "同比增速放缓主要是由于上年同期基数抬升",
+          "reason": "依据来自材料E01，与时间、背景一致，事实陈述准确。"
+        },
+        "boundaries": {
+          "quote": "尽管就业总量压力与结构性矛盾并存，部分群体失业率较高，但这些情况的具体数据和案例未在材料中提供，因此不能直接推论为内部经济结构问题。",
+          "reason": "指出了材料未提供充分依据的潜在问题（就业压力），但未深入讨论其与增速放缓的关系。"
+        },
+        "clarity": {
+          "quote": "三季度经济增速放缓主要受历史基数效应影响",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "三季度GDP同比增长4.9%，环比保持增长",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-018-E01"
+        },
+        {
+          "claim": "同比增速放缓主要是由于上年同期基数抬升",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-018-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财政政策应重点支持高技术制造业和新兴产业",
+          "reason": "直接回应了经济增速放缓背景下政策应关注的问题，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "财政政策应重点支持高技术制造业和新兴产业",
+          "reason": "明确指出了政策主体（财政政策）、支持对象（高技术制造业和新兴产业）和行动方向（减税降费、研发补贴）。"
+        },
+        "reasoning": {
+          "quote": "尽管三季度经济增速放缓，但高技术制造业和新兴产业仍保持较高增长。财政政策应继续倾斜，通过减税降费、研发补贴等措施，进一步支持这些行业的发展，以促进经济长期增长。",
+          "reason": "理由通过数据（高技术制造业增长20.1%）解释了支持该行业的合理性，但未充分论证政策措施的具体效果。"
+        },
+        "grounding": {
+          "quote": "高技术制造业和新兴产业仍保持较高增长",
+          "reason": "依据来自材料E02，数据准确且与时间背景一致，未将推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "然而，政策的具体支持措施及其预期效果并未在提供的材料中得到充分说明，存在一定的政策执行风险，需要进一步明确和论证。",
+          "reason": "指出了政策执行风险，但未具体说明如何缓解或平衡。"
+        },
+        "clarity": {
+          "quote": "财政政策应重点支持高技术制造业和新兴产业",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "前三季度高技术制造业增加值同比增长20.1%，快于全部规模以上工业",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-018-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制造业和高技术产业仍保持较高增长，显示经济结构未出现根本性问题",
+          "reason": "直接回应了经济增速放缓背景下经济结构是否稳健的问题，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "制造业和高技术产业仍保持较高增长，显示经济结构未出现根本性问题",
+          "reason": "明确指出了经济结构的主要组成部分（制造业和高技术产业）及其表现（较高增长），并引用具体数据（27.4%占比、20.1%增长）。"
+        },
+        "reasoning": {
+          "quote": "前三季度制造业增加值占GDP比重为27.4%，比上年同期提高1.1个百分点；规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业。这表明尽管增速放缓，但经济结构依然稳健。",
+          "reason": "理由通过数据（27.4%占比、20.1%增长）解释了经济结构稳健的合理性，逻辑完整。"
+        },
+        "grounding": {
+          "quote": "前三季度制造业增加值占GDP比重为27.4%，比上年同期提高1.1个百分点；规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业",
+          "reason": "依据来自材料E02，数据准确且与时间背景一致，未将推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "这表明尽管增速放缓，但经济结构依然稳健。",
+          "reason": "结论表述克制，未作绝对化断言，但未深入讨论稳健的具体边界或潜在风险。"
+        },
+        "clarity": {
+          "quote": "制造业和高技术产业仍保持较高增长，显示经济结构未出现根本性问题",
+          "reason": "表达清楚，结构紧凑，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "前三季度制造业增加值占GDP比重为27.4%，比上年同期提高1.1个百分点",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-018-E02"
+        },
+        {
+          "claim": "规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-018-E02"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"高技术制造业应继续获得政策支持\",\n          \"reason\": \"直接回应了经济增速放缓背景下如何支持特定产业的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"高技术制造业应继续获得政策支持\",\n          \"reason\": \"明确指出支持对象（高技术制造业）和行动方向（政策支持），并引用具体数据（20.1%增长）作为依据。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"前三季度高技术制造业增加值同比增长20.1%，快于全部规模以上工业，显示出该行业在经济增速放缓背景下仍具有较强的增长潜力。\",\n          \"reason\": \"理由通过数据对比（20.1% vs 全部工业）解释了支持该行业的合理性，但未展开政策如何具体支持。\"\n        },\n        \"grounding\": {\n          \"quote\": \"前三季度高技术制造业增加值同比增长20.1%，快于全部规模以上工业\",\n          \"reason\": \"依据来自材料E02，数据准确且与时间背景一致，未将推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"应继续加大政策支持和投资力度\",\n          \"reason\": \"未明确指出政策支持的具体条件或潜在风险（如财政压力），但未作绝对化断言。\"\n        },\n        \"clarity\": {\n          \"quote\": \"高技术制造业应继续获得政策支持\",\n          \"reason\": \"表达简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"前三季度高技术制造业增加值同比增长20.1%，快于全部规模以上工业\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-018-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"三季度经济增速放缓主要受历史基数效应影响\",\n          \"reason\": \"准确抓住了题目核心问题（增速放缓原因），主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"三季度经济增速放缓主要受历史基数效应影响\",\n          \"reason\": \"明确指出了增速放缓的原因（历史基数效应），但未具体说明其他可能因素。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据国家统计局发布会介绍，2021年三季度GDP同比增长4.9%，环比保持增长。同比增速放缓主要是由于上年同期基数抬升。\",\n          \"reason\": \"理由通过数据（4.9%同比增速）和官方解释（基数效应）支持结论，但未深入分析其他影响因素。\"\n        },\n        \"grounding\": {\n          \"quote\": \"同比增速放缓主要是由于上年同期基数抬升\",\n          \"reason\": \"依据来自材料E01，与时间、背景一致，事实陈述准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"尽管就业总量压力与结构性矛盾并存，部分群体失业率较高，但这些情况的具体数据和案例未在材料中提供，因此不能直接推论为内部经济结构问题。\",\n          \"reason\": \"指出了材料未提供充分依据的潜在问题（就业压力），但未深入讨论其与增速放缓的关系。\"\n        },\n        \"clarity\": {\n          \"quote\": \"三季度经济增速放缓主要受历史基数效应影响\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"三季度GDP同比增长4.9%，环比保持增长\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-018-E01\"\n        },\n        {\n          \"claim\": \"同比增速放缓主要是由于上年同期基数抬升\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-018-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财政政策应重点支持高技术制造业和新兴产业\",\n          \"reason\": \"直接回应了经济增速放缓背景下政策应关注的问题，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"财政政策应重点支持高技术制造业和新兴产业\",\n          \"reason\": \"明确指出了政策主体（财政政策）、支持对象（高技术制造业和新兴产业）和行动方向（减税降费、研发补贴）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"尽管三季度经济增速放缓，但高技术制造业和新兴产业仍保持较高增长。财政政策应继续倾斜，通过减税降费、研发补贴等措施，进一步支持这些行业的发展，以促进经济长期增长。\",\n          \"reason\": \"理由通过数据（高技术制造业增长20.1%）解释了支持该行业的合理性，但未充分论证政策措施的具体效果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"高技术制造业和新兴产业仍保持较高增长\",\n          \"reason\": \"依据来自材料E02，数据准确且与时间背景一致，未将推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，政策的具体支持措施及其预期效果并未在提供的材料中得到充分说明，存在一定的政策执行风险，需要进一步明确和论证。\",\n          \"reason\": \"指出了政策执行风险，但未具体说明如何缓解或平衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"财政政策应重点支持高技术制造业和新兴产业\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"前三季度高技术制造业增加值同比增长20.1%，快于全部规模以上工业\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-018-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制造业和高技术产业仍保持较高增长，显示经济结构未出现根本性问题\",\n          \"reason\": \"直接回应了经济增速放缓背景下经济结构是否稳健的问题，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"制造业和高技术产业仍保持较高增长，显示经济结构未出现根本性问题\",\n          \"reason\": \"明确指出了经济结构的主要组成部分（制造业和高技术产业）及其表现（较高增长），并引用具体数据（27.4%占比、20.1%增长）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"前三季度制造业增加值占GDP比重为27.4%，比上年同期提高1.1个百分点；规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业。这表明尽管增速放缓，但经济结构依然稳健。\",\n          \"reason\": \"理由通过数据（27.4%占比、20.1%增长）解释了经济结构稳健的合理性，逻辑完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"前三季度制造业增加值占GDP比重为27.4%，比上年同期提高1.1个百分点；规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业\",\n          \"reason\": \"依据来自材料E02，数据准确且与时间背景一致，未将推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这表明尽管增速放缓，但经济结构依然稳健。\",\n          \"reason\": \"结论表述克制，未作绝对化断言，但未深入讨论稳健的具体边界或潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"制造业和高技术产业仍保持较高增长，显示经济结构未出现根本性问题\",\n          \"reason\": \"表达清楚，结构紧凑，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"前三季度制造业增加值占GDP比重为27.4%，比上年同期提高1.1个百分点\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-018-E02\"\n        },\n        {\n          \"claim\": \"规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-018-E02\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2474,
+    "completion_tokens": 2114,
+    "request_seconds": 45.6060580406338,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

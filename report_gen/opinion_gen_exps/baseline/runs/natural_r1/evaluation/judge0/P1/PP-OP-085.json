@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-085",
+  "method": "P1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "c3d72bed6bfda55aee15",
+  "permutation": [
+    1,
+    3,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "监督机制应注重跨部门协作和案件督办",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "监督机制应注重跨部门协作和案件督办",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "最高检提出2025年将健全线索管理、重点案件交办督办、跨部门协作等机制，这表明在治理趋利性执法司法的过程中，不仅需要检察机关自身的努力，还需要与其他部门的紧密合作，确保监督效果。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "最高检提出2025年将健全线索管理、重点案件交办督办、跨部门协作等机制",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "监督机制应注重跨部门协作和案件督办",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "监督机制应注重跨部门协作和案件督办",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检提出2025年将健全线索管理、重点案件交办督办、跨部门协作等机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "应规范跨区域涉企刑事案件办理流程",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "应规范跨区域涉企刑事案件办理流程",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "最高检下一步将研究起草规范跨区域涉企刑事案件办理的工作意见，这表明跨区域案件在趋利性执法司法中存在较大风险，需要通过明确的流程和标准来减少不当执法的可能性。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "最高检下一步将研究起草规范跨区域涉企刑事案件办理的工作意见",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "应规范跨区域涉企刑事案件办理流程",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "应规范跨区域涉企刑事案件办理流程",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检下一步将研究起草规范跨区域涉企刑事案件办理的工作意见",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "治理趋利性执法司法应重点关注涉企案件",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "治理趋利性执法司法应重点关注涉企案件",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "最高检2024年同期对涉企刑事案件监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元，说明涉企案件中趋利性执法司法问题较为突出，需要特别关注。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "最高检2024年同期对涉企刑事案件监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "治理趋利性执法司法应重点关注涉企案件",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "治理趋利性执法司法应重点关注涉企案件",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检2024年同期对涉企刑事案件监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "趋利性执法司法现象需更强监督以维护公平正义",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "趋利性执法司法现象需更强监督以维护公平正义",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据最高检2024年1—11月收集的1500余条线索和筛选出的31件重点案件，可以看出趋利性执法司法问题较为严重，需要通过加强监督来防止权力滥用，保护企业和个人的合法权益，维护社会公平正义。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "根据最高检2024年1—11月收集的1500余条线索和筛选出的31件重点案件",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "趋利性执法司法现象需更强监督以维护公平正义",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "趋利性执法司法现象需更强监督以维护公平正义",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检2024年1—11月收集的1500余条线索和筛选出的31件重点案件",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"监督机制应注重跨部门协作和案件督办\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"监督机制应注重跨部门协作和案件督办\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"最高检提出2025年将健全线索管理、重点案件交办督办、跨部门协作等机制，这表明在治理趋利性执法司法的过程中，不仅需要检察机关自身的努力，还需要与其他部门的紧密合作，确保监督效果。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高检提出2025年将健全线索管理、重点案件交办督办、跨部门协作等机制\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"监督机制应注重跨部门协作和案件督办\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"监督机制应注重跨部门协作和案件督办\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检提出2025年将健全线索管理、重点案件交办督办、跨部门协作等机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"应规范跨区域涉企刑事案件办理流程\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"应规范跨区域涉企刑事案件办理流程\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"最高检下一步将研究起草规范跨区域涉企刑事案件办理的工作意见，这表明跨区域案件在趋利性执法司法中存在较大风险，需要通过明确的流程和标准来减少不当执法的可能性。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高检下一步将研究起草规范跨区域涉企刑事案件办理的工作意见\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"应规范跨区域涉企刑事案件办理流程\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"应规范跨区域涉企刑事案件办理流程\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检下一步将研究起草规范跨区域涉企刑事案件办理的工作意见\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"治理趋利性执法司法应重点关注涉企案件\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"治理趋利性执法司法应重点关注涉企案件\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"最高检2024年同期对涉企刑事案件监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元，说明涉企案件中趋利性执法司法问题较为突出，需要特别关注。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高检2024年同期对涉企刑事案件监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"治理趋利性执法司法应重点关注涉企案件\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"治理趋利性执法司法应重点关注涉企案件\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检2024年同期对涉企刑事案件监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"趋利性执法司法现象需更强监督以维护公平正义\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"趋利性执法司法现象需更强监督以维护公平正义\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据最高检2024年1—11月收集的1500余条线索和筛选出的31件重点案件，可以看出趋利性执法司法问题较为严重，需要通过加强监督来防止权力滥用，保护企业和个人的合法权益，维护社会公平正义。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据最高检2024年1—11月收集的1500余条线索和筛选出的31件重点案件\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"趋利性执法司法现象需更强监督以维护公平正义\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"趋利性执法司法现象需更强监督以维护公平正义\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检2024年1—11月收集的1500余条线索和筛选出的31件重点案件\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2343,
+    "completion_tokens": 2042,
+    "request_seconds": 79.33846169617027,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

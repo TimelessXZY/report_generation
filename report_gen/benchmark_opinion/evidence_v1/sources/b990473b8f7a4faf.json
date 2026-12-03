@@ -1,0 +1,7 @@
+{
+  "source_id": "b990473b8f7a4faf",
+  "requested_url": "https://society.people.com.cn/n1/2026/0507/c1008-40715154.html",
+  "fetched_at": "2026-11-30T21:01:21+0800",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='society.people.com.cn', port=443): Max retries exceeded with url: /n1/2026/0507/c1008-40715154.html (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'society.people.com.cn'. (_ssl.c:1000)\")))"
+}

@@ -1,0 +1,14 @@
+{
+  "rubric_sha256": "d7f30bf921bfca8c42790e58c7ed16ceec76a845a989d52fe60523a1afecd156",
+  "models": [
+    "deepseek-ai/DeepSeek-V3",
+    "THUDM/GLM-4-32B-0414"
+  ],
+  "temperature": 0,
+  "max_tokens": 6144,
+  "schema_repair_attempts": 2,
+  "human_arbitration": "not performed; all aggregated quality scores provisional",
+  "mask": "method/model/role/confidence/internal verdict/reference answers removed",
+  "seed": 20261202,
+  "workers": 4
+}

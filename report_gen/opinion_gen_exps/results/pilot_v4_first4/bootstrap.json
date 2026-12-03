@@ -1,0 +1,137 @@
+{
+  "Ours-B0:LF": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": -0.25,
+    "ci95": [
+      -0.75,
+      0.0
+    ]
+  },
+  "Ours-B0:ROUGE_L": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": -0.026884804955573174,
+    "ci95": [
+      -0.07150294306791742,
+      0.0031633724506467814
+    ]
+  },
+  "Ours-B0:IF": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "Ours-B0:Quality": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "Ours-B0:Overall": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "Ours-B1:LF": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": -0.25,
+    "ci95": [
+      -0.75,
+      0.0
+    ]
+  },
+  "Ours-B1:ROUGE_L": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": -0.003380822996518252,
+    "ci95": [
+      -0.018676692447549173,
+      0.009629502291035371
+    ]
+  },
+  "Ours-B1:IF": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "Ours-B1:Quality": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.125,
+    "ci95": [
+      0.0,
+      0.375
+    ]
+  },
+  "Ours-B1:Overall": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "Ours-B2:LF": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": -0.25,
+    "ci95": [
+      -0.75,
+      0.0
+    ]
+  },
+  "Ours-B2:ROUGE_L": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.019735645129511974,
+    "ci95": [
+      0.0011231353532317329,
+      0.0442193122615139
+    ]
+  },
+  "Ours-B2:IF": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "Ours-B2:Quality": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.125,
+    "ci95": [
+      0.0,
+      0.375
+    ]
+  },
+  "Ours-B2:Overall": {
+    "paired_n": 4,
+    "topics": 4,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  }
+}

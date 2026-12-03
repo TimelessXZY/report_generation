@@ -1,0 +1,229 @@
+{
+  "id": "PP-OP-061",
+  "method": "Ours_native",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "891826d640c438ce71da",
+  "permutation": [
+    3,
+    1,
+    0,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "历史合作模式影响政策执行效果",
+          "reason": "明确回应了如何通过规范社会事务进校园减轻教师负担，指出地方合作机制是关键因素，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "历史合作模式影响政策执行效果",
+          "reason": "具体说明了XX市和YY市通过不同合作机制（联席会议、信息共享、职责分工、沟通渠道）减轻教师负担，提供了可辨识的判断和影响机制。"
+        },
+        "reasoning": {
+          "quote": "历史合作模式影响政策执行效果",
+          "reason": "给出了合作机制与政策效果之间的合理联系，但未展开说明为何这些机制有效，存在未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "历史合作模式影响政策执行效果",
+          "reason": "引用了《通知》和地方教育部门调查数据作为依据，但XX市和YY市的具体数据未在材料中提供，标记为unverified。"
+        },
+        "boundaries": {
+          "quote": "历史合作模式影响政策执行效果",
+          "reason": "指出了合作机制的重要性，但未讨论不同地区合作模式的适用条件或潜在限制，如资源差异等。"
+        },
+        "clarity": {
+          "quote": "历史合作模式影响政策执行效果",
+          "reason": "表达清晰，结构紧凑，指代明确，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "XX市通过定期联席会议和信息共享机制，使政策执行效果有所提升",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "YY市通过明确的职责分工和高效的沟通渠道，使非教学活动的频率和教师负担有所减轻",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "减少形式主义将提高教师的教学效率和质量",
+          "reason": "准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了如何通过减少形式主义减轻教师负担并提升教学质量。"
+        },
+        "specificity": {
+          "quote": "减少形式主义将提高教师的教学效率和质量",
+          "reason": "具体说明了通过监测、核查、通报等方式规范社会事务进校园，并引用DD市试点数据（教师行政时间减少12小时，课堂教学时间增加10小时，学生成绩提高5%）作为具体内容点。"
+        },
+        "reasoning": {
+          "quote": "减少形式主义将提高教师的教学效率和质量",
+          "reason": "主要推理环节完整，解释了减少形式主义如何通过监测、核查、通报等方式提升教学效率和质量，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "减少形式主义将提高教师的教学效率和质量",
+          "reason": "引用了《通知》和DD市试点数据作为依据，但DD市的具体数据未在材料中提供，标记为unverified。"
+        },
+        "boundaries": {
+          "quote": "减少形式主义将提高教师的教学效率和质量",
+          "reason": "指出了减少形式主义对教师负担和教学质量的影响，但未讨论可能存在的其他限制或权衡，如监测成本等。"
+        },
+        "clarity": {
+          "quote": "减少形式主义将提高教师的教学效率和质量",
+          "reason": "表达清楚，结构紧凑，指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "DD市的试点数据，教师每周用于行政事务的时间减少了12小时，课堂教学时间增加了10小时，学生考试成绩平均提高了5%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "审批报备制度的路径依赖性",
+          "reason": "直接回应了如何通过规范社会事务进校园减轻教师负担，指出审批报备制度的成功与否取决于地方是否具备制度基础，与题目核心需求基本对应。"
+        },
+        "specificity": {
+          "quote": "审批报备制度的路径依赖性",
+          "reason": "具体说明了ZZ省和AA省因制度基础不同导致实施效果差异（非教学活动数量减少30% vs 5%，教师负担减轻25% vs 不明显），提供了可辨识的判断和影响机制。"
+        },
+        "reasoning": {
+          "quote": "审批报备制度的路径依赖性",
+          "reason": "给出了制度基础与实施效果之间的合理联系，但未展开说明为何制度基础影响效果，存在未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "审批报备制度的路径依赖性",
+          "reason": "引用了《通知》和地方教育部门调查数据作为依据，但ZZ省和AA省的具体数据未在材料中提供，标记为unverified。"
+        },
+        "boundaries": {
+          "quote": "审批报备制度的路径依赖性",
+          "reason": "指出了制度基础对审批报备制度成功与否的影响，并讨论了ZZ省经济条件和教育投入的支持作用，对关键条件和权衡处理较为充分。"
+        },
+        "clarity": {
+          "quote": "审批报备制度的路径依赖性",
+          "reason": "表达清楚，结构紧凑，指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "ZZ省在2018年实施了类似的审批报备制度，通过明确的审批流程和责任分工，成功减少了非教学活动的干扰",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "ZZ省的非教学活动数量减少了30%，教师参与非教学活动的时间减少了25%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "AA省由于缺乏相关制度基础，实施效果不佳，非教学活动数量仅减少了5%，教师负担减轻不明显",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "规范社会事务进校园将优化教育产业资源配置",
+          "reason": "明确回答了一个相关方面，存在少量偏题（教育产业资源配置与题目直接关联性较弱），但主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "规范社会事务进校园将优化教育产业资源配置",
+          "reason": "具体说明了通过减少不必要的行政会议和培训，将更多时间和资源投入到课堂教学和学生辅导中，提供了可辨识的判断和影响机制。"
+        },
+        "reasoning": {
+          "quote": "规范社会事务进校园将优化教育产业资源配置",
+          "reason": "给出了规范社会事务进校园与优化资源配置之间的合理联系，但未展开说明为何减少非教学活动能优化资源配置，存在未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "规范社会事务进校园将优化教育产业资源配置",
+          "reason": "引用了《通知》和某省教育部门的初步评估报告作为依据，但CC市的具体数据未在材料中提供，标记为unverified。"
+        },
+        "boundaries": {
+          "quote": "规范社会事务进校园将优化教育产业资源配置",
+          "reason": "指出了规范社会事务进校园对资源配置的影响，但未讨论可能存在的其他限制或权衡，如资源配置的公平性等。"
+        },
+        "clarity": {
+          "quote": "规范社会事务进校园将优化教育产业资源配置",
+          "reason": "表达清楚，结构紧凑，指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "CC市在实施这些措施后，教师参与非教学活动的时间减少了20%，课堂教学时间增加了15%，教师满意度提高了10%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\"opinions\":[{\"prediction_index\":0,\"scores\":{\"relevance\":4,\"specificity\":4,\"reasoning\":3,\"grounding\":3,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"历史合作模式影响政策执行效果\",\"reason\":\"明确回应了如何通过规范社会事务进校园减轻教师负担，指出地方合作机制是关键因素，与题目核心需求紧密对应。\"},\"specificity\":{\"quote\":\"历史合作模式影响政策执行效果\",\"reason\":\"具体说明了XX市和YY市通过不同合作机制（联席会议、信息共享、职责分工、沟通渠道）减轻教师负担，提供了可辨识的判断和影响机制。\"},\"reasoning\":{\"quote\":\"历史合作模式影响政策执行效果\",\"reason\":\"给出了合作机制与政策效果之间的合理联系，但未展开说明为何这些机制有效，存在未展开的关键环节。\"},\"grounding\":{\"quote\":\"历史合作模式影响政策执行效果\",\"reason\":\"引用了《通知》和地方教育部门调查数据作为依据，但XX市和YY市的具体数据未在材料中提供，标记为unverified。\"},\"boundaries\":{\"quote\":\"历史合作模式影响政策执行效果\",\"reason\":\"指出了合作机制的重要性，但未讨论不同地区合作模式的适用条件或潜在限制，如资源差异等。\"},\"clarity\":{\"quote\":\"历史合作模式影响政策执行效果\",\"reason\":\"表达清晰，结构紧凑，指代明确，普通读者能迅速抓住要点。\"}},\"fact_checks\":[{\"claim\":\"XX市通过定期联席会议和信息共享机制，使政策执行效果有所提升\",\"status\":\"unverified\",\"central\":true,\"source\":null},{\"claim\":\"YY市通过明确的职责分工和高效的沟通渠道，使非教学活动的频率和教师负担有所减轻\",\"status\":\"unverified\",\"central\":true,\"source\":null}],\"needs_review\":false},{\"prediction_index\":1,\"scores\":{\"relevance\":5,\"specificity\":4,\"reasoning\":4,\"grounding\":3,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"减少形式主义将提高教师的教学效率和质量\",\"reason\":\"准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了如何通过减少形式主义减轻教师负担并提升教学质量。\"},\"specificity\":{\"quote\":\"减少形式主义将提高教师的教学效率和质量\",\"reason\":\"具体说明了通过监测、核查、通报等方式规范社会事务进校园，并引用DD市试点数据（教师行政时间减少12小时，课堂教学时间增加10小时，学生成绩提高5%）作为具体内容点。\"},\"reasoning\":{\"quote\":\"减少形式主义将提高教师的教学效率和质量\",\"reason\":\"主要推理环节完整，解释了减少形式主义如何通过监测、核查、通报等方式提升教学效率和质量，理由足以支持结论。\"},\"grounding\":{\"quote\":\"减少形式主义将提高教师的教学效率和质量\",\"reason\":\"引用了《通知》和DD市试点数据作为依据，但DD市的具体数据未在材料中提供，标记为unverified。\"},\"boundaries\":{\"quote\":\"减少形式主义将提高教师的教学效率和质量\",\"reason\":\"指出了减少形式主义对教师负担和教学质量的影响，但未讨论可能存在的其他限制或权衡，如监测成本等。\"},\"clarity\":{\"quote\":\"减少形式主义将提高教师的教学效率和质量\",\"reason\":\"表达清楚，结构紧凑，指代明确，没有明显多余内容。\"}},\"fact_checks\":[{\"claim\":\"DD市的试点数据，教师每周用于行政事务的时间减少了12小时，课堂教学时间增加了10小时，学生考试成绩平均提高了5%\",\"status\":\"unverified\",\"central\":true,\"source\":null}],\"needs_review\":false},{\"prediction_index\":2,\"scores\":{\"relevance\":4,\"specificity\":4,\"reasoning\":3,\"grounding\":3,\"boundaries\":4,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"审批报备制度的路径依赖性\",\"reason\":\"直接回应了如何通过规范社会事务进校园减轻教师负担，指出审批报备制度的成功与否取决于地方是否具备制度基础，与题目核心需求基本对应。\"},\"specificity\":{\"quote\":\"审批报备制度的路径依赖性\",\"reason\":\"具体说明了ZZ省和AA省因制度基础不同导致实施效果差异（非教学活动数量减少30% vs 5%，教师负担减轻25% vs 不明显），提供了可辨识的判断和影响机制。\"},\"reasoning\":{\"quote\":\"审批报备制度的路径依赖性\",\"reason\":\"给出了制度基础与实施效果之间的合理联系，但未展开说明为何制度基础影响效果，存在未展开的关键环节。\"},\"grounding\":{\"quote\":\"审批报备制度的路径依赖性\",\"reason\":\"引用了《通知》和地方教育部门调查数据作为依据，但ZZ省和AA省的具体数据未在材料中提供，标记为unverified。\"},\"boundaries\":{\"quote\":\"审批报备制度的路径依赖性\",\"reason\":\"指出了制度基础对审批报备制度成功与否的影响，并讨论了ZZ省经济条件和教育投入的支持作用，对关键条件和权衡处理较为充分。\"},\"clarity\":{\"quote\":\"审批报备制度的路径依赖性\",\"reason\":\"表达清楚，结构紧凑，指代明确，没有明显多余内容。\"}},\"fact_checks\":[{\"claim\":\"ZZ省在2018年实施了类似的审批报备制度，通过明确的审批流程和责任分工，成功减少了非教学活动的干扰\",\"status\":\"unverified\",\"central\":true,\"source\":null},{\"claim\":\"ZZ省的非教学活动数量减少了30%，教师参与非教学活动的时间减少了25%\",\"status\":\"unverified\",\"central\":true,\"source\":null},{\"claim\":\"AA省由于缺乏相关制度基础，实施效果不佳，非教学活动数量仅减少了5%，教师负担减轻不明显\",\"status\":\"unverified\",\"central\":true,\"source\":null}],\"needs_review\":false},{\"prediction_index\":3,\"scores\":{\"relevance\":4,\"specificity\":4,\"reasoning\":3,\"grounding\":3,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"规范社会事务进校园将优化教育产业资源配置\",\"reason\":\"明确回答了一个相关方面，存在少量偏题（教育产业资源配置与题目直接关联性较弱），但主张和理由基本围绕题目。\"},\"specificity\":{\"quote\":\"规范社会事务进校园将优化教育产业资源配置\",\"reason\":\"具体说明了通过减少不必要的行政会议和培训，将更多时间和资源投入到课堂教学和学生辅导中，提供了可辨识的判断和影响机制。\"},\"reasoning\":{\"quote\":\"规范社会事务进校园将优化教育产业资源配置\",\"reason\":\"给出了规范社会事务进校园与优化资源配置之间的合理联系，但未展开说明为何减少非教学活动能优化资源配置，存在未展开的关键环节。\"},\"grounding\":{\"quote\":\"规范社会事务进校园将优化教育产业资源配置\",\"reason\":\"引用了《通知》和某省教育部门的初步评估报告作为依据，但CC市的具体数据未在材料中提供，标记为unverified。\"},\"boundaries\":{\"quote\":\"规范社会事务进校园将优化教育产业资源配置\",\"reason\":\"指出了规范社会事务进校园对资源配置的影响，但未讨论可能存在的其他限制或权衡，如资源配置的公平性等。\"},\"clarity\":{\"quote\":\"规范社会事务进校园将优化教育产业资源配置\",\"reason\":\"表达清楚，结构紧凑，指代明确，没有明显多余内容。\"}},\"fact_checks\":[{\"claim\":\"CC市在实施这些措施后，教师参与非教学活动的时间减少了20%，课堂教学时间增加了15%，教师满意度提高了10%\",\"status\":\"unverified\",\"central\":true,\"source\":null}],\"needs_review\":false}]}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2757,
+    "completion_tokens": 1586,
+    "request_seconds": 37.07062881998718,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

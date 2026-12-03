@@ -1,0 +1,72 @@
+{
+  "id": "PP-OP-011",
+  "question": "老旧住房如厕设施改造为什么值得持续投入，应该怎样推进？",
+  "background": "上海对最后一批无卫生设施旧住房开展提升改造，涉及零星点位和居民协调。",
+  "background_source_sids": [
+    6,
+    9
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-011-C1",
+      "perspective": "民生尊严",
+      "claim": "如厕设施升级不仅改善便利性，也回应生活品质和市民尊严。",
+      "evidence_spans": [
+        {
+          "sid": 13,
+          "text": "“拎马桶”改造，不仅仅是一次生活设施的升级，是一座城市对群众呼声的温情回应，更是一场关乎生活品质的“静悄悄的革命”。",
+          "start": 554,
+          "end": 612
+        },
+        {
+          "sid": 25,
+          "text": "究其因，“拎马桶”改造，是对城市治理能力的全方位考验，如何全力呵护市民尊严，如何对接民生诉求，如何把工作做实做细，都体现在一次次连续的、智慧的、接地气的施策中。",
+          "start": 1009,
+          "end": 1089
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-011-C2",
+      "perspective": "参与治理",
+      "claim": "改造应从单向工程命令转向居民参与和双向沟通，因户因项目施策。",
+      "evidence_spans": [
+        {
+          "sid": 11,
+          "text": "在具体操作过程中，相关部门从“政府要改”变“居民要改”，从“工程思维”变“治理思维”，从“单向指令”变“双向互动”，实施“一区一策”“一项目一方案”“一户一档”。",
+          "start": 441,
+          "end": 522
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-011-C3",
+      "perspective": "普惠发展",
+      "claim": "少数居民也有权共享城市发展，不能因受益人数少或工程复杂而忽视需求。",
+      "evidence_spans": [
+        {
+          "sid": 18,
+          "text": "“人民城市”理念的要义在于，城市属于每一个生活其中的人，无论住在豪宅还是里弄，都有权享受到城市发展的红利。",
+          "start": 695,
+          "end": 748
+        },
+        {
+          "sid": 19,
+          "text": "在这里，每个人的声音都被重视，每个群体的生活都值得改善。",
+          "start": 748,
+          "end": 776
+        },
+        {
+          "sid": 20,
+          "text": "从这个角度看，“拎马桶”改造工程，没有因为受益群体是少数而忽视，没有因为工程琐碎复杂而退缩，没有因为耗时长久而犹豫，这正是对“人民城市”理念的生动诠释。",
+          "start": 776,
+          "end": 852
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

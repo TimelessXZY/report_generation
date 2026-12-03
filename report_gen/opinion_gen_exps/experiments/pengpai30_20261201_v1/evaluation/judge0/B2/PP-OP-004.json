@@ -1,0 +1,170 @@
+{
+  "id": "PP-OP-004",
+  "method": "B2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "2a76ea296df8f3f6d97e",
+  "permutation": [
+    0,
+    1,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者应自主选择收款码，兼顾需求与安全",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "根据自身业务需求和风险承受能力，小微经营者应自主选择使用个人收款码或个人经营收款码，同时确保业务的合法性和安全性。",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "官方公告显示，个人经营收款码将增加更多功能，有助于小微经营者更好地管理财务，但也要防范金融风险。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "官方公告显示，个人经营收款码将增加更多功能，有助于小微经营者更好地管理财务，但也要防范金融风险。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "根据自身业务需求和风险承受能力，小微经营者应自主选择使用个人收款码或个人经营收款码，同时确保业务的合法性和安全性。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "小微经营者应自主选择收款码，兼顾需求与安全",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "个人经营收款码将增加更多功能",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E01"
+        },
+        {
+          "claim": "防范金融风险",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府和支付机构应加强宣传和教育",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "为了确保小微经营者正确理解并使用个人经营收款码，政府和支付机构应加强宣传和教育，提高小微经营者的风险意识和合规意识。",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "这有助于减少因误解而产生的金融风险，如收款码被用于非法活动。",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "政府和支付机构应加强宣传和教育",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "提高小微经营者的风险意识和合规意识",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "政府和支付机构应加强宣传和教育",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "收款码被用于非法活动",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "支付码管理措施应保持透明度",
+          "reason": "明确回答一个相关方面，存在少量偏题或没有充分适配情境。"
+        },
+        "specificity": {
+          "quote": "尽管新设个人经营收款码主要是为了国内金融安全，但如果透明度不足，可能引发国际社会对资本管制的担忧，进而影响外资企业在华经营的信心。",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "因此，中国应确保支付码管理措施的透明度，减少不必要的误解。",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "尽管新设个人经营收款码主要是为了国内金融安全",
+          "reason": "基本尊重题设，主要内容有合理依据或明确为推断，仍有小范围过度概括或依据缺口。"
+        },
+        "boundaries": {
+          "quote": "可能引发国际社会对资本管制的担忧，进而影响外资企业在华经营的信心。",
+          "reason": "只说“也有风险”“因地制宜”，未指出具体条件，或仍遗漏重要约束。"
+        },
+        "clarity": {
+          "quote": "支付码管理措施应保持透明度",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "新设个人经营收款码主要是为了国内金融安全",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者应自主选择收款码，兼顾需求与安全\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"根据自身业务需求和风险承受能力，小微经营者应自主选择使用个人收款码或个人经营收款码，同时确保业务的合法性和安全性。\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"官方公告显示，个人经营收款码将增加更多功能，有助于小微经营者更好地管理财务，但也要防范金融风险。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"官方公告显示，个人经营收款码将增加更多功能，有助于小微经营者更好地管理财务，但也要防范金融风险。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"根据自身业务需求和风险承受能力，小微经营者应自主选择使用个人收款码或个人经营收款码，同时确保业务的合法性和安全性。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者应自主选择收款码，兼顾需求与安全\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人经营收款码将增加更多功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        },\n        {\n          \"claim\": \"防范金融风险\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府和支付机构应加强宣传和教育\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"为了确保小微经营者正确理解并使用个人经营收款码，政府和支付机构应加强宣传和教育，提高小微经营者的风险意识和合规意识。\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这有助于减少因误解而产生的金融风险，如收款码被用于非法活动。\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府和支付机构应加强宣传和教育\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提高小微经营者的风险意识和合规意识\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府和支付机构应加强宣传和教育\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"收款码被用于非法活动\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"支付码管理措施应保持透明度\",\n          \"reason\": \"明确回答一个相关方面，存在少量偏题或没有充分适配情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"尽管新设个人经营收款码主要是为了国内金融安全，但如果透明度不足，可能引发国际社会对资本管制的担忧，进而影响外资企业在华经营的信心。\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"因此，中国应确保支付码管理措施的透明度，减少不必要的误解。\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"尽管新设个人经营收款码主要是为了国内金融安全\",\n          \"reason\": \"基本尊重题设，主要内容有合理依据或明确为推断，仍有小范围过度概括或依据缺口。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"可能引发国际社会对资本管制的担忧，进而影响外资企业在华经营的信心。\",\n          \"reason\": \"只说“也有风险”“因地制宜”，未指出具体条件，或仍遗漏重要约束。\"\n        },\n        \"clarity\": {\n          \"quote\": \"支付码管理措施应保持透明度\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"新设个人经营收款码主要是为了国内金融安全\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2278,
+    "completion_tokens": 1463,
+    "request_seconds": 79.4437947710976,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

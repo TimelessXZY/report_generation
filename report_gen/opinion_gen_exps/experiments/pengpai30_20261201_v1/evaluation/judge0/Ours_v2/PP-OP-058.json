@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-058",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "7a6ea0fd16bf4a333215",
+  "permutation": [
+    3,
+    0,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化超龄劳动者的职业健康培训，确保工作安全",
+          "reason": "直接回应了超龄劳动者权益保障的具体问题，特别是工作安全方面。"
+        },
+        "specificity": {
+          "quote": "通过更频繁和细致的培训，可以有效提高其安全意识和操作技能",
+          "reason": "提出了具体的培训措施，但未详细说明培训的具体内容和频率。"
+        },
+        "reasoning": {
+          "quote": "虽然超龄劳动者可能因年龄原因对新知识和技能的接受能力较弱，但通过更频繁和细致的培训，可以有效提高其安全意识和操作技能",
+          "reason": "提供了合理的支持链，解释了为什么需要更频繁和细致的培训。"
+        },
+        "grounding": {
+          "quote": "用人单位应当对超龄劳动者进行安全生产和职业卫生的教育和培训，执行相关规程和标准，预防事故和职业病发生",
+          "reason": "依据材料PP-OP-058-E04，内容准确且克制。"
+        },
+        "boundaries": {
+          "quote": "具体培训内容和频率应根据超龄劳动者的实际情况制定",
+          "reason": "指出了培训需要根据实际情况调整，但未深入讨论其他可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "强化超龄劳动者的职业健康培训，确保工作安全",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "用人单位应当对超龄劳动者进行安全生产和职业卫生的教育和培训",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "书面用工协议是保障超龄劳动者权益的重要手段",
+          "reason": "直接回应了超龄劳动者权益保障的具体问题，特别是书面协议的作用。"
+        },
+        "specificity": {
+          "quote": "明确双方的权利和义务，包括工作内容、工作时间、休息休假、劳动报酬等事项",
+          "reason": "提出了书面协议的具体内容，但未详细说明如何确保这些内容的执行。"
+        },
+        "reasoning": {
+          "quote": "书面协议的明确性和规范性有助于减少争议，确保超龄劳动者的权益得到具体保障",
+          "reason": "提供了合理的支持链，解释了书面协议的重要性。"
+        },
+        "grounding": {
+          "quote": "用人单位应当与超龄劳动者订立书面用工协议，明确双方的权利和义务",
+          "reason": "依据材料PP-OP-058-E02，内容准确且克制。"
+        },
+        "boundaries": {
+          "quote": "书面协议的明确性和规范性有助于减少争议",
+          "reason": "指出了书面协议的作用，但未深入讨论其他可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "书面用工协议是保障超龄劳动者权益的重要手段",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "用人单位应当与超龄劳动者订立书面用工协议",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者应享有基本权益，需加强政策执行和监督",
+          "reason": "直接回应了超龄劳动者权益保障的具体问题，特别是政策执行和监督方面。"
+        },
+        "specificity": {
+          "quote": "通过定期检查、设立专门的监督机构和建立举报机制等措施，减少执行风险",
+          "reason": "提出了具体的监督措施，但未详细说明这些措施的具体实施方式。"
+        },
+        "reasoning": {
+          "quote": "为确保这些权益的实现，需要在劳动安全卫生和工伤保障方面加强政策执行和监督",
+          "reason": "提供了合理的支持链，解释了为什么需要加强政策执行和监督。"
+        },
+        "grounding": {
+          "quote": "超龄劳动者在受用人单位劳动管理、从事有报酬的劳动时，适用本规定，并享有劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益",
+          "reason": "依据材料PP-OP-058-E01和PP-OP-058-E04，内容准确且克制。"
+        },
+        "boundaries": {
+          "quote": "通过定期检查、设立专门的监督机构和建立举报机制等措施，减少执行风险",
+          "reason": "指出了监督措施的作用，但未深入讨论其他可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "超龄劳动者应享有基本权益，需加强政策执行和监督",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "超龄劳动者在受用人单位劳动管理、从事有报酬的劳动时，适用本规定，并享有劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E01"
+        },
+        {
+          "claim": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "书面用工协议有助于减少企业用工风险",
+          "reason": "回应了超龄劳动者权益保障的问题，但侧重于企业角度。"
+        },
+        "specificity": {
+          "quote": "明确双方的权利和义务。这不仅有助于减少劳动争议，还可以为企业提供法律保护",
+          "reason": "提出了书面协议的具体作用，但未详细说明如何确保这些作用的实现。"
+        },
+        "reasoning": {
+          "quote": "虽然书面协议可能增加企业的管理成本，但长远来看，有助于降低用工风险",
+          "reason": "提供了合理的支持链，解释了书面协议对企业的重要性。"
+        },
+        "grounding": {
+          "quote": "用人单位应当与超龄劳动者订立书面用工协议，明确双方的权利和义务",
+          "reason": "依据材料PP-OP-058-E02，内容准确且克制。"
+        },
+        "boundaries": {
+          "quote": "虽然书面协议可能增加企业的管理成本，但长远来看，有助于降低用工风险",
+          "reason": "指出了书面协议的潜在成本，但未深入讨论其他可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "书面用工协议有助于减少企业用工风险",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "用人单位应当与超龄劳动者订立书面用工协议",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E02"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化超龄劳动者的职业健康培训，确保工作安全\",\n          \"reason\": \"直接回应了超龄劳动者权益保障的具体问题，特别是工作安全方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过更频繁和细致的培训，可以有效提高其安全意识和操作技能\",\n          \"reason\": \"提出了具体的培训措施，但未详细说明培训的具体内容和频率。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"虽然超龄劳动者可能因年龄原因对新知识和技能的接受能力较弱，但通过更频繁和细致的培训，可以有效提高其安全意识和操作技能\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要更频繁和细致的培训。\"\n        },\n        \"grounding\": {\n          \"quote\": \"用人单位应当对超龄劳动者进行安全生产和职业卫生的教育和培训，执行相关规程和标准，预防事故和职业病发生\",\n          \"reason\": \"依据材料PP-OP-058-E04，内容准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"具体培训内容和频率应根据超龄劳动者的实际情况制定\",\n          \"reason\": \"指出了培训需要根据实际情况调整，但未深入讨论其他可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化超龄劳动者的职业健康培训，确保工作安全\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"用人单位应当对超龄劳动者进行安全生产和职业卫生的教育和培训\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"书面用工协议是保障超龄劳动者权益的重要手段\",\n          \"reason\": \"直接回应了超龄劳动者权益保障的具体问题，特别是书面协议的作用。\"\n        },\n        \"specificity\": {\n          \"quote\": \"明确双方的权利和义务，包括工作内容、工作时间、休息休假、劳动报酬等事项\",\n          \"reason\": \"提出了书面协议的具体内容，但未详细说明如何确保这些内容的执行。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"书面协议的明确性和规范性有助于减少争议，确保超龄劳动者的权益得到具体保障\",\n          \"reason\": \"提供了合理的支持链，解释了书面协议的重要性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"用人单位应当与超龄劳动者订立书面用工协议，明确双方的权利和义务\",\n          \"reason\": \"依据材料PP-OP-058-E02，内容准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"书面协议的明确性和规范性有助于减少争议\",\n          \"reason\": \"指出了书面协议的作用，但未深入讨论其他可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"书面用工协议是保障超龄劳动者权益的重要手段\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"用人单位应当与超龄劳动者订立书面用工协议\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者应享有基本权益，需加强政策执行和监督\",\n          \"reason\": \"直接回应了超龄劳动者权益保障的具体问题，特别是政策执行和监督方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过定期检查、设立专门的监督机构和建立举报机制等措施，减少执行风险\",\n          \"reason\": \"提出了具体的监督措施，但未详细说明这些措施的具体实施方式。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为确保这些权益的实现，需要在劳动安全卫生和工伤保障方面加强政策执行和监督\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要加强政策执行和监督。\"\n        },\n        \"grounding\": {\n          \"quote\": \"超龄劳动者在受用人单位劳动管理、从事有报酬的劳动时，适用本规定，并享有劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益\",\n          \"reason\": \"依据材料PP-OP-058-E01和PP-OP-058-E04，内容准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"通过定期检查、设立专门的监督机构和建立举报机制等措施，减少执行风险\",\n          \"reason\": \"指出了监督措施的作用，但未深入讨论其他可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"超龄劳动者应享有基本权益，需加强政策执行和监督\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"超龄劳动者在受用人单位劳动管理、从事有报酬的劳动时，适用本规定，并享有劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E01\"\n        },\n        {\n          \"claim\": \"用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"书面用工协议有助于减少企业用工风险\",\n          \"reason\": \"回应了超龄劳动者权益保障的问题，但侧重于企业角度。\"\n        },\n        \"specificity\": {\n          \"quote\": \"明确双方的权利和义务。这不仅有助于减少劳动争议，还可以为企业提供法律保护\",\n          \"reason\": \"提出了书面协议的具体作用，但未详细说明如何确保这些作用的实现。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"虽然书面协议可能增加企业的管理成本，但长远来看，有助于降低用工风险\",\n          \"reason\": \"提供了合理的支持链，解释了书面协议对企业的重要性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"用人单位应当与超龄劳动者订立书面用工协议，明确双方的权利和义务\",\n          \"reason\": \"依据材料PP-OP-058-E02，内容准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"虽然书面协议可能增加企业的管理成本，但长远来看，有助于降低用工风险\",\n          \"reason\": \"指出了书面协议的潜在成本，但未深入讨论其他可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"书面用工协议有助于减少企业用工风险\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"用人单位应当与超龄劳动者订立书面用工协议\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E02\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3009,
+    "completion_tokens": 1846,
+    "request_seconds": 66.89816644322127,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

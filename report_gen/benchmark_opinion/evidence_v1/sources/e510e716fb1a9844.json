@@ -1,0 +1,1699 @@
+{
+  "source_id": "e510e716fb1a9844",
+  "requested_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901461.html",
+  "fetched_at": "2026-11-30T21:01:33+0800",
+  "status": "fetched",
+  "final_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901461.html",
+  "http_status": 200,
+  "sha256": "883d9376a8caeeac6c566d81a07d827f1d2431a36da33c618c259cb023cac2a8",
+  "title": "2022年1—4月份规模以上工业增加值增长4.0% - 国家统计局",
+  "body_links": [
+    {
+      "label": "",
+      "url": "https://www.stats.gov.cn/znwd/"
+    },
+    {
+      "label": "",
+      "url": "https://www.stats.gov.cn/hd/xmt/"
+    },
+    {
+      "label": "",
+      "url": "https://www.stats.gov.cn/wzgl/rss/"
+    },
+    {
+      "label": "",
+      "url": "javascript:;"
+    },
+    {
+      "label": "",
+      "url": "http://wsxf.stats.gov.cn/"
+    },
+    {
+      "label": "EN",
+      "url": "https://www.stats.gov.cn/english/"
+    },
+    {
+      "label": "首页",
+      "url": "https://www.stats.gov.cn/"
+    },
+    {
+      "label": "机构",
+      "url": "https://www.stats.gov.cn/jg/"
+    },
+    {
+      "label": "新闻",
+      "url": "javascript:;"
+    },
+    {
+      "label": "时政要闻",
+      "url": "https://www.stats.gov.cn/xw/szyw/"
+    },
+    {
+      "label": "统计新闻",
+      "url": "https://www.stats.gov.cn/xw/tjxw/"
+    },
+    {
+      "label": "数据",
+      "url": "https://www.stats.gov.cn/sj/"
+    },
+    {
+      "label": "公开",
+      "url": "https://www.stats.gov.cn/gk/"
+    },
+    {
+      "label": "服务",
+      "url": "https://www.stats.gov.cn/fw/"
+    },
+    {
+      "label": "互动",
+      "url": "https://www.stats.gov.cn/hd/"
+    },
+    {
+      "label": "知识",
+      "url": "https://www.stats.gov.cn/zs/"
+    },
+    {
+      "label": "专题",
+      "url": "https://www.stats.gov.cn/zt_18555/"
+    },
+    {
+      "label": "小",
+      "url": "javascript:;"
+    },
+    {
+      "label": "中",
+      "url": "javascript:;"
+    },
+    {
+      "label": "大",
+      "url": "javascript:;"
+    },
+    {
+      "label": "",
+      "url": "http://service.weibo.com/share/share.php?url=http://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901461.html&title=2022年1—4月份规模以上工业增加值增长4.0%"
+    },
+    {
+      "label": "相关数据表",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/W020230203608508265909.xlsx"
+    },
+    {
+      "label": "相关数据表",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/W020230203608508265909.xlsx"
+    },
+    {
+      "label": "中央人民政府门户网站",
+      "url": "http://www.gov.cn/"
+    },
+    {
+      "label": "外交部",
+      "url": "http://www.fmprc.gov.cn/"
+    },
+    {
+      "label": "国防部",
+      "url": "http://www.mod.gov.cn/"
+    },
+    {
+      "label": "国家发展改革委",
+      "url": "http://www.ndrc.gov.cn/"
+    },
+    {
+      "label": "教育部",
+      "url": "http://www.moe.gov.cn/"
+    },
+    {
+      "label": "科技部",
+      "url": "http://www.most.gov.cn/"
+    },
+    {
+      "label": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/"
+    },
+    {
+      "label": "国家民委",
+      "url": "https://www.neac.gov.cn/"
+    },
+    {
+      "label": "公安部",
+      "url": "http://www.mps.gov.cn/n16/index.html"
+    },
+    {
+      "label": "国家安全部",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901461.html"
+    },
+    {
+      "label": "民政部",
+      "url": "http://www.mca.gov.cn/"
+    },
+    {
+      "label": "司法部",
+      "url": "http://www.moj.gov.cn/"
+    },
+    {
+      "label": "财政部",
+      "url": "http://www.mof.gov.cn/"
+    },
+    {
+      "label": "人力资源社会保障部",
+      "url": "http://www.mohrss.gov.cn/"
+    },
+    {
+      "label": "自然资源部",
+      "url": "http://www.mnr.gov.cn/"
+    },
+    {
+      "label": "生态环境部",
+      "url": "http://www.mee.gov.cn/"
+    },
+    {
+      "label": "住房城乡建设部",
+      "url": "http://www.mohurd.gov.cn/"
+    },
+    {
+      "label": "交通运输部",
+      "url": "http://www.mot.gov.cn/"
+    },
+    {
+      "label": "水利部",
+      "url": "http://www.mwr.gov.cn/"
+    },
+    {
+      "label": "农业农村部",
+      "url": "http://www.moa.gov.cn/"
+    },
+    {
+      "label": "商务部",
+      "url": "http://www.mofcom.gov.cn/"
+    },
+    {
+      "label": "文化和旅游部",
+      "url": "http://www.mct.gov.cn/"
+    },
+    {
+      "label": "国家卫生健康委",
+      "url": "http://www.nhc.gov.cn/"
+    },
+    {
+      "label": "退役军人事务部",
+      "url": "http://www.mva.gov.cn/"
+    },
+    {
+      "label": "应急管理部",
+      "url": "http://www.mem.gov.cn/"
+    },
+    {
+      "label": "中国人民银行",
+      "url": "http://www.pbc.gov.cn/"
+    },
+    {
+      "label": "审计署",
+      "url": "http://www.audit.gov.cn/"
+    },
+    {
+      "label": "国务院国资委",
+      "url": "http://www.sasac.gov.cn/"
+    },
+    {
+      "label": "海关总署",
+      "url": "http://www.customs.gov.cn/"
+    },
+    {
+      "label": "税务总局",
+      "url": "http://www.chinatax.gov.cn/"
+    },
+    {
+      "label": "市场监管总局",
+      "url": "http://www.samr.gov.cn/"
+    },
+    {
+      "label": "金融监管总局",
+      "url": "http://www.cbirc.gov.cn/"
+    },
+    {
+      "label": "中国证监会",
+      "url": "http://www.csrc.gov.cn/pub/newsite/"
+    },
+    {
+      "label": "广电总局",
+      "url": "http://www.nrta.gov.cn/"
+    },
+    {
+      "label": "体育总局",
+      "url": "http://www.sport.gov.cn/"
+    },
+    {
+      "label": "国家信访局",
+      "url": "http://www.gjxfj.gov.cn/"
+    },
+    {
+      "label": "国家统计局",
+      "url": "http://www.stats.gov.cn/"
+    },
+    {
+      "label": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/"
+    },
+    {
+      "label": "国家国际发展合作署",
+      "url": "http://www.cidca.gov.cn/"
+    },
+    {
+      "label": "国家医保局",
+      "url": "http://www.nhsa.gov.cn/"
+    },
+    {
+      "label": "国务院参事室",
+      "url": "http://www.counsellor.gov.cn/"
+    },
+    {
+      "label": "国管局",
+      "url": "http://www.ggj.gov.cn/"
+    },
+    {
+      "label": "国务院研究室",
+      "url": "http://www.gov.cn/guoqing/2005-12/26/content_2652073.htm"
+    },
+    {
+      "label": "国务院侨办",
+      "url": "https://www.gqb.gov.cn/"
+    },
+    {
+      "label": "国务院港澳办",
+      "url": "http://www.hmo.gov.cn/"
+    },
+    {
+      "label": "国务院台办",
+      "url": "http://www.gwytb.gov.cn/"
+    },
+    {
+      "label": "国家网信办",
+      "url": "http://www.cac.gov.cn/"
+    },
+    {
+      "label": "国务院新闻办",
+      "url": "http://www.scio.gov.cn/"
+    },
+    {
+      "label": "新华社",
+      "url": "http://203.192.6.89/xhs/"
+    },
+    {
+      "label": "中国科学院",
+      "url": "http://www.cas.cn/"
+    },
+    {
+      "label": "中国社科院",
+      "url": "http://www.cssn.cn/"
+    },
+    {
+      "label": "中国工程院",
+      "url": "http://www.cae.cn/cae/html/main/index.html"
+    },
+    {
+      "label": "国务院发展研究中心",
+      "url": "http://www.drc.gov.cn/"
+    },
+    {
+      "label": "中央广电总台",
+      "url": "http://www.cnr.cn/"
+    },
+    {
+      "label": "中国气象局",
+      "url": "http://www.cma.gov.cn/"
+    },
+    {
+      "label": "国家粮食和物资储备局",
+      "url": "http://www.lswz.gov.cn/"
+    },
+    {
+      "label": "国家能源局",
+      "url": "http://www.nea.gov.cn/"
+    },
+    {
+      "label": "国家国防科工局",
+      "url": "http://www.sastind.gov.cn/"
+    },
+    {
+      "label": "国家烟草局",
+      "url": "http://www.tobacco.gov.cn/gjyc/index.shtml"
+    },
+    {
+      "label": "国家移民局",
+      "url": "https://www.nia.gov.cn/"
+    },
+    {
+      "label": "国家林草局",
+      "url": "http://www.forestry.gov.cn/"
+    },
+    {
+      "label": "国家铁路局",
+      "url": "http://www.nra.gov.cn/"
+    },
+    {
+      "label": "中国民航局",
+      "url": "http://www.caac.gov.cn/"
+    },
+    {
+      "label": "国家邮政局",
+      "url": "http://www.spb.gov.cn/"
+    },
+    {
+      "label": "国家文物局",
+      "url": "http://www.ncha.gov.cn/"
+    },
+    {
+      "label": "国家中医药局",
+      "url": "http://www.natcm.gov.cn/"
+    },
+    {
+      "label": "国家疾控局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901461.html"
+    },
+    {
+      "label": "国家矿山安监局",
+      "url": "https://www.chinamine-safety.gov.cn/?ivk_sa=1024320u"
+    },
+    {
+      "label": "国家消防救援局",
+      "url": "https://www.119.gov.cn/"
+    },
+    {
+      "label": "国家外汇局",
+      "url": "http://www.safe.gov.cn/"
+    },
+    {
+      "label": "国家药监局",
+      "url": "https://www.nmpa.gov.cn/"
+    },
+    {
+      "label": "北京",
+      "url": "http://www.beijing.gov.cn/"
+    },
+    {
+      "label": "天津",
+      "url": "http://www.tj.gov.cn/"
+    },
+    {
+      "label": "河北",
+      "url": "http://www.hebei.gov.cn/"
+    },
+    {
+      "label": "山西",
+      "url": "http://www.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古",
+      "url": "http://www.nmg.gov.cn"
+    },
+    {
+      "label": "辽宁",
+      "url": "http://www.ln.gov.cn/"
+    },
+    {
+      "label": "吉林",
+      "url": "http://www.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江",
+      "url": "http://www.hlj.gov.cn/"
+    },
+    {
+      "label": "上海",
+      "url": "http://www.shanghai.gov.cn/"
+    },
+    {
+      "label": "江苏",
+      "url": "http://www.jiangsu.gov.cn/"
+    },
+    {
+      "label": "浙江",
+      "url": "http://www.zj.gov.cn/"
+    },
+    {
+      "label": "安徽",
+      "url": "http://www.ah.gov.cn/"
+    },
+    {
+      "label": "福建",
+      "url": "http://www.fujian.gov.cn/"
+    },
+    {
+      "label": "江西",
+      "url": "http://www.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东",
+      "url": "http://www.shandong.gov.cn/"
+    },
+    {
+      "label": "河南",
+      "url": "http://www.henan.gov.cn/"
+    },
+    {
+      "label": "湖北",
+      "url": "http://www.hubei.gov.cn/"
+    },
+    {
+      "label": "湖南",
+      "url": "http://www.hunan.gov.cn/"
+    },
+    {
+      "label": "广东",
+      "url": "http://www.gd.gov.cn/"
+    },
+    {
+      "label": "广西",
+      "url": "http://www.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南",
+      "url": "http://www.hainan.gov.cn/"
+    },
+    {
+      "label": "重庆",
+      "url": "http://www.cq.gov.cn/"
+    },
+    {
+      "label": "四川",
+      "url": "http://www.sc.gov.cn/"
+    },
+    {
+      "label": "贵州",
+      "url": "http://www.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南",
+      "url": "http://www.yn.gov.cn/"
+    },
+    {
+      "label": "西藏",
+      "url": "http://www.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西",
+      "url": "http://www.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃",
+      "url": "http://www.gansu.gov.cn/"
+    },
+    {
+      "label": "青海",
+      "url": "http://www.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏",
+      "url": "http://www.nx.gov.cn/"
+    },
+    {
+      "label": "新疆",
+      "url": "http://www.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团",
+      "url": "http://www.xjbt.gov.cn/"
+    },
+    {
+      "label": "北京局",
+      "url": "https://tjj.beijing.gov.cn/"
+    },
+    {
+      "label": "天津局",
+      "url": "http://stats.tj.gov.cn"
+    },
+    {
+      "label": "河北局",
+      "url": "http://tjj.hebei.gov.cn/"
+    },
+    {
+      "label": "山西局",
+      "url": "http://tjj.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古局",
+      "url": "http://tj.nmg.gov.cn/"
+    },
+    {
+      "label": "辽宁局",
+      "url": "http://tjj.ln.gov.cn/"
+    },
+    {
+      "label": "吉林局",
+      "url": "http://tjj.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江局",
+      "url": "http://tjj.hlj.gov.cn/"
+    },
+    {
+      "label": "上海局",
+      "url": "http://tjj.sh.gov.cn/"
+    },
+    {
+      "label": "江苏局",
+      "url": "http://tj.jiangsu.gov.cn/index.html"
+    },
+    {
+      "label": "浙江局",
+      "url": "http://tjj.zj.gov.cn/"
+    },
+    {
+      "label": "安徽局",
+      "url": "http://tjj.ah.gov.cn/"
+    },
+    {
+      "label": "福建局",
+      "url": "http://tjj.fujian.gov.cn/"
+    },
+    {
+      "label": "江西局",
+      "url": "http://tjj.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东局",
+      "url": "http://tjj.shandong.gov.cn/"
+    },
+    {
+      "label": "河南局",
+      "url": "http://tjj.henan.gov.cn/"
+    },
+    {
+      "label": "湖北局",
+      "url": "http://tjj.hubei.gov.cn"
+    },
+    {
+      "label": "湖南局",
+      "url": "http://tjj.hunan.gov.cn/"
+    },
+    {
+      "label": "广东局",
+      "url": "http://stats.gd.gov.cn/"
+    },
+    {
+      "label": "广西局",
+      "url": "http://tjj.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南局",
+      "url": "http://stats.hainan.gov.cn"
+    },
+    {
+      "label": "重庆局",
+      "url": "http://tjj.cq.gov.cn/"
+    },
+    {
+      "label": "四川局",
+      "url": "http://tjj.sc.gov.cn/"
+    },
+    {
+      "label": "贵州局",
+      "url": "http://stjj.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南局",
+      "url": "http://stats.yn.gov.cn/"
+    },
+    {
+      "label": "西藏局",
+      "url": "http://tjj.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西局",
+      "url": "http://tjj.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃局",
+      "url": "http://tjj.gansu.gov.cn/"
+    },
+    {
+      "label": "青海局",
+      "url": "http://tjj.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏局",
+      "url": "http://tj.nx.gov.cn/"
+    },
+    {
+      "label": "新疆局",
+      "url": "http://tjj.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团局",
+      "url": "http://tjj.xjbt.gov.cn/"
+    },
+    {
+      "label": "天津总队",
+      "url": "http://tjzd.stats.gov.cn/"
+    },
+    {
+      "label": "山西总队",
+      "url": "http://sxzd.stats.gov.cn/"
+    },
+    {
+      "label": "江苏总队",
+      "url": "https://jszd.stats.gov.cn/"
+    },
+    {
+      "label": "浙江总队",
+      "url": "http://zjzd.stats.gov.cn/"
+    },
+    {
+      "label": "安徽总队",
+      "url": "http://ahzd.stats.gov.cn"
+    },
+    {
+      "label": "河南总队",
+      "url": "http://hazd.stats.gov.cn/"
+    },
+    {
+      "label": "湖南总队",
+      "url": "http://hnzd.stats.gov.cn/"
+    },
+    {
+      "label": "广东总队",
+      "url": "http://gdzd.stats.gov.cn/"
+    },
+    {
+      "label": "云南总队",
+      "url": "http://ynzd.stats.gov.cn/"
+    },
+    {
+      "label": "陕西总队",
+      "url": "http://snzd.stats.gov.cn"
+    },
+    {
+      "label": "新疆总队",
+      "url": "http://xjzd.stats.gov.cn/"
+    },
+    {
+      "label": "兵团总队",
+      "url": "http://dczd.xjbt.gov.cn/"
+    },
+    {
+      "label": "中国统计学会",
+      "url": "http://www.nssc.stats.gov.cn"
+    },
+    {
+      "label": "联合国",
+      "url": "https://www.un.org/zh/"
+    },
+    {
+      "label": "联合国经济和社会事务部",
+      "url": "https://www.un.org/zh/desa"
+    },
+    {
+      "label": "联合国统计司",
+      "url": "https://unstats.un.org/UNSDWebsite/"
+    },
+    {
+      "label": "世贸组织",
+      "url": "http://www.wto.org/"
+    },
+    {
+      "label": "粮农组织",
+      "url": "http://www.fao.org/"
+    },
+    {
+      "label": "劳工组织",
+      "url": "http://www.ilo.org/global/lang--en/index.htm"
+    },
+    {
+      "label": "基金组织",
+      "url": "http://www.imf.org/external/chinese/index.htm"
+    },
+    {
+      "label": "工发组织",
+      "url": "https://www.unido.org/"
+    },
+    {
+      "label": "教科文组织",
+      "url": "http://en.unesco.org/"
+    },
+    {
+      "label": "世卫组织",
+      "url": "https://www.who.int/"
+    },
+    {
+      "label": "世界银行",
+      "url": "https://www.worldbank.org/en/home"
+    },
+    {
+      "label": "欧盟",
+      "url": "http://europa.eu/index_en.htm"
+    },
+    {
+      "label": "经合组织",
+      "url": "https://www.oecd.org/"
+    },
+    {
+      "label": "联合国开发署",
+      "url": "http://www.undp.org/content/undp/en/home.html"
+    },
+    {
+      "label": "联合国人口基金",
+      "url": "http://www.unfpa.org/public/"
+    },
+    {
+      "label": "联合国环境署",
+      "url": "https://www.unenvironment.org/"
+    },
+    {
+      "label": "联合国儿童基金",
+      "url": "https://www.unicef.org/"
+    },
+    {
+      "label": "世界粮食计划署",
+      "url": "http://www.wfp.org/"
+    },
+    {
+      "label": "国际组织网站",
+      "url": "https://www.stats.gov.cn/xglj/gjzz/202302/t20230219_1913504.html"
+    },
+    {
+      "label": "联系我们",
+      "url": "https://www.stats.gov.cn/wzgl/202302/t20230217_1912858.html"
+    },
+    {
+      "label": "服务条款",
+      "url": "https://www.stats.gov.cn/wzgl/202302/t20230217_1912857.html"
+    },
+    {
+      "label": "网站地图",
+      "url": "https://www.stats.gov.cn/wzgl/wzdt/"
+    },
+    {
+      "label": "京ICP备05034670号-2",
+      "url": "https://beian.miit.gov.cn"
+    },
+    {
+      "label": "京公网安备 11040102700142号",
+      "url": "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700142"
+    },
+    {
+      "label": "中央人民政府门户网站",
+      "url": "http://www.gov.cn/"
+    },
+    {
+      "label": "外交部",
+      "url": "http://www.fmprc.gov.cn/"
+    },
+    {
+      "label": "国防部",
+      "url": "http://www.mod.gov.cn/"
+    },
+    {
+      "label": "国家发展改革委",
+      "url": "http://www.ndrc.gov.cn/"
+    },
+    {
+      "label": "教育部",
+      "url": "http://www.moe.gov.cn/"
+    },
+    {
+      "label": "科技部",
+      "url": "http://www.most.gov.cn/"
+    },
+    {
+      "label": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/"
+    },
+    {
+      "label": "国家民委",
+      "url": "https://www.neac.gov.cn/"
+    },
+    {
+      "label": "公安部",
+      "url": "http://www.mps.gov.cn/n16/index.html"
+    },
+    {
+      "label": "国家安全部",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901461.html"
+    },
+    {
+      "label": "民政部",
+      "url": "http://www.mca.gov.cn/"
+    },
+    {
+      "label": "司法部",
+      "url": "http://www.moj.gov.cn/"
+    },
+    {
+      "label": "财政部",
+      "url": "http://www.mof.gov.cn/"
+    },
+    {
+      "label": "人力资源社会保障部",
+      "url": "http://www.mohrss.gov.cn/"
+    },
+    {
+      "label": "自然资源部",
+      "url": "http://www.mnr.gov.cn/"
+    },
+    {
+      "label": "生态环境部",
+      "url": "http://www.mee.gov.cn/"
+    },
+    {
+      "label": "住房城乡建设部",
+      "url": "http://www.mohurd.gov.cn/"
+    },
+    {
+      "label": "交通运输部",
+      "url": "http://www.mot.gov.cn/"
+    },
+    {
+      "label": "水利部",
+      "url": "http://www.mwr.gov.cn/"
+    },
+    {
+      "label": "农业农村部",
+      "url": "http://www.moa.gov.cn/"
+    },
+    {
+      "label": "商务部",
+      "url": "http://www.mofcom.gov.cn/"
+    },
+    {
+      "label": "文化和旅游部",
+      "url": "http://www.mct.gov.cn/"
+    },
+    {
+      "label": "国家卫生健康委",
+      "url": "http://www.nhc.gov.cn/"
+    },
+    {
+      "label": "退役军人事务部",
+      "url": "http://www.mva.gov.cn/"
+    },
+    {
+      "label": "应急管理部",
+      "url": "http://www.mem.gov.cn/"
+    },
+    {
+      "label": "中国人民银行",
+      "url": "http://www.pbc.gov.cn/"
+    },
+    {
+      "label": "审计署",
+      "url": "http://www.audit.gov.cn/"
+    },
+    {
+      "label": "国务院国资委",
+      "url": "http://www.sasac.gov.cn/"
+    },
+    {
+      "label": "海关总署",
+      "url": "http://www.customs.gov.cn/"
+    },
+    {
+      "label": "税务总局",
+      "url": "http://www.chinatax.gov.cn/"
+    },
+    {
+      "label": "市场监管总局",
+      "url": "http://www.samr.gov.cn/"
+    },
+    {
+      "label": "金融监管总局",
+      "url": "http://www.cbirc.gov.cn/"
+    },
+    {
+      "label": "中国证监会",
+      "url": "http://www.csrc.gov.cn/pub/newsite/"
+    },
+    {
+      "label": "广电总局",
+      "url": "http://www.nrta.gov.cn/"
+    },
+    {
+      "label": "体育总局",
+      "url": "http://www.sport.gov.cn/"
+    },
+    {
+      "label": "国家信访局",
+      "url": "http://www.gjxfj.gov.cn/"
+    },
+    {
+      "label": "国家统计局",
+      "url": "http://www.stats.gov.cn/"
+    },
+    {
+      "label": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/"
+    },
+    {
+      "label": "国家国际发展合作署",
+      "url": "http://www.cidca.gov.cn/"
+    },
+    {
+      "label": "国家医保局",
+      "url": "http://www.nhsa.gov.cn/"
+    },
+    {
+      "label": "国务院参事室",
+      "url": "http://www.counsellor.gov.cn/"
+    },
+    {
+      "label": "国管局",
+      "url": "http://www.ggj.gov.cn/"
+    },
+    {
+      "label": "国务院研究室",
+      "url": "http://www.gov.cn/guoqing/2005-12/26/content_2652073.htm"
+    },
+    {
+      "label": "国务院侨办",
+      "url": "https://www.gqb.gov.cn/"
+    },
+    {
+      "label": "国务院港澳办",
+      "url": "http://www.hmo.gov.cn/"
+    },
+    {
+      "label": "国务院台办",
+      "url": "http://www.gwytb.gov.cn/"
+    },
+    {
+      "label": "国家网信办",
+      "url": "http://www.cac.gov.cn/"
+    },
+    {
+      "label": "国务院新闻办",
+      "url": "http://www.scio.gov.cn/"
+    },
+    {
+      "label": "新华社",
+      "url": "http://203.192.6.89/xhs/"
+    },
+    {
+      "label": "中国科学院",
+      "url": "http://www.cas.cn/"
+    },
+    {
+      "label": "中国社科院",
+      "url": "http://www.cssn.cn/"
+    },
+    {
+      "label": "中国工程院",
+      "url": "http://www.cae.cn/cae/html/main/index.html"
+    },
+    {
+      "label": "国务院发展研究中心",
+      "url": "http://www.drc.gov.cn/"
+    },
+    {
+      "label": "中央广电总台",
+      "url": "http://www.cnr.cn/"
+    },
+    {
+      "label": "中国气象局",
+      "url": "http://www.cma.gov.cn/"
+    },
+    {
+      "label": "国家粮食和物资储备局",
+      "url": "http://www.lswz.gov.cn/"
+    },
+    {
+      "label": "国家能源局",
+      "url": "http://www.nea.gov.cn/"
+    },
+    {
+      "label": "国家国防科工局",
+      "url": "http://www.sastind.gov.cn/"
+    },
+    {
+      "label": "国家烟草局",
+      "url": "http://www.tobacco.gov.cn/gjyc/index.shtml"
+    },
+    {
+      "label": "国家移民局",
+      "url": "https://www.nia.gov.cn/"
+    },
+    {
+      "label": "国家林草局",
+      "url": "http://www.forestry.gov.cn/"
+    },
+    {
+      "label": "国家铁路局",
+      "url": "http://www.nra.gov.cn/"
+    },
+    {
+      "label": "中国民航局",
+      "url": "http://www.caac.gov.cn/"
+    },
+    {
+      "label": "国家邮政局",
+      "url": "http://www.spb.gov.cn/"
+    },
+    {
+      "label": "国家文物局",
+      "url": "http://www.ncha.gov.cn/"
+    },
+    {
+      "label": "国家中医药局",
+      "url": "http://www.natcm.gov.cn/"
+    },
+    {
+      "label": "国家疾控局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901461.html"
+    },
+    {
+      "label": "国家矿山安监局",
+      "url": "https://www.chinamine-safety.gov.cn/?ivk_sa=1024320u"
+    },
+    {
+      "label": "国家消防救援局",
+      "url": "https://www.119.gov.cn/"
+    },
+    {
+      "label": "国家外汇局",
+      "url": "http://www.safe.gov.cn/"
+    },
+    {
+      "label": "国家药监局",
+      "url": "https://www.nmpa.gov.cn/"
+    },
+    {
+      "label": "北京",
+      "url": "http://www.beijing.gov.cn/"
+    },
+    {
+      "label": "天津",
+      "url": "http://www.tj.gov.cn/"
+    },
+    {
+      "label": "河北",
+      "url": "http://www.hebei.gov.cn/"
+    },
+    {
+      "label": "山西",
+      "url": "http://www.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古",
+      "url": "http://www.nmg.gov.cn"
+    },
+    {
+      "label": "辽宁",
+      "url": "http://www.ln.gov.cn/"
+    },
+    {
+      "label": "吉林",
+      "url": "http://www.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江",
+      "url": "http://www.hlj.gov.cn/"
+    },
+    {
+      "label": "上海",
+      "url": "http://www.shanghai.gov.cn/"
+    },
+    {
+      "label": "江苏",
+      "url": "http://www.jiangsu.gov.cn/"
+    },
+    {
+      "label": "浙江",
+      "url": "http://www.zj.gov.cn/"
+    },
+    {
+      "label": "安徽",
+      "url": "http://www.ah.gov.cn/"
+    },
+    {
+      "label": "福建",
+      "url": "http://www.fujian.gov.cn/"
+    },
+    {
+      "label": "江西",
+      "url": "http://www.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东",
+      "url": "http://www.shandong.gov.cn/"
+    },
+    {
+      "label": "河南",
+      "url": "http://www.henan.gov.cn/"
+    },
+    {
+      "label": "湖北",
+      "url": "http://www.hubei.gov.cn/"
+    },
+    {
+      "label": "湖南",
+      "url": "http://www.hunan.gov.cn/"
+    },
+    {
+      "label": "广东",
+      "url": "http://www.gd.gov.cn/"
+    },
+    {
+      "label": "广西",
+      "url": "http://www.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南",
+      "url": "http://www.hainan.gov.cn/"
+    },
+    {
+      "label": "重庆",
+      "url": "http://www.cq.gov.cn/"
+    },
+    {
+      "label": "四川",
+      "url": "http://www.sc.gov.cn/"
+    },
+    {
+      "label": "贵州",
+      "url": "http://www.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南",
+      "url": "http://www.yn.gov.cn/"
+    },
+    {
+      "label": "西藏",
+      "url": "http://www.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西",
+      "url": "http://www.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃",
+      "url": "http://www.gansu.gov.cn/"
+    },
+    {
+      "label": "青海",
+      "url": "http://www.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏",
+      "url": "http://www.nx.gov.cn/"
+    },
+    {
+      "label": "新疆",
+      "url": "http://www.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团",
+      "url": "http://www.xjbt.gov.cn/"
+    },
+    {
+      "label": "北京局",
+      "url": "https://tjj.beijing.gov.cn/"
+    },
+    {
+      "label": "天津局",
+      "url": "http://stats.tj.gov.cn"
+    },
+    {
+      "label": "河北局",
+      "url": "http://tjj.hebei.gov.cn/"
+    },
+    {
+      "label": "山西局",
+      "url": "http://tjj.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古局",
+      "url": "http://tj.nmg.gov.cn/"
+    },
+    {
+      "label": "辽宁局",
+      "url": "http://tjj.ln.gov.cn/"
+    },
+    {
+      "label": "吉林局",
+      "url": "http://tjj.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江局",
+      "url": "http://tjj.hlj.gov.cn/"
+    },
+    {
+      "label": "上海局",
+      "url": "http://tjj.sh.gov.cn/"
+    },
+    {
+      "label": "江苏局",
+      "url": "http://tj.jiangsu.gov.cn/index.html"
+    },
+    {
+      "label": "浙江局",
+      "url": "http://tjj.zj.gov.cn/"
+    },
+    {
+      "label": "安徽局",
+      "url": "http://tjj.ah.gov.cn/"
+    },
+    {
+      "label": "福建局",
+      "url": "http://tjj.fujian.gov.cn/"
+    },
+    {
+      "label": "江西局",
+      "url": "http://tjj.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东局",
+      "url": "http://tjj.shandong.gov.cn/"
+    },
+    {
+      "label": "河南局",
+      "url": "http://tjj.henan.gov.cn/"
+    },
+    {
+      "label": "湖北局",
+      "url": "http://tjj.hubei.gov.cn"
+    },
+    {
+      "label": "湖南局",
+      "url": "http://tjj.hunan.gov.cn/"
+    },
+    {
+      "label": "广东局",
+      "url": "http://stats.gd.gov.cn/"
+    },
+    {
+      "label": "广西局",
+      "url": "http://tjj.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南局",
+      "url": "http://stats.hainan.gov.cn"
+    },
+    {
+      "label": "重庆局",
+      "url": "http://tjj.cq.gov.cn/"
+    },
+    {
+      "label": "四川局",
+      "url": "http://tjj.sc.gov.cn/"
+    },
+    {
+      "label": "贵州局",
+      "url": "http://stjj.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南局",
+      "url": "http://stats.yn.gov.cn/"
+    },
+    {
+      "label": "西藏局",
+      "url": "http://tjj.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西局",
+      "url": "http://tjj.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃局",
+      "url": "http://tjj.gansu.gov.cn/"
+    },
+    {
+      "label": "青海局",
+      "url": "http://tjj.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏局",
+      "url": "http://tj.nx.gov.cn/"
+    },
+    {
+      "label": "新疆局",
+      "url": "http://tjj.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团局",
+      "url": "http://tjj.xjbt.gov.cn/"
+    },
+    {
+      "label": "天津总队",
+      "url": "http://tjzd.stats.gov.cn/"
+    },
+    {
+      "label": "山西总队",
+      "url": "http://sxzd.stats.gov.cn/"
+    },
+    {
+      "label": "江苏总队",
+      "url": "https://jszd.stats.gov.cn/"
+    },
+    {
+      "label": "浙江总队",
+      "url": "http://zjzd.stats.gov.cn/"
+    },
+    {
+      "label": "安徽总队",
+      "url": "http://ahzd.stats.gov.cn"
+    },
+    {
+      "label": "河南总队",
+      "url": "http://hazd.stats.gov.cn/"
+    },
+    {
+      "label": "湖南总队",
+      "url": "http://hnzd.stats.gov.cn/"
+    },
+    {
+      "label": "广东总队",
+      "url": "http://gdzd.stats.gov.cn/"
+    },
+    {
+      "label": "云南总队",
+      "url": "http://ynzd.stats.gov.cn/"
+    },
+    {
+      "label": "陕西总队",
+      "url": "http://snzd.stats.gov.cn"
+    },
+    {
+      "label": "新疆总队",
+      "url": "http://xjzd.stats.gov.cn/"
+    },
+    {
+      "label": "兵团总队",
+      "url": "http://dczd.xjbt.gov.cn/"
+    },
+    {
+      "label": "中国统计学会",
+      "url": "http://www.nssc.stats.gov.cn"
+    },
+    {
+      "label": "联合国",
+      "url": "https://www.un.org/zh/"
+    },
+    {
+      "label": "联合国经济和社会事务部",
+      "url": "https://www.un.org/zh/desa"
+    },
+    {
+      "label": "联合国统计司",
+      "url": "https://unstats.un.org/UNSDWebsite/"
+    },
+    {
+      "label": "世贸组织",
+      "url": "http://www.wto.org/"
+    },
+    {
+      "label": "粮农组织",
+      "url": "http://www.fao.org/"
+    },
+    {
+      "label": "劳工组织",
+      "url": "http://www.ilo.org/global/lang--en/index.htm"
+    },
+    {
+      "label": "基金组织",
+      "url": "http://www.imf.org/external/chinese/index.htm"
+    },
+    {
+      "label": "工发组织",
+      "url": "https://www.unido.org/"
+    },
+    {
+      "label": "教科文组织",
+      "url": "http://en.unesco.org/"
+    },
+    {
+      "label": "世卫组织",
+      "url": "https://www.who.int/"
+    },
+    {
+      "label": "世界银行",
+      "url": "https://www.worldbank.org/en/home"
+    },
+    {
+      "label": "欧盟",
+      "url": "http://europa.eu/index_en.htm"
+    },
+    {
+      "label": "经合组织",
+      "url": "https://www.oecd.org/"
+    },
+    {
+      "label": "联合国开发署",
+      "url": "http://www.undp.org/content/undp/en/home.html"
+    },
+    {
+      "label": "联合国人口基金",
+      "url": "http://www.unfpa.org/public/"
+    },
+    {
+      "label": "联合国环境署",
+      "url": "https://www.unenvironment.org/"
+    },
+    {
+      "label": "联合国儿童基金",
+      "url": "https://www.unicef.org/"
+    },
+    {
+      "label": "世界粮食计划署",
+      "url": "http://www.wfp.org/"
+    },
+    {
+      "label": "国际组织网站",
+      "url": "https://www.stats.gov.cn/xglj/gjzz/202302/t20230219_1913504.html"
+    }
+  ],
+  "text": "2022年1—4月份规模以上工业增加值增长4.0% - 国家统计局\nEN\n搜索\n首页\n机构\n新闻\n时政要闻\n统计新闻\n数据\n公开\n服务\n互动\n知识\n专题\n2022年1—4月份规模以上工业增加值增长4.0%\n2022/05/16 10:00\n|\nAa\n字体：\n小\n中\n大\n|\n分享到：\n1\n—\n4\n月份，规模以上工业增加值同比实际增长\n4.0%\n（以下增加值增速均为扣除价格因素的实际增长率）。\n4\n月份，规模以上工业增加值同比下降\n2.9%\n。从环比看，\n4\n月份，规模以上工业增加值比上月下降\n7.08%\n。\n分三大门类看，\n4\n月份，采矿业增加值同比增长\n9.5%\n；制造业下降\n4.6%\n；电力、热力、燃气及水生产和供应业增长\n1.5%\n。\n分经济类型看，\n4\n月份，国有控股企业增加值同比下降\n2.9%\n；股份制企业增长\n0.5%\n，外商及港澳台商投资企业下降\n16.1%\n；私营企业下降\n1.1%\n。\n分行业看，\n4\n月份，\n41\n个大类行业中有\n18\n个行业增加值保持同比增长。其中，煤炭开采和洗选业增长\n13.2%\n，石油和天然气开采业增长\n7.2%\n，农副食品加工业下降\n0.1%\n，酒、饮料和精制茶制造业增长\n0.5%\n，纺织业下降\n6.3%\n，化学原料和化学制品制造业下降\n0.6%\n，非金属矿物制品业下降\n6.2%\n，黑色金属冶炼和压延加工业下降\n4.2%\n，有色金属冶炼和压延加工业增长\n1.4%\n，通用设备制造业下降\n15.8%\n，专用设备制造业下降\n5.5%\n，汽车制造业下降\n31.8%\n，铁路、船舶、航空航天和其他运输设备制造业下降\n6.0%\n，电气机械和器材制造业增长\n1.6%\n，计算机、通信和其他电子设备制造业增长\n4.9%\n，电力、热力生产和供应业增长\n0.9%\n。\n分产品看，\n4\n月份，\n617\n种产品中有\n169\n种产品产量同比增长。钢材\n11483\n万吨，同比下降\n5.8%\n；水泥\n19471\n万吨，下降\n18.9%\n；十种有色金属\n553\n万吨，增长\n0.3%\n；乙烯\n218\n万吨，下降\n1.3%\n；汽车\n128.2\n万辆，下降\n43.5%\n，其中，新能源汽车\n33.0\n万辆，增长\n42.2%\n；发电量\n6086\n亿千瓦时，下降\n4.3%\n；原油加工量\n5181\n万吨，下降\n10.5%\n。\n4\n月份，工业企业产品销售率为\n96.3%\n，同比下降\n1.9\n个百分点；工业企业实现出口交货值\n11441\n亿元，同比名义下降\n1.9%\n。\n2022\n年\n4\n月份规模以上工业生产主要数据\n4\n月\n1\n—\n4\n月\n绝对量\n同比增长\n（\n%\n）\n绝对量\n同比增长\n（\n%\n）\n规模以上工业增加值\n…\n-2.9\n…\n4.0\n分三大门类\n采矿业\n…\n9.5\n…\n10.4\n制造业\n…\n-4.6\n…\n3.2\n其中：高技术制造业\n…\n4.0\n…\n11.5\n电力、热力、燃气及水生产和供应业\n…\n1.5\n…\n5.0\n分经济类型\n其中：国有控股企业\n…\n-2.9\n…\n3.1\n其中：股份制企业\n…\n0.5\n…\n5.8\n外商及港澳台商投资企业\n…\n-16.1\n…\n-2.8\n其中：私营企业\n…\n-1.1\n…\n5.1\n主要行业增加值\n煤炭开采和洗选业\n…\n13.2\n…\n13.2\n石油和天然气开采业\n…\n7.2\n…\n6.4\n农副食品加工业\n…\n-0.1\n…\n4.7\n食品制造业\n…\n0.1\n…\n4.5\n酒、饮料和精制茶制造业\n…\n0.5\n…\n9.2\n纺织业\n…\n-6.3\n…\n0.5\n化学原料和化学制品制造业\n…\n-0.6\n…\n3.3\n医药制造业\n…\n-3.8\n…\n7.6\n橡胶和塑料制品业\n…\n-8.1\n…\n-1.2\n非金属矿物制品业\n…\n-6.2\n…\n-0.9\n黑色金属冶炼和压延加工业\n…\n-4.2\n…\n-2.9\n有色金属冶炼和压延加工业\n…\n1.4\n…\n4.1\n金属制品业\n…\n-6.6\n…\n1.5\n通用设备制造业\n…\n-15.8\n…\n-2.7\n专用设备制造业\n…\n-5.5\n…\n4.3\n汽车制造业\n…\n-31.8\n…\n-5.4\n铁路、船舶、航空航天和其他运输设备制造业\n…\n-6.0\n…\n0.4\n电气机械和器材制造业\n…\n1.6\n…\n9.2\n计算机、通信和其他电子设备制造业\n…\n4.9\n…\n10.7\n电力、热力生产和供应业\n…\n0.9\n…\n4.3\n主要产品产量\n布（亿米）\n32\n-3.3\n119\n2.0\n硫酸（折\n100\n％）（万吨）\n795\n-2.8\n3140\n-1.6\n烧碱（折\n100\n％）（万吨）\n323\n-0.9\n1287\n-0.5\n乙烯（万吨）\n218\n-1.3\n941\n0.3\n化学纤维（万吨）\n540\n-7.6\n2203\n1.4\n水泥（万吨）\n19471\n-18.9\n58106\n-14.8\n平板玻璃（万重量箱）\n8564\n-1.4\n33908\n0.7\n生铁（万吨）\n7678\n0.0\n28030\n-9.4\n粗钢（万吨）\n9278\n-5.2\n33615\n-10.3\n钢材（万吨）\n11483\n-5.8\n42682\n-5.9\n十种有色金属（万吨）\n553\n0.3\n2170\n0.7\n其中：原铝（电解铝）（万吨）\n336\n0.3\n1301\n-0.2\n金属切削机床（万台）\n5\n-19.0\n18\n-5.2\n工业机器人（套）\n32535\n-8.4\n125439\n-1.4\n汽车（万辆）\n128.2\n-43.5\n795.3\n-7.8\n其中：轿车（万辆）\n41.5\n-43.9\n282.8\n-6.9\n运动型多用途乘用车（\nSUV\n）（万辆）\n45.8\n-44.3\n296.1\n-3.8\n其中：新能源汽车（万辆）\n33\n.0\n42.2\n168\n.0\n112.7\n发电机组（发电设备）（万千瓦）\n919\n-15.7\n4449\n3.0\n微型计算机设备（万台）\n3035\n-16.8\n13639\n-2.8\n移动通信手持机（万台）\n12693\n-1.6\n48072\n-1.3\n其中：智能手机（万台）\n9614\n-3.8\n37179\n0.6\n集成电路（亿块）\n259\n-12.1\n1074\n-5.4\n原煤（万吨）\n36280\n10.7\n144778\n10.5\n焦炭（万吨）\n4001\n1.1\n15515\n-2.7\n原油（万吨）\n1700\n4.0\n6819\n4.3\n原油加工量（万吨）\n5181\n-10.5\n22325\n-3.8\n天然气（亿立方米）\n177\n4.7\n747\n6.2\n发电量（亿千瓦时）\n6086\n-4.3\n26029\n1.3\n火力发电量（亿千瓦时）\n4008\n-11.8\n18635\n-1.8\n水力发电量（亿千瓦时）\n918\n17.4\n3130\n14.3\n核能发电量（亿千瓦时）\n327\n0.9\n1316\n5.4\n风力发电量（亿千瓦时）\n628\n14.5\n2265\n6.8\n太阳能发电量（亿千瓦时）\n205\n24.9\n683\n14.8\n产品销售率（\n%\n）\n96.3\n-1.9(\n百分点\n)\n96.2\n-1.7(\n百分点\n)\n出口交货值（亿元）\n11441\n-1.9\n47589\n9.9\n点击下载：\n相关数据表\n附注\n1\n、指标解释\n工业增加值增长速度\n:\n即工业增长速度，是用来反映一定时期工业生产物量增减变动程度的指标。利用该指标，可以判断短期工业经济的运行走势和经济的景气程度，也是制定和调整经济政策、实施宏观调控的重要参考和依据。\n产品销售率：是销售产值和工业总产值的比率，用来反映工业产品的产销衔接情况。\n出口交货值：是指工业企业自营（委托）出口（包括销往香港、澳门、台湾地区）或交给外贸部门出口的产品价值，以及外商来样、来料加工、来件装配和补偿贸易等生产的产品价值。\n日均产品产量：是以当月公布的规模以上工业企业总产量除以该月日历天数计算得到。\n2\n、统计范围\n规模以上工业的统计范围为年主营业务收入\n2000\n万元及以上的工业企业。\n由于规模以上工业企业范围每年发生变化，为保证本年数据与上年可比，计算产品产量等各项指标同比增长速度所采用的同期数与本期的企业统计范围尽可能相一致，和上年公布的数据存在口径差异。主要原因是：（一）统计单位范围发生变化。每年有部分企业达到规模纳入调查范围，也有部分企业因规模变小退出调查范围，还有新建投产企业、破产、注（吊）销企业等影响；（二）部分企业集团（公司）产品产量数据存在跨地区重复统计现象，根据专项调查对企业集团（公司）跨地区重复产量进行了剔重。\n3\n、调查方法\n规模以上工业企业工业生产报表按月进行全面调查（\n1\n月份数据免报）。\n4\n、行业分类标准\n执行国民经济行业分类标准（\nGB/T 4754-2017\n）\n。\n5\n、环比数据修订\n根据季节调整模型自动修正结果，对\n2021\n年\n4\n月至\n2022\n年\n3\n月份规模以上工业增加值环比增速进行修订。修订结果及\n2022\n年\n4\n月份环比数据如下：\n月份\n环比增速（\n%\n）\n2021\n年\n4\n月\n0.52\n5\n月\n0.45\n6\n月\n0.50\n7\n月\n0.23\n8\n月\n0.31\n9\n月\n0.08\n10\n月\n0.41\n11\n月\n0.38\n12\n月\n0.45\n2022\n年\n1\n月\n0.34\n2\n月\n0.51\n3\n月\n0.39\n4\n月\n-7.08\n1\n—\n4\n月份，规模以上工业增加值同比实际增长\n4.0%\n（以下增加值增速均为扣除价格因素的实际增长率）。\n4\n月份，规模以上工业增加值同比下降\n2.9%\n。从环比看，\n4\n月份，规模以上工业增加值比上月下降\n7.08%\n。\n分三大门类看，\n4\n月份，采矿业增加值同比增长\n9.5%\n；制造业下降\n4.6%\n；电力、热力、燃气及水生产和供应业增长\n1.5%\n。\n分经济类型看，\n4\n月份，国有控股企业增加值同比下降\n2.9%\n；股份制企业增长\n0.5%\n，外商及港澳台商投资企业下降\n16.1%\n；私营企业下降\n1.1%\n。\n分行业看，\n4\n月份，\n41\n个大类行业中有\n18\n个行业增加值保持同比增长。其中，煤炭开采和洗选业增长\n13.2%\n，石油和天然气开采业增长\n7.2%\n，农副食品加工业下降\n0.1%\n，酒、饮料和精制茶制造业增长\n0.5%\n，纺织业下降\n6.3%\n，化学原料和化学制品制造业下降\n0.6%\n，非金属矿物制品业下降\n6.2%\n，黑色金属冶炼和压延加工业下降\n4.2%\n，有色金属冶炼和压延加工业增长\n1.4%\n，通用设备制造业下降\n15.8%\n，专用设备制造业下降\n5.5%\n，汽车制造业下降\n31.8%\n，铁路、船舶、航空航天和其他运输设备制造业下降\n6.0%\n，电气机械和器材制造业增长\n1.6%\n，计算机、通信和其他电子设备制造业增长\n4.9%\n，电力、热力生产和供应业增长\n0.9%\n。\n分产品看，\n4\n月份，\n617\n种产品中有\n169\n种产品产量同比增长。钢材\n11483\n万吨，同比下降\n5.8%\n；水泥\n19471\n万吨，下降\n18.9%\n；十种有色金属\n553\n万吨，增长\n0.3%\n；乙烯\n218\n万吨，下降\n1.3%\n；汽车\n128.2\n万辆，下降\n43.5%\n，其中，新能源汽车\n33.0\n万辆，增长\n42.2%\n；发电量\n6086\n亿千瓦时，下降\n4.3%\n；原油加工量\n5181\n万吨，下降\n10.5%\n。\n4\n月份，工业企业产品销售率为\n96.3%\n，同比下降\n1.9\n个百分点；工业企业实现出口交货值\n11441\n亿元，同比名义下降\n1.9%\n。\n2022\n年\n4\n月份规模以上工业生产主要数据\n4\n月\n1\n—\n4\n月\n绝对量\n同比增长\n（\n%\n）\n绝对量\n同比增长\n（\n%\n）\n规模以上工业增加值\n…\n-2.9\n…\n4.0\n分三大门类\n采矿业\n…\n9.5\n…\n10.4\n制造业\n…\n-4.6\n…\n3.2\n其中：高技术制造业\n…\n4.0\n…\n11.5\n电力、热力、燃气及水生产和供应业\n…\n1.5\n…\n5.0\n分经济类型\n其中：国有控股企业\n…\n-2.9\n…\n3.1\n其中：股份制企业\n…\n0.5\n…\n5.8\n外商及港澳台商投资企业\n…\n-16.1\n…\n-2.8\n其中：私营企业\n…\n-1.1\n…\n5.1\n主要行业增加值\n煤炭开采和洗选业\n…\n13.2\n…\n13.2\n石油和天然气开采业\n…\n7.2\n…\n6.4\n农副食品加工业\n…\n-0.1\n…\n4.7\n食品制造业\n…\n0.1\n…\n4.5\n酒、饮料和精制茶制造业\n…\n0.5\n…\n9.2\n纺织业\n…\n-6.3\n…\n0.5\n化学原料和化学制品制造业\n…\n-0.6\n…\n3.3\n医药制造业\n…\n-3.8\n…\n7.6\n橡胶和塑料制品业\n…\n-8.1\n…\n-1.2\n非金属矿物制品业\n…\n-6.2\n…\n-0.9\n黑色金属冶炼和压延加工业\n…\n-4.2\n…\n-2.9\n有色金属冶炼和压延加工业\n…\n1.4\n…\n4.1\n金属制品业\n…\n-6.6\n…\n1.5\n通用设备制造业\n…\n-15.8\n…\n-2.7\n专用设备制造业\n…\n-5.5\n…\n4.3\n汽车制造业\n…\n-31.8\n…\n-5.4\n铁路、船舶、航空航天和其他运输设备制造业\n…\n-6.0\n…\n0.4\n电气机械和器材制造业\n…\n1.6\n…\n9.2\n计算机、通信和其他电子设备制造业\n…\n4.9\n…\n10.7\n电力、热力生产和供应业\n…\n0.9\n…\n4.3\n主要产品产量\n布（亿米）\n32\n-3.3\n119\n2.0\n硫酸（折\n100\n％）（万吨）\n795\n-2.8\n3140\n-1.6\n烧碱（折\n100\n％）（万吨）\n323\n-0.9\n1287\n-0.5\n乙烯（万吨）\n218\n-1.3\n941\n0.3\n化学纤维（万吨）\n540\n-7.6\n2203\n1.4\n水泥（万吨）\n19471\n-18.9\n58106\n-14.8\n平板玻璃（万重量箱）\n8564\n-1.4\n33908\n0.7\n生铁（万吨）\n7678\n0.0\n28030\n-9.4\n粗钢（万吨）\n9278\n-5.2\n33615\n-10.3\n钢材（万吨）\n11483\n-5.8\n42682\n-5.9\n十种有色金属（万吨）\n553\n0.3\n2170\n0.7\n其中：原铝（电解铝）（万吨）\n336\n0.3\n1301\n-0.2\n金属切削机床（万台）\n5\n-19.0\n18\n-5.2\n工业机器人（套）\n32535\n-8.4\n125439\n-1.4\n汽车（万辆）\n128.2\n-43.5\n795.3\n-7.8\n其中：轿车（万辆）\n41.5\n-43.9\n282.8\n-6.9\n运动型多用途乘用车（\nSUV\n）（万辆）\n45.8\n-44.3\n296.1\n-3.8\n其中：新能源汽车（万辆）\n33\n.0\n42.2\n168\n.0\n112.7\n发电机组（发电设备）（万千瓦）\n919\n-15.7\n4449\n3.0\n微型计算机设备（万台）\n3035\n-16.8\n13639\n-2.8\n移动通信手持机（万台）\n12693\n-1.6\n48072\n-1.3\n其中：智能手机（万台）\n9614\n-3.8\n37179\n0.6\n集成电路（亿块）\n259\n-12.1\n1074\n-5.4\n原煤（万吨）\n36280\n10.7\n144778\n10.5\n焦炭（万吨）\n4001\n1.1\n15515\n-2.7\n原油（万吨）\n1700\n4.0\n6819\n4.3\n原油加工量（万吨）\n5181\n-10.5\n22325\n-3.8\n天然气（亿立方米）\n177\n4.7\n747\n6.2\n发电量（亿千瓦时）\n6086\n-4.3\n26029\n1.3\n火力发电量（亿千瓦时）\n4008\n-11.8\n18635\n-1.8\n水力发电量（亿千瓦时）\n918\n17.4\n3130\n14.3\n核能发电量（亿千瓦时）\n327\n0.9\n1316\n5.4\n风力发电量（亿千瓦时）\n628\n14.5\n2265\n6.8\n太阳能发电量（亿千瓦时）\n205\n24.9\n683\n14.8\n产品销售率（\n%\n）\n96.3\n-1.9(\n百分点\n)\n96.2\n-1.7(\n百分点\n)\n出口交货值（亿元）\n11441\n-1.9\n47589\n9.9\n点击下载：\n相关数据表\n附注\n1\n、指标解释\n工业增加值增长速度\n:\n即工业增长速度，是用来反映一定时期工业生产物量增减变动程度的指标。利用该指标，可以判断短期工业经济的运行走势和经济的景气程度，也是制定和调整经济政策、实施宏观调控的重要参考和依据。\n产品销售率：是销售产值和工业总产值的比率，用来反映工业产品的产销衔接情况。\n出口交货值：是指工业企业自营（委托）出口（包括销往香港、澳门、台湾地区）或交给外贸部门出口的产品价值，以及外商来样、来料加工、来件装配和补偿贸易等生产的产品价值。\n日均产品产量：是以当月公布的规模以上工业企业总产量除以该月日历天数计算得到。\n2\n、统计范围\n规模以上工业的统计范围为年主营业务收入\n2000\n万元及以上的工业企业。\n由于规模以上工业企业范围每年发生变化，为保证本年数据与上年可比，计算产品产量等各项指标同比增长速度所采用的同期数与本期的企业统计范围尽可能相一致，和上年公布的数据存在口径差异。主要原因是：（一）统计单位范围发生变化。每年有部分企业达到规模纳入调查范围，也有部分企业因规模变小退出调查范围，还有新建投产企业、破产、注（吊）销企业等影响；（二）部分企业集团（公司）产品产量数据存在跨地区重复统计现象，根据专项调查对企业集团（公司）跨地区重复产量进行了剔重。\n3\n、调查方法\n规模以上工业企业工业生产报表按月进行全面调查（\n1\n月份数据免报）。\n4\n、行业分类标准\n执行国民经济行业分类标准（\nGB/T 4754-2017\n）\n。\n5\n、环比数据修订\n根据季节调整模型自动修正结果，对\n2021\n年\n4\n月至\n2022\n年\n3\n月份规模以上工业增加值环比增速进行修订。修订结果及\n2022\n年\n4\n月份环比数据如下：\n月份\n环比增速（\n%\n）\n2021\n年\n4\n月\n0.52\n5\n月\n0.45\n6\n月\n0.50\n7\n月\n0.23\n8\n月\n0.31\n9\n月\n0.08\n10\n月\n0.41\n11\n月\n0.38\n12\n月\n0.45\n2022\n年\n1\n月\n0.34\n2\n月\n0.51\n3\n月\n0.39\n4\n月\n-7.08\n[责任编辑:]\n相关链接\n政府机构网站\n地方政府网站\n地方统计网站\n社会团体网站\n国际组织网站\n政府机构网站\n地方政府网站\n地方统计网站\n社会团体网站\n国际组织网站\n中央人民政府门户网站\n外交部\n国防部\n国家发展改革委\n教育部\n科技部\n工业和信息化部\n国家民委\n公安部\n国家安全部\n民政部\n司法部\n财政部\n人力资源社会保障部\n自然资源部\n生态环境部\n住房城乡建设部\n交通运输部\n水利部\n农业农村部\n商务部\n文化和旅游部\n国家卫生健康委\n退役军人事务部\n应急管理部\n中国人民银行\n审计署\n国务院国资委\n海关总署\n税务总局\n市场监管总局\n金融监管总局\n中国证监会\n广电总局\n体育总局\n国家信访局\n国家统计局\n国家知识产权局\n国家国际发展合作署\n国家医保局\n国务院参事室\n国管局\n国务院研究室\n国务院侨办\n国务院港澳办\n国务院台办\n国家网信办\n国务院新闻办\n新华社\n中国科学院\n中国社科院\n中国工程院\n国务院发展研究中心\n中央广电总台\n中国气象局\n国家粮食和物资储备局\n国家能源局\n国家国防科工局\n国家烟草局\n国家移民局\n国家林草局\n国家铁路局\n中国民航局\n国家邮政局\n国家文物局\n国家中医药局\n国家疾控局\n国家矿山安监局\n国家消防救援局\n国家外汇局\n国家药监局\n北京\n天津\n河北\n山西\n内蒙古\n辽宁\n吉林\n黑龙江\n上海\n江苏\n浙江\n安徽\n福建\n江西\n山东\n河南\n湖北\n湖南\n广东\n广西\n海南\n重庆\n四川\n贵州\n云南\n西藏\n陕西\n甘肃\n青海\n宁夏\n新疆\n兵团\n北京局\n天津局\n河北局\n山西局\n内蒙古局\n辽宁局\n吉林局\n黑龙江局\n上海局\n江苏局\n浙江局\n安徽局\n福建局\n江西局\n山东局\n河南局\n湖北局\n湖南局\n广东局\n广西局\n海南局\n重庆局\n四川局\n贵州局\n云南局\n西藏局\n陕西局\n甘肃局\n青海局\n宁夏局\n新疆局\n兵团局\n天津总队\n山西总队\n江苏总队\n浙江总队\n安徽总队\n河南总队\n湖南总队\n广东总队\n云南总队\n陕西总队\n新疆总队\n兵团总队\n中国统计学会\n联合国\n联合国经济和社会事务部\n联合国统计司\n世贸组织\n粮农组织\n劳工组织\n基金组织\n工发组织\n教科文组织\n世卫组织\n世界银行\n欧盟\n经合组织\n联合国开发署\n联合国人口基金\n联合国环境署\n联合国儿童基金\n世界粮食计划署\n国际组织网站\n版权所有: 国家统计局\n联系我们\n服务条款\n网站地图\n地址: 北京市西城区月坛南街57号 (100826)\n京ICP备05034670号-2\n京公网安备 11040102700142号\n网站标识码bm36000002\n中央人民政府门户网站\n外交部\n国防部\n国家发展改革委\n教育部\n科技部\n工业和信息化部\n国家民委\n公安部\n国家安全部\n民政部\n司法部\n财政部\n人力资源社会保障部\n自然资源部\n生态环境部\n住房城乡建设部\n交通运输部\n水利部\n农业农村部\n商务部\n文化和旅游部\n国家卫生健康委\n退役军人事务部\n应急管理部\n中国人民银行\n审计署\n国务院国资委\n海关总署\n税务总局\n市场监管总局\n金融监管总局\n中国证监会\n广电总局\n体育总局\n国家信访局\n国家统计局\n国家知识产权局\n国家国际发展合作署\n国家医保局\n国务院参事室\n国管局\n国务院研究室\n国务院侨办\n国务院港澳办\n国务院台办\n国家网信办\n国务院新闻办\n新华社\n中国科学院\n中国社科院\n中国工程院\n国务院发展研究中心\n中央广电总台\n中国气象局\n国家粮食和物资储备局\n国家能源局\n国家国防科工局\n国家烟草局\n国家移民局\n国家林草局\n国家铁路局\n中国民航局\n国家邮政局\n国家文物局\n国家中医药局\n国家疾控局\n国家矿山安监局\n国家消防救援局\n国家外汇局\n国家药监局\n北京\n天津\n河北\n山西\n内蒙古\n辽宁\n吉林\n黑龙江\n上海\n江苏\n浙江\n安徽\n福建\n江西\n山东\n河南\n湖北\n湖南\n广东\n广西\n海南\n重庆\n四川\n贵州\n云南\n西藏\n陕西\n甘肃\n青海\n宁夏\n新疆\n兵团\n北京局\n天津局\n河北局\n山西局\n内蒙古局\n辽宁局\n吉林局\n黑龙江局\n上海局\n江苏局\n浙江局\n安徽局\n福建局\n江西局\n山东局\n河南局\n湖北局\n湖南局\n广东局\n广西局\n海南局\n重庆局\n四川局\n贵州局\n云南局\n西藏局\n陕西局\n甘肃局\n青海局\n宁夏局\n新疆局\n兵团局\n天津总队\n山西总队\n江苏总队\n浙江总队\n安徽总队\n河南总队\n湖南总队\n广东总队\n云南总队\n陕西总队\n新疆总队\n兵团总队\n中国统计学会\n联合国\n联合国经济和社会事务部\n联合国统计司\n世贸组织\n粮农组织\n劳工组织\n基金组织\n工发组织\n教科文组织\n世卫组织\n世界银行\n欧盟\n经合组织\n联合国开发署\n联合国人口基金\n联合国环境署\n联合国儿童基金\n世界粮食计划署\n国际组织网站",
+  "paragraphs": [
+    {
+      "pid": 0,
+      "text": "2022年1—4月份规模以上工业增加值增长4.0% - 国家统计局"
+    },
+    {
+      "pid": 14,
+      "text": "2022年1—4月份规模以上工业增加值增长4.0%"
+    },
+    {
+      "pid": 15,
+      "text": "2022/05/16 10:00"
+    },
+    {
+      "pid": 27,
+      "text": "月份，规模以上工业增加值同比实际增长"
+    },
+    {
+      "pid": 29,
+      "text": "（以下增加值增速均为扣除价格因素的实际增长率）。"
+    },
+    {
+      "pid": 31,
+      "text": "月份，规模以上工业增加值同比下降"
+    },
+    {
+      "pid": 35,
+      "text": "月份，规模以上工业增加值比上月下降"
+    },
+    {
+      "pid": 44,
+      "text": "；电力、热力、燃气及水生产和供应业增长"
+    },
+    {
+      "pid": 49,
+      "text": "月份，国有控股企业增加值同比下降"
+    },
+    {
+      "pid": 64,
+      "text": "个行业增加值保持同比增长。其中，煤炭开采和洗选业增长"
+    },
+    {
+      "pid": 74,
+      "text": "，化学原料和化学制品制造业下降"
+    },
+    {
+      "pid": 78,
+      "text": "，黑色金属冶炼和压延加工业下降"
+    },
+    {
+      "pid": 80,
+      "text": "，有色金属冶炼和压延加工业增长"
+    },
+    {
+      "pid": 88,
+      "text": "，铁路、船舶、航空航天和其他运输设备制造业下降"
+    },
+    {
+      "pid": 92,
+      "text": "，计算机、通信和其他电子设备制造业增长"
+    },
+    {
+      "pid": 141,
+      "text": "个百分点；工业企业实现出口交货值"
+    },
+    {
+      "pid": 187,
+      "text": "电力、热力、燃气及水生产和供应业"
+    },
+    {
+      "pid": 294,
+      "text": "铁路、船舶、航空航天和其他运输设备制造业"
+    },
+    {
+      "pid": 304,
+      "text": "计算机、通信和其他电子设备制造业"
+    },
+    {
+      "pid": 413,
+      "text": "发电机组（发电设备）（万千瓦）"
+    },
+    {
+      "pid": 516,
+      "text": "即工业增长速度，是用来反映一定时期工业生产物量增减变动程度的指标。利用该指标，可以判断短期工业经济的运行走势和经济的景气程度，也是制定和调整经济政策、实施宏观调控的重要参考和依据。"
+    },
+    {
+      "pid": 517,
+      "text": "产品销售率：是销售产值和工业总产值的比率，用来反映工业产品的产销衔接情况。"
+    },
+    {
+      "pid": 518,
+      "text": "出口交货值：是指工业企业自营（委托）出口（包括销往香港、澳门、台湾地区）或交给外贸部门出口的产品价值，以及外商来样、来料加工、来件装配和补偿贸易等生产的产品价值。"
+    },
+    {
+      "pid": 519,
+      "text": "日均产品产量：是以当月公布的规模以上工业企业总产量除以该月日历天数计算得到。"
+    },
+    {
+      "pid": 522,
+      "text": "规模以上工业的统计范围为年主营业务收入"
+    },
+    {
+      "pid": 525,
+      "text": "由于规模以上工业企业范围每年发生变化，为保证本年数据与上年可比，计算产品产量等各项指标同比增长速度所采用的同期数与本期的企业统计范围尽可能相一致，和上年公布的数据存在口径差异。主要原因是：（一）统计单位范围发生变化。每年有部分企业达到规模纳入调查范围，也有部分企业因规模变小退出调查范围，还有新建投产企业、破产、注（吊）销企业等影响；（二）部分企业集团（公司）产品产量数据存在跨地区重复统计现象，根据专项调查对企业集团（公司）跨地区重复产量进行了剔重。"
+    },
+    {
+      "pid": 528,
+      "text": "规模以上工业企业工业生产报表按月进行全面调查（"
+    },
+    {
+      "pid": 539,
+      "text": "根据季节调整模型自动修正结果，对"
+    },
+    {
+      "pid": 547,
+      "text": "月份规模以上工业增加值环比增速进行修订。修订结果及"
+    },
+    {
+      "pid": 602,
+      "text": "月份，规模以上工业增加值同比实际增长"
+    },
+    {
+      "pid": 604,
+      "text": "（以下增加值增速均为扣除价格因素的实际增长率）。"
+    },
+    {
+      "pid": 606,
+      "text": "月份，规模以上工业增加值同比下降"
+    },
+    {
+      "pid": 610,
+      "text": "月份，规模以上工业增加值比上月下降"
+    },
+    {
+      "pid": 619,
+      "text": "；电力、热力、燃气及水生产和供应业增长"
+    },
+    {
+      "pid": 624,
+      "text": "月份，国有控股企业增加值同比下降"
+    },
+    {
+      "pid": 639,
+      "text": "个行业增加值保持同比增长。其中，煤炭开采和洗选业增长"
+    },
+    {
+      "pid": 649,
+      "text": "，化学原料和化学制品制造业下降"
+    },
+    {
+      "pid": 653,
+      "text": "，黑色金属冶炼和压延加工业下降"
+    },
+    {
+      "pid": 655,
+      "text": "，有色金属冶炼和压延加工业增长"
+    },
+    {
+      "pid": 663,
+      "text": "，铁路、船舶、航空航天和其他运输设备制造业下降"
+    },
+    {
+      "pid": 667,
+      "text": "，计算机、通信和其他电子设备制造业增长"
+    },
+    {
+      "pid": 716,
+      "text": "个百分点；工业企业实现出口交货值"
+    },
+    {
+      "pid": 762,
+      "text": "电力、热力、燃气及水生产和供应业"
+    },
+    {
+      "pid": 869,
+      "text": "铁路、船舶、航空航天和其他运输设备制造业"
+    },
+    {
+      "pid": 879,
+      "text": "计算机、通信和其他电子设备制造业"
+    },
+    {
+      "pid": 988,
+      "text": "发电机组（发电设备）（万千瓦）"
+    },
+    {
+      "pid": 1091,
+      "text": "即工业增长速度，是用来反映一定时期工业生产物量增减变动程度的指标。利用该指标，可以判断短期工业经济的运行走势和经济的景气程度，也是制定和调整经济政策、实施宏观调控的重要参考和依据。"
+    },
+    {
+      "pid": 1092,
+      "text": "产品销售率：是销售产值和工业总产值的比率，用来反映工业产品的产销衔接情况。"
+    },
+    {
+      "pid": 1093,
+      "text": "出口交货值：是指工业企业自营（委托）出口（包括销往香港、澳门、台湾地区）或交给外贸部门出口的产品价值，以及外商来样、来料加工、来件装配和补偿贸易等生产的产品价值。"
+    },
+    {
+      "pid": 1094,
+      "text": "日均产品产量：是以当月公布的规模以上工业企业总产量除以该月日历天数计算得到。"
+    },
+    {
+      "pid": 1097,
+      "text": "规模以上工业的统计范围为年主营业务收入"
+    },
+    {
+      "pid": 1100,
+      "text": "由于规模以上工业企业范围每年发生变化，为保证本年数据与上年可比，计算产品产量等各项指标同比增长速度所采用的同期数与本期的企业统计范围尽可能相一致，和上年公布的数据存在口径差异。主要原因是：（一）统计单位范围发生变化。每年有部分企业达到规模纳入调查范围，也有部分企业因规模变小退出调查范围，还有新建投产企业、破产、注（吊）销企业等影响；（二）部分企业集团（公司）产品产量数据存在跨地区重复统计现象，根据专项调查对企业集团（公司）跨地区重复产量进行了剔重。"
+    },
+    {
+      "pid": 1103,
+      "text": "规模以上工业企业工业生产报表按月进行全面调查（"
+    },
+    {
+      "pid": 1114,
+      "text": "根据季节调整模型自动修正结果，对"
+    },
+    {
+      "pid": 1122,
+      "text": "月份规模以上工业增加值环比增速进行修订。修订结果及"
+    },
+    {
+      "pid": 1357,
+      "text": "地址: 北京市西城区月坛南街57号 (100826)"
+    },
+    {
+      "pid": 1358,
+      "text": "京ICP备05034670号-2"
+    },
+    {
+      "pid": 1359,
+      "text": "京公网安备 11040102700142号"
+    },
+    {
+      "pid": 1360,
+      "text": "网站标识码bm36000002"
+    }
+  ]
+}

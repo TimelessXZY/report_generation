@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-034",
+  "method": "B0",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "a3cff72a428baa2f548f",
+  "permutation": [
+    1,
+    0,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化复工达产政策，保障物流畅通",
+          "reason": "直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。"
+        },
+        "specificity": {
+          "quote": "优化复工达产政策，取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费",
+          "reason": "明确指出了具体的政策内容和实施对象。"
+        },
+        "reasoning": {
+          "quote": "这将有助于保障货运通畅，降低物流成本，促进企业复工复产。",
+          "reason": "提供了合理的支持链，解释了政策如何帮助企业。"
+        },
+        "grounding": {
+          "quote": "会议提出优化复工达产政策，取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费",
+          "reason": "依据材料中的具体政策内容，表述准确。"
+        },
+        "boundaries": {
+          "quote": "优化复工达产政策，保障物流畅通",
+          "reason": "指出了政策的适用范围，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "优化复工达产政策，保障物流畅通",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优化复工达产政策，取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-034-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加大税收减免力度，助力企业减负",
+          "reason": "直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。"
+        },
+        "specificity": {
+          "quote": "在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元",
+          "reason": "明确指出了具体的政策内容和实施对象。"
+        },
+        "reasoning": {
+          "quote": "这将显著减轻企业的税收负担，帮助企业渡过难关。",
+          "reason": "提供了合理的支持链，解释了政策如何帮助企业。"
+        },
+        "grounding": {
+          "quote": "国务院常务会议决定在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元",
+          "reason": "依据材料中的具体政策内容，表述准确。"
+        },
+        "boundaries": {
+          "quote": "加大税收减免力度，助力企业减负",
+          "reason": "指出了政策的适用范围，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "加大税收减免力度，助力企业减负",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-034-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化金融支持，缓解企业资金压力",
+          "reason": "直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。"
+        },
+        "specificity": {
+          "quote": "将今年普惠小微贷款支持工具额度和支持比例增加一倍，支持银行年内延期还本付息",
+          "reason": "明确指出了具体的政策内容和实施对象。"
+        },
+        "reasoning": {
+          "quote": "这将有助于缓解中小微企业和个体工商户的资金压力，增强其抵御风险的能力。",
+          "reason": "提供了合理的支持链，解释了政策如何帮助企业。"
+        },
+        "grounding": {
+          "quote": "会议提出将今年普惠小微贷款支持工具额度和支持比例增加一倍，支持银行年内延期还本付息",
+          "reason": "依据材料中的具体政策内容，表述准确。"
+        },
+        "boundaries": {
+          "quote": "强化金融支持，缓解企业资金压力",
+          "reason": "指出了政策的适用范围，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "强化金融支持，缓解企业资金压力",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "将今年普惠小微贷款支持工具额度和支持比例增加一倍，支持银行年内延期还本付息",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-034-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "放宽汽车限购，刺激消费市场",
+          "reason": "直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。"
+        },
+        "specificity": {
+          "quote": "放宽汽车限购，阶段性减征部分乘用车购置税600亿元",
+          "reason": "明确指出了具体的政策内容和实施对象。"
+        },
+        "reasoning": {
+          "quote": "这将有助于刺激汽车消费，促进相关产业链的复苏和发展，从而为经济增长提供动力。",
+          "reason": "提供了合理的支持链，解释了政策如何帮助企业。"
+        },
+        "grounding": {
+          "quote": "会议决定放宽汽车限购，阶段性减征部分乘用车购置税600亿元",
+          "reason": "依据材料中的具体政策内容，表述准确。"
+        },
+        "boundaries": {
+          "quote": "放宽汽车限购，刺激消费市场",
+          "reason": "指出了政策的适用范围，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "放宽汽车限购，刺激消费市场",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "放宽汽车限购，阶段性减征部分乘用车购置税600亿元",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-034-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化复工达产政策，保障物流畅通\",\n          \"reason\": \"直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化复工达产政策，取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费\",\n          \"reason\": \"明确指出了具体的政策内容和实施对象。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将有助于保障货运通畅，降低物流成本，促进企业复工复产。\",\n          \"reason\": \"提供了合理的支持链，解释了政策如何帮助企业。\"\n        },\n        \"grounding\": {\n          \"quote\": \"会议提出优化复工达产政策，取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费\",\n          \"reason\": \"依据材料中的具体政策内容，表述准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化复工达产政策，保障物流畅通\",\n          \"reason\": \"指出了政策的适用范围，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化复工达产政策，保障物流畅通\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优化复工达产政策，取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-034-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加大税收减免力度，助力企业减负\",\n          \"reason\": \"直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元\",\n          \"reason\": \"明确指出了具体的政策内容和实施对象。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将显著减轻企业的税收负担，帮助企业渡过难关。\",\n          \"reason\": \"提供了合理的支持链，解释了政策如何帮助企业。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国务院常务会议决定在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元\",\n          \"reason\": \"依据材料中的具体政策内容，表述准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加大税收减免力度，助力企业减负\",\n          \"reason\": \"指出了政策的适用范围，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加大税收减免力度，助力企业减负\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-034-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化金融支持，缓解企业资金压力\",\n          \"reason\": \"直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"将今年普惠小微贷款支持工具额度和支持比例增加一倍，支持银行年内延期还本付息\",\n          \"reason\": \"明确指出了具体的政策内容和实施对象。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将有助于缓解中小微企业和个体工商户的资金压力，增强其抵御风险的能力。\",\n          \"reason\": \"提供了合理的支持链，解释了政策如何帮助企业。\"\n        },\n        \"grounding\": {\n          \"quote\": \"会议提出将今年普惠小微贷款支持工具额度和支持比例增加一倍，支持银行年内延期还本付息\",\n          \"reason\": \"依据材料中的具体政策内容，表述准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"强化金融支持，缓解企业资金压力\",\n          \"reason\": \"指出了政策的适用范围，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化金融支持，缓解企业资金压力\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"将今年普惠小微贷款支持工具额度和支持比例增加一倍，支持银行年内延期还本付息\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-034-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"放宽汽车限购，刺激消费市场\",\n          \"reason\": \"直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"放宽汽车限购，阶段性减征部分乘用车购置税600亿元\",\n          \"reason\": \"明确指出了具体的政策内容和实施对象。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将有助于刺激汽车消费，促进相关产业链的复苏和发展，从而为经济增长提供动力。\",\n          \"reason\": \"提供了合理的支持链，解释了政策如何帮助企业。\"\n        },\n        \"grounding\": {\n          \"quote\": \"会议决定放宽汽车限购，阶段性减征部分乘用车购置税600亿元\",\n          \"reason\": \"依据材料中的具体政策内容，表述准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"放宽汽车限购，刺激消费市场\",\n          \"reason\": \"指出了政策的适用范围，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"放宽汽车限购，刺激消费市场\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"放宽汽车限购，阶段性减征部分乘用车购置税600亿元\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-034-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2711,
+    "completion_tokens": 1707,
+    "request_seconds": 53.75129564385861,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

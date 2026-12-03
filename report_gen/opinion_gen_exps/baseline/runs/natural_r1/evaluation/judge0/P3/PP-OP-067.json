@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-067",
+  "method": "P3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "f542f46df5ad25dc66ee",
+  "permutation": [
+    0,
+    3,
+    2,
+    1,
+    4
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "HPV疫苗纳入国家免疫规划有助于降低宫颈癌发病率",
+          "reason": "直接回应了问题中关于HPV疫苗接种价值的核心需求。"
+        },
+        "specificity": {
+          "quote": "可以有效降低HPV感染导致的宫颈癌等疾病负担，提高适龄女孩的健康水平",
+          "reason": "明确了具体的影响机制和受益对象。"
+        },
+        "reasoning": {
+          "quote": "根据《加速消除宫颈癌行动计划（2023—2030年）》的要求",
+          "reason": "提供了合理的支持链，解释了政策依据。"
+        },
+        "grounding": {
+          "quote": "根据《加速消除宫颈癌行动计划（2023—2030年）》的要求",
+          "reason": "依据明确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "这一举措不仅符合公共卫生目标，还能显著减少医疗资源的消耗",
+          "reason": "提到了公共卫生目标和资源消耗，但未深入讨论可能的限制条件。"
+        },
+        "clarity": {
+          "quote": "HPV疫苗纳入国家免疫规划有助于降低宫颈癌发病率",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立灵活的接种点和预约机制提高接种便利性",
+          "reason": "回应了问题中关于落实重点的部分。"
+        },
+        "specificity": {
+          "quote": "灵活的接种点布局和预约机制可以减少排队时间，提高接种率",
+          "reason": "具体说明了机制的作用和预期效果。"
+        },
+        "reasoning": {
+          "quote": "通知要求综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排",
+          "reason": "理由充分，与材料一致。"
+        },
+        "grounding": {
+          "quote": "通知要求综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排",
+          "reason": "依据明确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "特别是在偏远地区和低收入家庭，这种机制可以显著提高接种的可及性",
+          "reason": "提到了特定群体的受益，但未深入讨论可能的实施难点。"
+        },
+        "clarity": {
+          "quote": "建立灵活的接种点和预约机制提高接种便利性",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "确保HPV疫苗生产供应稳定是落实接种计划的前提",
+          "reason": "回应了问题中关于落实重点的部分。"
+        },
+        "specificity": {
+          "quote": "工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，保障疫苗生产稳定和质量",
+          "reason": "具体说明了各部门的职责和关键措施。"
+        },
+        "reasoning": {
+          "quote": "稳定的供应链是接种计划成功的关键",
+          "reason": "推理严密，关键假设合理。"
+        },
+        "grounding": {
+          "quote": "工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，保障疫苗生产稳定和质量",
+          "reason": "依据明确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "药监部门的批签发资源合理安排和质量监督检查，进一步确保了疫苗的安全性和有效性",
+          "reason": "提到了质量监督检查的重要性，但未深入讨论可能的供应链风险。"
+        },
+        "clarity": {
+          "quote": "确保HPV疫苗生产供应稳定是落实接种计划的前提",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "多部门协作机制确保接种计划的高效实施",
+          "reason": "回应了问题中关于落实重点的部分。"
+        },
+        "specificity": {
+          "quote": "通知要求疾控部门、教育部门、卫生健康部门等多部门协作，共同开展目标人群数量摸底、疫苗需求统计、健康教育宣传等工作",
+          "reason": "具体说明了各部门的协作内容和目标。"
+        },
+        "reasoning": {
+          "quote": "这种跨部门协作机制有助于确保信息的准确性和资源的合理分配",
+          "reason": "推理严密，关键假设合理。"
+        },
+        "grounding": {
+          "quote": "通知要求疾控部门、教育部门、卫生健康部门等多部门协作，共同开展目标人群数量摸底、疫苗需求统计、健康教育宣传等工作",
+          "reason": "依据明确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "定期的调研指导和反馈机制可以及时发现并解决实施过程中的问题",
+          "reason": "提到了反馈机制的重要性，但未深入讨论可能的协作难点。"
+        },
+        "clarity": {
+          "quote": "多部门协作机制确保接种计划的高效实施",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 4,
+      "scores": {
+        "relevance": 4,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强数据管理和信息化建设支持接种工作",
+          "reason": "回应了问题中关于落实重点的部分。"
+        },
+        "specificity": {
+          "quote": "通知要求各级疾控部门做好免疫规划信息系统的适应性改造，针对疫苗使用管理及预防接种的操作、记录、报告、监测等环节进行全员培训",
+          "reason": "具体说明了信息化建设的内容和目标。"
+        },
+        "reasoning": {
+          "quote": "这不仅有助于提高数据的准确性和及时性，还能通过信息化手段优化接种流程",
+          "reason": "提供了合理的支持链，解释了信息化建设的作用。"
+        },
+        "grounding": {
+          "quote": "通知要求各级疾控部门做好免疫规划信息系统的适应性改造，针对疫苗使用管理及预防接种的操作、记录、报告、监测等环节进行全员培训",
+          "reason": "依据明确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "信息化建设还可以支持实时监控和动态调整，确保接种计划的科学性和灵活性",
+          "reason": "提到了信息化建设的优势，但未深入讨论可能的实施难点。"
+        },
+        "clarity": {
+          "quote": "加强数据管理和信息化建设支持接种工作",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划有助于降低宫颈癌发病率\",\n          \"reason\": \"直接回应了问题中关于HPV疫苗接种价值的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"可以有效降低HPV感染导致的宫颈癌等疾病负担，提高适龄女孩的健康水平\",\n          \"reason\": \"明确了具体的影响机制和受益对象。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据《加速消除宫颈癌行动计划（2023—2030年）》的要求\",\n          \"reason\": \"提供了合理的支持链，解释了政策依据。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《加速消除宫颈癌行动计划（2023—2030年）》的要求\",\n          \"reason\": \"依据明确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这一举措不仅符合公共卫生目标，还能显著减少医疗资源的消耗\",\n          \"reason\": \"提到了公共卫生目标和资源消耗，但未深入讨论可能的限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划有助于降低宫颈癌发病率\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立灵活的接种点和预约机制提高接种便利性\",\n          \"reason\": \"回应了问题中关于落实重点的部分。\"\n        },\n        \"specificity\": {\n          \"quote\": \"灵活的接种点布局和预约机制可以减少排队时间，提高接种率\",\n          \"reason\": \"具体说明了机制的作用和预期效果。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通知要求综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排\",\n          \"reason\": \"理由充分，与材料一致。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通知要求综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排\",\n          \"reason\": \"依据明确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"特别是在偏远地区和低收入家庭，这种机制可以显著提高接种的可及性\",\n          \"reason\": \"提到了特定群体的受益，但未深入讨论可能的实施难点。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立灵活的接种点和预约机制提高接种便利性\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"确保HPV疫苗生产供应稳定是落实接种计划的前提\",\n          \"reason\": \"回应了问题中关于落实重点的部分。\"\n        },\n        \"specificity\": {\n          \"quote\": \"工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，保障疫苗生产稳定和质量\",\n          \"reason\": \"具体说明了各部门的职责和关键措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"稳定的供应链是接种计划成功的关键\",\n          \"reason\": \"推理严密，关键假设合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"工业和信息化部门、药监部门及各级疾控部门需加强HPV疫苗生产供应监测，保障疫苗生产稳定和质量\",\n          \"reason\": \"依据明确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"药监部门的批签发资源合理安排和质量监督检查，进一步确保了疫苗的安全性和有效性\",\n          \"reason\": \"提到了质量监督检查的重要性，但未深入讨论可能的供应链风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"确保HPV疫苗生产供应稳定是落实接种计划的前提\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"多部门协作机制确保接种计划的高效实施\",\n          \"reason\": \"回应了问题中关于落实重点的部分。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通知要求疾控部门、教育部门、卫生健康部门等多部门协作，共同开展目标人群数量摸底、疫苗需求统计、健康教育宣传等工作\",\n          \"reason\": \"具体说明了各部门的协作内容和目标。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种跨部门协作机制有助于确保信息的准确性和资源的合理分配\",\n          \"reason\": \"推理严密，关键假设合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通知要求疾控部门、教育部门、卫生健康部门等多部门协作，共同开展目标人群数量摸底、疫苗需求统计、健康教育宣传等工作\",\n          \"reason\": \"依据明确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"定期的调研指导和反馈机制可以及时发现并解决实施过程中的问题\",\n          \"reason\": \"提到了反馈机制的重要性，但未深入讨论可能的协作难点。\"\n        },\n        \"clarity\": {\n          \"quote\": \"多部门协作机制确保接种计划的高效实施\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 4,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强数据管理和信息化建设支持接种工作\",\n          \"reason\": \"回应了问题中关于落实重点的部分。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通知要求各级疾控部门做好免疫规划信息系统的适应性改造，针对疫苗使用管理及预防接种的操作、记录、报告、监测等环节进行全员培训\",\n          \"reason\": \"具体说明了信息化建设的内容和目标。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这不仅有助于提高数据的准确性和及时性，还能通过信息化手段优化接种流程\",\n          \"reason\": \"提供了合理的支持链，解释了信息化建设的作用。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通知要求各级疾控部门做好免疫规划信息系统的适应性改造，针对疫苗使用管理及预防接种的操作、记录、报告、监测等环节进行全员培训\",\n          \"reason\": \"依据明确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"信息化建设还可以支持实时监控和动态调整，确保接种计划的科学性和灵活性\",\n          \"reason\": \"提到了信息化建设的优势，但未深入讨论可能的实施难点。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强数据管理和信息化建设支持接种工作\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3013,
+    "completion_tokens": 1837,
+    "request_seconds": 71.30323783587664,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

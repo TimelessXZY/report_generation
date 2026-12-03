@@ -1,0 +1,38 @@
+[
+  {
+    "run": "natural_r1",
+    "file": "inputs.jsonl",
+    "same_as_original": true,
+    "sha256": "22a0489613440326ca5275643e21b01059f1d1f1b891f5e77e5ab9496796848b"
+  },
+  {
+    "run": "natural_r1",
+    "file": "native_inputs.jsonl",
+    "same_as_original": true,
+    "sha256": "d6e760f0710e7e0090c5c1ae0238059f76f8193b52e5b9bb8f0d82af465bcf7f"
+  },
+  {
+    "run": "natural_r2",
+    "file": "inputs.jsonl",
+    "same_as_original": true,
+    "sha256": "22a0489613440326ca5275643e21b01059f1d1f1b891f5e77e5ab9496796848b"
+  },
+  {
+    "run": "natural_r2",
+    "file": "native_inputs.jsonl",
+    "same_as_original": true,
+    "sha256": "d6e760f0710e7e0090c5c1ae0238059f76f8193b52e5b9bb8f0d82af465bcf7f"
+  },
+  {
+    "run": "natural_r3",
+    "file": "inputs.jsonl",
+    "same_as_original": true,
+    "sha256": "22a0489613440326ca5275643e21b01059f1d1f1b891f5e77e5ab9496796848b"
+  },
+  {
+    "run": "natural_r3",
+    "file": "native_inputs.jsonl",
+    "same_as_original": true,
+    "sha256": "d6e760f0710e7e0090c5c1ae0238059f76f8193b52e5b9bb8f0d82af465bcf7f"
+  }
+]

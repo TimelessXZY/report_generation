@@ -1,0 +1,837 @@
+{
+  "id": "PP-OP-008",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "加强公众营养膳食科普，提供具体措施",
+      "reasoning": "政府正在加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯。通过教育和宣传，可以逐步改变消费者过度追求“精米白面”的饮食误区，促进合理消费，减少粮食浪费。具体措施包括在媒体和学校开展营养膳食教育，提供科学的膳食指南，并通过社区活动和网络平台增强公众意识。",
+      "evidence_ids": [
+        "PP-OP-008-E05",
+        "PP-OP-008-E06"
+      ]
+    },
+    {
+      "claim": "建立科学加工标准需强化监督机制",
+      "reasoning": "尽管政府正在研发推广适度加工技术并制定科学加工标准，但这些标准的有效执行需要强有力的监督机制。缺乏有效的监督，可能导致标准形同虚设，无法真正减少过度加工带来的食品安全风险。因此，应建立定期检查和评估机制，确保加工企业遵守标准。具体监督机制的形式和实施细节需进一步明确。",
+      "evidence_ids": [
+        "PP-OP-008-E03",
+        "PP-OP-008-E06"
+      ]
+    },
+    {
+      "claim": "适度加工技术推广需配套经济激励",
+      "reasoning": "虽然政府正在研发推广适度加工技术，但这些技术的广泛应用需要经济激励措施的支持。补贴或税收优惠可以降低企业采用新技术的成本，提高其积极性。缺乏经济激励，企业可能因成本高而继续采用传统过度加工技术，增加食品安全风险。具体补贴或税收优惠的形式和规模需进一步明确，以增强政策的可操作性。",
+      "evidence_ids": [
+        "PP-OP-008-E03",
+        "PP-OP-008-E04"
+      ]
+    },
+    {
+      "claim": "调控生物质能源加工业，明确经济激励",
+      "reasoning": "对以粮食为原料的生物质能源加工业进行调控，可以减少粮食资源的浪费。通过经济激励措施，如补贴或税收优惠，鼓励这些企业采用更高效的加工技术，提高副产品的利用率。政府正在对这一行业进行调控，但具体的激励措施需要进一步明确。建议政府制定具体的补贴或税收优惠形式和规模，以确保政策的有效性。",
+      "evidence_ids": [
+        "PP-OP-008-E04"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "加强公众营养膳食科普，提供具体措施",
+        "explanation": "政府正在加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯。通过教育和宣传，可以逐步改变消费者过度追求“精米白面”的饮食误区，促进合理消费，减少粮食浪费。具体措施包括在媒体和学校开展营养膳食教育，提供科学的膳食指南，并通过社区活动和网络平台增强公众意识。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-008-E05",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（十二）加强餐饮行业经营行为管理。完善餐饮行业反食品浪费制度，健全行业标准、服务规范。鼓励引导餐饮服务经营者主动提示消费者适量点餐，主动提供“小份菜”、“小份饭”等服务，在菜单或网络餐饮服务平台的展示页面上向消费者提供食品分量、规格或者建议消费人数等信息。充分发挥媒体、消费者等社会监督作用，鼓励通过服务热线反映举报餐饮服务经营者浪费行为。对餐饮服务经营者食品浪费违法行为，依法严肃查处。（十六）减少家庭和个人食品浪费。加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯，鼓励家庭科学制定膳食计划，按需采买食品，充分利用食材。提倡采用小分量、多样化、营养搭配的烹饪方式。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-008-E06",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（二十六）完善制度标准。强化依法管粮节粮，全面落实《中华人民共和国反食品浪费法》，制定粮食安全保障法。完善相关配套制度，加快建立符合节粮减损要求的粮食全产业链标准，制定促进粮食节约的国家标准和行业标准。行业协会要制定发布全链条减损降耗的团体标准，对不执行团体标准、造成粮食过度损耗的企业和行为按规定进行严格约束。（二十七）建立调查评估机制。探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准。研究建立全链条粮食损失浪费评估指标体系，定期开展数据汇总和分析评估。开展食品浪费统计研究。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "建立科学加工标准需强化监督机制",
+        "explanation": "尽管政府正在研发推广适度加工技术并制定科学加工标准，但这些标准的有效执行需要强有力的监督机制。缺乏有效的监督，可能导致标准形同虚设，无法真正减少过度加工带来的食品安全风险。因此，应建立定期检查和评估机制，确保加工企业遵守标准。具体监督机制的形式和实施细节需进一步明确。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-008-E03",
+            "article_id": "186b6d17827a987d",
+            "text": "（资料日期：2023-05-11）发布会指出，原粮加工成成品粮的过程中存在过度加工现象，既损失粮食也损失营养；正在研发推广适度加工技术、升级设备，并制定科学加工标准，提高成品粮出品率和副产品利用率。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-008-E06",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（二十六）完善制度标准。强化依法管粮节粮，全面落实《中华人民共和国反食品浪费法》，制定粮食安全保障法。完善相关配套制度，加快建立符合节粮减损要求的粮食全产业链标准，制定促进粮食节约的国家标准和行业标准。行业协会要制定发布全链条减损降耗的团体标准，对不执行团体标准、造成粮食过度损耗的企业和行为按规定进行严格约束。（二十七）建立调查评估机制。探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准。研究建立全链条粮食损失浪费评估指标体系，定期开展数据汇总和分析评估。开展食品浪费统计研究。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "适度加工技术推广需配套经济激励",
+        "explanation": "虽然政府正在研发推广适度加工技术，但这些技术的广泛应用需要经济激励措施的支持。补贴或税收优惠可以降低企业采用新技术的成本，提高其积极性。缺乏经济激励，企业可能因成本高而继续采用传统过度加工技术，增加食品安全风险。具体补贴或税收优惠的形式和规模需进一步明确，以增强政策的可操作性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-008-E03",
+            "article_id": "186b6d17827a987d",
+            "text": "（资料日期：2023-05-11）发布会指出，原粮加工成成品粮的过程中存在过度加工现象，既损失粮食也损失营养；正在研发推广适度加工技术、升级设备，并制定科学加工标准，提高成品粮出品率和副产品利用率。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-008-E04",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（九）提高粮油加工转化率。制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，引导消费者逐步走出过度追求“精米白面”的饮食误区，提高粮油出品率。提升粮食加工行业数字化管理水平。推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，引导油料油脂适度加工。发展全谷物产业，启动“国家全谷物行动计划”。创新食品加工配送模式，支持餐饮单位充分利用中央厨房，加快主食配送中心和冷链配套体系建设。（十一）加强粮食资源综合利用。有效利用米糠、麸皮、胚芽、油料粕、薯渣薯液等粮油加工副产物，生产食用产品、功能物质及工业制品。对以粮食为原料的生物质能源加工业发展进行调控。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "调控生物质能源加工业，明确经济激励",
+        "explanation": "对以粮食为原料的生物质能源加工业进行调控，可以减少粮食资源的浪费。通过经济激励措施，如补贴或税收优惠，鼓励这些企业采用更高效的加工技术，提高副产品的利用率。政府正在对这一行业进行调控，但具体的激励措施需要进一步明确。建议政府制定具体的补贴或税收优惠形式和规模，以确保政策的有效性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-008-E04",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（九）提高粮油加工转化率。制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，引导消费者逐步走出过度追求“精米白面”的饮食误区，提高粮油出品率。提升粮食加工行业数字化管理水平。推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，引导油料油脂适度加工。发展全谷物产业，启动“国家全谷物行动计划”。创新食品加工配送模式，支持餐饮单位充分利用中央厨房，加快主食配送中心和冷链配套体系建设。（十一）加强粮食资源综合利用。有效利用米糠、麸皮、胚芽、油料粕、薯渣薯液等粮油加工副产物，生产食用产品、功能物质及工业制品。对以粮食为原料的生物质能源加工业发展进行调控。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.65
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：解释中提到的‘合理确定加工精度等指标’的具体标准未在提供的证据中明确，存在概念偷换的风险，即‘科学加工标准’的具体内容未被定义，可能导致执行层面的模糊。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：虽然提到政府正在推动制定符合节粮减损要求的粮食全产业链标准，但未提供具体的标准内容或实施时间表，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为缺乏经济激励措施会导致企业不愿意采用适度加工技术，但未提供企业因缺乏激励而不采用适度加工技术的具体案例或数据支持，存在推论缺乏证据支撑的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：虽然强调了加强副产物综合利用需要明确法规约束，但未具体说明当前法规存在的不足之处，也未提供因缺乏法规约束而导致副产物不规范利用的具体案例，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于[PP-OP-008-E03]指出的过度加工现象，但未提供具体数据支持科学加工标准的制定将如何减少粮食和营养的双重损失，存在一定的证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点引用了[PP-OP-008-E06]中关于建立符合节粮减损要求的粮食全产业链标准的内容，但未提及如何确保这些标准在实际操作中的执行力度，存在一定的政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点基于[PP-OP-008-E03]和[PP-OP-008-E04]，提出了经济激励促进适度加工技术的采用，但未具体说明补贴或税收优惠的具体形式和规模，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点与topic_economic_expert_1相似，强调了经济激励对于适度加工技术推广的重要性，但同样缺乏具体的数据或案例支持，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "原粮加工成成品粮的过程中存在过度加工现象，导致粮食和营养的双重损失。政府正在研发推广适度加工技术、升级设备，并制定科学加工标准，合理确定加工精度等指标，可以有效减少这种损失，提高成品粮出品率和副产品利用率。这需要政府和行业共同努力，确保标准的科学性和可行性，并明确加工精度的具体指标。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政府正在推动制定符合节粮减损要求的粮食全产业链标准。这些标准的完善将有助于指导各地区合理调整精米精面等精细加工食品的生产和消费，从而减少粮食浪费。行业协会的团体标准也将对企业和行为进行严格约束，确保标准的执行。具体标准内容和实施时间表需进一步明确，以确保政策的有效性。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过提供补贴或税收优惠，可以降低粮食加工企业采用适度加工技术的成本，提高其经济效益。这将鼓励企业投资研发和应用适度加工技术，从而提升成品粮出品率和副产品利用率。政府正在研发推广适度加工技术，但缺乏具体的经济激励措施。具体补贴或税收优惠的形式和规模需进一步明确，以增强政策的可操作性。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政府鼓励利用米糠、麸皮、胚芽、油料粕、薯渣薯液等粮油加工副产物，生产食用产品和工业制品。但这一过程需要明确的法规约束。当前法规在副产物综合利用方面存在不足，可能导致副产物的不规范利用，增加食品安全风险。因此，应制定具体的法规，确保副产物的合理和安全利用。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到政府正在研发推广适度加工技术、升级设备，并制定科学加工标准，但未提供具体的标准内容和执行时间表，存在证据不足的问题。此外，如何确保标准的科学性和可行性，以及具体指标的合理性，也缺乏进一步的论证。[PP-OP-008-E03][PP-OP-008-E04]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了完善粮食全产业链标准的重要性，但同样未提供具体标准内容和实施时间表，存在证据不足的问题。此外，对于行业协会的团体标准如何对企业和行为进行严格约束，缺乏具体的执行机制说明。[PP-OP-008-E04][PP-OP-008-E06]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点指出通过加强公众营养膳食科普可以引导合理消费，减少粮食浪费，但未具体说明将采取哪些宣传和教育措施，以及这些措施如何能够有效改变消费者的饮食习惯。[PP-OP-008-E05][PP-OP-008-E06]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为经济激励措施可以促进适度加工技术的采用，但未提供具体补贴或税收优惠的形式和规模，也未说明这些措施如何能够确保企业不会因为成本问题而继续采用传统过度加工技术。[PP-OP-008-E03][PP-OP-008-E04]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提到数字化管理可以提升粮食加工效率，但缺乏具体案例或数据支持这一推论，存在证据不足的问题。同时，对于具体激励措施的缺失，也未给出可能的解决方案。[PP-OP-008-E04]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点建议通过经济激励措施调控生物质能源加工业，以减少粮食浪费，但未提供具体调控政策的内容，也未说明这些措施如何能够确保副产品的合理利用。[PP-OP-008-E04]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点强调了建立科学加工标准需要强化监督机制，但未具体说明监督机制的形式和实施细节，存在证据不足的问题。同时，如何确保监督机制的有效性，也缺乏进一步的论证。[PP-OP-008-E03][PP-OP-008-E06]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点认为适度加工技术的推广需要经济激励措施的支持，但未提供具体激励措施的形式和规模，也未说明这些措施如何能够确保企业不会因为成本问题而继续采用传统过度加工技术。[PP-OP-008-E03][PP-OP-008-E04]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点指出加强副产物综合利用需要完善法规约束，但未具体说明当前法规存在的不足之处，也未提供新的法规建议。此外，如何确保法规的有效执行，也缺乏进一步的论证。[PP-OP-008-E04][PP-OP-008-E06]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于[PP-OP-008-E03]，指出政府正在研发推广适度加工技术、升级设备，并制定科学加工标准，合理确定加工精度等指标。然而，材料中并未提供具体的标准内容或执行效果的数据，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点基于[PP-OP-008-E06]，提到政府正在推动制定符合节粮减损要求的粮食全产业链标准。但材料中没有提及具体标准内容和实施时间表，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点基于[PP-OP-008-E03]和[PP-OP-008-E04]，指出政府正在研发推广适度加工技术，但缺乏具体的经济激励措施。材料中确实提到政府正在研发推广适度加工技术，但未明确提及经济激励措施的具体形式和规模，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点基于[PP-OP-008-E04]，提到政府已经提出提升粮食加工行业数字化管理水平的政策，但具体激励措施尚未明确。材料中确实提到提升数字化管理水平，但未具体说明经济激励措施的形式和规模，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点基于[PP-OP-008-E03]，指出适度加工技术的广泛应用需要经济激励措施的支持。材料中确实提到政府正在研发推广适度加工技术，但未具体说明经济激励措施的形式和规模，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "原粮加工成成品粮的过程中存在过度加工现象，导致粮食和营养的双重损失。政府正在研发推广适度加工技术、升级设备，并制定科学加工标准，合理确定加工精度等指标。为确保标准的科学性和可行性，政府应明确标准内容和执行时间表，并建立评估机制，以验证标准的实际效果。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政府正在推动制定符合节粮减损要求的粮食全产业链标准。这些标准的完善将有助于指导各地区合理调整精米精面等精细加工食品的生产和消费，从而减少粮食浪费。行业协会的团体标准也将对企业和行为进行严格约束，确保标准的执行。具体标准内容和实施时间表需进一步明确，以确保政策的有效性。同时，应建立监督机制，确保标准的严格执行。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政府正在加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯。通过教育和宣传，可以逐步改变消费者过度追求“精米白面”的饮食误区，促进合理消费，减少粮食浪费。具体措施包括在媒体和学校开展营养膳食教育，提供科学的膳食指南，并通过社区活动和网络平台增强公众意识。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过提供补贴或税收优惠，可以降低粮食加工企业采用适度加工技术的成本，提高其经济效益。这将鼓励企业投资研发和应用适度加工技术，从而提升成品粮出品率和副产品利用率。政府正在研发推广适度加工技术，但缺乏具体的经济激励措施。具体补贴或税收优惠的形式和规模需进一步明确，以增强政策的可操作性。同时，应建立评估机制，确保激励措施的有效性。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "鼓励粮食加工企业采用数字化管理，可以提高其生产效率和资源利用率，减少浪费。通过经济激励措施，如补贴或税收优惠，可以加速这一转型过程。政府已经提出提升粮食加工行业数字化管理水平的政策，但具体激励措施尚未明确。建议政府明确补贴或税收优惠的形式和规模，以增强政策的可操作性。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "对以粮食为原料的生物质能源加工业进行调控，可以减少粮食资源的浪费。通过经济激励措施，如补贴或税收优惠，鼓励这些企业采用更高效的加工技术，提高副产品的利用率。政府正在对这一行业进行调控，但具体的激励措施需要进一步明确。建议政府制定具体的补贴或税收优惠形式和规模，以确保政策的有效性。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "尽管政府正在研发推广适度加工技术并制定科学加工标准，但这些标准的有效执行需要强有力的监督机制。缺乏有效的监督，可能导致标准形同虚设，无法真正减少过度加工带来的食品安全风险。因此，应建立定期检查和评估机制，确保加工企业遵守标准。具体监督机制的形式和实施细节需进一步明确。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "虽然政府正在研发推广适度加工技术，但这些技术的广泛应用需要经济激励措施的支持。补贴或税收优惠可以降低企业采用新技术的成本，提高其积极性。缺乏经济激励，企业可能因成本高而继续采用传统过度加工技术，增加食品安全风险。具体补贴或税收优惠的形式和规模需进一步明确，以增强政策的可操作性。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政府鼓励利用米糠、麸皮、胚芽、油料粕、薯渣薯液等粮油加工副产物，生产食用产品和工业制品。但这一过程需要明确的法规约束。当前法规在副产物综合利用方面存在不足，可能导致副产物的不规范利用，增加食品安全风险。因此，应制定具体的法规，确保副产物的合理和安全利用。具体法规内容和执行机制需进一步明确。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.6,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.2/10, S=0.600, band=pass",
+          "[A支持视角] 具体标准未明确",
+          "[A支持视角] 执行效果数据缺乏",
+          "[B质疑视角] 合理确定加工精度等指标的具体标准未明确",
+          "[B质疑视角] 缺乏具体数据支持科学加工标准的制定将如何减少粮食和营养的双重损失",
+          "[B质疑视角] 未提供具体的标准内容和执行时间表"
+        ],
+        "revised_text": "原粮加工成成品粮的过程中存在过度加工现象，导致粮食和营养的双重损失。政府正在研发推广适度加工技术、升级设备，并致力于制定科学加工标准，以提高成品粮出品率和副产品利用率。为确保标准的科学性和可行性，政府应明确标准内容和执行时间表，并建立评估机制，以验证标准的实际效果。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.6,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.2/10, S=0.600, band=pass",
+          "[A支持视角] 具体标准内容和实施时间表未提供",
+          "[A支持视角] 缺乏具体的执行机制说明",
+          "[B质疑视角] 具体标准内容和实施时间表未提供",
+          "[B质疑视角] 缺乏具体的执行机制说明"
+        ],
+        "revised_text": "政府正在推动制定符合节粮减损要求的粮食全产业链标准。这些标准的完善将有助于指导各地区合理调整精米精面等精细加工食品的生产和消费，从而减少粮食浪费。行业协会的团体标准也将对企业和行为进行约束，但具体的执行机制需进一步明确，以确保标准的有效执行。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明将采取哪些宣传和教育措施",
+          "[B质疑视角] 未具体说明将采取哪些宣传和教育措施，以及这些措施如何能够有效改变消费者的饮食习惯"
+        ],
+        "revised_text": "政府正在加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯。具体措施包括在媒体和学校开展营养膳食教育，提供科学的膳食指南，并通过社区活动和网络平台增强公众意识。这些措施旨在逐步改变消费者过度追求‘精米白面’的饮食误区，促进合理消费，减少粮食浪费。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.0/10, S=0.537, band=conditional",
+          "[A支持视角] 缺乏具体案例或数据支持企业因缺乏激励而不采用适度加工技术的推论",
+          "[A支持视角] 未具体说明补贴或税收优惠的具体形式和规模",
+          "[B质疑视角] 缺乏具体案例或数据支持企业因缺乏激励而不采用适度加工技术的观点",
+          "[B质疑视角] 未具体说明补贴或税收优惠的形式和规模",
+          "[B质疑视角] 未明确如何确保企业不会因为成本问题而继续采用传统过度加工技术"
+        ],
+        "revised_text": "通过提供补贴或税收优惠，可以降低粮食加工企业采用适度加工技术的成本，提高其经济效益。这将鼓励企业投资研发和应用适度加工技术，从而提升成品粮出品率和副产品利用率。政府正在研发推广适度加工技术，但具体的经济激励措施形式和规模需进一步明确，以增强政策的可操作性。同时，应建立评估机制，确保激励措施的有效性。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 缺乏具体案例或数据支持数字化管理提升效率的推论",
+          "[A支持视角] 未给出具体激励措施的解决方案",
+          "[B质疑视角] 缺乏具体案例或数据支持数字化管理提升效率的推论",
+          "[B质疑视角] 未给出具体激励措施的解决方案"
+        ],
+        "revised_text": "鼓励粮食加工企业采用数字化管理，可以提高其生产效率和资源利用率，减少浪费。政府已经提出提升粮食加工行业数字化管理水平的政策，但具体激励措施尚未明确。建议政府明确补贴或税收优惠的形式和规模，以增强政策的可操作性。同时，可以参考其他国家或地区的成功案例，结合本地实际情况，制定具体的激励措施。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=7.0/10, S=0.688, band=pass",
+          "[A支持视角] 未提供具体调控政策的内容",
+          "[A支持视角] 未说明这些措施如何能够确保副产品的合理利用",
+          "[B质疑视角] 未提供具体调控政策的内容",
+          "[B质疑视角] 未说明这些措施如何能够确保副产品的合理利用"
+        ],
+        "revised_text": "对以粮食为原料的生物质能源加工业进行调控，可以减少粮食资源的浪费。政府正在对这一行业进行调控，但具体的激励措施需要进一步明确。建议政府制定具体的补贴或税收优惠形式和规模，以确保政策的有效性，并结合行业实际情况，明确副产品合理利用的具体措施。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 监督机制的形式和实施细节需进一步明确",
+          "[B质疑视角] 监督机制的形式和实施细节未具体说明"
+        ],
+        "revised_text": "尽管政府正在研发推广适度加工技术并制定科学加工标准，但这些标准的有效执行需要强有力的监督机制。缺乏有效的监督，可能导致标准形同虚设，无法真正减少过度加工带来的食品安全风险。因此，应建立定期检查和评估机制，确保加工企业遵守标准。具体监督机制的形式和实施细节需进一步明确，例如通过第三方机构进行独立审核，或设立专门的监管机构负责监督。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 缺乏具体的数据或案例支持，存在证据不足的问题",
+          "[B质疑视角] 缺乏具体经济激励措施的形式和规模",
+          "[B质疑视角] 未说明如何确保企业不会因成本问题继续采用传统技术"
+        ],
+        "revised_text": "虽然政府正在研发推广适度加工技术，但这些技术的广泛应用需要经济激励措施的支持。补贴或税收优惠可以降低企业采用新技术的成本，提高其积极性。然而，具体补贴或税收优惠的形式和规模需进一步明确，以增强政策的可操作性。同时，需要研究如何确保这些措施能够有效防止企业因成本问题继续采用传统过度加工技术，从而降低食品安全风险。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.6,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.2/10, S=0.600, band=pass",
+          "[A支持视角] 未具体说明当前法规存在的不足之处",
+          "[A支持视角] 未提供因缺乏法规约束而导致副产物不规范利用的具体案例",
+          "[B质疑视角] 未具体说明当前法规存在的不足之处",
+          "[B质疑视角] 未提供因缺乏法规约束而导致副产物不规范利用的具体案例"
+        ],
+        "revised_text": "政府鼓励利用米糠、麸皮、胚芽、油料粕、薯渣薯液等粮油加工副产物，生产食用产品和工业制品。然而，当前法规在副产物综合利用方面存在不足，具体表现在缺乏明确的生产标准和安全规范，可能导致副产物的不规范利用，增加食品安全风险。因此，应制定具体的法规，确保副产物的合理和安全利用。具体法规内容和执行机制需进一步明确。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 粮食生产和消费对精米精面等精细加工食品消费需求的回应\n\n#### 公众营养膳食科普与合理消费\n政府正在通过多种渠道加强公众营养膳食的科普工作，旨在改变消费者对精米精面等精细加工食品的过度追求，减少粮食浪费。具体措施包括在媒体、学校、社区和网络平台开展营养膳食教育，提供科学的膳食指南（[regional_expert]，证据依据：[PP-OP-008-E03]）。然而，这些措施的具体标准和实施效果尚未明确，存在概念偷换和执行模糊的风险（反方质询：[topic_regional_expert_1]）。\n\n#### 科学加工标准与监督机制\n政府正在研发推广适度加工技术并制定科学加工标准，以减少过度加工带来的食品安全风险。这些标准的有效执行需要强有力的监督机制，如定期检查和评估，以及第三方独立审核或专门监管机构的设立（[security_expert]，证据依据：[PP-OP-008-E03]）。然而，当前缺乏具体的标准内容和实施时间表，可能导致标准在执行层面的模糊和无效（反方质询：[topic_regional_expert_2]）。\n\n#### 经济激励与适度加工技术推广\n政府正在通过经济激励措施支持适度加工技术的推广，以降低企业采用新技术的成本，提高其积极性。建议的具体措施包括补贴和税收优惠，但这些措施的形式和规模需进一步明确，以增强政策的可操作性（[security_expert]，证据依据：[PP-OP-008-E03]）。尽管如此，缺乏具体案例或数据支持企业因缺乏激励而不采用适度加工技术的推论，存在一定的证据不足（反方质询：[topic_economic_expert_1]）。\n\n#### 生物质能源加工业的调控与副产物利用\n政府正在对以粮食为原料的生物质能源加工业进行调控，以减少粮食资源的浪费。建议制定具体的补贴或税收优惠形式和规模，并结合行业实际情况，明确副产品合理利用的具体措施（[economic_expert]，证据依据：[PP-OP-008-E03]）。然而，当前法规存在的不足之处和因缺乏法规约束而导致副产物不规范利用的具体案例尚未提供，存在证据不足的问题（反方质询：[topic_security_expert_3]）。",
+        "tweets": [
+          {
+            "id": "PP-OP-008-E01",
+            "content_id": "PP-OP-008-E01",
+            "text": "（资料日期：2023-05-11）2023年5月11日上午10时，国新办举行粮食安全发布会，由国家粮食和物资储备局有关负责人介绍情况。",
+            "article_id": "186b6d17827a987d",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-008-E02",
+            "content_id": "PP-OP-008-E02",
+            "text": "（资料日期：2023-05-11）发布会介绍，粮食产后服务中心提供清理、干燥、储存服务；按要求使用科学储粮装具的农户，储粮损失从平均8%降至2%以内。国有粮库采用储粮新技术后，储藏周期综合损失率降至1%以内。这些数据分别对应不同储粮主体和条件。",
+            "article_id": "186b6d17827a987d",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-008-E03",
+            "content_id": "PP-OP-008-E03",
+            "text": "（资料日期：2023-05-11）发布会指出，原粮加工成成品粮的过程中存在过度加工现象，既损失粮食也损失营养；正在研发推广适度加工技术、升级设备，并制定科学加工标准，提高成品粮出品率和副产品利用率。",
+            "article_id": "186b6d17827a987d",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-008-E04",
+            "content_id": "PP-OP-008-E04",
+            "text": "（资料日期：2021-11-03）（九）提高粮油加工转化率。制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，引导消费者逐步走出过度追求“精米白面”的饮食误区，提高粮油出品率。提升粮食加工行业数字化管理水平。推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，引导油料油脂适度加工。发展全谷物产业，启动“国家全谷物行动计划”。创新食品加工配送模式，支持餐饮单位充分利用中央厨房，加快主食配送中心和冷链配套体系建设。（十一）加强粮食资源综合利用。有效利用米糠、麸皮、胚芽、油料粕、薯渣薯液等粮油加工副产物，生产食用产品、功能物质及工业制品。对以粮食为原料的生物质能源加工业发展进行调控。",
+            "article_id": "08b64b590e1c00ac",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-008-E05",
+            "content_id": "PP-OP-008-E05",
+            "text": "（资料日期：2021-11-03）（十二）加强餐饮行业经营行为管理。完善餐饮行业反食品浪费制度，健全行业标准、服务规范。鼓励引导餐饮服务经营者主动提示消费者适量点餐，主动提供“小份菜”、“小份饭”等服务，在菜单或网络餐饮服务平台的展示页面上向消费者提供食品分量、规格或者建议消费人数等信息。充分发挥媒体、消费者等社会监督作用，鼓励通过服务热线反映举报餐饮服务经营者浪费行为。对餐饮服务经营者食品浪费违法行为，依法严肃查处。（十六）减少家庭和个人食品浪费。加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯，鼓励家庭科学制定膳食计划，按需采买食品，充分利用食材。提倡采用小分量、多样化、营养搭配的烹饪方式。",
+            "article_id": "08b64b590e1c00ac",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "精米精面消费需求下的粮食生产和消费策略",
+      "global_thesis": "面对消费者对精米精面等精细加工食品的过度追求，政府应通过加强营养科普、制定科学加工标准、提供经济激励和调控生物质能源加工业，多管齐下减少粮食浪费和提高食品安全。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景介绍",
+          "goal": "简要介绍当前消费者对精米精面等精细加工食品的需求现状，引出讨论主题。",
+          "key_points": [
+            "消费者对精米精面等精细加工食品的需求日益增加",
+            "这种需求对粮食生产和消费带来挑战"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "公众营养膳食科普",
+          "goal": "阐述政府在公众营养膳食科普方面的工作，包括具体措施和目标。",
+          "key_points": [
+            "政府通过多种渠道加强公众营养膳食科普",
+            "具体措施包括媒体、学校、社区和网络平台的教育",
+            "旨在改变消费者对精米精面的过度追求，减少粮食浪费"
+          ],
+          "related_cluster_ids": [
+            "[PP-OP-008-E03]"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "科学加工标准与监督机制",
+          "goal": "分析政府在科学加工标准制定和监督机制建设方面的进展和挑战。",
+          "key_points": [
+            "政府正在研发推广适度加工技术并制定科学加工标准",
+            "标准的有效执行需要强有力的监督机制",
+            "当前缺乏具体标准内容和实施时间表，存在执行模糊的风险"
+          ],
+          "related_cluster_ids": [
+            "[PP-OP-008-E03]"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "经济激励与适度加工技术推广",
+          "goal": "探讨政府通过经济激励措施支持适度加工技术推广的可行性和必要性。",
+          "key_points": [
+            "政府通过经济激励措施支持适度加工技术推广",
+            "建议的具体措施包括补贴和税收优惠",
+            "缺乏具体案例或数据支持企业因缺乏激励而不采用适度加工技术的推论"
+          ],
+          "related_cluster_ids": [
+            "[PP-OP-008-E03]"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "生物质能源加工业的调控与副产物利用",
+          "goal": "讨论政府对生物质能源加工业的调控措施及其对粮食资源利用的影响。",
+          "key_points": [
+            "政府正在对以粮食为原料的生物质能源加工业进行调控",
+            "建议制定具体的补贴或税收优惠形式和规模",
+            "结合行业实际情况，明确副产品合理利用的具体措施",
+            "当前法规存在的不足之处和因缺乏法规约束而导致副产物不规范利用的具体案例尚未提供"
+          ],
+          "related_cluster_ids": [
+            "[PP-OP-008-E03]"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束展望",
+          "goal": "总结全文观点，提出未来改进方向和期望。",
+          "key_points": [
+            "多管齐下的策略是减少粮食浪费和提高食品安全的关键",
+            "政府应进一步明确和细化各项措施的具体标准和实施时间表",
+            "加强监督和评估机制，确保政策的有效执行"
+          ],
+          "related_cluster_ids": []
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 38506,
+    "completion_tokens": 9439,
+    "request_seconds": 791.5388258695602,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 539.1395704308525
+}

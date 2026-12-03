@@ -1,0 +1,16 @@
+{
+  "judge": "GPT-6 (current Codex assistant; exact API model/snapshot unavailable)",
+  "evaluation_date": "2026-11-23T14:35:44.269321+00:00",
+  "rubric": "arggenbench-b5-t25-t26-adapted-v1",
+  "mode": "manual structured judgments by current assistant, hidden method labels, not isolated blind evaluation",
+  "position_swap": "both orders, same assistant; not independent judges",
+  "human_review": false,
+  "judgments_completed": 800,
+  "limitations": "All dimensions and orders evaluated in one assistant conversation. Although files omit prior judgments and method labels, previous judgments remain in conversation context; this is not context-isolated reassessment.",
+  "coverage": "All 50 frozen pilot tasks, four methods, IF and Quality in both A/B orders; original first-four judgments preserved.",
+  "evaluation_completed_at": "2026-11-24T00:31:17.327723+08:00",
+  "presentation": "Remaining 46 topics shown as lossless deduplicated five-answer anonymous groups, eight comparisons per order; IF and Quality viewed together. This differs from isolated per-dimension/per-pair presentation.",
+  "identity_verification": "Current Codex assistant judgments; no external judge API call or independently verified API model snapshot. Existing GPT-6 designation is not an API provenance record.",
+  "judgments_sha256": "12bf013555326fdbd3a3d41a0500d44feab1db30d05be11e8884330f80ad3a2f",
+  "packets_sha256": "7deb6fdaacad78e40e6d53fb71d3ee9fc5244905f50fae32c18f90d2bcad4c7e"
+}

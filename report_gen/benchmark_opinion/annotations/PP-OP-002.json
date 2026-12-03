@@ -1,0 +1,98 @@
+{
+  "id": "PP-OP-002",
+  "question": "货运平台出现超载订单且司机拒运可能被扣分，应如何治理？",
+  "background": "司机反映货运平台上存在超载订单，接单后拒绝运输可能受到扣分。",
+  "background_source_sids": [
+    0,
+    3
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-002-C1",
+      "perspective": "安全底线",
+      "claim": "节约运费不能成为超载理由，超载违法且危及道路安全。",
+      "evidence_spans": [
+        {
+          "sid": 5,
+          "text": "客观说，出于成本考虑，货主希望用小一点的车型拉更多的货，不是不可以理解。",
+          "start": 235,
+          "end": 271
+        },
+        {
+          "sid": 7,
+          "text": "但无论如何，超载运输不仅违法，还会威胁到道路交通安全。",
+          "start": 302,
+          "end": 329
+        },
+        {
+          "sid": 8,
+          "text": "超载是安全红线，谁都不能逾越。",
+          "start": 329,
+          "end": 344
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-002-C2",
+      "perspective": "平台规则",
+      "claim": "平台应让货物重量匹配车辆，并赋予司机无责取消超重订单的权利。",
+      "evidence_spans": [
+        {
+          "sid": 11,
+          "text": "要让司机走出这一困境，平台方面要在源头杜绝以小车价格下单大车货物的订单。",
+          "start": 430,
+          "end": 466
+        },
+        {
+          "sid": 13,
+          "text": "比如，严格遵循科学、安全的原则，确保什么重量的货物只能下单什么样的车。",
+          "start": 480,
+          "end": 515
+        },
+        {
+          "sid": 14,
+          "text": "即便一些货主怀着侥幸心理，隐瞒重量，也应该赋予司机无责取消超重订单的权利。",
+          "start": 515,
+          "end": 552
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-002-C3",
+      "perspective": "商业可持续性",
+      "claim": "以牺牲司机权益和安全换取低价获客，会损害平台长远发展。",
+      "evidence_spans": [
+        {
+          "sid": 17,
+          "text": "道理很简单，任何一个货运平台想走得远，坚定地站在安全与规范的一边，是最基本的要求。",
+          "start": 625,
+          "end": 666
+        },
+        {
+          "sid": 20,
+          "text": "表面上，任由这种状况存在，可能有利于平台以低价来获客，但长远看，这种牺牲运输安全和司机权益的行为，最终只能得不偿失。",
+          "start": 739,
+          "end": 797
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-002-C4",
+      "perspective": "监管责任",
+      "claim": "监管部门应督促平台完善货物审核和超载订单筛查。",
+      "evidence_spans": [
+        {
+          "sid": 22,
+          "text": "同时，监管部门也应加大监督力度，敦促平台建立健全货物审核机制，严格筛查超载订单，维护物流行业的安全秩序，为行业健康、持续发展把好“方向盘”。",
+          "start": 814,
+          "end": 884
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

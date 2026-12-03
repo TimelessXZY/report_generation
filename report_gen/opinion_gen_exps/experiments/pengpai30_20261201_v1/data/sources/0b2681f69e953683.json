@@ -1,0 +1,1287 @@
+{
+  "source_id": "0b2681f69e953683",
+  "requested_url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/t20240704_11448293.shtml",
+  "fetched_at": "2026-11-30T21:01:32+0800",
+  "status": "fetched",
+  "final_url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/t20240704_11448293.shtml",
+  "http_status": 200,
+  "sha256": "85ab5b031f8c062da97c5ee5dcb7780ec769ef295d3a411aa975be1d873e93e0",
+  "title": "人工智能全球治理上海宣言（全文）_中华人民共和国外交部",
+  "body_links": [
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/"
+    },
+    {
+      "label": "English",
+      "url": "https://www.mfa.gov.cn/eng/"
+    },
+    {
+      "label": "Français",
+      "url": "https://www.mfa.gov.cn/fra/"
+    },
+    {
+      "label": "Español",
+      "url": "https://www.mfa.gov.cn/esp/"
+    },
+    {
+      "label": "Русский",
+      "url": "https://www.mfa.gov.cn/rus/"
+    },
+    {
+      "label": "عربي",
+      "url": "https://www.mfa.gov.cn/ara/"
+    },
+    {
+      "label": "无障碍",
+      "url": "javascript:void(0)"
+    },
+    {
+      "label": "关怀版",
+      "url": "javascript:void(0)"
+    },
+    {
+      "label": "首页",
+      "url": "https://www.mfa.gov.cn"
+    },
+    {
+      "label": "外交部",
+      "url": "https://www.mfa.gov.cn/web/wjb_673085/"
+    },
+    {
+      "label": "主要职责",
+      "url": "https://www.mfa.gov.cn/web/wjb_673085/zyzz_673087/"
+    },
+    {
+      "label": "主要官员",
+      "url": "https://www.mfa.gov.cn/web/wjb_673085/zygy_673101/"
+    },
+    {
+      "label": "组织机构",
+      "url": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/"
+    },
+    {
+      "label": "驻港、澳公署",
+      "url": "https://www.mfa.gov.cn/web/wjb_673085/zgags_674773/"
+    },
+    {
+      "label": "外交部长",
+      "url": "https://www.mfa.gov.cn/web/wjbz_673089/"
+    },
+    {
+      "label": "部长致辞",
+      "url": "https://www.mfa.gov.cn/web/wjbz_673089/bzzc_673093/"
+    },
+    {
+      "label": "部长简历",
+      "url": "https://www.mfa.gov.cn/web/wjbz_673089/grjl_673095/"
+    },
+    {
+      "label": "部长活动",
+      "url": "https://www.mfa.gov.cn/web/wjbz_673089/xghd_673097/"
+    },
+    {
+      "label": "讲话全文",
+      "url": "https://www.mfa.gov.cn/web/wjbz_673089/zyjh_673099/"
+    },
+    {
+      "label": "图片视频",
+      "url": "https://www.mfa.gov.cn/web/wjbz_673089/tpsp/"
+    },
+    {
+      "label": "外交动态",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/"
+    },
+    {
+      "label": "外事日程",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/wsrc_674883/"
+    },
+    {
+      "label": "部领导活动",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/"
+    },
+    {
+      "label": "业务动态",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/sjxw_674887/"
+    },
+    {
+      "label": "例行记者会",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/"
+    },
+    {
+      "label": "吹风会",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/cfhsl_674891/"
+    },
+    {
+      "label": "大使任免",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/dsrm_674893/"
+    },
+    {
+      "label": "驻外报道",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/zwbd_674895/"
+    },
+    {
+      "label": "政策解读",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/zcjd/"
+    },
+    {
+      "label": "驻外机构",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/"
+    },
+    {
+      "label": "驻外使馆",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/"
+    },
+    {
+      "label": "亚洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/yz_674745/"
+    },
+    {
+      "label": "非洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/fz_674747/"
+    },
+    {
+      "label": "欧洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/xo_674749/"
+    },
+    {
+      "label": "北美洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/xybf_674751/"
+    },
+    {
+      "label": "南美洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/dozy_674753/"
+    },
+    {
+      "label": "大洋洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/bmdyz_674755/"
+    },
+    {
+      "label": "驻外总领馆",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/"
+    },
+    {
+      "label": "亚洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/yz_674759/"
+    },
+    {
+      "label": "非洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/fz_674761/"
+    },
+    {
+      "label": "欧洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/xo_674763/"
+    },
+    {
+      "label": "北美洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/xybf_674765/"
+    },
+    {
+      "label": "南美洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/dozy_674767/"
+    },
+    {
+      "label": "大洋洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/bmdyz_674769/"
+    },
+    {
+      "label": "驻外团、处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/"
+    },
+    {
+      "label": "常驻联合国代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200011/t20001107_7679672.shtml"
+    },
+    {
+      "label": "驻欧盟使团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200803/t20080311_7679670.shtml"
+    },
+    {
+      "label": "驻东盟使团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/201211/t20121101_7679668.shtml"
+    },
+    {
+      "label": "驻非盟使团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/201503/t20150331_7679665.shtml"
+    },
+    {
+      "label": "常驻联合国日内瓦办事处和瑞士其他国际组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200707/t20070703_7679663.shtml"
+    },
+    {
+      "label": "常驻维也纳联合国和其他国际组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200607/t20060711_7679659.shtml"
+    },
+    {
+      "label": "常驻联合国亚洲及太平洋经济和社会委员会代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200712/t20071213_7679656.shtml"
+    },
+    {
+      "label": "常驻联合国粮农机构代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811595.shtml"
+    },
+    {
+      "label": "常驻联合国教科文组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811597.shtml"
+    },
+    {
+      "label": "常驻国际民航组织理事会代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811598.shtml"
+    },
+    {
+      "label": "常驻联合国环境署代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811677.shtml"
+    },
+    {
+      "label": "常驻联合国人居署代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811679.shtml"
+    },
+    {
+      "label": "常驻国际海事组织代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811681.shtml"
+    },
+    {
+      "label": "常驻美洲国家组织观察员办事处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811683.shtml"
+    },
+    {
+      "label": "常驻国际海底管理局代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200609/t20060915_7679654.shtml"
+    },
+    {
+      "label": "驻立陶宛共和国代办处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200503/t20050309_7679996.shtml"
+    },
+    {
+      "label": "中国海地贸易发展办事处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/201105/t20110527_7679652.shtml"
+    },
+    {
+      "label": "常驻世界贸易组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200203/t20020314_7679650.shtml"
+    },
+    {
+      "label": "常驻禁止化学武器组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200011/t20001107_7679648.shtml"
+    },
+    {
+      "label": "国家和组织",
+      "url": "https://www.mfa.gov.cn/web/gjhdq_676201/"
+    },
+    {
+      "label": "国家（地区）",
+      "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/"
+    },
+    {
+      "label": "国际和地区组织",
+      "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gjhdqzz_681964/"
+    },
+    {
+      "label": "资料",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/"
+    },
+    {
+      "label": "讲话全文",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/"
+    },
+    {
+      "label": "声明公报",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/"
+    },
+    {
+      "label": "条约文件",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/tytj_674911/"
+    },
+    {
+      "label": "政策文件",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/zcwj_674915/"
+    },
+    {
+      "label": "中国外交历程",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/wjs_674919/"
+    },
+    {
+      "label": "中国外交人物",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/wjrw_674925/"
+    },
+    {
+      "label": "外交史上的今天",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/historytoday_674971/"
+    },
+    {
+      "label": "领事常识",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/lszs_674973/"
+    },
+    {
+      "label": "礼宾知识",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/lbzs_674975/"
+    },
+    {
+      "label": "建交国家一览表",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/2193_674977/"
+    },
+    {
+      "label": "中国地图",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/zgdt/"
+    },
+    {
+      "label": "专题",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/"
+    },
+    {
+      "label": "政府信息公开",
+      "url": "https://www.mfa.gov.cn/web/wjb_673085/zfxxgk_674865/"
+    },
+    {
+      "label": "外交新媒体",
+      "url": "https://www.mfa.gov.cn/web/xglj/wjxmt/"
+    },
+    {
+      "label": "",
+      "url": "javascript:;"
+    },
+    {
+      "label": "首页",
+      "url": "https://www.mfa.gov.cn/web/"
+    },
+    {
+      "label": "资料",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/"
+    },
+    {
+      "label": "声明公报",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/"
+    },
+    {
+      "label": "打印",
+      "url": "javascript:window.print();"
+    },
+    {
+      "label": "中央部委",
+      "url": "https://www.mfa.gov.cn/web/xglj/zybwwz/"
+    },
+    {
+      "label": "中国政府网",
+      "url": "http://www.gov.cn"
+    },
+    {
+      "label": "全国人民代表大会",
+      "url": "http://www.npc.gov.cn"
+    },
+    {
+      "label": "中国人民政治协商会议全国委员会",
+      "url": "http://www.cppcc.gov.cn"
+    },
+    {
+      "label": "中共中央对外联络部",
+      "url": "http://www.idcpc.org.cn"
+    },
+    {
+      "label": "监察委员会",
+      "url": "http://www.ccdi.gov.cn/"
+    },
+    {
+      "label": "最高人民法院",
+      "url": "http://www.court.gov.cn"
+    },
+    {
+      "label": "最高人民检察院",
+      "url": "http://www.spp.gov.cn"
+    },
+    {
+      "label": "国防部",
+      "url": "http://www.mod.gov.cn"
+    },
+    {
+      "label": "国家发展和改革委员会",
+      "url": "http://www.ndrc.gov.cn"
+    },
+    {
+      "label": "教育部",
+      "url": "http://www.moe.gov.cn/"
+    },
+    {
+      "label": "科学技术部",
+      "url": "http://www.most.gov.cn"
+    },
+    {
+      "label": "工业和信息化部",
+      "url": "http://www.miit.gov.cn"
+    },
+    {
+      "label": "国家民族事务委员会",
+      "url": "https://www.neac.gov.cn/"
+    },
+    {
+      "label": "公安部",
+      "url": "http://www.mps.gov.cn"
+    },
+    {
+      "label": "民政部",
+      "url": "http://www.mca.gov.cn"
+    },
+    {
+      "label": "司法部",
+      "url": "http://www.moj.gov.cn"
+    },
+    {
+      "label": "财政部",
+      "url": "http://www.mof.gov.cn"
+    },
+    {
+      "label": "人力资源和社会保障部",
+      "url": "http://www.mohrss.gov.cn"
+    },
+    {
+      "label": "自然资源部",
+      "url": "http://www.mnr.gov.cn/"
+    },
+    {
+      "label": "生态环境部",
+      "url": "http://www.mee.gov.cn/"
+    },
+    {
+      "label": "住房和城乡建设部",
+      "url": "http://www.mohurd.gov.cn"
+    },
+    {
+      "label": "交通运输部",
+      "url": "http://www.mot.gov.cn"
+    },
+    {
+      "label": "水利部",
+      "url": "http://www.mwr.gov.cn"
+    },
+    {
+      "label": "农业农村部",
+      "url": "http://www.moa.gov.cn"
+    },
+    {
+      "label": "商务部",
+      "url": "http://www.mofcom.gov.cn"
+    },
+    {
+      "label": "文化和旅游部",
+      "url": "http://www.mct.gov.cn"
+    },
+    {
+      "label": "国家卫生健康委员会",
+      "url": "http://www.nhc.gov.cn/"
+    },
+    {
+      "label": "退役军人事务部",
+      "url": "http://www.mva.gov.cn"
+    },
+    {
+      "label": "应急管理部",
+      "url": "https://www.mem.gov.cn/"
+    },
+    {
+      "label": "中国人民银行",
+      "url": "http://www.pbc.gov.cn/"
+    },
+    {
+      "label": "审计署",
+      "url": "http://www.audit.gov.cn/"
+    },
+    {
+      "label": "国务院国有资产监督管理委员会",
+      "url": "http://www.sasac.gov.cn"
+    },
+    {
+      "label": "海关总署",
+      "url": "http://www.customs.gov.cn"
+    },
+    {
+      "label": "国家税务总局",
+      "url": "http://www.chinatax.gov.cn"
+    },
+    {
+      "label": "国家市场监督管理总局",
+      "url": "https://www.samr.gov.cn/"
+    },
+    {
+      "label": "国家广播电视总局",
+      "url": "http://www.nrta.gov.cn/"
+    },
+    {
+      "label": "国家体育总局",
+      "url": "http://www.sport.gov.cn"
+    },
+    {
+      "label": "国家统计局",
+      "url": "http://www.stats.gov.cn"
+    },
+    {
+      "label": "国家国际发展合作署",
+      "url": "http://www.cidca.gov.cn/"
+    },
+    {
+      "label": "国家医疗保障局",
+      "url": "http://www.nhsa.gov.cn/"
+    },
+    {
+      "label": "国务院参事室",
+      "url": "http://www.counsellor.gov.cn"
+    },
+    {
+      "label": "国家机关事务管理局",
+      "url": "http://www.ggj.gov.cn"
+    },
+    {
+      "label": "国务院港澳事务办公室",
+      "url": "http://www.hmo.gov.cn"
+    },
+    {
+      "label": "国务院研究室",
+      "url": "http://www.gov.cn/guoqing/2018-06/22/content_5300522.htm"
+    },
+    {
+      "label": "新华通讯社",
+      "url": "http://203.192.6.89/xhs/"
+    },
+    {
+      "label": "中国科学院",
+      "url": "https://www.cas.cn/"
+    },
+    {
+      "label": "中国社会科学院",
+      "url": "http://www.cass.cn/"
+    },
+    {
+      "label": "中国工程院",
+      "url": "http://www.cae.cn"
+    },
+    {
+      "label": "国务院发展研究中心",
+      "url": "http://www.drc.gov.cn"
+    },
+    {
+      "label": "中国气象局",
+      "url": "http://www.cma.gov.cn"
+    },
+    {
+      "label": "国家金融监督管理总局",
+      "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html"
+    },
+    {
+      "label": "中国证券监督管理委员会",
+      "url": "http://www.csrc.gov.cn"
+    },
+    {
+      "label": "国家行政学院",
+      "url": "http://www.ccps.gov.cn/"
+    },
+    {
+      "label": "国家信访局",
+      "url": "http://www.gjxfj.gov.cn"
+    },
+    {
+      "label": "国家粮食和物资储备局",
+      "url": "http://www.lswz.gov.cn/"
+    },
+    {
+      "label": "国家能源局",
+      "url": "http://www.nea.gov.cn"
+    },
+    {
+      "label": "国家国防科技工业局",
+      "url": "http://clep.org.cn/"
+    },
+    {
+      "label": "国家烟草专卖局",
+      "url": "http://www.tobacco.gov.cn"
+    },
+    {
+      "label": "国家移民管理局",
+      "url": "https://www.nia.gov.cn/"
+    },
+    {
+      "label": "国家林业和草原局",
+      "url": "http://www.forestry.gov.cn"
+    },
+    {
+      "label": "国家铁路局",
+      "url": "http://www.nra.gov.cn"
+    },
+    {
+      "label": "中国民用航空局",
+      "url": "http://www.caac.gov.cn"
+    },
+    {
+      "label": "国家邮政局",
+      "url": "http://www.spb.gov.cn"
+    },
+    {
+      "label": "国家文物局",
+      "url": "http://www.ncha.gov.cn/"
+    },
+    {
+      "label": "国家中医药管理局",
+      "url": "http://www.natcm.gov.cn/"
+    },
+    {
+      "label": "国家矿山安全监察局",
+      "url": "https://www.chinamine-safety.gov.cn/"
+    },
+    {
+      "label": "国家外汇管理局",
+      "url": "http://www.safe.gov.cn"
+    },
+    {
+      "label": "国家药品监督管理局",
+      "url": "http://www.nmpa.gov.cn/WS04/CL2042/"
+    },
+    {
+      "label": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/"
+    },
+    {
+      "label": "驻外机构",
+      "url": "https://www.mfa.gov.cn/web/xglj/zwwjgzgajg/"
+    },
+    {
+      "label": "驻外使馆",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/"
+    },
+    {
+      "label": "亚洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/yz_674745/"
+    },
+    {
+      "label": "非洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/fz_674747/"
+    },
+    {
+      "label": "欧洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/xo_674749/"
+    },
+    {
+      "label": "北美洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/xybf_674751/"
+    },
+    {
+      "label": "南美洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/dozy_674753/"
+    },
+    {
+      "label": "大洋洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwsg_674743/bmdyz_674755/"
+    },
+    {
+      "label": "驻外总领馆",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/"
+    },
+    {
+      "label": "亚洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/yz_674759/"
+    },
+    {
+      "label": "非洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/fz_674761/"
+    },
+    {
+      "label": "欧洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/xo_674763/"
+    },
+    {
+      "label": "北美洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/xybf_674765/"
+    },
+    {
+      "label": "南美洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/dozy_674767/"
+    },
+    {
+      "label": "大洋洲",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwzlg_674757/bmdyz_674769/"
+    },
+    {
+      "label": "驻外团、处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/"
+    },
+    {
+      "label": "常驻联合国代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200011/t20001107_7679672.shtml"
+    },
+    {
+      "label": "驻欧盟使团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200803/t20080311_7679670.shtml"
+    },
+    {
+      "label": "驻东盟使团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/201211/t20121101_7679668.shtml"
+    },
+    {
+      "label": "驻非盟使团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/201503/t20150331_7679665.shtml"
+    },
+    {
+      "label": "常驻联合国日内瓦办事处和瑞士其他国际组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200707/t20070703_7679663.shtml"
+    },
+    {
+      "label": "常驻维也纳联合国和其他国际组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200607/t20060711_7679659.shtml"
+    },
+    {
+      "label": "常驻联合国亚洲及太平洋经济和社会委员会代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200712/t20071213_7679656.shtml"
+    },
+    {
+      "label": "常驻联合国粮农机构代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811595.shtml"
+    },
+    {
+      "label": "常驻联合国教科文组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811597.shtml"
+    },
+    {
+      "label": "常驻国际民航组织理事会代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811598.shtml"
+    },
+    {
+      "label": "常驻联合国环境署代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811677.shtml"
+    },
+    {
+      "label": "常驻联合国人居署代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811679.shtml"
+    },
+    {
+      "label": "常驻国际海事组织代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811681.shtml"
+    },
+    {
+      "label": "常驻美洲国家组织观察员办事处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/202601/t20260113_11811683.shtml"
+    },
+    {
+      "label": "常驻国际海底管理局代表处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200609/t20060915_7679654.shtml"
+    },
+    {
+      "label": "驻立陶宛共和国代办处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200503/t20050309_7679996.shtml"
+    },
+    {
+      "label": "中国海地贸易发展办事处",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/201105/t20110527_7679652.shtml"
+    },
+    {
+      "label": "常驻世界贸易组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200203/t20020314_7679650.shtml"
+    },
+    {
+      "label": "常驻禁止化学武器组织代表团",
+      "url": "https://www.mfa.gov.cn/web/zwjg_674741/zwtc_674771/200011/t20001107_7679648.shtml"
+    },
+    {
+      "label": "地方外办",
+      "url": "https://www.mfa.gov.cn/web/xglj/dfbsc/"
+    },
+    {
+      "label": "北京市外办",
+      "url": "http://wb.beijing.gov.cn/"
+    },
+    {
+      "label": "天津市外办",
+      "url": "http://fao.tj.gov.cn/"
+    },
+    {
+      "label": "河北省外办",
+      "url": "https://hebwb.hebei.gov.cn/"
+    },
+    {
+      "label": "山西省外办",
+      "url": "http://wsb.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古自治区外办",
+      "url": "https://wsb.nmg.gov.cn/"
+    },
+    {
+      "label": "辽宁省外办",
+      "url": "http://wsb.ln.gov.cn/"
+    },
+    {
+      "label": "吉林省外办",
+      "url": "http://wb.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江省外办",
+      "url": "https://fao.hlj.gov.cn/"
+    },
+    {
+      "label": "上海市外办",
+      "url": "http://wsb.sh.gov.cn/"
+    },
+    {
+      "label": "江苏省外办",
+      "url": "http://wb.jiangsu.gov.cn/"
+    },
+    {
+      "label": "浙江省外办",
+      "url": "http://fad.zj.gov.cn/"
+    },
+    {
+      "label": "安徽省外办",
+      "url": "https://ahfao.ah.gov.cn/"
+    },
+    {
+      "label": "福建省外办",
+      "url": "http://wb.fujian.gov.cn/"
+    },
+    {
+      "label": "江西省外办",
+      "url": "http://jxwb.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东省外办",
+      "url": "http://www.sdfao.gov.cn/"
+    },
+    {
+      "label": "河南省外办",
+      "url": "http://www.hnfo.gov.cn/"
+    },
+    {
+      "label": "湖北省外办",
+      "url": "http://www.fohb.gov.cn/"
+    },
+    {
+      "label": "湖南省外办",
+      "url": "http://wqb.hunan.gov.cn/"
+    },
+    {
+      "label": "广东省外办",
+      "url": "http://www.gdfao.gd.gov.cn/"
+    },
+    {
+      "label": "广西壮族自治区外办",
+      "url": "http://wsb.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南省外办",
+      "url": "http://dfoca.hainan.gov.cn/"
+    },
+    {
+      "label": "重庆市外办",
+      "url": "http://zfwb.cq.gov.cn/"
+    },
+    {
+      "label": "四川省外办",
+      "url": "http://www.scwsb.gov.cn/"
+    },
+    {
+      "label": "贵州省外办",
+      "url": "http://wsb.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南省外办",
+      "url": "http://yfao.yn.gov.cn/"
+    },
+    {
+      "label": "西藏自治区外办",
+      "url": "http://wsb.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西省外办",
+      "url": "https://www.sxfao.gov.cn/"
+    },
+    {
+      "label": "甘肃省外办",
+      "url": "http://wsb.gansu.gov.cn/"
+    },
+    {
+      "label": "青海省外办",
+      "url": "http://wsb.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏回族自治区外办",
+      "url": "http://fao.nx.gov.cn/"
+    },
+    {
+      "label": "新疆维吾尔自治区外办",
+      "url": "http://fao.xinjiang.gov.cn/"
+    },
+    {
+      "label": "新疆生产建设兵团外办",
+      "url": "http://btwql.xjbt.gov.cn/"
+    },
+    {
+      "label": "沈阳市外办",
+      "url": "http://wb.shenyang.gov.cn/"
+    },
+    {
+      "label": "大连市外办",
+      "url": "https://wb.dl.gov.cn/"
+    },
+    {
+      "label": "长春市外办",
+      "url": "http://ccfao.changchun.gov.cn/"
+    },
+    {
+      "label": "南京市外办",
+      "url": "http://wb.nanjing.gov.cn/"
+    },
+    {
+      "label": "杭州市外办",
+      "url": "http://fao.hangzhou.gov.cn/"
+    },
+    {
+      "label": "宁波市外办",
+      "url": "http://fao.ningbo.gov.cn/"
+    },
+    {
+      "label": "厦门市外办",
+      "url": "http://fao.xm.gov.cn/index.htm"
+    },
+    {
+      "label": "济南市外办",
+      "url": "http://www.jinan.gov.cn/col/col22231/index.html"
+    },
+    {
+      "label": "青岛市外办",
+      "url": "http://fao.qingdao.gov.cn/n20946285/index.html"
+    },
+    {
+      "label": "武汉市外办",
+      "url": "http://www.whswwb.org.cn/"
+    },
+    {
+      "label": "广州市外办",
+      "url": "http://www.gzfao.gov.cn/"
+    },
+    {
+      "label": "深圳市外办",
+      "url": "http://fao.sz.gov.cn/"
+    },
+    {
+      "label": "成都市外办",
+      "url": "http://cdfao.chengdu.gov.cn/"
+    },
+    {
+      "label": "西安市外办",
+      "url": "http://wqb.xa.gov.cn/"
+    },
+    {
+      "label": "外交新媒体",
+      "url": "https://www.mfa.gov.cn/web/xglj/wjxmt/"
+    },
+    {
+      "label": "重要链接",
+      "url": "https://www.mfa.gov.cn/web/xglj/zylj/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/www.chinadiplomacy.org.cn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　https:/www.mfa.gov.cn/web/lbfw_673061/index.shtml"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/ipc.fmprc.gov.cn/chn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　https:/www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/qqfzcy/zyxw/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/qqzlcy/zyxw/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　https:/www.fmprc.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/wjbsqsqqtjhd_688198/"
+    },
+    {
+      "label": "",
+      "url": "http://www.fmprc.gov.cn/web/wjb_673085/zfxxgk_674865/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　https:/www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/twwt/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/brics2022.mfa.gov.cn/"
+    },
+    {
+      "label": "",
+      "url": "http://www.asean-china-center.org/"
+    },
+    {
+      "label": "",
+      "url": "http://www.chinaarabcf.org/chn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/www.focac.org/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/chn.sectsco.org/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/www.china-ceec.org/chn/"
+    },
+    {
+      "label": "",
+      "url": "http://www.cn-celac-forum.org.cn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/www.tcs-asia.org"
+    },
+    {
+      "label": "",
+      "url": "http://www.lmcchina.org/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/www.gov.cn"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/www.chinapda.org.cn/chn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/dag.fmprc.gov.cn/chn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/wjfp.mfa.gov.cn/chn/"
+    },
+    {
+      "label": "",
+      "url": "http://www.bds-cn.com/"
+    },
+    {
+      "label": "",
+      "url": "http://www.ishizhi.cn/"
+    },
+    {
+      "label": "",
+      "url": "http://www.tibet.cn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/www.ts.cn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/<br/>　　http:/treaty.mfa.gov.cn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.yidaiyilu.gov.cn/"
+    },
+    {
+      "label": "",
+      "url": "http://bzdt.ch.mnr.gov.cn/"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/ddzggcd/"
+    },
+    {
+      "label": "干部考录",
+      "url": "https://www.fmprc.gov.cn/web/wjb_673085/gbclc_603848/"
+    },
+    {
+      "label": "京ICP备06038296号",
+      "url": "https://beian.miit.gov.cn/"
+    },
+    {
+      "label": "京公网安备11040102700114",
+      "url": "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700114"
+    },
+    {
+      "label": "",
+      "url": "http://bszs.conac.cn/sitename?method=show&id=07287F0D6EDF0310E053022819AC647D"
+    },
+    {
+      "label": "",
+      "url": "https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=bm02000004&url=https://www.mfa.gov.cn"
+    },
+    {
+      "label": "",
+      "url": "https://www.mfa.gov.cn/web/zmhd/index.html"
+    },
+    {
+      "label": "返回顶部",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/t20240704_11448293.shtml"
+    },
+    {
+      "label": "继续访问",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202407/t20240704_11448293.shtml"
+    },
+    {
+      "label": "放弃",
+      "url": "javascript:void(0)"
+    }
+  ],
+  "text": "人工智能全球治理上海宣言（全文）_中华人民共和国外交部\nEnglish\nFrançais\nEspañol\nРусский\nعربي\n无障碍\n关怀版\n首页\n外交部\n主要职责\n主要官员\n组织机构\n驻港、澳公署\n外交部长\n部长致辞\n部长简历\n部长活动\n讲话全文\n图片视频\n外交动态\n外事日程\n部领导活动\n业务动态\n例行记者会\n吹风会\n大使任免\n驻外报道\n政策解读\n驻外机构\n驻外使馆\n亚洲\n非洲\n欧洲\n北美洲\n南美洲\n大洋洲\n驻外总领馆\n亚洲\n非洲\n欧洲\n北美洲\n南美洲\n大洋洲\n驻外团、处\n常驻联合国代表团\n驻欧盟使团\n驻东盟使团\n驻非盟使团\n常驻联合国日内瓦办事处和瑞士其他国际组织代表团\n常驻维也纳联合国和其他国际组织代表团\n常驻联合国亚洲及太平洋经济和社会委员会代表处\n常驻联合国粮农机构代表团\n常驻联合国教科文组织代表团\n常驻国际民航组织理事会代表处\n常驻联合国环境署代表处\n常驻联合国人居署代表处\n常驻国际海事组织代表处\n常驻美洲国家组织观察员办事处\n常驻国际海底管理局代表处\n驻立陶宛共和国代办处\n中国海地贸易发展办事处\n常驻世界贸易组织代表团\n常驻禁止化学武器组织代表团\n国家和组织\n国家（地区）\n国际和地区组织\n资料\n讲话全文\n声明公报\n条约文件\n政策文件\n中国外交历程\n中国外交人物\n外交史上的今天\n领事常识\n礼宾知识\n建交国家一览表\n中国地图\n专题\n政府信息公开\n外交新媒体\n首页\n>\n资料\n>\n声明公报\n人工智能全球治理上海宣言（全文）\n2024-07-04 19:10\n【\n中\n大\n小\n】\n打印\n2024年7月4日，2024世界人工智能大会暨人工智能全球治理高级别会议发表《人工智能全球治理上海宣言》。全文如下：\n人工智能全球治理上海宣言\n我们深感人工智能对世界的深远影响和巨大潜力，认识到人工智能正在引领一场科技革命，深刻影响人类生产生活。随着人工智能技术快速发展，我们也面临前所未有的挑战，特别是在安全和伦理方面。\n我们强调共同促进人工智能技术发展和应用的必要性，同时确保其发展过程中的安全性、可靠性、可控性和公平性，促进人工智能技术赋能人类社会发展。我们相信，只有在全球范围内的合作与努力下，我们才能充分发挥人工智能的潜力，为人类带来更大的福祉。\n一、促进人工智能发展\n我们愿积极推进研发，释放人工智能在医疗、教育、交通、农业、工业、文化、生态等各领域的应用潜力。鼓励创新思维，支持跨学科研究合作，共同推动人工智能技术突破与向善发展。共同关注和缓解人工智能对就业的影响，引导和促进人工智能赋能人类工作的质量与效率的提升。\n倡导开放与共享的精神，推动全球人工智能研究资源的交流与合作。建立合作平台，促进技术转移与成果转化，推动人工智能基础设施公平分配，避免技术壁垒，共同提升全球人工智能的发展水平。\n以高水平数据安全保障高质量数据发展，推动数据的依法有序自由流动，反对歧视性、排他性的数据训练，合作打造高质量数据集，为人工智能发展注入更多养料。\n建立合作机制，大力推进人工智能赋能各行各业，率先在制造、物流、采矿等领域加速智能化，同步推进相关技术、标准的共用共享。\n致力于培养更多的人工智能专业人才，加强教育培训与人才交流合作，提高全球范围内人工智能素养与技能水平。\n呼吁各国秉持以人为本、智能向善原则，确保各国在开发和利用人工智能技术方面权利平等、机会平等、规则平等，不受任何形式的歧视。\n尊重各国自主发展的权利，鼓励各国根据自身国情制定人工智能战略政策和法律法规，呼吁在人工智能技术、产品和应用的国际合作中，遵守产品与服务对象国的法律法规，遵守适用的国际法，尊重其经济社会制度、宗教文化传统和价值理念。\n二、维护人工智能安全\n我们高度重视人工智能的安全问题，特别是数据安全与隐私保护，愿推动制定数据保护规则，加强各国数据与信息保护政策的互操作性，确保个人信息的保护与合法使用。\n我们认识到加强监管，打造可审核、可监督、可追溯和可信赖的人工智能技术的必要性。我们将以发展的眼光看问题，在人类决策与监管下，以人工智能技术防范人工智能风险，提高人工智能治理的技术能力。我们鼓励各国结合国情，制定相应的法律和规范，建立风险等级测试评估体系和科技伦理审查制度，在此基础上，鼓励行业制定更为及时和敏捷的自律规范。\n我们愿加强人工智能相关的网络安全，增强系统与应用的安全性与可靠性，防止黑客攻击与恶意软件应用。在尊重运用国际国内法律框架前提下，共同打击操纵舆论、编造与传播虚假信息的行为。\n合作防范恐怖主义、极端势力和跨国有组织犯罪集团利用人工智能技术从事非法活动，共同打击窃取、篡改、泄露和非法收集利用个人信息的行为。\n推动制定和采纳具有广泛国际共识的人工智能的伦理指南与规范，引导人工智能技术的健康发展，防止其被误用、滥用或恶用。\n三、构建人工智能治理体系\n我们倡导建立全球范围内的人工智能治理机制，支持联合国发挥主渠道作用，欢迎加强南北合作和南南合作，提升发展中国家的代表性和发言权。我们鼓励国际组织、企业、研究机构、社会组织和个人等多元主体积极发挥与自身角色相匹配的作用，参与人工智能治理体系的构建和实施。\n我们愿加强与国际组织、专业机构等合作，分享人工智能的测试、评估、认证与监管政策实践，确保人工智能技术的安全可控可靠。\n加强人工智能的监管与问责机制，确保人工智能技术的合规使用与责任追究。\n四、加强社会参与和提升公众素养\n我们愿建立多元化的参与机制，包括公开征求意见、社会调查等方式，让公众参与到人工智能决策过程。\n加强公众对人工智能的认知与理解，提高公众对人工智能安全性的认识。开展科普活动，普及人工智能知识，提升公众的数字素养与安全意识。\n五、提升生活品质与社会福祉\n我们愿积极推动人工智能在可持续发展领域的应用，包括工业创新、环境保护、资源利用、能源管理、促进生物多样性等。鼓励创新思维，探索人工智能技术在解决全球性问题中的潜力与贡献。\n致力于利用人工智能提升社会福祉，特别是在医疗、教育、养老等领域。\n我们深知，这份宣言的落实需要我们共同努力。我们期待全球各国政府、科技界、产业界等利益攸关方能够积极响应，共同推动人工智能的健康发展，共同维护人工智能的安全，赋能人类共同的未来。\n相关附件\n相关链接：\n中央部委\n中国政府网\n全国人民代表大会\n中国人民政治协商会议全国委员会\n中共中央对外联络部\n监察委员会\n最高人民法院\n最高人民检察院\n国防部\n国家发展和改革委员会\n教育部\n科学技术部\n工业和信息化部\n国家民族事务委员会\n公安部\n民政部\n司法部\n财政部\n人力资源和社会保障部\n自然资源部\n生态环境部\n住房和城乡建设部\n交通运输部\n水利部\n农业农村部\n商务部\n文化和旅游部\n国家卫生健康委员会\n退役军人事务部\n应急管理部\n中国人民银行\n审计署\n国务院国有资产监督管理委员会\n海关总署\n国家税务总局\n国家市场监督管理总局\n国家广播电视总局\n国家体育总局\n国家统计局\n国家国际发展合作署\n国家医疗保障局\n国务院参事室\n国家机关事务管理局\n国务院港澳事务办公室\n国务院研究室\n新华通讯社\n中国科学院\n中国社会科学院\n中国工程院\n国务院发展研究中心\n中国气象局\n国家金融监督管理总局\n中国证券监督管理委员会\n国家行政学院\n国家信访局\n国家粮食和物资储备局\n国家能源局\n国家国防科技工业局\n国家烟草专卖局\n国家移民管理局\n国家林业和草原局\n国家铁路局\n中国民用航空局\n国家邮政局\n国家文物局\n国家中医药管理局\n国家矿山安全监察局\n国家外汇管理局\n国家药品监督管理局\n国家知识产权局\n驻外机构\n驻外使馆\n亚洲\n非洲\n欧洲\n北美洲\n南美洲\n大洋洲\n驻外总领馆\n亚洲\n非洲\n欧洲\n北美洲\n南美洲\n大洋洲\n驻外团、处\n常驻联合国代表团\n驻欧盟使团\n驻东盟使团\n驻非盟使团\n常驻联合国日内瓦办事处和瑞士其他国际组织代表团\n常驻维也纳联合国和其他国际组织代表团\n常驻联合国亚洲及太平洋经济和社会委员会代表处\n常驻联合国粮农机构代表团\n常驻联合国教科文组织代表团\n常驻国际民航组织理事会代表处\n常驻联合国环境署代表处\n常驻联合国人居署代表处\n常驻国际海事组织代表处\n常驻美洲国家组织观察员办事处\n常驻国际海底管理局代表处\n驻立陶宛共和国代办处\n中国海地贸易发展办事处\n常驻世界贸易组织代表团\n常驻禁止化学武器组织代表团\n地方外办\n北京市外办\n天津市外办\n河北省外办\n山西省外办\n内蒙古自治区外办\n辽宁省外办\n吉林省外办\n黑龙江省外办\n上海市外办\n江苏省外办\n浙江省外办\n安徽省外办\n福建省外办\n江西省外办\n山东省外办\n河南省外办\n湖北省外办\n湖南省外办\n广东省外办\n广西壮族自治区外办\n海南省外办\n重庆市外办\n四川省外办\n贵州省外办\n云南省外办\n西藏自治区外办\n陕西省外办\n甘肃省外办\n青海省外办\n宁夏回族自治区外办\n新疆维吾尔自治区外办\n新疆生产建设兵团外办\n沈阳市外办\n大连市外办\n长春市外办\n南京市外办\n杭州市外办\n宁波市外办\n厦门市外办\n济南市外办\n青岛市外办\n武汉市外办\n广州市外办\n深圳市外办\n成都市外办\n西安市外办\n外交新媒体\n微信\n外交部\n亚洲雄风\n澜沧江—湄公河合作中国秘书处\n中东瞭望\n直通非洲\n中国—中东欧国家合作秘书处\n宽广太平洋\n国际风\n战略安全与军控\n中国国际法前沿\n边海纵横\n外交帮扶\n外交部使团事务办公室\n领事直通车\n外事管理\n外交财悟\n青春外交\n老外交官之家\n中国国际问题研究院\n世知社\n世界知识\n钓鱼台国宾馆\n微博\n外交部\n直通非洲\n欧亚风景线\n中欧信使\n宽广太平洋\n聚焦拉美\n战略安全与军控在线\n外交帮扶\n领事直通车\n青春外交\n外交部发言人办公室系列账号\n微博\n微信\n抖音\n快手\n哔哩哔哩\n小红书\n重要链接\n干部考录\n中华人民共和国外交部　版权所有\n联系我们　地址：北京市朝阳区朝阳门南大街2号　邮编：100701　电话：+86-10-65961114\n网站标识码：bm02000004\n京ICP备06038296号\n京公网安备11040102700114\n返回顶部\n信息提示\n您即将离开外交部门户网站，跳转到其他网站，\n是否继续访问？\n继续访问\n放弃",
+  "paragraphs": [
+    {
+      "pid": 0,
+      "text": "人工智能全球治理上海宣言（全文）_中华人民共和国外交部"
+    },
+    {
+      "pid": 49,
+      "text": "常驻联合国日内瓦办事处和瑞士其他国际组织代表团"
+    },
+    {
+      "pid": 50,
+      "text": "常驻维也纳联合国和其他国际组织代表团"
+    },
+    {
+      "pid": 51,
+      "text": "常驻联合国亚洲及太平洋经济和社会委员会代表处"
+    },
+    {
+      "pid": 87,
+      "text": "人工智能全球治理上海宣言（全文）"
+    },
+    {
+      "pid": 88,
+      "text": "2024-07-04 19:10"
+    },
+    {
+      "pid": 95,
+      "text": "2024年7月4日，2024世界人工智能大会暨人工智能全球治理高级别会议发表《人工智能全球治理上海宣言》。全文如下："
+    },
+    {
+      "pid": 97,
+      "text": "我们深感人工智能对世界的深远影响和巨大潜力，认识到人工智能正在引领一场科技革命，深刻影响人类生产生活。随着人工智能技术快速发展，我们也面临前所未有的挑战，特别是在安全和伦理方面。"
+    },
+    {
+      "pid": 98,
+      "text": "我们强调共同促进人工智能技术发展和应用的必要性，同时确保其发展过程中的安全性、可靠性、可控性和公平性，促进人工智能技术赋能人类社会发展。我们相信，只有在全球范围内的合作与努力下，我们才能充分发挥人工智能的潜力，为人类带来更大的福祉。"
+    },
+    {
+      "pid": 100,
+      "text": "我们愿积极推进研发，释放人工智能在医疗、教育、交通、农业、工业、文化、生态等各领域的应用潜力。鼓励创新思维，支持跨学科研究合作，共同推动人工智能技术突破与向善发展。共同关注和缓解人工智能对就业的影响，引导和促进人工智能赋能人类工作的质量与效率的提升。"
+    },
+    {
+      "pid": 101,
+      "text": "倡导开放与共享的精神，推动全球人工智能研究资源的交流与合作。建立合作平台，促进技术转移与成果转化，推动人工智能基础设施公平分配，避免技术壁垒，共同提升全球人工智能的发展水平。"
+    },
+    {
+      "pid": 102,
+      "text": "以高水平数据安全保障高质量数据发展，推动数据的依法有序自由流动，反对歧视性、排他性的数据训练，合作打造高质量数据集，为人工智能发展注入更多养料。"
+    },
+    {
+      "pid": 103,
+      "text": "建立合作机制，大力推进人工智能赋能各行各业，率先在制造、物流、采矿等领域加速智能化，同步推进相关技术、标准的共用共享。"
+    },
+    {
+      "pid": 104,
+      "text": "致力于培养更多的人工智能专业人才，加强教育培训与人才交流合作，提高全球范围内人工智能素养与技能水平。"
+    },
+    {
+      "pid": 105,
+      "text": "呼吁各国秉持以人为本、智能向善原则，确保各国在开发和利用人工智能技术方面权利平等、机会平等、规则平等，不受任何形式的歧视。"
+    },
+    {
+      "pid": 106,
+      "text": "尊重各国自主发展的权利，鼓励各国根据自身国情制定人工智能战略政策和法律法规，呼吁在人工智能技术、产品和应用的国际合作中，遵守产品与服务对象国的法律法规，遵守适用的国际法，尊重其经济社会制度、宗教文化传统和价值理念。"
+    },
+    {
+      "pid": 108,
+      "text": "我们高度重视人工智能的安全问题，特别是数据安全与隐私保护，愿推动制定数据保护规则，加强各国数据与信息保护政策的互操作性，确保个人信息的保护与合法使用。"
+    },
+    {
+      "pid": 109,
+      "text": "我们认识到加强监管，打造可审核、可监督、可追溯和可信赖的人工智能技术的必要性。我们将以发展的眼光看问题，在人类决策与监管下，以人工智能技术防范人工智能风险，提高人工智能治理的技术能力。我们鼓励各国结合国情，制定相应的法律和规范，建立风险等级测试评估体系和科技伦理审查制度，在此基础上，鼓励行业制定更为及时和敏捷的自律规范。"
+    },
+    {
+      "pid": 110,
+      "text": "我们愿加强人工智能相关的网络安全，增强系统与应用的安全性与可靠性，防止黑客攻击与恶意软件应用。在尊重运用国际国内法律框架前提下，共同打击操纵舆论、编造与传播虚假信息的行为。"
+    },
+    {
+      "pid": 111,
+      "text": "合作防范恐怖主义、极端势力和跨国有组织犯罪集团利用人工智能技术从事非法活动，共同打击窃取、篡改、泄露和非法收集利用个人信息的行为。"
+    },
+    {
+      "pid": 112,
+      "text": "推动制定和采纳具有广泛国际共识的人工智能的伦理指南与规范，引导人工智能技术的健康发展，防止其被误用、滥用或恶用。"
+    },
+    {
+      "pid": 114,
+      "text": "我们倡导建立全球范围内的人工智能治理机制，支持联合国发挥主渠道作用，欢迎加强南北合作和南南合作，提升发展中国家的代表性和发言权。我们鼓励国际组织、企业、研究机构、社会组织和个人等多元主体积极发挥与自身角色相匹配的作用，参与人工智能治理体系的构建和实施。"
+    },
+    {
+      "pid": 115,
+      "text": "我们愿加强与国际组织、专业机构等合作，分享人工智能的测试、评估、认证与监管政策实践，确保人工智能技术的安全可控可靠。"
+    },
+    {
+      "pid": 116,
+      "text": "加强人工智能的监管与问责机制，确保人工智能技术的合规使用与责任追究。"
+    },
+    {
+      "pid": 117,
+      "text": "四、加强社会参与和提升公众素养"
+    },
+    {
+      "pid": 118,
+      "text": "我们愿建立多元化的参与机制，包括公开征求意见、社会调查等方式，让公众参与到人工智能决策过程。"
+    },
+    {
+      "pid": 119,
+      "text": "加强公众对人工智能的认知与理解，提高公众对人工智能安全性的认识。开展科普活动，普及人工智能知识，提升公众的数字素养与安全意识。"
+    },
+    {
+      "pid": 121,
+      "text": "我们愿积极推动人工智能在可持续发展领域的应用，包括工业创新、环境保护、资源利用、能源管理、促进生物多样性等。鼓励创新思维，探索人工智能技术在解决全球性问题中的潜力与贡献。"
+    },
+    {
+      "pid": 122,
+      "text": "致力于利用人工智能提升社会福祉，特别是在医疗、教育、养老等领域。"
+    },
+    {
+      "pid": 123,
+      "text": "我们深知，这份宣言的落实需要我们共同努力。我们期待全球各国政府、科技界、产业界等利益攸关方能够积极响应，共同推动人工智能的健康发展，共同维护人工智能的安全，赋能人类共同的未来。"
+    },
+    {
+      "pid": 129,
+      "text": "中国人民政治协商会议全国委员会"
+    },
+    {
+      "pid": 216,
+      "text": "常驻联合国日内瓦办事处和瑞士其他国际组织代表团"
+    },
+    {
+      "pid": 217,
+      "text": "常驻维也纳联合国和其他国际组织代表团"
+    },
+    {
+      "pid": 218,
+      "text": "常驻联合国亚洲及太平洋经济和社会委员会代表处"
+    },
+    {
+      "pid": 322,
+      "text": "中华人民共和国外交部　版权所有"
+    },
+    {
+      "pid": 323,
+      "text": "联系我们　地址：北京市朝阳区朝阳门南大街2号　邮编：100701　电话：+86-10-65961114"
+    },
+    {
+      "pid": 324,
+      "text": "网站标识码：bm02000004"
+    },
+    {
+      "pid": 326,
+      "text": "京公网安备11040102700114"
+    },
+    {
+      "pid": 329,
+      "text": "您即将离开外交部门户网站，跳转到其他网站，"
+    }
+  ]
+}

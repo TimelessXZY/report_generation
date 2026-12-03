@@ -1,0 +1,13 @@
+{
+  "old_pid": 188571,
+  "command": [
+    "/home/admin2024/repos/xzy_ReportGenerate/.venv/bin/python",
+    "-m",
+    "webapp.app"
+  ],
+  "cwd": "/home/admin2024/repos/xzy_ReportGenerate",
+  "stdout_path": "/home/admin2024/repos/xzy_ReportGenerate/reports/validation/webapp-current.log",
+  "authorization": "User explicitly requested pausing the background service for GPU inference.",
+  "environment_persistence": "memory only; never serialized",
+  "paused_at": 1792229801.3455162
+}

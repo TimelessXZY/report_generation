@@ -1,0 +1,229 @@
+{
+  "id": "PP-OP-067",
+  "method": "B2",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "08db8fadccf3daf216d6",
+  "permutation": [
+    0,
+    2,
+    3,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "HPV疫苗纳入国家免疫规划体现制度优势",
+          "reason": "观点直接回应了将HPV疫苗纳入国家免疫规划的政策，并从制度优势角度分析其价值，与题目要求理解政策价值紧密相关。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "观点指出了政策体现了国家层面的高度重视和协调能力，但未具体说明制度优势的哪些方面，如具体机制或案例。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由通过引用法律依据和部门协作，解释了政策如何体现制度优势，逻辑链完整，但未深入分析具体协调机制。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "理由引用了《疫苗管理法》和国务院同意等材料，支持了制度优势的论点，依据可靠且与材料一致。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "观点未明确讨论政策实施的限制或潜在挑战，如资源分配或地方执行差异，边界意识一般。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由易于理解，没有冗余或模糊表述。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "HPV疫苗纳入国家免疫规划符合《中华人民共和国疫苗管理法》的要求，并得到国务院同意",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E01"
+        },
+        {
+          "claim": "通过多部门协作确保政策顺利实施和目标人群全覆盖",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E04, PP-OP-067-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "HPV疫苗纳入国家免疫规划促进疫苗产业升级",
+          "reason": "观点从产业角度分析政策影响，与题目要求的理解政策价值相关，但未直接回应健康或公平性等核心问题。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "观点指出了产业升级的方向，但未具体说明如何升级，如研发领域或技术标准。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了需求增加如何推动企业投入，但未提供具体机制或数据支持，推理链条较简单。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "理由引用了疫苗需求增加的材料，但未直接支持产业升级的具体断言，部分内容为推断。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "观点未讨论产业升级的潜在风险或限制，如产能不足或技术瓶颈，边界意识较弱。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，逻辑连贯，但产业升级的表述略显笼统。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "HPV疫苗纳入国家免疫规划将增加国内疫苗生产企业的市场需求",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政策实施需要跨部门协作机制的有效运行",
+          "reason": "观点直接回应了政策落实的重点，即跨部门协作，与题目要求理解落实重点紧密相关。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "观点明确指出了涉及的具体部门（疾控、教育、卫生健康等）和协作挑战，内容具体。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了多部门协作的必要性和潜在挑战，逻辑合理，但未深入分析具体协调机制。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "理由引用了材料中提到的多部门职责分工和协作要求，依据可靠且与材料一致。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "观点指出了部门协调的挑战，并提及信息共享和责任分工，体现了对实施限制的考虑。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由易于理解，没有冗余或模糊表述。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "政策实施涉及疾控、教育、卫生健康、工业和信息化、药监、财政等多个部门",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E01, PP-OP-067-E02, PP-OP-067-E03, PP-OP-067-E06"
+        },
+        {
+          "claim": "多部门协作需要克服协调挑战，确保信息共享和责任分工",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E02, PP-OP-067-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政策实施有助于提升社会整体健康水平和公平性",
+          "reason": "观点直接回应了政策的价值，从健康和公平性角度分析，与题目要求理解价值紧密相关。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "观点具体指出了免费接种如何减轻家庭负担和确保低收入及偏远地区女孩获得疫苗。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了免费接种如何缩小健康差距，逻辑合理，但未提供具体数据或案例支持。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "理由引用了免费接种和目标人群覆盖的材料，依据可靠且与材料一致。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "观点未讨论政策实施可能面临的公平性挑战，如地区差异或资源分配问题，边界意识一般。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由易于理解，没有冗余或模糊表述。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "为适龄女孩免费接种HPV疫苗减轻了家庭经济负担",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E01"
+        },
+        {
+          "claim": "免费接种确保低收入和偏远地区女孩获得疫苗",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-067-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划体现制度优势\",\n          \"reason\": \"观点直接回应了将HPV疫苗纳入国家免疫规划的政策，并从制度优势角度分析其价值，与题目要求理解政策价值紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"观点指出了政策体现了国家层面的高度重视和协调能力，但未具体说明制度优势的哪些方面，如具体机制或案例。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由通过引用法律依据和部门协作，解释了政策如何体现制度优势，逻辑链完整，但未深入分析具体协调机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了《疫苗管理法》和国务院同意等材料，支持了制度优势的论点，依据可靠且与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"观点未明确讨论政策实施的限制或潜在挑战，如资源分配或地方执行差异，边界意识一般。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由易于理解，没有冗余或模糊表述。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"HPV疫苗纳入国家免疫规划符合《中华人民共和国疫苗管理法》的要求，并得到国务院同意\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E01\"\n        },\n        {\n          \"claim\": \"通过多部门协作确保政策顺利实施和目标人群全覆盖\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E04, PP-OP-067-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"HPV疫苗纳入国家免疫规划促进疫苗产业升级\",\n          \"reason\": \"观点从产业角度分析政策影响，与题目要求的理解政策价值相关，但未直接回应健康或公平性等核心问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"观点指出了产业升级的方向，但未具体说明如何升级，如研发领域或技术标准。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了需求增加如何推动企业投入，但未提供具体机制或数据支持，推理链条较简单。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了疫苗需求增加的材料，但未直接支持产业升级的具体断言，部分内容为推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"观点未讨论产业升级的潜在风险或限制，如产能不足或技术瓶颈，边界意识较弱。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，逻辑连贯，但产业升级的表述略显笼统。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"HPV疫苗纳入国家免疫规划将增加国内疫苗生产企业的市场需求\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政策实施需要跨部门协作机制的有效运行\",\n          \"reason\": \"观点直接回应了政策落实的重点，即跨部门协作，与题目要求理解落实重点紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"观点明确指出了涉及的具体部门（疾控、教育、卫生健康等）和协作挑战，内容具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了多部门协作的必要性和潜在挑战，逻辑合理，但未深入分析具体协调机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了材料中提到的多部门职责分工和协作要求，依据可靠且与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"观点指出了部门协调的挑战，并提及信息共享和责任分工，体现了对实施限制的考虑。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由易于理解，没有冗余或模糊表述。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"政策实施涉及疾控、教育、卫生健康、工业和信息化、药监、财政等多个部门\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E01, PP-OP-067-E02, PP-OP-067-E03, PP-OP-067-E06\"\n        },\n        {\n          \"claim\": \"多部门协作需要克服协调挑战，确保信息共享和责任分工\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E02, PP-OP-067-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政策实施有助于提升社会整体健康水平和公平性\",\n          \"reason\": \"观点直接回应了政策的价值，从健康和公平性角度分析，与题目要求理解价值紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"观点具体指出了免费接种如何减轻家庭负担和确保低收入及偏远地区女孩获得疫苗。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了免费接种如何缩小健康差距，逻辑合理，但未提供具体数据或案例支持。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了免费接种和目标人群覆盖的材料，依据可靠且与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"观点未讨论政策实施可能面临的公平性挑战，如地区差异或资源分配问题，边界意识一般。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由易于理解，没有冗余或模糊表述。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"为适龄女孩免费接种HPV疫苗减轻了家庭经济负担\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E01\"\n        },\n        {\n          \"claim\": \"免费接种确保低收入和偏远地区女孩获得疫苗\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-067-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2922,
+    "completion_tokens": 1827,
+    "request_seconds": 41.367737885564566,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

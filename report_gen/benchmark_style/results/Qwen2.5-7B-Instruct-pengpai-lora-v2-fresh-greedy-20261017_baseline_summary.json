@@ -1,0 +1,144 @@
+{
+  "generator_model": "Qwen2.5-7B-Instruct-pengpai-lora-v2-fresh-greedy",
+  "judge_model": "Qwen/Qwen2.5-72B-Instruct",
+  "judge_passes_per_item": 1,
+  "count": 100,
+  "final_total": {
+    "mean": 92.69,
+    "median": 91.0,
+    "min": 80,
+    "p25": 88.0,
+    "p75": 97.0,
+    "max": 100
+  },
+  "dimension_scores_0_to_5": {
+    "D1_content_coverage": {
+      "mean": 4.19,
+      "median": 4.0,
+      "distribution": {
+        "4": 81,
+        "5": 19
+      }
+    },
+    "D2_factual_grounding": {
+      "mean": 4.93,
+      "median": 5.0,
+      "distribution": {
+        "4": 7,
+        "5": 93
+      }
+    },
+    "D3_opening_and_focus": {
+      "mean": 4.98,
+      "median": 5.0,
+      "distribution": {
+        "4": 2,
+        "5": 98
+      }
+    },
+    "D4_editorial_structure": {
+      "mean": 4.45,
+      "median": 4.0,
+      "distribution": {
+        "4": 55,
+        "5": 45
+      }
+    },
+    "D5_reasoning_and_evidence": {
+      "mean": 4.33,
+      "median": 4.0,
+      "distribution": {
+        "4": 67,
+        "5": 33
+      }
+    },
+    "D6_pengpai_register": {
+      "mean": 4.69,
+      "median": 5.0,
+      "distribution": {
+        "4": 31,
+        "5": 69
+      }
+    },
+    "D7_intra_article_consistency": {
+      "mean": 4.99,
+      "median": 5.0,
+      "distribution": {
+        "4": 1,
+        "5": 99
+      }
+    },
+    "D8_ending": {
+      "mean": 4.32,
+      "median": 4.0,
+      "distribution": {
+        "4": 68,
+        "5": 32
+      }
+    },
+    "D9_language_quality": {
+      "mean": 4.99,
+      "median": 5.0,
+      "distribution": {
+        "4": 1,
+        "5": 99
+      }
+    }
+  },
+  "verdict_counts": {
+    "EXCELLENT": 99,
+    "PASS": 1
+  },
+  "pass_rate": 1.0,
+  "cap_trigger_count": 0,
+  "diagnostics": {
+    "omitted_points": {
+      "items_flagged": 78,
+      "total_mentions": 90
+    },
+    "unsupported_claims": {
+      "items_flagged": 3,
+      "total_mentions": 3
+    },
+    "style_breaks": {
+      "items_flagged": 1,
+      "total_mentions": 1
+    },
+    "hard_cliches": {
+      "items_flagged": 21,
+      "total_mentions": 25
+    }
+  },
+  "generation": {
+    "success_count": 100,
+    "article_chars_mean": 1137.08,
+    "article_chars_min": 840,
+    "article_chars_max": 1538,
+    "latency_seconds_mean": 28.073,
+    "finish_reason_counts": {
+      "stop": 100
+    },
+    "prompt_tokens_total": 52050,
+    "completion_tokens_total": 68644
+  },
+  "judge": {
+    "latency_seconds_mean": 30.99,
+    "attempt_counts": {
+      "1": 100
+    },
+    "finish_reason_counts": {
+      "stop": 100
+    },
+    "prompt_tokens_total": 402543,
+    "completion_tokens_total": 72959,
+    "reported_raw_total_mismatch_count": 97
+  },
+  "limitations": [
+    "Single judge pass per distinct article; identical article requests share the same evaluation.",
+    "Qwen72B is both editor/verifier and primary judge; self-preference and factual omissions remain possible.",
+    "All 100 benchmark topics include prior development topics; not an untouched test set.",
+    "Different judge from historical 87.70/93.00; no direct subtraction."
+  ],
+  "run_dir": "/home/admin2024/repos/report_gen/rsi_writing_agents/runs/full_100_gpu_v1",
+  "protocol": "Fresh BF16 greedy GPU inference + frozen one-round harness; Qwen72B rejudge."
+}

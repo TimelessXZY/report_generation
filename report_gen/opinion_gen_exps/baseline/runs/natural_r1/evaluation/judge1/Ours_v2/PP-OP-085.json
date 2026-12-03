@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-085",
+  "method": "Ours_v2",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "7f72b84c2fd361fb9945",
+  "permutation": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "健全线索管理机制需进一步观察评估",
+          "reason": "观点直接回应了治理趋利性执法司法中监督机制（线索管理）的必要性，与题目核心任务相关。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张指出了“健全线索管理机制”这一具体对象，但未说明如何健全或具体效果，属于基本合格。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由从材料中提取线索数量和案件交办数据，解释了为何需要观察评估，但未展开效果指标或评估方法，属于基本合格。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E01中线索收集和案件交办的数据，支持了观察评估的必要性，表述审慎，未将推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了机制效果需评估，但未具体说明哪些条件或限制会影响效果，属于基本合格。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由逻辑连贯，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化交办督办机制需明确具体措施",
+          "reason": "观点直接回应了治理趋利性执法司法中监督机制（交办督办）的必要性，与题目核心任务相关。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张指出了“强化交办督办机制”这一具体对象，但未说明具体措施，属于基本合格。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由从材料中提取案件办结和进展数据，解释了为何需要明确措施，但未展开未办结原因或措施内容，属于基本合格。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E01中案件办结和进展的数据，支持了明确措施的必要性，表述审慎，未将推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了机制强化需明确措施，但未具体说明哪些条件或限制会影响措施效果，属于基本合格。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由逻辑连贯，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "截至2024年底，最高检筛选的31件重点案件中，21件办结，另有2件取得重要实质进展",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "治理趋利性执法需关注违法查扣冻企业财产的行为",
+          "reason": "观点准确抓住了题目核心需求，直接回应了治理趋利性执法司法中监督的重点对象（违法查扣冻企业财产）。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体指出了“违法查扣冻企业财产”这一重点行为，并解释了其对企业的显著影响，属于出色。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由从材料中提取2025年整治重点，解释了为何需关注该行为，但未展开具体影响机制或数据，属于基本合格。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E03中明确提出的整治重点，支持了关注该行为的必要性，表述准确且克制。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了需关注该行为，但未具体说明其适用条件或潜在代价，属于基本合格。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达准确简洁，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检提出2025年整治重点包括违法查扣冻企业财产",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "监督返还不当查扣冻财产有助于减轻企业经济负担",
+          "reason": "观点直接回应了治理趋利性执法司法中监督措施（返还财产）的效果，与题目核心任务相关。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体指出了“监督返还不当查扣冻财产”这一措施及其效果（减轻企业经济负担），属于出色。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由从材料中提取监督撤案和返还财产的数据，解释了为何能减轻负担，主要推理环节完整，属于出色。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E02中监督撤案和返还财产的数据，支持了措施的效果，表述准确且克制。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了措施的效果，但未具体说明其适用条件或潜在代价，属于基本合格。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达准确简洁，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "2024年1—11月，通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E02"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"健全线索管理机制需进一步观察评估\",\n          \"reason\": \"观点直接回应了治理趋利性执法司法中监督机制（线索管理）的必要性，与题目核心任务相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张指出了“健全线索管理机制”这一具体对象，但未说明如何健全或具体效果，属于基本合格。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由从材料中提取线索数量和案件交办数据，解释了为何需要观察评估，但未展开效果指标或评估方法，属于基本合格。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E01中线索收集和案件交办的数据，支持了观察评估的必要性，表述审慎，未将推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了机制效果需评估，但未具体说明哪些条件或限制会影响效果，属于基本合格。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由逻辑连贯，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化交办督办机制需明确具体措施\",\n          \"reason\": \"观点直接回应了治理趋利性执法司法中监督机制（交办督办）的必要性，与题目核心任务相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张指出了“强化交办督办机制”这一具体对象，但未说明具体措施，属于基本合格。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由从材料中提取案件办结和进展数据，解释了为何需要明确措施，但未展开未办结原因或措施内容，属于基本合格。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E01中案件办结和进展的数据，支持了明确措施的必要性，表述审慎，未将推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了机制强化需明确措施，但未具体说明哪些条件或限制会影响措施效果，属于基本合格。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由逻辑连贯，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"截至2024年底，最高检筛选的31件重点案件中，21件办结，另有2件取得重要实质进展\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"治理趋利性执法需关注违法查扣冻企业财产的行为\",\n          \"reason\": \"观点准确抓住了题目核心需求，直接回应了治理趋利性执法司法中监督的重点对象（违法查扣冻企业财产）。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体指出了“违法查扣冻企业财产”这一重点行为，并解释了其对企业的显著影响，属于出色。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由从材料中提取2025年整治重点，解释了为何需关注该行为，但未展开具体影响机制或数据，属于基本合格。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E03中明确提出的整治重点，支持了关注该行为的必要性，表述准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了需关注该行为，但未具体说明其适用条件或潜在代价，属于基本合格。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达准确简洁，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检提出2025年整治重点包括违法查扣冻企业财产\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"监督返还不当查扣冻财产有助于减轻企业经济负担\",\n          \"reason\": \"观点直接回应了治理趋利性执法司法中监督措施（返还财产）的效果，与题目核心任务相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体指出了“监督返还不当查扣冻财产”这一措施及其效果（减轻企业经济负担），属于出色。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由从材料中提取监督撤案和返还财产的数据，解释了为何能减轻负担，主要推理环节完整，属于出色。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E02中监督撤案和返还财产的数据，支持了措施的效果，表述准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了措施的效果，但未具体说明其适用条件或潜在代价，属于基本合格。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达准确简洁，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"2024年1—11月，通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E02\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2470,
+    "completion_tokens": 1702,
+    "request_seconds": 38.79448014590889,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

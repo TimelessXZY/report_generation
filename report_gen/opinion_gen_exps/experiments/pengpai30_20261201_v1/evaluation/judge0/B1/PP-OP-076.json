@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-076",
+  "method": "B1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "58cf798a227c88fe5a80",
+  "permutation": [
+    2,
+    0,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "畅通举报渠道，提高举报便利性",
+          "reason": "直接回应问题中的具体对象，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "畅通互联网、电话、传真、邮寄地址、窗口等举报渠道",
+          "reason": "明确说明举报渠道的具体形式，但未进一步解释如何提高便利性。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E02]，市场监督管理部门应公开举报奖励规定，畅通举报渠道",
+          "reason": "理由合理支持结论，解释了为什么畅通举报渠道能提高便利性。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E02]",
+          "reason": "依据使用准确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "畅通举报渠道，提高举报便利性",
+          "reason": "指出了提高举报便利性的条件，但未讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "畅通举报渠道，提高举报便利性",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "明确奖励标准和形式，提高内部举报积极性",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "市场监督管理部门对查证属实的内部举报人给予物质和精神奖励",
+          "reason": "主张具体，解释了奖励的形式和标准。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E03]和[PP-OP-076-E04]",
+          "reason": "推理严密，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E03]和[PP-OP-076-E04]",
+          "reason": "依据使用准确且克制，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "对于重大案件的举报，可以适当提高奖励标准",
+          "reason": "指出了奖励标准的条件，但未讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "明确奖励标准和形式，提高内部举报积极性",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "保护举报人信息，防止打击报复",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "市场监督管理部门应严格保护内部举报人的个人信息",
+          "reason": "主张具体，解释了保护措施的具体内容。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E05]和[PP-OP-076-E06]",
+          "reason": "推理严密，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E05]和[PP-OP-076-E06]",
+          "reason": "依据使用准确且克制，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "企业不得对内部举报人进行打击报复",
+          "reason": "指出了保护措施的条件，但未讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "保护举报人信息，防止打击报复",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "企业内部建立风险化解机制，鼓励主动发现隐患",
+          "reason": "直接回应问题中的具体对象，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "企业应建立食品质量安全风险内部化解制度",
+          "reason": "主张具体，解释了企业内部机制的具体内容。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E06]",
+          "reason": "理由合理支持结论，解释了为什么建立内部机制能鼓励举报。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E06]",
+          "reason": "依据使用准确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "企业应及时予以整改，并可视情对反映食品质量安全风险问题的内部人员给予一定奖励",
+          "reason": "指出了奖励的条件，但未讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "企业内部建立风险化解机制，鼓励主动发现隐患",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"畅通举报渠道，提高举报便利性\",\n          \"reason\": \"直接回应问题中的具体对象，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"畅通互联网、电话、传真、邮寄地址、窗口等举报渠道\",\n          \"reason\": \"明确说明举报渠道的具体形式，但未进一步解释如何提高便利性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E02]，市场监督管理部门应公开举报奖励规定，畅通举报渠道\",\n          \"reason\": \"理由合理支持结论，解释了为什么畅通举报渠道能提高便利性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E02]\",\n          \"reason\": \"依据使用准确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"畅通举报渠道，提高举报便利性\",\n          \"reason\": \"指出了提高举报便利性的条件，但未讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"畅通举报渠道，提高举报便利性\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"明确奖励标准和形式，提高内部举报积极性\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"市场监督管理部门对查证属实的内部举报人给予物质和精神奖励\",\n          \"reason\": \"主张具体，解释了奖励的形式和标准。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E03]和[PP-OP-076-E04]\",\n          \"reason\": \"推理严密，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E03]和[PP-OP-076-E04]\",\n          \"reason\": \"依据使用准确且克制，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"对于重大案件的举报，可以适当提高奖励标准\",\n          \"reason\": \"指出了奖励标准的条件，但未讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"明确奖励标准和形式，提高内部举报积极性\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"保护举报人信息，防止打击报复\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"市场监督管理部门应严格保护内部举报人的个人信息\",\n          \"reason\": \"主张具体，解释了保护措施的具体内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E05]和[PP-OP-076-E06]\",\n          \"reason\": \"推理严密，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E05]和[PP-OP-076-E06]\",\n          \"reason\": \"依据使用准确且克制，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"企业不得对内部举报人进行打击报复\",\n          \"reason\": \"指出了保护措施的条件，但未讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"保护举报人信息，防止打击报复\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"企业内部建立风险化解机制，鼓励主动发现隐患\",\n          \"reason\": \"直接回应问题中的具体对象，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"企业应建立食品质量安全风险内部化解制度\",\n          \"reason\": \"主张具体，解释了企业内部机制的具体内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E06]\",\n          \"reason\": \"理由合理支持结论，解释了为什么建立内部机制能鼓励举报。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E06]\",\n          \"reason\": \"依据使用准确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"企业应及时予以整改，并可视情对反映食品质量安全风险问题的内部人员给予一定奖励\",\n          \"reason\": \"指出了奖励的条件，但未讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"企业内部建立风险化解机制，鼓励主动发现隐患\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3031,
+    "completion_tokens": 1437,
+    "request_seconds": 72.12551970221102,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

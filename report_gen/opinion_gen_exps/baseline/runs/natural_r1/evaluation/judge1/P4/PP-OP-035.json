@@ -1,0 +1,259 @@
+{
+  "id": "PP-OP-035",
+  "method": "P4",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "d7cf5b7ddb39975d8cef",
+  "permutation": [
+    3,
+    0,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "保障休息休假权益，提升居民消费意愿",
+          "reason": "准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了休息休假权益与消费意愿的关系。"
+        },
+        "specificity": {
+          "quote": "保障休息休假权益，提升居民消费意愿",
+          "reason": "明确说明了通过严格落实带薪年休假制度、加强监督、鼓励弹性休假等措施来提升消费意愿，具体内容点清晰。"
+        },
+        "reasoning": {
+          "quote": "保障休息休假权益可以提升居民的消费意愿。",
+          "reason": "给出了合理的支持链，解释了休息休假权益如何通过增加休闲时间和生活质量来增加消费机会，但未展开更多关键环节。"
+        },
+        "grounding": {
+          "quote": "保障休息休假权益可以提升居民的消费意愿。",
+          "reason": "与时间、背景一致，具体措施有明确支持（E05），事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "保障休息休假权益，提升居民消费意愿",
+          "reason": "指出了休息休假权益对消费意愿的影响，但未明确说明可能存在的限制或权衡，如不同行业落实难度的差异。"
+        },
+        "clarity": {
+          "quote": "保障休息休假权益，提升居民消费意愿",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "严格落实带薪年休假制度，将带薪年休假执行情况作为工会维护职工权益的重要内容",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E05"
+        },
+        {
+          "claim": "鼓励带薪年休假与小长假连休，实现弹性错峰休假",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E05"
+        },
+        {
+          "claim": "鼓励有条件的地方结合实际探索设置中小学春秋假",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化消费环境需完善制度与规范行为支撑",
+          "reason": "准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了消费环境与提振消费的关系。"
+        },
+        "specificity": {
+          "quote": "优化消费环境需完善制度与规范行为支撑",
+          "reason": "明确说明了通过完善质量标准、信用约束、综合治理和消费维权等制度，以及规范网络销售和直播带货中的不合理行为来优化消费环境，具体内容点清晰。"
+        },
+        "reasoning": {
+          "quote": "营造放心的消费环境是提振消费的重要保障。",
+          "reason": "给出了合理的支持链，解释了完善制度和规范行为如何通过减少消费者顾虑来提升消费信心，但未展开更多关键环节。"
+        },
+        "grounding": {
+          "quote": "营造放心的消费环境是提振消费的重要保障。",
+          "reason": "与时间、背景一致，具体措施有明确支持（E05），事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "优化消费环境需完善制度与规范行为支撑",
+          "reason": "指出了优化消费环境对提振消费的重要性，但未明确说明可能存在的限制或权衡，如制度完善和规范行为的成本。"
+        },
+        "clarity": {
+          "quote": "优化消费环境需完善制度与规范行为支撑",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "完善质量标准、信用约束、综合治理、消费维权等制度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E05"
+        },
+        {
+          "claim": "规范网络销售、直播带货领域“全网最低价”等不合理经营行为",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E05"
+        },
+        {
+          "claim": "依法严厉打击售卖假冒伪劣产品行为",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "扩大文体旅游消费，丰富消费场景，促进国际消费",
+          "reason": "准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了文体旅游消费和国际消费与提振消费的关系。"
+        },
+        "specificity": {
+          "quote": "扩大文体旅游消费，丰富消费场景，促进国际消费",
+          "reason": "明确说明了通过支持旅游景区景点和文博单位拓展服务项目、增加优质运动项目和特色体育赛事供给、优化审批流程等措施来丰富消费场景，以及通过扩大免签国家范围、优化入境免签政策等措施来促进国际消费，具体内容点清晰。"
+        },
+        "reasoning": {
+          "quote": "通过支持旅游景区景点和文博单位拓展服务项目，合理延长经营时间，增加优质运动项目和特色体育赛事供给，优化审批流程，提高可售（发）票数量等措施，可以丰富居民的消费选择，激发消费潜力。",
+          "reason": "给出了合理的支持链，解释了丰富消费场景如何通过增加消费选择来激发消费潜力，但未展开更多关键环节。"
+        },
+        "grounding": {
+          "quote": "通过支持旅游景区景点和文博单位拓展服务项目，合理延长经营时间，增加优质运动项目和特色体育赛事供给，优化审批流程，提高可售（发）票数量等措施，可以丰富居民的消费选择，激发消费潜力。",
+          "reason": "与时间、背景一致，具体措施有明确支持（E04），事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "扩大文体旅游消费，丰富消费场景，促进国际消费",
+          "reason": "指出了扩大文体旅游消费和国际消费对提振消费的重要性，但未明确说明可能存在的限制或权衡，如不同地区和人群的消费能力差异。"
+        },
+        "clarity": {
+          "quote": "扩大文体旅游消费，丰富消费场景，促进国际消费",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "支持旅游景区景点、文博单位拓展服务项目，合理延长经营时间，扩大接待规模",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E04"
+        },
+        {
+          "claim": "支持各地增加优质运动项目和特色体育赛事供给",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E04"
+        },
+        {
+          "claim": "有序扩大单方面免签国家范围，优化完善区域性入境免签政策",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高居民收入水平需多措并举",
+          "reason": "准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了提高居民收入水平与提振消费的关系。"
+        },
+        "specificity": {
+          "quote": "提高居民收入水平需多措并举",
+          "reason": "明确说明了通过促进工资性收入合理增长、拓宽财产性收入渠道和促进农民增收等措施来提高居民的可支配收入，具体内容点清晰。"
+        },
+        "reasoning": {
+          "quote": "通过促进工资性收入合理增长、拓宽财产性收入渠道和促进农民增收，可以有效提高居民的可支配收入。",
+          "reason": "给出了合理的支持链，解释了多措并举如何通过增加居民收入来增强消费能力，但未展开更多关键环节。"
+        },
+        "grounding": {
+          "quote": "通过促进工资性收入合理增长、拓宽财产性收入渠道和促进农民增收，可以有效提高居民的可支配收入。",
+          "reason": "与时间、背景一致，具体措施有明确支持（E01, E02），事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "提高居民收入水平需多措并举",
+          "reason": "指出了提高居民收入水平对提振消费的重要性，但未明确说明可能存在的限制或权衡，如不同收入群体的收入增长差异。"
+        },
+        "clarity": {
+          "quote": "提高居民收入水平需多措并举",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "实施重点领域就业支持计划、加大就业支持力度、开展专项技能培训、提高最低工资标准等",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E01"
+        },
+        {
+          "claim": "中长期资金入市、农村低收入人口提能增收、盘活农户合法住房",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E02"
+        },
+        {
+          "claim": "对中小微企业账款及时支付和审计监督等措施",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E02"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"保障休息休假权益，提升居民消费意愿\",\n          \"reason\": \"准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了休息休假权益与消费意愿的关系。\"\n        },\n        \"specificity\": {\n          \"quote\": \"保障休息休假权益，提升居民消费意愿\",\n          \"reason\": \"明确说明了通过严格落实带薪年休假制度、加强监督、鼓励弹性休假等措施来提升消费意愿，具体内容点清晰。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"保障休息休假权益可以提升居民的消费意愿。\",\n          \"reason\": \"给出了合理的支持链，解释了休息休假权益如何通过增加休闲时间和生活质量来增加消费机会，但未展开更多关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"保障休息休假权益可以提升居民的消费意愿。\",\n          \"reason\": \"与时间、背景一致，具体措施有明确支持（E05），事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"保障休息休假权益，提升居民消费意愿\",\n          \"reason\": \"指出了休息休假权益对消费意愿的影响，但未明确说明可能存在的限制或权衡，如不同行业落实难度的差异。\"\n        },\n        \"clarity\": {\n          \"quote\": \"保障休息休假权益，提升居民消费意愿\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"严格落实带薪年休假制度，将带薪年休假执行情况作为工会维护职工权益的重要内容\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E05\"\n        },\n        {\n          \"claim\": \"鼓励带薪年休假与小长假连休，实现弹性错峰休假\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E05\"\n        },\n        {\n          \"claim\": \"鼓励有条件的地方结合实际探索设置中小学春秋假\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化消费环境需完善制度与规范行为支撑\",\n          \"reason\": \"准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了消费环境与提振消费的关系。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化消费环境需完善制度与规范行为支撑\",\n          \"reason\": \"明确说明了通过完善质量标准、信用约束、综合治理和消费维权等制度，以及规范网络销售和直播带货中的不合理行为来优化消费环境，具体内容点清晰。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"营造放心的消费环境是提振消费的重要保障。\",\n          \"reason\": \"给出了合理的支持链，解释了完善制度和规范行为如何通过减少消费者顾虑来提升消费信心，但未展开更多关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"营造放心的消费环境是提振消费的重要保障。\",\n          \"reason\": \"与时间、背景一致，具体措施有明确支持（E05），事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化消费环境需完善制度与规范行为支撑\",\n          \"reason\": \"指出了优化消费环境对提振消费的重要性，但未明确说明可能存在的限制或权衡，如制度完善和规范行为的成本。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化消费环境需完善制度与规范行为支撑\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"完善质量标准、信用约束、综合治理、消费维权等制度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E05\"\n        },\n        {\n          \"claim\": \"规范网络销售、直播带货领域“全网最低价”等不合理经营行为\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E05\"\n        },\n        {\n          \"claim\": \"依法严厉打击售卖假冒伪劣产品行为\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"扩大文体旅游消费，丰富消费场景，促进国际消费\",\n          \"reason\": \"准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了文体旅游消费和国际消费与提振消费的关系。\"\n        },\n        \"specificity\": {\n          \"quote\": \"扩大文体旅游消费，丰富消费场景，促进国际消费\",\n          \"reason\": \"明确说明了通过支持旅游景区景点和文博单位拓展服务项目、增加优质运动项目和特色体育赛事供给、优化审批流程等措施来丰富消费场景，以及通过扩大免签国家范围、优化入境免签政策等措施来促进国际消费，具体内容点清晰。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过支持旅游景区景点和文博单位拓展服务项目，合理延长经营时间，增加优质运动项目和特色体育赛事供给，优化审批流程，提高可售（发）票数量等措施，可以丰富居民的消费选择，激发消费潜力。\",\n          \"reason\": \"给出了合理的支持链，解释了丰富消费场景如何通过增加消费选择来激发消费潜力，但未展开更多关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通过支持旅游景区景点和文博单位拓展服务项目，合理延长经营时间，增加优质运动项目和特色体育赛事供给，优化审批流程，提高可售（发）票数量等措施，可以丰富居民的消费选择，激发消费潜力。\",\n          \"reason\": \"与时间、背景一致，具体措施有明确支持（E04），事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"扩大文体旅游消费，丰富消费场景，促进国际消费\",\n          \"reason\": \"指出了扩大文体旅游消费和国际消费对提振消费的重要性，但未明确说明可能存在的限制或权衡，如不同地区和人群的消费能力差异。\"\n        },\n        \"clarity\": {\n          \"quote\": \"扩大文体旅游消费，丰富消费场景，促进国际消费\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"支持旅游景区景点、文博单位拓展服务项目，合理延长经营时间，扩大接待规模\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E04\"\n        },\n        {\n          \"claim\": \"支持各地增加优质运动项目和特色体育赛事供给\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E04\"\n        },\n        {\n          \"claim\": \"有序扩大单方面免签国家范围，优化完善区域性入境免签政策\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高居民收入水平需多措并举\",\n          \"reason\": \"准确抓住了题目核心需求，主张和理由紧密对应给定情境，直接回应了提高居民收入水平与提振消费的关系。\"\n        },\n        \"specificity\": {\n          \"quote\": \"提高居民收入水平需多措并举\",\n          \"reason\": \"明确说明了通过促进工资性收入合理增长、拓宽财产性收入渠道和促进农民增收等措施来提高居民的可支配收入，具体内容点清晰。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过促进工资性收入合理增长、拓宽财产性收入渠道和促进农民增收，可以有效提高居民的可支配收入。\",\n          \"reason\": \"给出了合理的支持链，解释了多措并举如何通过增加居民收入来增强消费能力，但未展开更多关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通过促进工资性收入合理增长、拓宽财产性收入渠道和促进农民增收，可以有效提高居民的可支配收入。\",\n          \"reason\": \"与时间、背景一致，具体措施有明确支持（E01, E02），事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提高居民收入水平需多措并举\",\n          \"reason\": \"指出了提高居民收入水平对提振消费的重要性，但未明确说明可能存在的限制或权衡，如不同收入群体的收入增长差异。\"\n        },\n        \"clarity\": {\n          \"quote\": \"提高居民收入水平需多措并举\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"实施重点领域就业支持计划、加大就业支持力度、开展专项技能培训、提高最低工资标准等\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E01\"\n        },\n        {\n          \"claim\": \"中长期资金入市、农村低收入人口提能增收、盘活农户合法住房\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E02\"\n        },\n        {\n          \"claim\": \"对中小微企业账款及时支付和审计监督等措施\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E02\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3218,
+    "completion_tokens": 2477,
+    "request_seconds": 58.35662279650569,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

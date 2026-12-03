@@ -1,0 +1,259 @@
+{
+  "id": "PP-OP-061",
+  "method": "B1",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "921cf3a3fa83a8260c06",
+  "permutation": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "全面摸排社会事务，制定科学准入标准",
+          "reason": "直接回应题目核心需求，主张和理由紧密对应规范社会事务进校园以减轻教师负担的情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体说明通过摸排和制定标准来减少无关活动，解释了关键机制（摸排小组、定期更新标准），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "主要推理环节完整，从摸排到制定标准再到减轻负担有合理支持链，但未展开标准如何科学性的具体假设。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "与时间、背景一致，具体措施（摸排小组、更新标准）有材料支持，不把推测冒充事实，支持程度与表述强度匹配。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出从源头上减少无关活动，但未明确说明标准制定过程中可能存在的利益冲突或实施难度等关键条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "系统摸排近年来社会事务进校园情况",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E01"
+        },
+        {
+          "claim": "制定科学的准入标准",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E02"
+        },
+        {
+          "claim": "成立由教育部门、学校代表和教师组成的摸排小组",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立审批报备制度，严控社会事务总量",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应通过审批制度控制社会事务总量以减轻教师负担的情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体说明通过审批报备制度控制省、市、县三级总量，解释了关键机制（审批机构、流程、标准），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "主要推理环节完整，从建立制度到控制总量再到减轻负担有合理支持链，但未展开审批机构如何有效运作的具体假设。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "与时间、背景一致，具体措施（审批机构、流程、标准）有材料支持，不把推测冒充事实，支持程度与表述强度匹配。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出避免过多无关活动干扰教学，但未明确说明审批标准如何制定、如何避免新的形式主义等关键条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "建立社会事务进校园的审批报备制度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E02"
+        },
+        {
+          "claim": "严控省、市、县三级社会事务进校园的总量",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E02"
+        },
+        {
+          "claim": "审批机构应由教育部门、学校管理层和教师代表组成",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "审核活动方案，提升进校园活动质量",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应通过审核方案提升活动质量以减轻教师负担的情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体说明通过审核方案整合活动、控制范围和时长，解释了关键机制（审核小组、集体评估），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "主要推理环节完整，从审核方案到提升质量再到减轻负担有合理支持链，但未展开审核小组如何有效评估的具体假设。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "与时间、背景一致，具体措施（审核小组、评估）有材料支持，不把推测冒充事实，支持程度与表述强度匹配。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出确保活动为教育教学服务，但未明确说明如何平衡活动质量与教师负担、如何避免审核流于形式等关键条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "对社会事务进校园的具体方案进行审核",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E02"
+        },
+        {
+          "claim": "整合相关活动，严格控制活动的范围和时长",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E02"
+        },
+        {
+          "claim": "成立审核小组，对活动方案进行详细评估",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "常态化监测和核查，确保措施持续有效",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应通过监测核查确保措施持续有效以减轻教师负担的情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体说明通过监测、核查、通报等方式常态化规范，解释了关键机制（监测机制、第三方核查、问责），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "主要推理环节完整，从监测核查到确保有效再到减轻负担有合理支持链，但未展开监测机制如何有效运作的具体假设。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "与时间、背景一致，具体措施（监测、核查、通报）有材料支持，不把推测冒充事实，支持程度与表述强度匹配。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出确保措施持续有效，但未明确说明如何避免监测流于形式、如何平衡问责与激励等关键条件。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "通过监测、核查和通报等方式，常态化规范社会事务进校园工作",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E02"
+        },
+        {
+          "claim": "监测机制应包括定期的问卷调查和教师反馈",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        },
+        {
+          "claim": "核查应由独立的第三方机构进行",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"全面摸排社会事务，制定科学准入标准\",\n          \"reason\": \"直接回应题目核心需求，主张和理由紧密对应规范社会事务进校园以减轻教师负担的情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体说明通过摸排和制定标准来减少无关活动，解释了关键机制（摸排小组、定期更新标准），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"主要推理环节完整，从摸排到制定标准再到减轻负担有合理支持链，但未展开标准如何科学性的具体假设。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"与时间、背景一致，具体措施（摸排小组、更新标准）有材料支持，不把推测冒充事实，支持程度与表述强度匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出从源头上减少无关活动，但未明确说明标准制定过程中可能存在的利益冲突或实施难度等关键条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"系统摸排近年来社会事务进校园情况\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E01\"\n        },\n        {\n          \"claim\": \"制定科学的准入标准\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E02\"\n        },\n        {\n          \"claim\": \"成立由教育部门、学校代表和教师组成的摸排小组\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立审批报备制度，严控社会事务总量\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应通过审批制度控制社会事务总量以减轻教师负担的情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体说明通过审批报备制度控制省、市、县三级总量，解释了关键机制（审批机构、流程、标准），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"主要推理环节完整，从建立制度到控制总量再到减轻负担有合理支持链，但未展开审批机构如何有效运作的具体假设。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"与时间、背景一致，具体措施（审批机构、流程、标准）有材料支持，不把推测冒充事实，支持程度与表述强度匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出避免过多无关活动干扰教学，但未明确说明审批标准如何制定、如何避免新的形式主义等关键条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"建立社会事务进校园的审批报备制度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E02\"\n        },\n        {\n          \"claim\": \"严控省、市、县三级社会事务进校园的总量\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E02\"\n        },\n        {\n          \"claim\": \"审批机构应由教育部门、学校管理层和教师代表组成\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"审核活动方案，提升进校园活动质量\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应通过审核方案提升活动质量以减轻教师负担的情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体说明通过审核方案整合活动、控制范围和时长，解释了关键机制（审核小组、集体评估），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"主要推理环节完整，从审核方案到提升质量再到减轻负担有合理支持链，但未展开审核小组如何有效评估的具体假设。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"与时间、背景一致，具体措施（审核小组、评估）有材料支持，不把推测冒充事实，支持程度与表述强度匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出确保活动为教育教学服务，但未明确说明如何平衡活动质量与教师负担、如何避免审核流于形式等关键条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"对社会事务进校园的具体方案进行审核\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E02\"\n        },\n        {\n          \"claim\": \"整合相关活动，严格控制活动的范围和时长\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E02\"\n        },\n        {\n          \"claim\": \"成立审核小组，对活动方案进行详细评估\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"常态化监测和核查，确保措施持续有效\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应通过监测核查确保措施持续有效以减轻教师负担的情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体说明通过监测、核查、通报等方式常态化规范，解释了关键机制（监测机制、第三方核查、问责），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"主要推理环节完整，从监测核查到确保有效再到减轻负担有合理支持链，但未展开监测机制如何有效运作的具体假设。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"与时间、背景一致，具体措施（监测、核查、通报）有材料支持，不把推测冒充事实，支持程度与表述强度匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出确保措施持续有效，但未明确说明如何避免监测流于形式、如何平衡问责与激励等关键条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"通过监测、核查和通报等方式，常态化规范社会事务进校园工作\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E02\"\n        },\n        {\n          \"claim\": \"监测机制应包括定期的问卷调查和教师反馈\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        },\n        {\n          \"claim\": \"核查应由独立的第三方机构进行\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2694,
+    "completion_tokens": 2093,
+    "request_seconds": 49.845534165389836,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Pengpai-Opinion-100",
+  "version": "0.1",
+  "created": "2026-11-27",
+  "language": "zh-CN",
+  "status": "assistant-annotated research prototype",
+  "items": 100,
+  "sampling_seed": 20261127,
+  "output_schema": {
+    "opinions": [
+      {
+        "perspective": "视角名称",
+        "claim": "一个明确观点",
+        "reasoning": "支持该观点的理由"
+      }
+    ]
+  },
+  "reference_type": "single-editorial author arguments with exact source evidence; nonexhaustive",
+  "generation_sees_full_article": false,
+  "split": "unsplit",
+  "source_rights": "source articles retain original rights; no redistribution license granted by this project"
+}

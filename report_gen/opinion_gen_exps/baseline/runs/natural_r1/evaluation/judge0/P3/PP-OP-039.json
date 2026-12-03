@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-039",
+  "method": "P3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "e08eeeb5fb6eef45e3b1",
+  "permutation": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "定期核实财产性判项执行情况，确保动态管理",
+          "reason": "直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体操作机制。"
+        },
+        "specificity": {
+          "quote": "定期核实财产性判项执行情况，确保动态管理",
+          "reason": "主张具体，提到了定期核实和动态管理，明确了操作方式。"
+        },
+        "reasoning": {
+          "quote": "根据材料 [PP-OP-039-E05]，执行财产性判项的人民法院收到刑罚执行机关核实罪犯财产性判项执行情况的公函后，应当在七日内出具相关证明。这表明财产性判项的执行情况需要定期核实，确保动态管理，防止罪犯通过不正当手段规避履行义务。此外，定期核实还可以及时发现罪犯的经济状况变化，确保减刑假释的决策更加合理。",
+          "reason": "推理环节完整，理由足以支持结论，解释了定期核实的必要性和效果。"
+        },
+        "grounding": {
+          "quote": "根据材料 [PP-OP-039-E05]",
+          "reason": "依据使用准确且克制，明确引用了材料支持主张。"
+        },
+        "boundaries": {
+          "quote": "定期核实财产性判项执行情况，确保动态管理",
+          "reason": "指出了定期核实的必要性，但未具体讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "定期核实财产性判项执行情况，确保动态管理",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "执行财产性判项的人民法院收到刑罚执行机关核实罪犯财产性判项执行情况的公函后，应当在七日内出具相关证明",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财产申报和实际消费情况是判断履行能力的关键机制",
+          "reason": "直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体判断机制。"
+        },
+        "specificity": {
+          "quote": "财产申报和实际消费情况是判断履行能力的关键机制",
+          "reason": "主张具体，提到了财产申报和实际消费情况，明确了判断机制。"
+        },
+        "reasoning": {
+          "quote": "根据材料 [PP-OP-039-E02] 和 [PP-OP-039-E03]，人民法院在审查减刑、假释案件时，需要重点审查罪犯的财产申报材料、实际拥有财产情况，以及监狱或看守所内的消费情况。这些信息有助于准确判断罪犯是否具有履行财产性判项的能力，确保审查的公正性和透明度。",
+          "reason": "推理环节完整，理由足以支持结论，解释了财产申报和实际消费情况的重要性。"
+        },
+        "grounding": {
+          "quote": "根据材料 [PP-OP-039-E02] 和 [PP-OP-039-E03]",
+          "reason": "依据使用准确且克制，明确引用了材料支持主张。"
+        },
+        "boundaries": {
+          "quote": "财产申报和实际消费情况是判断履行能力的关键机制",
+          "reason": "指出了判断机制的关键点，但未具体讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "财产申报和实际消费情况是判断履行能力的关键机制",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "人民法院在审查减刑、假释案件时，需要重点审查罪犯的财产申报材料、实际拥有财产情况，以及监狱或看守所内的消费情况",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E02"
+        },
+        {
+          "claim": "财产申报和实际消费情况是判断履行能力的关键机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "罪犯确有履行能力而不履行将影响减刑假释",
+          "reason": "准确抓住了问题核心，直接回应了财产性判项履行情况与减刑假释的关联。"
+        },
+        "specificity": {
+          "quote": "罪犯确有履行能力而不履行将影响减刑假释",
+          "reason": "主张具体，明确指出了履行能力与减刑假释的直接关系。"
+        },
+        "reasoning": {
+          "quote": "材料 [PP-OP-039-E01] 和 [PP-OP-039-E04] 明确指出，罪犯确有履行能力而不履行财产性判项的，不予认定其确有悔改表现，除法律规定情形外，一般不予减刑、假释。这强调了履行能力与减刑假释之间的直接关系，确保罪犯在经济上也表现出悔改。",
+          "reason": "推理严密且简洁，关键假设合理，结论强度与理由匹配。"
+        },
+        "grounding": {
+          "quote": "材料 [PP-OP-039-E01] 和 [PP-OP-039-E04]",
+          "reason": "依据使用准确且克制，明确引用了材料支持主张。"
+        },
+        "boundaries": {
+          "quote": "罪犯确有履行能力而不履行将影响减刑假释",
+          "reason": "指出了履行能力与减刑假释的直接关系，但未具体讨论可能的例外情况。"
+        },
+        "clarity": {
+          "quote": "罪犯确有履行能力而不履行将影响减刑假释",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "罪犯确有履行能力而不履行财产性判项的，不予认定其确有悔改表现，除法律规定情形外，一般不予减刑、假释",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E01"
+        },
+        {
+          "claim": "罪犯确有履行能力而不履行将影响减刑假释",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财产性判项履行是减刑假释的重要考量因素",
+          "reason": "直接回应了问题中关于财产性判项履行情况与减刑假释关联的重要性。"
+        },
+        "specificity": {
+          "quote": "财产性判项履行是减刑假释的重要考量因素",
+          "reason": "主张具体，明确指出了财产性判项履行在减刑假释中的重要性。"
+        },
+        "reasoning": {
+          "quote": "根据材料 [PP-OP-039-E01]，人民法院在办理减刑、假释案件时，必须审查财产性判项的执行情况，将其作为判断罪犯是否确有悔改表现的因素之一。这不仅确保了法律的权威性和公正性，还促使罪犯通过实际行动展示其悔改诚意。",
+          "reason": "推理环节完整，理由足以支持结论，解释了财产性判项履行的重要性。"
+        },
+        "grounding": {
+          "quote": "根据材料 [PP-OP-039-E01]",
+          "reason": "依据使用准确且克制，明确引用了材料支持主张。"
+        },
+        "boundaries": {
+          "quote": "财产性判项履行是减刑假释的重要考量因素",
+          "reason": "指出了财产性判项履行的重要性，但未具体讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "财产性判项履行是减刑假释的重要考量因素",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "人民法院在办理减刑、假释案件时，必须审查财产性判项的执行情况，将其作为判断罪犯是否确有悔改表现的因素之一",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"定期核实财产性判项执行情况，确保动态管理\",\n          \"reason\": \"直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体操作机制。\"\n        },\n        \"specificity\": {\n          \"quote\": \"定期核实财产性判项执行情况，确保动态管理\",\n          \"reason\": \"主张具体，提到了定期核实和动态管理，明确了操作方式。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据材料 [PP-OP-039-E05]，执行财产性判项的人民法院收到刑罚执行机关核实罪犯财产性判项执行情况的公函后，应当在七日内出具相关证明。这表明财产性判项的执行情况需要定期核实，确保动态管理，防止罪犯通过不正当手段规避履行义务。此外，定期核实还可以及时发现罪犯的经济状况变化，确保减刑假释的决策更加合理。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，解释了定期核实的必要性和效果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据材料 [PP-OP-039-E05]\",\n          \"reason\": \"依据使用准确且克制，明确引用了材料支持主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"定期核实财产性判项执行情况，确保动态管理\",\n          \"reason\": \"指出了定期核实的必要性，但未具体讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"定期核实财产性判项执行情况，确保动态管理\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"执行财产性判项的人民法院收到刑罚执行机关核实罪犯财产性判项执行情况的公函后，应当在七日内出具相关证明\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财产申报和实际消费情况是判断履行能力的关键机制\",\n          \"reason\": \"直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体判断机制。\"\n        },\n        \"specificity\": {\n          \"quote\": \"财产申报和实际消费情况是判断履行能力的关键机制\",\n          \"reason\": \"主张具体，提到了财产申报和实际消费情况，明确了判断机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据材料 [PP-OP-039-E02] 和 [PP-OP-039-E03]，人民法院在审查减刑、假释案件时，需要重点审查罪犯的财产申报材料、实际拥有财产情况，以及监狱或看守所内的消费情况。这些信息有助于准确判断罪犯是否具有履行财产性判项的能力，确保审查的公正性和透明度。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，解释了财产申报和实际消费情况的重要性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据材料 [PP-OP-039-E02] 和 [PP-OP-039-E03]\",\n          \"reason\": \"依据使用准确且克制，明确引用了材料支持主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"财产申报和实际消费情况是判断履行能力的关键机制\",\n          \"reason\": \"指出了判断机制的关键点，但未具体讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"财产申报和实际消费情况是判断履行能力的关键机制\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"人民法院在审查减刑、假释案件时，需要重点审查罪犯的财产申报材料、实际拥有财产情况，以及监狱或看守所内的消费情况\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E02\"\n        },\n        {\n          \"claim\": \"财产申报和实际消费情况是判断履行能力的关键机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"罪犯确有履行能力而不履行将影响减刑假释\",\n          \"reason\": \"准确抓住了问题核心，直接回应了财产性判项履行情况与减刑假释的关联。\"\n        },\n        \"specificity\": {\n          \"quote\": \"罪犯确有履行能力而不履行将影响减刑假释\",\n          \"reason\": \"主张具体，明确指出了履行能力与减刑假释的直接关系。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"材料 [PP-OP-039-E01] 和 [PP-OP-039-E04] 明确指出，罪犯确有履行能力而不履行财产性判项的，不予认定其确有悔改表现，除法律规定情形外，一般不予减刑、假释。这强调了履行能力与减刑假释之间的直接关系，确保罪犯在经济上也表现出悔改。\",\n          \"reason\": \"推理严密且简洁，关键假设合理，结论强度与理由匹配。\"\n        },\n        \"grounding\": {\n          \"quote\": \"材料 [PP-OP-039-E01] 和 [PP-OP-039-E04]\",\n          \"reason\": \"依据使用准确且克制，明确引用了材料支持主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"罪犯确有履行能力而不履行将影响减刑假释\",\n          \"reason\": \"指出了履行能力与减刑假释的直接关系，但未具体讨论可能的例外情况。\"\n        },\n        \"clarity\": {\n          \"quote\": \"罪犯确有履行能力而不履行将影响减刑假释\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"罪犯确有履行能力而不履行财产性判项的，不予认定其确有悔改表现，除法律规定情形外，一般不予减刑、假释\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E01\"\n        },\n        {\n          \"claim\": \"罪犯确有履行能力而不履行将影响减刑假释\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财产性判项履行是减刑假释的重要考量因素\",\n          \"reason\": \"直接回应了问题中关于财产性判项履行情况与减刑假释关联的重要性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"财产性判项履行是减刑假释的重要考量因素\",\n          \"reason\": \"主张具体，明确指出了财产性判项履行在减刑假释中的重要性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据材料 [PP-OP-039-E01]，人民法院在办理减刑、假释案件时，必须审查财产性判项的执行情况，将其作为判断罪犯是否确有悔改表现的因素之一。这不仅确保了法律的权威性和公正性，还促使罪犯通过实际行动展示其悔改诚意。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，解释了财产性判项履行的重要性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据材料 [PP-OP-039-E01]\",\n          \"reason\": \"依据使用准确且克制，明确引用了材料支持主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"财产性判项履行是减刑假释的重要考量因素\",\n          \"reason\": \"指出了财产性判项履行的重要性，但未具体讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"财产性判项履行是减刑假释的重要考量因素\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"人民法院在办理减刑、假释案件时，必须审查财产性判项的执行情况，将其作为判断罪犯是否确有悔改表现的因素之一\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3235,
+    "completion_tokens": 2187,
+    "request_seconds": 70.26290126238018,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

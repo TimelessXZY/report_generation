@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-076",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "f879ab2982ddcb29c02a",
+  "permutation": [
+    3,
+    0,
+    1,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "法治水平差异影响举报人的保护与打击报复",
+          "reason": "直接回应了问题中关于知情员工愿意发声的核心需求，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "建议加强地方执法力度，确保举报人保护措施的有效落实。具体措施包括增加执法培训、设立专门的举报保护机构、定期评估执法效果等",
+          "reason": "主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "尽管《公告》中明确要求保护举报人信息，并禁止企业打击报复举报人，对于违反规定的企业将依法追责，但不同地区的法治水平和执法力度存在差异，这可能导致在某些地区，举报人仍然面临较高的风险，从而影响其举报意愿。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "《公告》强调了对内部举报人个人信息的保护和禁止企业进行打击报复。",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "不同地区的法治水平和执法力度存在差异，这可能导致在某些地区，举报人仍然面临较高的风险",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "法治水平差异影响举报人的保护与打击报复",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "《公告》强调了对内部举报人个人信息的保护和禁止企业进行打击报复。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "企业内部风险化解制度促进自我监管，减少外部干预",
+          "reason": "明确回答一个相关方面，存在少量偏题或没有充分适配情境。"
+        },
+        "specificity": {
+          "quote": "《公告》鼓励企业建立食品质量安全风险内部化解制度，通过“日管控、周排查、月调度”工作机制，主动发现和反映风险隐患。",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "企业自我监管的加强将减少外部干预的频率，提高行业自律水平，促进食品产业的可持续发展。",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "《公告》鼓励企业建立食品质量安全风险内部化解制度",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "企业自我监管的加强将减少外部干预的频率",
+          "reason": "只说“也有风险”“因地制宜”，未指出具体条件，或仍遗漏重要约束。"
+        },
+        "clarity": {
+          "quote": "企业内部风险化解制度促进自我监管，减少外部干预",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "《公告》鼓励企业建立食品质量安全风险内部化解制度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化奖励流程提高举报积极性，促进产业透明度",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "《公告》要求市场监督管理部门优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这将降低举报人的心理负担，提高其举报积极性。透明度的提升有助于增强消费者信心，促进食品产业的健康发展。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "《公告》要求市场监督管理部门优化、简化奖励资金审核发放流程",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "透明度的提升有助于增强消费者信心",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "优化奖励流程提高举报积极性，促进产业透明度",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "《公告》要求市场监督管理部门优化、简化奖励资金审核发放流程",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "奖励制度提升企业合规成本，促进食品安全",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "内部举报人提供的线索经核实后将获得物质和精神奖励，这将增加企业的违规成本，促使企业更加注重合规管理。",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "然而，增加的合规成本是否能直接转化为食品安全水平的提升，仍需进一步研究。企业可能采取的规避措施，如减少雇佣员工、降低生产标准等，也需关注，以确保奖励制度的有效性。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "内部举报人提供的线索经核实后将获得物质和精神奖励",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "增加的合规成本是否能直接转化为食品安全水平的提升，仍需进一步研究。企业可能采取的规避措施，如减少雇佣员工、降低生产标准等，也需关注",
+          "reason": "说清条件/代价如何影响判断或措施范围，能兼顾重要利益关系。"
+        },
+        "clarity": {
+          "quote": "奖励制度提升企业合规成本，促进食品安全",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "内部举报人提供的线索经核实后将获得物质和精神奖励",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"法治水平差异影响举报人的保护与打击报复\",\n          \"reason\": \"直接回应了问题中关于知情员工愿意发声的核心需求，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议加强地方执法力度，确保举报人保护措施的有效落实。具体措施包括增加执法培训、设立专门的举报保护机构、定期评估执法效果等\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"尽管《公告》中明确要求保护举报人信息，并禁止企业打击报复举报人，对于违反规定的企业将依法追责，但不同地区的法治水平和执法力度存在差异，这可能导致在某些地区，举报人仍然面临较高的风险，从而影响其举报意愿。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《公告》强调了对内部举报人个人信息的保护和禁止企业进行打击报复。\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"不同地区的法治水平和执法力度存在差异，这可能导致在某些地区，举报人仍然面临较高的风险\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"法治水平差异影响举报人的保护与打击报复\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"《公告》强调了对内部举报人个人信息的保护和禁止企业进行打击报复。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"企业内部风险化解制度促进自我监管，减少外部干预\",\n          \"reason\": \"明确回答一个相关方面，存在少量偏题或没有充分适配情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"《公告》鼓励企业建立食品质量安全风险内部化解制度，通过“日管控、周排查、月调度”工作机制，主动发现和反映风险隐患。\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"企业自我监管的加强将减少外部干预的频率，提高行业自律水平，促进食品产业的可持续发展。\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《公告》鼓励企业建立食品质量安全风险内部化解制度\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"企业自我监管的加强将减少外部干预的频率\",\n          \"reason\": \"只说“也有风险”“因地制宜”，未指出具体条件，或仍遗漏重要约束。\"\n        },\n        \"clarity\": {\n          \"quote\": \"企业内部风险化解制度促进自我监管，减少外部干预\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"《公告》鼓励企业建立食品质量安全风险内部化解制度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化奖励流程提高举报积极性，促进产业透明度\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"《公告》要求市场监督管理部门优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将降低举报人的心理负担，提高其举报积极性。透明度的提升有助于增强消费者信心，促进食品产业的健康发展。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《公告》要求市场监督管理部门优化、简化奖励资金审核发放流程\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"透明度的提升有助于增强消费者信心\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化奖励流程提高举报积极性，促进产业透明度\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"《公告》要求市场监督管理部门优化、简化奖励资金审核发放流程\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"奖励制度提升企业合规成本，促进食品安全\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"内部举报人提供的线索经核实后将获得物质和精神奖励，这将增加企业的违规成本，促使企业更加注重合规管理。\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"然而，增加的合规成本是否能直接转化为食品安全水平的提升，仍需进一步研究。企业可能采取的规避措施，如减少雇佣员工、降低生产标准等，也需关注，以确保奖励制度的有效性。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"内部举报人提供的线索经核实后将获得物质和精神奖励\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"增加的合规成本是否能直接转化为食品安全水平的提升，仍需进一步研究。企业可能采取的规避措施，如减少雇佣员工、降低生产标准等，也需关注\",\n          \"reason\": \"说清条件/代价如何影响判断或措施范围，能兼顾重要利益关系。\"\n        },\n        \"clarity\": {\n          \"quote\": \"奖励制度提升企业合规成本，促进食品安全\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"内部举报人提供的线索经核实后将获得物质和精神奖励\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3026,
+    "completion_tokens": 1981,
+    "request_seconds": 62.73794388025999,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

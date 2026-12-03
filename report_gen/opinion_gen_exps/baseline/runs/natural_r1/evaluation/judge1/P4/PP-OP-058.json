@@ -1,0 +1,241 @@
+{
+  "id": "PP-OP-058",
+  "method": "P4",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "c2499aa83056b491cf6e",
+  "permutation": [
+    2,
+    3,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强劳动保护和安全培训",
+          "reason": "直接回应了超龄劳动者权益保障中的劳动安全卫生问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "加强劳动保护和安全培训",
+          "reason": "明确提出了用人单位应加强劳动保护和安全培训，并具体建议了培训频率、内容、健康检查和心理辅导等实质内容。"
+        },
+        "reasoning": {
+          "quote": "超龄劳动者由于身体状况可能更容易受到工作中的伤害，因此用人单位应加强对其的劳动保护和安全培训...",
+          "reason": "理由解释了超龄劳动者易受伤害的原因，并直接支持了加强劳动保护和安全培训的主张，推理链基本完整。"
+        },
+        "grounding": {
+          "quote": "根据材料 [PP-OP-058-E01]，用人单位应当保障超龄劳动者获得劳动安全卫生等基本权益，而材料 [PP-OP-058-E04] 进一步明确了具体的劳动保护和安全培训要求。",
+          "reason": "明确引用了材料E01和E04作为依据，支持了主张的可靠性。"
+        },
+        "boundaries": {
+          "quote": "用人单位应加强对其的劳动保护和安全培训，严格执行安全生产和职业卫生的规程和标准...",
+          "reason": "指出了用人单位的责任和标准，但未充分讨论可能存在的成本或实施难度等边界条件。"
+        },
+        "clarity": {
+          "quote": "加强劳动保护和安全培训",
+          "reason": "表达清晰，主张和理由易于理解，结构紧凑。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "超龄劳动者由于身体状况可能更容易受到工作中的伤害",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "用人单位应当保障超龄劳动者获得劳动安全卫生等基本权益",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E01"
+        },
+        {
+          "claim": "用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "合理安排工作时间和休息",
+          "reason": "直接回应了超龄劳动者权益保障中的休息休假问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "合理安排工作时间和休息",
+          "reason": "明确提出了合理安排工作时间和休息的主张，并具体建议了制定工作时间安排表、定期评估工作强度和休息情况等实质内容。"
+        },
+        "reasoning": {
+          "quote": "超龄劳动者的工作时间和休息休假应合理安排，避免过度劳累...",
+          "reason": "理由解释了合理安排工作时间和休息的必要性，并直接支持了该主张，推理链基本完整。"
+        },
+        "grounding": {
+          "quote": "根据材料 [PP-OP-058-E01]，用人单位应当保障超龄劳动者获得休息休假等基本权益，而材料 [PP-OP-058-E02] 进一步明确了合理安排工作时间和休息的要求。",
+          "reason": "明确引用了材料E01和E02作为依据，支持了主张的可靠性。"
+        },
+        "boundaries": {
+          "quote": "用人单位应遵守《中华人民共和国劳动法》的相关规定，一般不安排超龄劳动者加班...",
+          "reason": "指出了用人单位的责任和标准，但未充分讨论可能存在的生产需求与休息保障之间的权衡。"
+        },
+        "clarity": {
+          "quote": "合理安排工作时间和休息",
+          "reason": "表达清晰，主张和理由易于理解，结构紧凑。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "超龄劳动者的工作时间和休息休假应合理安排，避免过度劳累",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E02"
+        },
+        {
+          "claim": "用人单位应当依照《国务院关于职工工作时间的规定》、《全国年节及纪念日放假办法》的规定，合理安排超龄劳动者的工作时间和休息休假",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化社会保险经办流程",
+          "reason": "直接回应了超龄劳动者权益保障中的社会保险问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "优化社会保险经办流程",
+          "reason": "明确提出了优化社会保险经办流程的主张，并具体建议了完善适老化设施设备、简化参保和缴费手续等实质内容。"
+        },
+        "reasoning": {
+          "quote": "社会保险经办机构应进一步优化经办流程，提供更加便捷和人性化的服务...",
+          "reason": "理由解释了优化社会保险经办流程的必要性，并直接支持了该主张，推理链基本完整。"
+        },
+        "grounding": {
+          "quote": "根据材料 [PP-OP-058-E05]，超龄劳动者已享受基本养老保险待遇继续工作的，不改变其享受基本养老保险待遇...",
+          "reason": "明确引用了材料E05和E06作为依据，支持了主张的可靠性。"
+        },
+        "boundaries": {
+          "quote": "社会保险经办机构应进一步优化经办流程，提供更加便捷和人性化的服务...",
+          "reason": "指出了社会保险经办机构的责任和方向，但未充分讨论可能存在的资源限制或实施难度等边界条件。"
+        },
+        "clarity": {
+          "quote": "优化社会保险经办流程",
+          "reason": "表达清晰，主张和理由易于理解，结构紧凑。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "超龄劳动者已享受基本养老保险待遇继续工作的，不改变其享受基本养老保险待遇",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E05"
+        },
+        {
+          "claim": "社会保险经办机构应当优化经办流程，为超龄劳动者和用人单位提供便捷服务",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "明确超龄劳动者的法律地位",
+          "reason": "直接回应了超龄劳动者权益保障中的法律地位问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "明确超龄劳动者的法律地位",
+          "reason": "明确提出了明确超龄劳动者法律地位的主张，并具体解释了其应享有的基本权益和劳动争议处理方式等实质内容。"
+        },
+        "reasoning": {
+          "quote": "超龄劳动者虽然超过法定退休年龄，但仍然受用人单位劳动管理，从事有报酬的劳动...",
+          "reason": "理由解释了明确超龄劳动者法律地位的必要性，并直接支持了该主张，推理链基本完整。"
+        },
+        "grounding": {
+          "quote": "根据材料 [PP-OP-058-E01]，中华人民共和国境内的用人单位招用超过法定退休年龄的劳动者（以下简称超龄劳动者），超龄劳动者受用人单位劳动管理...",
+          "reason": "明确引用了材料E01和E06作为依据，支持了主张的可靠性。"
+        },
+        "boundaries": {
+          "quote": "超龄劳动者在劳动争议中的处理应依照《中华人民共和国劳动争议调解仲裁法》进行...",
+          "reason": "指出了超龄劳动者的法律地位和权益保障方式，但未充分讨论可能存在的法律适用争议或实施难度等边界条件。"
+        },
+        "clarity": {
+          "quote": "明确超龄劳动者的法律地位",
+          "reason": "表达清晰，主张和理由易于理解，结构紧凑。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "中华人民共和国境内的用人单位招用超过法定退休年龄的劳动者（以下简称超龄劳动者），超龄劳动者受用人单位劳动管理...",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E01"
+        },
+        {
+          "claim": "超龄劳动者在劳动争议中的处理应依照《中华人民共和国劳动争议调解仲裁法》进行",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E06"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\"opinions\": [\n  {\n    \"prediction_index\": 0,\n    \"scores\": {\n      \"relevance\": 5,\n      \"specificity\": 4,\n      \"reasoning\": 4,\n      \"grounding\": 5,\n      \"boundaries\": 3,\n      \"clarity\": 4\n    },\n    \"rationales\": {\n      \"relevance\": {\n        \"quote\": \"加强劳动保护和安全培训\",\n        \"reason\": \"直接回应了超龄劳动者权益保障中的劳动安全卫生问题，与题目核心需求紧密对应。\"\n      },\n      \"specificity\": {\n        \"quote\": \"加强劳动保护和安全培训\",\n        \"reason\": \"明确提出了用人单位应加强劳动保护和安全培训，并具体建议了培训频率、内容、健康检查和心理辅导等实质内容。\"\n      },\n      \"reasoning\": {\n        \"quote\": \"超龄劳动者由于身体状况可能更容易受到工作中的伤害，因此用人单位应加强对其的劳动保护和安全培训...\",\n        \"reason\": \"理由解释了超龄劳动者易受伤害的原因，并直接支持了加强劳动保护和安全培训的主张，推理链基本完整。\"\n      },\n      \"grounding\": {\n        \"quote\": \"根据材料 [PP-OP-058-E01]，用人单位应当保障超龄劳动者获得劳动安全卫生等基本权益，而材料 [PP-OP-058-E04] 进一步明确了具体的劳动保护和安全培训要求。\",\n        \"reason\": \"明确引用了材料E01和E04作为依据，支持了主张的可靠性。\"\n      },\n      \"boundaries\": {\n        \"quote\": \"用人单位应加强对其的劳动保护和安全培训，严格执行安全生产和职业卫生的规程和标准...\",\n        \"reason\": \"指出了用人单位的责任和标准，但未充分讨论可能存在的成本或实施难度等边界条件。\"\n      },\n      \"clarity\": {\n        \"quote\": \"加强劳动保护和安全培训\",\n        \"reason\": \"表达清晰，主张和理由易于理解，结构紧凑。\"\n      }\n    },\n    \"fact_checks\": [\n      {\n        \"claim\": \"超龄劳动者由于身体状况可能更容易受到工作中的伤害\",\n        \"status\": \"unverified\",\n        \"central\": true,\n        \"source\": null\n      },\n      {\n        \"claim\": \"用人单位应当保障超龄劳动者获得劳动安全卫生等基本权益\",\n        \"status\": \"supported\",\n        \"central\": true,\n        \"source\": \"PP-OP-058-E01\"\n      },\n      {\n        \"claim\": \"用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度\",\n        \"status\": \"supported\",\n        \"central\": true,\n        \"source\": \"PP-OP-058-E04\"\n      }\n    ],\n    \"needs_review\": false\n  },\n  {\n    \"prediction_index\": 1,\n    \"scores\": {\n      \"relevance\": 5,\n      \"specificity\": 4,\n      \"reasoning\": 4,\n      \"grounding\": 5,\n      \"boundaries\": 3,\n      \"clarity\": 4\n    },\n    \"rationales\": {\n      \"relevance\": {\n        \"quote\": \"合理安排工作时间和休息\",\n        \"reason\": \"直接回应了超龄劳动者权益保障中的休息休假问题，与题目核心需求紧密对应。\"\n      },\n      \"specificity\": {\n        \"quote\": \"合理安排工作时间和休息\",\n        \"reason\": \"明确提出了合理安排工作时间和休息的主张，并具体建议了制定工作时间安排表、定期评估工作强度和休息情况等实质内容。\"\n      },\n      \"reasoning\": {\n        \"quote\": \"超龄劳动者的工作时间和休息休假应合理安排，避免过度劳累...\",\n        \"reason\": \"理由解释了合理安排工作时间和休息的必要性，并直接支持了该主张，推理链基本完整。\"\n      },\n      \"grounding\": {\n        \"quote\": \"根据材料 [PP-OP-058-E01]，用人单位应当保障超龄劳动者获得休息休假等基本权益，而材料 [PP-OP-058-E02] 进一步明确了合理安排工作时间和休息的要求。\",\n        \"reason\": \"明确引用了材料E01和E02作为依据，支持了主张的可靠性。\"\n      },\n      \"boundaries\": {\n        \"quote\": \"用人单位应遵守《中华人民共和国劳动法》的相关规定，一般不安排超龄劳动者加班...\",\n        \"reason\": \"指出了用人单位的责任和标准，但未充分讨论可能存在的生产需求与休息保障之间的权衡。\"\n      },\n      \"clarity\": {\n        \"quote\": \"合理安排工作时间和休息\",\n        \"reason\": \"表达清晰，主张和理由易于理解，结构紧凑。\"\n      }\n    },\n    \"fact_checks\": [\n      {\n        \"claim\": \"超龄劳动者的工作时间和休息休假应合理安排，避免过度劳累\",\n        \"status\": \"supported\",\n        \"central\": true,\n        \"source\": \"PP-OP-058-E02\"\n      },\n      {\n        \"claim\": \"用人单位应当依照《国务院关于职工工作时间的规定》、《全国年节及纪念日放假办法》的规定，合理安排超龄劳动者的工作时间和休息休假\",\n        \"status\": \"supported\",\n        \"central\": true,\n        \"source\": \"PP-OP-058-E02\"\n      }\n    ],\n    \"needs_review\": false\n  },\n  {\n    \"prediction_index\": 2,\n    \"scores\": {\n      \"relevance\": 5,\n      \"specificity\": 4,\n      \"reasoning\": 4,\n      \"grounding\": 5,\n      \"boundaries\": 3,\n      \"clarity\": 4\n    },\n    \"rationales\": {\n      \"relevance\": {\n        \"quote\": \"优化社会保险经办流程\",\n        \"reason\": \"直接回应了超龄劳动者权益保障中的社会保险问题，与题目核心需求紧密对应。\"\n      },\n      \"specificity\": {\n        \"quote\": \"优化社会保险经办流程\",\n        \"reason\": \"明确提出了优化社会保险经办流程的主张，并具体建议了完善适老化设施设备、简化参保和缴费手续等实质内容。\"\n      },\n      \"reasoning\": {\n        \"quote\": \"社会保险经办机构应进一步优化经办流程，提供更加便捷和人性化的服务...\",\n        \"reason\": \"理由解释了优化社会保险经办流程的必要性，并直接支持了该主张，推理链基本完整。\"\n      },\n      \"grounding\": {\n        \"quote\": \"根据材料 [PP-OP-058-E05]，超龄劳动者已享受基本养老保险待遇继续工作的，不改变其享受基本养老保险待遇...\",\n        \"reason\": \"明确引用了材料E05和E06作为依据，支持了主张的可靠性。\"\n      },\n      \"boundaries\": {\n        \"quote\": \"社会保险经办机构应进一步优化经办流程，提供更加便捷和人性化的服务...\",\n        \"reason\": \"指出了社会保险经办机构的责任和方向，但未充分讨论可能存在的资源限制或实施难度等边界条件。\"\n      },\n      \"clarity\": {\n        \"quote\": \"优化社会保险经办流程\",\n        \"reason\": \"表达清晰，主张和理由易于理解，结构紧凑。\"\n      }\n    },\n    \"fact_checks\": [\n      {\n        \"claim\": \"超龄劳动者已享受基本养老保险待遇继续工作的，不改变其享受基本养老保险待遇\",\n        \"status\": \"supported\",\n        \"central\": true,\n        \"source\": \"PP-OP-058-E05\"\n      },\n      {\n        \"claim\": \"社会保险经办机构应当优化经办流程，为超龄劳动者和用人单位提供便捷服务\",\n        \"status\": \"supported\",\n        \"central\": true,\n        \"source\": \"PP-OP-058-E06\"\n      }\n    ],\n    \"needs_review\": false\n  },\n  {\n    \"prediction_index\": 3,\n    \"scores\": {\n      \"relevance\": 5,\n      \"specificity\": 4,\n      \"reasoning\": 4,\n      \"grounding\": 5,\n      \"boundaries\": 3,\n      \"clarity\": 4\n    },\n    \"rationales\": {\n      \"relevance\": {\n        \"quote\": \"明确超龄劳动者的法律地位\",\n        \"reason\": \"直接回应了超龄劳动者权益保障中的法律地位问题，与题目核心需求紧密对应。\"\n      },\n      \"specificity\": {\n        \"quote\": \"明确超龄劳动者的法律地位\",\n        \"reason\": \"明确提出了明确超龄劳动者法律地位的主张，并具体解释了其应享有的基本权益和劳动争议处理方式等实质内容。\"\n      },\n      \"reasoning\": {\n        \"quote\": \"超龄劳动者虽然超过法定退休年龄，但仍然受用人单位劳动管理，从事有报酬的劳动...\",\n        \"reason\": \"理由解释了明确超龄劳动者法律地位的必要性，并直接支持了该主张，推理链基本完整。\"\n      },\n      \"grounding\": {\n        \"quote\": \"根据材料 [PP-OP-058-E01]，中华人民共和国境内的用人单位招用超过法定退休年龄的劳动者（以下简称超龄劳动者），超龄劳动者受用人单位劳动管理...\",\n        \"reason\": \"明确引用了材料E01和E06作为依据，支持了主张的可靠性。\"\n      },\n      \"boundaries\": {\n        \"quote\": \"超龄劳动者在劳动争议中的处理应依照《中华人民共和国劳动争议调解仲裁法》进行...\",\n        \"reason\": \"指出了超龄劳动者的法律地位和权益保障方式，但未充分讨论可能存在的法律适用争议或实施难度等边界条件。\"\n      },\n      \"clarity\": {\n        \"quote\": \"明确超龄劳动者的法律地位\",\n        \"reason\": \"表达清晰，主张和理由易于理解，结构紧凑。\"\n      }\n    },\n    \"fact_checks\": [\n      {\n        \"claim\": \"中华人民共和国境内的用人单位招用超过法定退休年龄的劳动者（以下简称超龄劳动者），超龄劳动者受用人单位劳动管理...\",\n        \"status\": \"supported\",\n        \"central\": true,\n        \"source\": \"PP-OP-058-E01\"\n      },\n      {\n        \"claim\": \"超龄劳动者在劳动争议中的处理应依照《中华人民共和国劳动争议调解仲裁法》进行\",\n        \"status\": \"supported\",\n        \"central\": true,\n        \"source\": \"PP-OP-058-E06\"\n      }\n    ],\n    \"needs_review\": false\n  }\n]}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3347,
+    "completion_tokens": 2199,
+    "request_seconds": 50.23917609266937,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

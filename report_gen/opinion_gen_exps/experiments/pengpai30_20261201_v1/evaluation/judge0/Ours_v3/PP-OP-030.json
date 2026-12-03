@@ -1,0 +1,164 @@
+{
+  "id": "PP-OP-030",
+  "method": "Ours_v3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "e1bdeab9a3d8c6836915",
+  "permutation": [
+    0,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "三区管理政策动态调整需明确具体标准和频率",
+          "reason": "直接回应了分区调整与居民行动关系的核心问题，主张围绕政策调整的具体标准和频率。"
+        },
+        "specificity": {
+          "quote": "三区管理政策的动态调整基于初步筛查结果和风险研判，但具体标准和频率未明确",
+          "reason": "明确指出了政策调整的依据和当前存在的问题，具有实质性内容。"
+        },
+        "reasoning": {
+          "quote": "可能导致居民和社会管理者对政策变化的预期不稳定",
+          "reason": "合理推理了未明确标准和频率可能带来的影响，支持了主张。"
+        },
+        "grounding": {
+          "quote": "基于初步筛查结果和风险研判",
+          "reason": "依据材料中的筛查结果和风险研判，没有编造事实。"
+        },
+        "boundaries": {
+          "quote": "可能导致居民和社会管理者对政策变化的预期不稳定",
+          "reason": "指出了政策不明确可能带来的负面影响，但未深入讨论其他可能的限制或权衡。"
+        },
+        "clarity": {
+          "quote": "三区管理政策动态调整需明确具体标准和频率",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "三区管理政策的动态调整基于初步筛查结果和风险研判",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E01, PP-OP-030-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "分区调整需基于精准筛查结果",
+          "reason": "直接回应了分区调整与居民行动关系的核心问题，主张围绕筛查结果的准确性。"
+        },
+        "specificity": {
+          "quote": "全市核酸筛查结果是分区调整的重要依据",
+          "reason": "明确指出了分区调整的具体依据，具有实质性内容。"
+        },
+        "reasoning": {
+          "quote": "确保筛查结果的准确性和及时性是支持分区调整科学性和有效性的前提",
+          "reason": "合理推理了筛查结果对分区调整的重要性，支持了主张。"
+        },
+        "grounding": {
+          "quote": "全市核酸筛查结果是分区调整的重要依据",
+          "reason": "依据材料中的筛查结果，没有编造事实。"
+        },
+        "boundaries": {
+          "quote": "确保筛查结果的准确性和及时性是支持分区调整科学性和有效性的前提",
+          "reason": "指出了筛查结果的重要性，但未深入讨论其他可能的限制或权衡。"
+        },
+        "clarity": {
+          "quote": "分区调整需基于精准筛查结果",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "全市核酸筛查结果是分区调整的重要依据",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "三区管理政策保障特殊情况下居民的必要外出权利",
+          "reason": "直接回应了分区调整与居民行动关系的核心问题，主张围绕居民的必要外出权利。"
+        },
+        "specificity": {
+          "quote": "封控区和管控区内因病就医等确需外出的人员，经社区同意后可以外出",
+          "reason": "明确指出了政策对特殊情况的具体安排，具有实质性内容。"
+        },
+        "reasoning": {
+          "quote": "政策在严格防控的同时，考虑到了居民的必要需求",
+          "reason": "合理推理了政策对居民需求的考虑，支持了主张。"
+        },
+        "grounding": {
+          "quote": "封控区和管控区内因病就医等确需外出的人员，经社区同意后可以外出",
+          "reason": "依据材料中的政策规定，没有编造事实。"
+        },
+        "boundaries": {
+          "quote": "政策在严格防控的同时，考虑到了居民的必要需求",
+          "reason": "指出了政策对居民需求的考虑，同时也提到了严格的防控措施，权衡意识较好。"
+        },
+        "clarity": {
+          "quote": "三区管理政策保障特殊情况下居民的必要外出权利",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "封控区和管控区内因病就医等确需外出的人员，经社区同意后可以外出",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"三区管理政策动态调整需明确具体标准和频率\",\n          \"reason\": \"直接回应了分区调整与居民行动关系的核心问题，主张围绕政策调整的具体标准和频率。\"\n        },\n        \"specificity\": {\n          \"quote\": \"三区管理政策的动态调整基于初步筛查结果和风险研判，但具体标准和频率未明确\",\n          \"reason\": \"明确指出了政策调整的依据和当前存在的问题，具有实质性内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可能导致居民和社会管理者对政策变化的预期不稳定\",\n          \"reason\": \"合理推理了未明确标准和频率可能带来的影响，支持了主张。\"\n        },\n        \"grounding\": {\n          \"quote\": \"基于初步筛查结果和风险研判\",\n          \"reason\": \"依据材料中的筛查结果和风险研判，没有编造事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"可能导致居民和社会管理者对政策变化的预期不稳定\",\n          \"reason\": \"指出了政策不明确可能带来的负面影响，但未深入讨论其他可能的限制或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"三区管理政策动态调整需明确具体标准和频率\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"三区管理政策的动态调整基于初步筛查结果和风险研判\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E01, PP-OP-030-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"分区调整需基于精准筛查结果\",\n          \"reason\": \"直接回应了分区调整与居民行动关系的核心问题，主张围绕筛查结果的准确性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"全市核酸筛查结果是分区调整的重要依据\",\n          \"reason\": \"明确指出了分区调整的具体依据，具有实质性内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保筛查结果的准确性和及时性是支持分区调整科学性和有效性的前提\",\n          \"reason\": \"合理推理了筛查结果对分区调整的重要性，支持了主张。\"\n        },\n        \"grounding\": {\n          \"quote\": \"全市核酸筛查结果是分区调整的重要依据\",\n          \"reason\": \"依据材料中的筛查结果，没有编造事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保筛查结果的准确性和及时性是支持分区调整科学性和有效性的前提\",\n          \"reason\": \"指出了筛查结果的重要性，但未深入讨论其他可能的限制或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"分区调整需基于精准筛查结果\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"全市核酸筛查结果是分区调整的重要依据\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"三区管理政策保障特殊情况下居民的必要外出权利\",\n          \"reason\": \"直接回应了分区调整与居民行动关系的核心问题，主张围绕居民的必要外出权利。\"\n        },\n        \"specificity\": {\n          \"quote\": \"封控区和管控区内因病就医等确需外出的人员，经社区同意后可以外出\",\n          \"reason\": \"明确指出了政策对特殊情况的具体安排，具有实质性内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"政策在严格防控的同时，考虑到了居民的必要需求\",\n          \"reason\": \"合理推理了政策对居民需求的考虑，支持了主张。\"\n        },\n        \"grounding\": {\n          \"quote\": \"封控区和管控区内因病就医等确需外出的人员，经社区同意后可以外出\",\n          \"reason\": \"依据材料中的政策规定，没有编造事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"政策在严格防控的同时，考虑到了居民的必要需求\",\n          \"reason\": \"指出了政策对居民需求的考虑，同时也提到了严格的防控措施，权衡意识较好。\"\n        },\n        \"clarity\": {\n          \"quote\": \"三区管理政策保障特殊情况下居民的必要外出权利\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"封控区和管控区内因病就医等确需外出的人员，经社区同意后可以外出\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2705,
+    "completion_tokens": 1282,
+    "request_seconds": 44.15946673043072,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

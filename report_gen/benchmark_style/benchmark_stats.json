@@ -1,0 +1,61 @@
+{
+  "source_file": "/mnt/dolphinfs/ssd_pool/docker/user/hadoop-hlsc02-3a/3A/multimodal/xiaozhiyou/report_gen/pengpai_shelun/pengpai_shelun_with_draft.jsonl",
+  "source_count": 1200,
+  "eligible_count": 915,
+  "benchmark_count": 100,
+  "selection_method": "hard quality gates + transparent 0-100 pair score + year quotas + topic-diversity greedy selection",
+  "quality_score": {
+    "min": 86.763,
+    "mean": 91.6,
+    "median": 91.143,
+    "max": 97.705
+  },
+  "content_length": {
+    "min": 902,
+    "mean": 1110.71,
+    "median": 1101.0,
+    "max": 1389
+  },
+  "year_quota": {
+    "2021": 5,
+    "2022": 19,
+    "2023": 21,
+    "2024": 21,
+    "2025": 22,
+    "2026": 12
+  },
+  "theme_target": {
+    "其他公共议题": 16,
+    "医疗健康": 7,
+    "国际与开放": 5,
+    "城市与公共服务": 7,
+    "就业与社会保障": 4,
+    "教育与未成年人": 10,
+    "文化与体育": 4,
+    "法治与治理": 13,
+    "生态与公共安全": 3,
+    "科技与平台": 7,
+    "经济与产业": 24
+  },
+  "selected_years": {
+    "2021": 5,
+    "2022": 19,
+    "2023": 21,
+    "2024": 21,
+    "2025": 22,
+    "2026": 12
+  },
+  "selected_themes": {
+    "其他公共议题": 16,
+    "医疗健康": 7,
+    "国际与开放": 3,
+    "城市与公共服务": 7,
+    "就业与社会保障": 4,
+    "教育与未成年人": 11,
+    "文化与体育": 4,
+    "法治与治理": 13,
+    "生态与公共安全": 3,
+    "科技与平台": 7,
+    "经济与产业": 25
+  }
+}

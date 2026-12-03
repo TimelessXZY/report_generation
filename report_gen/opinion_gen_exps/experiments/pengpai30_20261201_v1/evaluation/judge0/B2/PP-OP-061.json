@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-061",
+  "method": "B2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "f8d089f880b5a313d9c9",
+  "permutation": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立跨部门协调机制，确保审批和监管有效实施",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的具体措施。"
+        },
+        "specificity": {
+          "quote": "建立跨部门协调机制",
+          "reason": "提出了具体的实施机制，明确了责任主体和行动方向。"
+        },
+        "reasoning": {
+          "quote": "需要建立一个跨部门的协调机制",
+          "reason": "合理解释了为什么跨部门协调能够有效实施审批和监管。"
+        },
+        "grounding": {
+          "quote": "中央教育工作领导小组秘书组的通知",
+          "reason": "依据材料中的通知内容，支持了主张的合理性。"
+        },
+        "boundaries": {
+          "quote": "确保审批和监管有效实施",
+          "reason": "提到了实施的具体目标，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "建立跨部门协调机制，确保审批和监管有效实施",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立多层级审批和监督机制，确保社会事务的必要性和实效性",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的具体措施。"
+        },
+        "specificity": {
+          "quote": "建立多层级审批和监督机制",
+          "reason": "提出了具体的实施机制，明确了责任主体和行动方向。"
+        },
+        "reasoning": {
+          "quote": "通过多层级的审批和监督机制，确保进入校园的社会事务真正具有必要性和实效性",
+          "reason": "合理解释了为什么多层级审批和监督能够确保社会事务的必要性和实效性。"
+        },
+        "grounding": {
+          "quote": "《通知》要求建立社会事务进校园审批报备制度",
+          "reason": "依据材料中的通知内容，支持了主张的合理性。"
+        },
+        "boundaries": {
+          "quote": "确保社会事务的必要性和实效性",
+          "reason": "提到了实施的具体目标，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "建立多层级审批和监督机制，确保社会事务的必要性和实效性",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "需要社会各界广泛认同和支持，确保政策有效实施",
+          "reason": "回应了问题中关于减轻教师非教学负担的社会支持方面。"
+        },
+        "specificity": {
+          "quote": "需要社会各界广泛认同和支持",
+          "reason": "提出了社会支持的重要性，但未具体说明如何实现。"
+        },
+        "reasoning": {
+          "quote": "只有当社会普遍认识到教师的非教学负担对教育质量的负面影响，并形成共识，才能有效推动政策的落实",
+          "reason": "合理解释了社会认同对政策实施的重要性。"
+        },
+        "grounding": {
+          "quote": "根据《通知》的要求，规范社会事务进校园不仅是教育系统内部的任务，还需要各地政府和社会各界的共同参与和支持",
+          "reason": "依据材料中的通知内容，支持了主张的合理性。"
+        },
+        "boundaries": {
+          "quote": "需要社会各界广泛认同和支持",
+          "reason": "提到了社会支持的重要性，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "需要社会各界广泛认同和支持，确保政策有效实施",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 2,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "规范社会事务进校园有助于优化教育产业结构",
+          "reason": "偏离了问题中关于减轻教师非教学负担的核心需求。"
+        },
+        "specificity": {
+          "quote": "优化教育产业结构",
+          "reason": "提出了具体的产业影响，但与教师负担的直接关联较弱。"
+        },
+        "reasoning": {
+          "quote": "减少形式主义和不必要的社会事务干扰，使教师能够专注于教学，提高教育质量",
+          "reason": "合理解释了规范社会事务对教育质量的积极影响。"
+        },
+        "grounding": {
+          "quote": "减少形式主义和不必要的社会事务干扰",
+          "reason": "依据材料中的通知内容，支持了主张的部分合理性。"
+        },
+        "boundaries": {
+          "quote": "优化教育产业结构",
+          "reason": "未详细讨论可能的限制或挑战，与教师负担的直接关联较弱。"
+        },
+        "clarity": {
+          "quote": "规范社会事务进校园有助于优化教育产业结构",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立跨部门协调机制，确保审批和监管有效实施\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立跨部门协调机制\",\n          \"reason\": \"提出了具体的实施机制，明确了责任主体和行动方向。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"需要建立一个跨部门的协调机制\",\n          \"reason\": \"合理解释了为什么跨部门协调能够有效实施审批和监管。\"\n        },\n        \"grounding\": {\n          \"quote\": \"中央教育工作领导小组秘书组的通知\",\n          \"reason\": \"依据材料中的通知内容，支持了主张的合理性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保审批和监管有效实施\",\n          \"reason\": \"提到了实施的具体目标，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立跨部门协调机制，确保审批和监管有效实施\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立多层级审批和监督机制，确保社会事务的必要性和实效性\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立多层级审批和监督机制\",\n          \"reason\": \"提出了具体的实施机制，明确了责任主体和行动方向。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过多层级的审批和监督机制，确保进入校园的社会事务真正具有必要性和实效性\",\n          \"reason\": \"合理解释了为什么多层级审批和监督能够确保社会事务的必要性和实效性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《通知》要求建立社会事务进校园审批报备制度\",\n          \"reason\": \"依据材料中的通知内容，支持了主张的合理性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保社会事务的必要性和实效性\",\n          \"reason\": \"提到了实施的具体目标，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立多层级审批和监督机制，确保社会事务的必要性和实效性\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"需要社会各界广泛认同和支持，确保政策有效实施\",\n          \"reason\": \"回应了问题中关于减轻教师非教学负担的社会支持方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"需要社会各界广泛认同和支持\",\n          \"reason\": \"提出了社会支持的重要性，但未具体说明如何实现。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"只有当社会普遍认识到教师的非教学负担对教育质量的负面影响，并形成共识，才能有效推动政策的落实\",\n          \"reason\": \"合理解释了社会认同对政策实施的重要性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《通知》的要求，规范社会事务进校园不仅是教育系统内部的任务，还需要各地政府和社会各界的共同参与和支持\",\n          \"reason\": \"依据材料中的通知内容，支持了主张的合理性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需要社会各界广泛认同和支持\",\n          \"reason\": \"提到了社会支持的重要性，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"需要社会各界广泛认同和支持，确保政策有效实施\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 2,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"规范社会事务进校园有助于优化教育产业结构\",\n          \"reason\": \"偏离了问题中关于减轻教师非教学负担的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化教育产业结构\",\n          \"reason\": \"提出了具体的产业影响，但与教师负担的直接关联较弱。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"减少形式主义和不必要的社会事务干扰，使教师能够专注于教学，提高教育质量\",\n          \"reason\": \"合理解释了规范社会事务对教育质量的积极影响。\"\n        },\n        \"grounding\": {\n          \"quote\": \"减少形式主义和不必要的社会事务干扰\",\n          \"reason\": \"依据材料中的通知内容，支持了主张的部分合理性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化教育产业结构\",\n          \"reason\": \"未详细讨论可能的限制或挑战，与教师负担的直接关联较弱。\"\n        },\n        \"clarity\": {\n          \"quote\": \"规范社会事务进校园有助于优化教育产业结构\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2656,
+    "completion_tokens": 1406,
+    "request_seconds": 43.63927428238094,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

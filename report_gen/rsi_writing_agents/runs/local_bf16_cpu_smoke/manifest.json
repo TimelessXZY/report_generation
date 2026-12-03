@@ -1,0 +1,13 @@
+{
+  "base_model": "/home/admin2024/repos/models/Qwen2.5-7B-Instruct",
+  "adapter": "/home/admin2024/repos/models/Qwen2.5-7B-Instruct-pengpai-lora-v2",
+  "adapter_sha256": "220c0b2097f125532492a6fea32e8de51fdfac35408e17c696fa2bd6aed937cb",
+  "quantization": "none",
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "do_sample": false,
+  "max_input_tokens": 2048,
+  "max_new_tokens": 2048,
+  "torch": "2.5.1",
+  "loaded_seconds": 1.685766760027036
+}

@@ -1,0 +1,7 @@
+num_generations: 5
+num_agents: 5
+num_rounds: 2
+top_k_distant: 2
+embedding_model_name: "sentence-transformers/all-MiniLM-L6-v2"
+save_debate_result: false
+selection_strategy: random

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "100 rows",
+    "349 reference claims",
+    "1015 source quotes",
+    "ID search",
+    "3-reference filter: 51 items",
+    "combined year filter",
+    "empty search result",
+    "expand/collapse all evidence",
+    "full prompt equals source",
+    "390px viewport no document overflow",
+    "no browser JavaScript errors"
+  ]
+}

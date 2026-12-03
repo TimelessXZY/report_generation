@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-008",
+  "method": "B2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "df82b6afe60524341220",
+  "permutation": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "国家应立法规范粮食加工行业，减少过度加工",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "通过全面落实《中华人民共和国反食品浪费法》和制定相关标准",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "可以有效规范粮食加工行业，减少因过度加工导致的粮食损失和营养流失",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "PP-OP-008-E03, PP-OP-008-E04, PP-OP-008-E06",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "减少因过度加工导致的粮食损失和营养流失",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "国家应立法规范粮食加工行业，减少过度加工",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "媒体和公众教育应引导消费者改变饮食习惯",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "通过媒体宣传和公众教育，可以提高消费者的营养意识",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "引导他们选择更健康、更营养的食品，减少对精细加工食品的需求",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "PP-OP-008-E04, PP-OP-008-E05",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "减少对精细加工食品的需求，降低粮食损失",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "媒体和公众教育应引导消费者改变饮食习惯",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "创新食品加工配送模式，减少中间环节损耗",
+          "reason": "明确回答一个相关方面，存在少量偏题或没有充分适配情境。"
+        },
+        "specificity": {
+          "quote": "支持餐饮单位利用中央厨房和加快主食配送中心建设",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "有助于减少中间环节的损耗，提高粮食资源的综合利用效率",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "PP-OP-008-E04",
+          "reason": "基本尊重题设，主要内容有合理依据或明确为推断，仍有小范围过度概括或依据缺口。"
+        },
+        "boundaries": {
+          "quote": "减少中间环节的损耗",
+          "reason": "只说“也有风险”“因地制宜”，未指出具体条件，或仍遗漏重要约束。"
+        },
+        "clarity": {
+          "quote": "创新食品加工配送模式，减少中间环节损耗",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "推广适度加工技术，提高粮食加工转化率",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "推广适度加工技术、升级设备、制定科学加工标准",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "可以提高成品粮出品率和副产品利用率，减少资源浪费",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "PP-OP-008-E03, PP-OP-008-E04",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "减少资源浪费，提升产业链的整体效率",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "推广适度加工技术，提高粮食加工转化率",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"国家应立法规范粮食加工行业，减少过度加工\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过全面落实《中华人民共和国反食品浪费法》和制定相关标准\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以有效规范粮食加工行业，减少因过度加工导致的粮食损失和营养流失\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-008-E03, PP-OP-008-E04, PP-OP-008-E06\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减少因过度加工导致的粮食损失和营养流失\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"国家应立法规范粮食加工行业，减少过度加工\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"媒体和公众教育应引导消费者改变饮食习惯\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过媒体宣传和公众教育，可以提高消费者的营养意识\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"引导他们选择更健康、更营养的食品，减少对精细加工食品的需求\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-008-E04, PP-OP-008-E05\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减少对精细加工食品的需求，降低粮食损失\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"媒体和公众教育应引导消费者改变饮食习惯\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"创新食品加工配送模式，减少中间环节损耗\",\n          \"reason\": \"明确回答一个相关方面，存在少量偏题或没有充分适配情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"支持餐饮单位利用中央厨房和加快主食配送中心建设\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"有助于减少中间环节的损耗，提高粮食资源的综合利用效率\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-008-E04\",\n          \"reason\": \"基本尊重题设，主要内容有合理依据或明确为推断，仍有小范围过度概括或依据缺口。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减少中间环节的损耗\",\n          \"reason\": \"只说“也有风险”“因地制宜”，未指出具体条件，或仍遗漏重要约束。\"\n        },\n        \"clarity\": {\n          \"quote\": \"创新食品加工配送模式，减少中间环节损耗\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"推广适度加工技术，提高粮食加工转化率\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"推广适度加工技术、升级设备、制定科学加工标准\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以提高成品粮出品率和副产品利用率，减少资源浪费\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-008-E03, PP-OP-008-E04\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减少资源浪费，提升产业链的整体效率\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"推广适度加工技术，提高粮食加工转化率\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2824,
+    "completion_tokens": 1586,
+    "request_seconds": 59.496718105860054,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

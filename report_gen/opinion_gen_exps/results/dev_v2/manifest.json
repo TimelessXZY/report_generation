@@ -1,0 +1,43 @@
+{
+  "config": {
+    "experiment": "A",
+    "version": "v2",
+    "model": "/home/admin2024/repos/models/Qwen2.5-7B-Instruct",
+    "seed": 42,
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "final_tokens": 600,
+    "claim_tokens": 160,
+    "review_tokens": 300,
+    "judge_tokens": 160,
+    "self_revision_rounds": 8,
+    "context_limit": 8192,
+    "length_hint": true,
+    "methods": [
+      "B0",
+      "B1",
+      "B2",
+      "Ours"
+    ],
+    "top_k": 20,
+    "repetition_penalty": 1.05
+  },
+  "split": "dev",
+  "ids": [
+    "Dev-1",
+    "Dev-2"
+  ],
+  "methods": [
+    "B0",
+    "B1",
+    "B2",
+    "Ours"
+  ],
+  "code_sha256": {
+    "runners/core.py": "630cd0800e784666bedca6858837d733689832ffe2820c44a0b073b869d68ab2",
+    "runners/prepare.py": "d01b1584a2bca759cee8ad05f8012233725170209fbf6b37af933a77e84fc03e",
+    "runners/run.py": "7f651475e4b85fec83e2741d2940968d176a55b4da2df09e415e348c9fd9d9b2",
+    "runners/service_control.py": "79979a0298f73f8de69aa244470ef15d0a362facad3e55f12501c207ad2e6c9d"
+  },
+  "data_sha256": "62460f20394ebae6c6e2b56b4e7cb75b4e7e15ca8d62ef15edfb7d4b7ebf467e"
+}

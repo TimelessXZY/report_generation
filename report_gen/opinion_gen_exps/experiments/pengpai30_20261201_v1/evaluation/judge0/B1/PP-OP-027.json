@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-027",
+  "method": "B1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "717675d98f8da67b1ee1",
+  "permutation": [
+    3,
+    1,
+    0,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "合理安排检验检查项目提高效率",
+          "reason": "直接回应了问题中关于推广一次挂号多日有效政策时需要考虑的具体问题，即如何提高检验检查效率。"
+        },
+        "specificity": {
+          "quote": "各医疗机构应加强患者流量监测，统筹调配人力资源，实行弹性排班，合理安排各类检验检查项目，提高检验检查效率，尽可能缩短患者等候时间。",
+          "reason": "主张具体，解释了如何通过合理安排检验检查项目来提高效率，与泛泛表态区分开来。"
+        },
+        "reasoning": {
+          "quote": "通过‘智慧医院’‘互联网医院’等信息化平台，探索人工智能分诊，加强‘预约挂号、在线分诊、择时复诊、门诊及住院缴费、查看检查检验报告’等就医环节的信息化支撑。",
+          "reason": "提供了合理的支持链，解释了如何通过信息化手段提高效率，但未展开具体的信息化措施。"
+        },
+        "grounding": {
+          "quote": "根据资料 [PP-OP-027-E05]",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "尽可能缩短患者等候时间",
+          "reason": "指出了提高效率的目标，但未具体说明可能面临的限制或代价。"
+        },
+        "clarity": {
+          "quote": "合理安排检验检查项目提高效率",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强医护人员培训提高诊疗质量",
+          "reason": "直接回应了问题中关于推广一次挂号多日有效政策时需要考虑的具体问题，即如何提高诊疗质量。"
+        },
+        "specificity": {
+          "quote": "各医疗机构应加强对医护人员、导医、助医、志愿者等的全员培训，确保他们了解项目适用对象、内容、免费政策及就诊流程。",
+          "reason": "主张具体，解释了如何通过培训提高诊疗质量，与泛泛表态区分开来。"
+        },
+        "reasoning": {
+          "quote": "培训内容应包括首诊负责制的落实和诊间预约服务的提供，以保障诊疗质量。",
+          "reason": "提供了合理的支持链，解释了如何通过培训保障诊疗质量，但未展开具体的培训内容。"
+        },
+        "grounding": {
+          "quote": "根据资料 [PP-OP-027-E04]",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "确保诊疗的连续性和有效性",
+          "reason": "指出了提高诊疗质量的目标，但未具体说明可能面临的限制或代价。"
+        },
+        "clarity": {
+          "quote": "加强医护人员培训提高诊疗质量",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善信息系统确保政策顺利实施",
+          "reason": "直接回应了问题中关于推广一次挂号多日有效政策时需要考虑的具体问题，即如何确保信息系统支持政策实施。"
+        },
+        "specificity": {
+          "quote": "医疗机构需在5月7日以后完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行。",
+          "reason": "主张具体，解释了如何通过信息系统改造升级来确保政策顺利实施，与泛泛表态区分开来。"
+        },
+        "reasoning": {
+          "quote": "这有助于提高挂号和复诊的效率，确保患者在三日内回（复）诊时能够顺利获取免缴普通门诊诊察费的待遇。",
+          "reason": "提供了合理的支持链，解释了如何通过信息系统改造提高效率，但未展开具体的测试内容。"
+        },
+        "grounding": {
+          "quote": "根据资料 [PP-OP-027-E02]",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "确保系统在高负载情况下仍能稳定运行",
+          "reason": "指出了信息系统稳定性的目标，但未具体说明可能面临的限制或代价。"
+        },
+        "clarity": {
+          "quote": "完善信息系统确保政策顺利实施",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高群众知晓度和政策透明度",
+          "reason": "直接回应了问题中关于推广一次挂号多日有效政策时需要考虑的具体问题，即如何提高群众知晓度和政策透明度。"
+        },
+        "specificity": {
+          "quote": "各地各单位应及时做好政策解读，提高群众知晓度。医疗机构应利用电子显示屏、官方网站、官微等媒体宣传挂号途径和回（复）诊流程。",
+          "reason": "主张具体，解释了如何通过宣传提高群众知晓度和政策透明度，与泛泛表态区分开来。"
+        },
+        "reasoning": {
+          "quote": "告知群众具体的免缴普通门诊诊察费政策，以增强人民群众的就医获得感和政策透明度。",
+          "reason": "提供了合理的支持链，解释了如何通过宣传增强群众获得感，但未展开具体的宣传措施。"
+        },
+        "grounding": {
+          "quote": "根据资料 [PP-OP-027-E06]",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "进一步提高群众的满意度",
+          "reason": "指出了提高群众满意度的目标，但未具体说明可能面临的限制或代价。"
+        },
+        "clarity": {
+          "quote": "提高群众知晓度和政策透明度",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"合理安排检验检查项目提高效率\",\n          \"reason\": \"直接回应了问题中关于推广一次挂号多日有效政策时需要考虑的具体问题，即如何提高检验检查效率。\"\n        },\n        \"specificity\": {\n          \"quote\": \"各医疗机构应加强患者流量监测，统筹调配人力资源，实行弹性排班，合理安排各类检验检查项目，提高检验检查效率，尽可能缩短患者等候时间。\",\n          \"reason\": \"主张具体，解释了如何通过合理安排检验检查项目来提高效率，与泛泛表态区分开来。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过‘智慧医院’‘互联网医院’等信息化平台，探索人工智能分诊，加强‘预约挂号、在线分诊、择时复诊、门诊及住院缴费、查看检查检验报告’等就医环节的信息化支撑。\",\n          \"reason\": \"提供了合理的支持链，解释了如何通过信息化手段提高效率，但未展开具体的信息化措施。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据资料 [PP-OP-027-E05]\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"尽可能缩短患者等候时间\",\n          \"reason\": \"指出了提高效率的目标，但未具体说明可能面临的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"合理安排检验检查项目提高效率\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强医护人员培训提高诊疗质量\",\n          \"reason\": \"直接回应了问题中关于推广一次挂号多日有效政策时需要考虑的具体问题，即如何提高诊疗质量。\"\n        },\n        \"specificity\": {\n          \"quote\": \"各医疗机构应加强对医护人员、导医、助医、志愿者等的全员培训，确保他们了解项目适用对象、内容、免费政策及就诊流程。\",\n          \"reason\": \"主张具体，解释了如何通过培训提高诊疗质量，与泛泛表态区分开来。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"培训内容应包括首诊负责制的落实和诊间预约服务的提供，以保障诊疗质量。\",\n          \"reason\": \"提供了合理的支持链，解释了如何通过培训保障诊疗质量，但未展开具体的培训内容。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据资料 [PP-OP-027-E04]\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保诊疗的连续性和有效性\",\n          \"reason\": \"指出了提高诊疗质量的目标，但未具体说明可能面临的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强医护人员培训提高诊疗质量\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善信息系统确保政策顺利实施\",\n          \"reason\": \"直接回应了问题中关于推广一次挂号多日有效政策时需要考虑的具体问题，即如何确保信息系统支持政策实施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"医疗机构需在5月7日以后完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行。\",\n          \"reason\": \"主张具体，解释了如何通过信息系统改造升级来确保政策顺利实施，与泛泛表态区分开来。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这有助于提高挂号和复诊的效率，确保患者在三日内回（复）诊时能够顺利获取免缴普通门诊诊察费的待遇。\",\n          \"reason\": \"提供了合理的支持链，解释了如何通过信息系统改造提高效率，但未展开具体的测试内容。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据资料 [PP-OP-027-E02]\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保系统在高负载情况下仍能稳定运行\",\n          \"reason\": \"指出了信息系统稳定性的目标，但未具体说明可能面临的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"完善信息系统确保政策顺利实施\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高群众知晓度和政策透明度\",\n          \"reason\": \"直接回应了问题中关于推广一次挂号多日有效政策时需要考虑的具体问题，即如何提高群众知晓度和政策透明度。\"\n        },\n        \"specificity\": {\n          \"quote\": \"各地各单位应及时做好政策解读，提高群众知晓度。医疗机构应利用电子显示屏、官方网站、官微等媒体宣传挂号途径和回（复）诊流程。\",\n          \"reason\": \"主张具体，解释了如何通过宣传提高群众知晓度和政策透明度，与泛泛表态区分开来。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"告知群众具体的免缴普通门诊诊察费政策，以增强人民群众的就医获得感和政策透明度。\",\n          \"reason\": \"提供了合理的支持链，解释了如何通过宣传增强群众获得感，但未展开具体的宣传措施。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据资料 [PP-OP-027-E06]\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"进一步提高群众的满意度\",\n          \"reason\": \"指出了提高群众满意度的目标，但未具体说明可能面临的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"提高群众知晓度和政策透明度\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3030,
+    "completion_tokens": 1712,
+    "request_seconds": 59.409549137577415,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

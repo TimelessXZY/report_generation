@@ -1,0 +1,2091 @@
+[
+  {
+    "method": "P1",
+    "id": "PP-OP-004",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        4.0,
+        4.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        5.0,
+        4.0,
+        5.0
+      ]
+    ],
+    "claim": "小微经营者应根据自身需求选择合适的收款码类型"
+  },
+  {
+    "method": "P1",
+    "id": "PP-OP-010",
+    "opinion_index": 3,
+    "reasons": [
+      "qualification_disagreement"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        5.0
+      ],
+      [
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "消费者应提高警惕，主动维护自身权益"
+  },
+  {
+    "method": "P1",
+    "id": "PP-OP-013",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted",
+      "judge_requests_review"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        2.0,
+        5.0
+      ]
+    ],
+    "claim": "慢行交通是构建多层次客运服务体系的重要组成部分"
+  },
+  {
+    "method": "P1",
+    "id": "PP-OP-051",
+    "opinion_index": 3,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        3.0,
+        4.0,
+        5.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "引导家长理性看待校外培训，营造健康假期氛围"
+  },
+  {
+    "method": "P2",
+    "id": "PP-OP-013",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "慢行交通与公共交通结合，有效解决短途出行问题"
+  },
+  {
+    "method": "P2",
+    "id": "PP-OP-013",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "慢行交通促进交通结构优化，助力碳中和目标"
+  },
+  {
+    "method": "P2",
+    "id": "PP-OP-013",
+    "opinion_index": 3,
+    "reasons": [
+      "dimension_difference_at_least_2",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        5.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "慢行交通增强城市交通系统的安全性和韧性"
+  },
+  {
+    "method": "P2",
+    "id": "PP-OP-015",
+    "opinion_index": 1,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        3.0,
+        3.0,
+        5.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "显著标识与透明度提升公众信任"
+  },
+  {
+    "method": "P2",
+    "id": "PP-OP-064",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "强化数据安全技术措施，确保合法有序流动"
+  },
+  {
+    "method": "P2",
+    "id": "PP-OP-064",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "构建包容性全球治理框架，增强发展中国家参与"
+  },
+  {
+    "method": "P2",
+    "id": "PP-OP-064",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "实施多层次公众参与策略，提升数字素养与安全意识"
+  },
+  {
+    "method": "P2",
+    "id": "PP-OP-084",
+    "opinion_index": 3,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        3.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "建立全民阅读监测评估体系，确保政策效果"
+  },
+  {
+    "method": "P3",
+    "id": "PP-OP-005",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "建立外部监督机制，增强企业信任"
+  },
+  {
+    "method": "P3",
+    "id": "PP-OP-015",
+    "opinion_index": 4,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0
+      ]
+    ],
+    "claim": "建立公众参与和监督机制"
+  },
+  {
+    "method": "P3",
+    "id": "PP-OP-076",
+    "opinion_index": 4,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "提供法律和心理支持，增强员工安全感"
+  },
+  {
+    "method": "P3",
+    "id": "PP-OP-083",
+    "opinion_index": 5,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "推动标准化和自动化，提升整体服务水平"
+  },
+  {
+    "method": "P3",
+    "id": "PP-OP-084",
+    "opinion_index": 4,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "制定具体激励措施，提高全民阅读参与度"
+  },
+  {
+    "method": "P4",
+    "id": "PP-OP-004",
+    "opinion_index": 2,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        5.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "监管政策旨在防范收款码非法使用风险，保护小微经营者利益"
+  },
+  {
+    "method": "P4",
+    "id": "PP-OP-028",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        3.0,
+        3.0,
+        4.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "定向培养教师政策有助于改善欠发达地区师资力量"
+  },
+  {
+    "method": "P4",
+    "id": "PP-OP-028",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "定向培养教师的长期成效依赖于地方政府提供的编制和住房保障支持"
+  },
+  {
+    "method": "P4",
+    "id": "PP-OP-028",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "定向培养教师的持续支持机制是长期成效的关键"
+  },
+  {
+    "method": "P4",
+    "id": "PP-OP-058",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "加强劳动保护和安全培训"
+  },
+  {
+    "method": "P4",
+    "id": "PP-OP-076",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted",
+      "judge_requests_review"
+    ],
+    "scores": [
+      [
+        5.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "严格保护举报人隐私，消除后顾之忧"
+  },
+  {
+    "method": "P4",
+    "id": "PP-OP-076",
+    "opinion_index": 2,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted",
+      "judge_requests_review"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "优化奖励发放流程，提高便捷性和及时性"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-004",
+    "opinion_index": 0,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "小微经营者选择个人收款码受路径依赖影响"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-005",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "强化外部监督，确保执法公正"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-005",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "完善长效法治机制，提高制度刚性"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-008",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "制度约束影响粮食加工标准的实施"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-008",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "数字化管理优化粮食加工产业链"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-008",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "全谷物产业促进粮食加工多元化"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-010",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "现行法律框架对作弊行为的威慑力不足"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-010",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "制度约束限制了市场监管部门的执法力度"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-015",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "外部依赖影响条例的技术实施"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-015",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "不同区域的制度约束影响条例执行"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-018",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        3.0
+      ]
+    ],
+    "claim": "外部依赖性经济结构加剧了国际环境变化的负面影响"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-028",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "定向培养教师的长期成效受限于历史遗留的教育基础设施不足"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-039",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "财产性判项执行情况审查有助于减少社会成本"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-051",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "长期效果受制于社会对教育的路径依赖"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-057",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "基层服务需结合历史社会结构"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-057",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "政策协同性需强化历史制度背景"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-057",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "制度完善需考虑历史路径依赖"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-057",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        5.0,
+        4.0,
+        5.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "claim": "简化审批流程显著提升企业开店便利度"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-058",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "超龄劳动者权益保障制度的弹性安排有限"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-058",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "超龄劳动者权益保障制度受历史路径依赖影响"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-058",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "超龄劳动者权益保障制度将增强劳动力市场的灵活性"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-058",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "超龄劳动者权益保障制度将提升企业的社会责任感"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-060",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        5.0,
+        5.0,
+        4.0,
+        5.0,
+        5.0
+      ],
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "城市政府调控自主权受限于既有制度框架"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-060",
+    "opinion_index": 1,
+    "reasons": [
+      "dimension_difference_at_least_2",
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        5.0,
+        5.0,
+        4.0,
+        5.0,
+        5.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "金融政策调整难以迅速缓解房企资金压力"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-060",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "优化存量房地产项目有助于提高行业整体质量"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-060",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "城中村和危旧房改造计划将带动相关产业链发展"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-067",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "HPV疫苗纳入国家免疫规划面临地区间资源分配不均的挑战"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-067",
+    "opinion_index": 3,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      [
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "HPV疫苗纳入国家免疫规划将促进相关产业链的投资回报"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-076",
+    "opinion_index": 0,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        4.0,
+        2.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "企业内部风险化解制度促进自我监管，减少外部干预"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-079",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "路径依赖影响法律实施效果"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-079",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "法律调整需依赖长期制度框架"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-079",
+    "opinion_index": 2,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0,
+        4.0
+      ],
+      [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "国际经验对治理无序低价竞争的重要性"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-083",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "政策实施效果依赖于地方执行力度"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-083",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "简化录用手续将显著降低企业招聘成本"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-083",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "制度差异和路径依赖影响政策统一实施"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-083",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "提高招聘效率将增强企业竞争力"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-092",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "政府和社会资本合作新机制将显著提升民间投资规模"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-092",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "历史路径依赖影响民间投资的参与度"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-008",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "加强公众营养膳食科普，提供具体措施"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-008",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "建立科学加工标准需强化监督机制"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-008",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "适度加工技术推广需配套经济激励"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-008",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "调控生物质能源加工业，明确经济激励"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-013",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "慢行交通与公共交通融合促进区域交通一体化"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-013",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "慢行交通路权优先需强化交通秩序管理"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-013",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "慢行交通路权优先提升城市交通公平性"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-013",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "慢行交通与公共交通融合发展减少私人交通需求"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-035",
+    "opinion_index": 0,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "就业支持计划可增加居民收入"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-039",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "财产性判项执行情况的审查可能产生激励效应"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-079",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "法律应完善举报人的权利保障措施"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-079",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "法律应明确平台经营者处理举报的法律责任"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-079",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "法律应明确监督检查部门的执法时限和程序"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-079",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "法律应防止大型企业滥用优势地位"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-083",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "整合录用手续理论上降低企业成本"
+  }
+]

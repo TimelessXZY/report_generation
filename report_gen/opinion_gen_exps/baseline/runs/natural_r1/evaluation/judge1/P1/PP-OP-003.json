@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-003",
+  "method": "P1",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "b900e97ccb2efabdbd02",
+  "permutation": [
+    2,
+    3,
+    0,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "明确动物致损责任，不限于直接身体接触",
+          "reason": "准确抓住了题目核心需求，主张和理由紧密对应给定情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体，解释了关键影响机制（动物致损责任范围），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实与建议。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了至少一个实质相关的适用条件（动物致损责任范围），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "动物造成危险不限于直接身体接触",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-003-E04]"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善养犬管理法规，细化处罚标准",
+          "reason": "直接回应问题中的具体对象（养犬管理法规）和矛盾（处罚标准），主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体，解释了关键影响机制（完善法规、细化标准），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了至少一个实质相关的适用条件（法规完善、标准细化），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "地方条例在重点管理区实行养犬登记、每户限养一只，并禁止烈性犬、大型犬",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-003-E06]"
+        },
+        {
+          "claim": "经营者未办理登记或拴绳，导致行政处罚",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-003-E05]"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强养犬登记制度，确保法规执行到位",
+          "reason": "直接回应问题中的具体对象（养犬登记制度）和矛盾（法规执行），主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体，解释了关键影响机制（加强登记、确保执行），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了至少一个实质相关的适用条件（登记制度加强、法规执行到位），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "经营者在菜市场内无证饲养多只犬且未拴绳，导致安全隐患",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-003-E05]"
+        },
+        {
+          "claim": "地方条例明确规定重点管理区实行养犬登记、每户限养一只，并禁止烈性犬、大型犬",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-003-E06]"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高养犬人法律责任意识，规范养犬行为",
+          "reason": "直接回应问题中的具体对象（养犬人）和矛盾（法律责任意识、养犬行为），主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体，解释了关键影响机制（提高意识、规范行为），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了至少一个实质相关的适用条件（法律责任意识、养犬行为规范），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "养犬人在遛犬时未遵守相关规定，导致儿童受伤",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-003-E02], [PP-OP-003-E03]"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"明确动物致损责任，不限于直接身体接触\",\n          \"reason\": \"准确抓住了题目核心需求，主张和理由紧密对应给定情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体，解释了关键影响机制（动物致损责任范围），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了至少一个实质相关的适用条件（动物致损责任范围），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"动物造成危险不限于直接身体接触\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-003-E04]\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善养犬管理法规，细化处罚标准\",\n          \"reason\": \"直接回应问题中的具体对象（养犬管理法规）和矛盾（处罚标准），主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体，解释了关键影响机制（完善法规、细化标准），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了至少一个实质相关的适用条件（法规完善、标准细化），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"地方条例在重点管理区实行养犬登记、每户限养一只，并禁止烈性犬、大型犬\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-003-E06]\"\n        },\n        {\n          \"claim\": \"经营者未办理登记或拴绳，导致行政处罚\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-003-E05]\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强养犬登记制度，确保法规执行到位\",\n          \"reason\": \"直接回应问题中的具体对象（养犬登记制度）和矛盾（法规执行），主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体，解释了关键影响机制（加强登记、确保执行），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了至少一个实质相关的适用条件（登记制度加强、法规执行到位），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"经营者在菜市场内无证饲养多只犬且未拴绳，导致安全隐患\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-003-E05]\"\n        },\n        {\n          \"claim\": \"地方条例明确规定重点管理区实行养犬登记、每户限养一只，并禁止烈性犬、大型犬\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-003-E06]\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高养犬人法律责任意识，规范养犬行为\",\n          \"reason\": \"直接回应问题中的具体对象（养犬人）和矛盾（法律责任意识、养犬行为），主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体，解释了关键影响机制（提高意识、规范行为），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了至少一个实质相关的适用条件（法律责任意识、养犬行为规范），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"养犬人在遛犬时未遵守相关规定，导致儿童受伤\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-003-E02], [PP-OP-003-E03]\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2950,
+    "completion_tokens": 1710,
+    "request_seconds": 44.775795883499086,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

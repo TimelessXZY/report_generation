@@ -1,0 +1,117 @@
+{
+  "id": "PP-OP-076",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "c7459c5a35d4461cad42",
+  "permutation": [
+    0,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制度约束影响举报积极性",
+          "reason": "直接回应了题目中关于如何让知情员工愿意发声的问题，讨论了制度执行中的具体问题。"
+        },
+        "specificity": {
+          "quote": "经济欠发达地区的市场监督管理部门可能因资金和技术支持不足，导致对内部举报人的保护措施和奖励标准的执行力度较弱。",
+          "reason": "提供了具体的对象和影响机制，说明了资源分配差异如何影响举报积极性。"
+        },
+        "reasoning": {
+          "quote": "这些地区可能缺乏足够的资源来实施有效的保护措施，从而影响举报人的信任度和举报积极性。",
+          "reason": "推理环节完整，解释了资源不足如何导致保护措施不力，进而影响举报积极性。"
+        },
+        "grounding": {
+          "quote": "例如，经济欠发达地区的市场监督管理部门可能因资金和技术支持不足",
+          "reason": "依据材料中的保护措施和奖励标准，但具体地区差异未在材料中提及，属于合理推断。"
+        },
+        "boundaries": {
+          "quote": "食品安全内部举报奖励制度的效果在不同地区会因资源分配的差异而有所不同。",
+          "reason": "指出了制度效果的地区差异，但未深入讨论其他可能的影响因素。"
+        },
+        "clarity": {
+          "quote": "制度约束影响举报积极性",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "经济欠发达地区的市场监督管理部门可能因资金和技术支持不足",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 2,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "企业内部化解制度促进自我监管，提升行业标准",
+          "reason": "讨论了企业内部制度对举报意愿的间接影响，但未直接回答如何让员工愿意发声的问题。"
+        },
+        "specificity": {
+          "quote": "企业建立食品质量安全风险内部化解制度，鼓励内部人员主动发现和反映风险隐患，并对查证属实的问题及时整改。",
+          "reason": "明确了企业内部制度的具体内容和目标，但未具体说明如何促进员工举报。"
+        },
+        "reasoning": {
+          "quote": "这将促进企业的自我监管，提升行业整体标准，增强投资者对食品产业的信心。",
+          "reason": "提供了合理的支持链，但未充分解释如何直接提升员工举报意愿。"
+        },
+        "grounding": {
+          "quote": "企业建立食品质量安全风险内部化解制度",
+          "reason": "依据材料中的企业内部制度，但具体措施的有效性未在材料中提及，属于合理推断。"
+        },
+        "boundaries": {
+          "quote": "然而，企业内部化解制度可能存在的执行不力、流于形式等问题也需要关注",
+          "reason": "指出了制度可能存在的问题，但未深入讨论具体条件或限制。"
+        },
+        "clarity": {
+          "quote": "企业内部化解制度促进自我监管，提升行业标准",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "企业建立食品质量安全风险内部化解制度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E06"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制度约束影响举报积极性\",\n          \"reason\": \"直接回应了题目中关于如何让知情员工愿意发声的问题，讨论了制度执行中的具体问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"经济欠发达地区的市场监督管理部门可能因资金和技术支持不足，导致对内部举报人的保护措施和奖励标准的执行力度较弱。\",\n          \"reason\": \"提供了具体的对象和影响机制，说明了资源分配差异如何影响举报积极性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些地区可能缺乏足够的资源来实施有效的保护措施，从而影响举报人的信任度和举报积极性。\",\n          \"reason\": \"推理环节完整，解释了资源不足如何导致保护措施不力，进而影响举报积极性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"例如，经济欠发达地区的市场监督管理部门可能因资金和技术支持不足\",\n          \"reason\": \"依据材料中的保护措施和奖励标准，但具体地区差异未在材料中提及，属于合理推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"食品安全内部举报奖励制度的效果在不同地区会因资源分配的差异而有所不同。\",\n          \"reason\": \"指出了制度效果的地区差异，但未深入讨论其他可能的影响因素。\"\n        },\n        \"clarity\": {\n          \"quote\": \"制度约束影响举报积极性\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"经济欠发达地区的市场监督管理部门可能因资金和技术支持不足\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 2,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"企业内部化解制度促进自我监管，提升行业标准\",\n          \"reason\": \"讨论了企业内部制度对举报意愿的间接影响，但未直接回答如何让员工愿意发声的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"企业建立食品质量安全风险内部化解制度，鼓励内部人员主动发现和反映风险隐患，并对查证属实的问题及时整改。\",\n          \"reason\": \"明确了企业内部制度的具体内容和目标，但未具体说明如何促进员工举报。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将促进企业的自我监管，提升行业整体标准，增强投资者对食品产业的信心。\",\n          \"reason\": \"提供了合理的支持链，但未充分解释如何直接提升员工举报意愿。\"\n        },\n        \"grounding\": {\n          \"quote\": \"企业建立食品质量安全风险内部化解制度\",\n          \"reason\": \"依据材料中的企业内部制度，但具体措施的有效性未在材料中提及，属于合理推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，企业内部化解制度可能存在的执行不力、流于形式等问题也需要关注\",\n          \"reason\": \"指出了制度可能存在的问题，但未深入讨论具体条件或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"企业内部化解制度促进自我监管，提升行业标准\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"企业建立食品质量安全风险内部化解制度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E06\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2810,
+    "completion_tokens": 919,
+    "request_seconds": 37.836082140915096,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

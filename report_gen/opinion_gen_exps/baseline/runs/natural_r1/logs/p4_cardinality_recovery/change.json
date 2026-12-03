@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-01T13:36:59+0800",
+  "reason": "One P4 single-opinion revision returned two related opinions. Allow one recorded stage cardinality repair, retaining original response. Not quality-based selection.",
+  "applies_to": "all P4 single-opinion writing and revision stages",
+  "extra_calls_charged": true,
+  "prior_successful_outputs_unchanged": true,
+  "external_quality_scores_inspected": false
+}

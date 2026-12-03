@@ -1,0 +1,7 @@
+{
+  "source_id": "d7e680577e4f4095",
+  "requested_url": "https://fms.mofcom.gov.cn/zcfg/art/2025/art_50157c02dc6e4d30bef19cf93a3adc05.html",
+  "fetched_at": "2026-11-30T21:01:23+0800",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='fms.mofcom.gov.cn', port=443): Max retries exceeded with url: /zcfg/art/2025/art_50157c02dc6e4d30bef19cf93a3adc05.html (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))"
+}

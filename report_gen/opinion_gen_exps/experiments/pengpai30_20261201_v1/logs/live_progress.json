@@ -1,0 +1,77 @@
+{
+  "time": "2026-12-01 03:45:43 +0800",
+  "rows": [
+    {
+      "method": "Ours_native",
+      "generation": {
+        "ok": 30
+      },
+      "judges": [
+        {
+          "ok": 30
+        },
+        {
+          "ok": 30
+        }
+      ]
+    },
+    {
+      "method": "B0",
+      "generation": {
+        "ok": 30
+      },
+      "judges": [
+        {
+          "ok": 30
+        },
+        {
+          "ok": 30
+        }
+      ]
+    },
+    {
+      "method": "B1",
+      "generation": {
+        "ok": 30
+      },
+      "judges": [
+        {
+          "ok": 30
+        },
+        {
+          "ok": 30
+        }
+      ]
+    },
+    {
+      "method": "B2",
+      "generation": {
+        "ok": 30
+      },
+      "judges": [
+        {
+          "ok": 30
+        },
+        {
+          "ok": 30
+        }
+      ]
+    },
+    {
+      "method": "Ours_v2",
+      "generation": {
+        "ok": 30
+      },
+      "judges": [
+        {
+          "ok": 30
+        },
+        {
+          "ok": 30
+        }
+      ]
+    }
+  ],
+  "packets_complete": 450,
+  "expected": 450
+}

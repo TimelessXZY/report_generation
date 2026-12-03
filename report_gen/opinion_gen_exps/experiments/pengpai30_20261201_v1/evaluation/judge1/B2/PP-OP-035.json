@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-035",
+  "method": "B2",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "f81d68f3450fdd2d8641",
+  "permutation": [
+    0,
+    3,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善社会保障体系，提高居民消费信心",
+          "reason": "直接回应了提振消费的核心需求，通过社会保障体系与消费信心的关联，紧密对应题目情境。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确指出了通过提高基础养老金和医保补助等具体措施来完善社会保障体系，并解释了其对消费能力和意愿的影响。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了社会保障如何减轻不确定性、增强信心，并支持了消费能力和意愿的提升，推理链基本完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E03中提到的提高基础养老金和医保补助等政策，支持了观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了社会保障对消费的积极影响，但未明确讨论可能存在的财政压力或实施条件等边界问题。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "提高居民基础养老金和医保财政补助",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "发展入境消费，优化国际旅游和购物环境",
+          "reason": "直接回应了题目中关于提振消费的需求，聚焦于入境消费这一具体方面。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体提出了扩大免签国家范围、推出优质旅游线路和服务等措施，明确了优化国际旅游和购物环境的内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了优化政策如何提高境外旅客的便利性和吸引力，从而增加入境消费，推理合理。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E04中提到的扩大免签国家范围、优化入境免签政策等措施，支持了观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "讨论了入境消费的优化措施，但未明确提及可能面临的国际政治经济风险或国内配套服务能力的限制。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "有序扩大单方面免签国家范围，优化入境免签政策",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化消费环境，提升消费者信心",
+          "reason": "直接回应了题目中关于提振消费的需求，聚焦于消费环境这一具体方面。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体提出了实施优化消费环境三年行动、完善质量标准、信用约束等措施，明确了优化消费环境的内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了通过优化消费环境如何提升消费者信心和满意度，推理合理。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E05中提到的实施优化消费环境三年行动、完善质量标准等措施，支持了观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "讨论了优化消费环境的措施，但未明确提及可能面临的监管成本或企业合规压力等边界问题。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "实施优化消费环境三年行动，完善质量标准、信用约束等措施",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "促进就业和提高居民收入，增强消费能力",
+          "reason": "直接回应了题目中关于提振消费的需求，聚焦于就业和收入这一核心方面。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体提出了实施就业支持计划、失业保险稳岗返还政策、专项技能培训行动等措施，明确了促进就业和提高收入的内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了通过促进就业和收入增长如何增强消费能力，推理合理。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E01和E02中提到的就业支持计划、失业保险稳岗返还政策等措施，支持了观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "讨论了促进就业和收入增长的政策，但未明确提及可能面临的财政压力或产业结构调整的挑战等边界问题。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，主张和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "实施重点领域和重点群体的就业支持计划，失业保险稳岗返还政策",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E01"
+        },
+        {
+          "claim": "盘活农户合法住房，促进农民增收",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E02"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善社会保障体系，提高居民消费信心\",\n          \"reason\": \"直接回应了提振消费的核心需求，通过社会保障体系与消费信心的关联，紧密对应题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出了通过提高基础养老金和医保补助等具体措施来完善社会保障体系，并解释了其对消费能力和意愿的影响。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了社会保障如何减轻不确定性、增强信心，并支持了消费能力和意愿的提升，推理链基本完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E03中提到的提高基础养老金和医保补助等政策，支持了观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了社会保障对消费的积极影响，但未明确讨论可能存在的财政压力或实施条件等边界问题。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"提高居民基础养老金和医保财政补助\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"发展入境消费，优化国际旅游和购物环境\",\n          \"reason\": \"直接回应了题目中关于提振消费的需求，聚焦于入境消费这一具体方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体提出了扩大免签国家范围、推出优质旅游线路和服务等措施，明确了优化国际旅游和购物环境的内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了优化政策如何提高境外旅客的便利性和吸引力，从而增加入境消费，推理合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E04中提到的扩大免签国家范围、优化入境免签政策等措施，支持了观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"讨论了入境消费的优化措施，但未明确提及可能面临的国际政治经济风险或国内配套服务能力的限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"有序扩大单方面免签国家范围，优化入境免签政策\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化消费环境，提升消费者信心\",\n          \"reason\": \"直接回应了题目中关于提振消费的需求，聚焦于消费环境这一具体方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体提出了实施优化消费环境三年行动、完善质量标准、信用约束等措施，明确了优化消费环境的内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了通过优化消费环境如何提升消费者信心和满意度，推理合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E05中提到的实施优化消费环境三年行动、完善质量标准等措施，支持了观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"讨论了优化消费环境的措施，但未明确提及可能面临的监管成本或企业合规压力等边界问题。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"实施优化消费环境三年行动，完善质量标准、信用约束等措施\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"促进就业和提高居民收入，增强消费能力\",\n          \"reason\": \"直接回应了题目中关于提振消费的需求，聚焦于就业和收入这一核心方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体提出了实施就业支持计划、失业保险稳岗返还政策、专项技能培训行动等措施，明确了促进就业和提高收入的内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了通过促进就业和收入增长如何增强消费能力，推理合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E01和E02中提到的就业支持计划、失业保险稳岗返还政策等措施，支持了观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"讨论了促进就业和收入增长的政策，但未明确提及可能面临的财政压力或产业结构调整的挑战等边界问题。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，主张和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"实施重点领域和重点群体的就业支持计划，失业保险稳岗返还政策\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E01\"\n        },\n        {\n          \"claim\": \"盘活农户合法住房，促进农民增收\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E02\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2946,
+    "completion_tokens": 1612,
+    "request_seconds": 36.51628962624818,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

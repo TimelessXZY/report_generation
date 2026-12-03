@@ -1,0 +1,86 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [
+          "全文覆盖了草稿所有section的核心事实、关系与行动方向"
+        ],
+        "reason": "各章节核心事实、问题分析、政策、建议和展望均被保留并整合，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [
+          "所有具体数字、案例、政策名称和会议日期均与草稿一致"
+        ],
+        "reason": "所有具体事实均严格源自草稿，未发现任何未授权的细节或幻觉。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以具体事件起笔，首段末句点明问题实质"
+        ],
+        "reason": "开篇具体，前20%清晰建立‘管理漏洞与违规风险’的核心判断，聚焦有力。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "事件引入→问题分析→智能监管作用→深化（程序意识）→建议/收束"
+        ],
+        "reason": "层层推进，事实与判断交替，从个案自然上升到制度监管层面，结构完整。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "分析异常记录不能归因于差错，并解释智能监管如何压缩违规空间"
+        ],
+        "reason": "深入分析问题本质、监管机制价值与边界，证据有效支持推导。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、有立场但克制，如‘医保基金不是唐僧肉’等比喻适度"
+        ],
+        "reason": "新闻评论语体鲜明，句式有节奏，无公文腔或口号，符合澎湃风格。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [
+          "全文保持第三人称、理性分析视角，语体与立场协调统一"
+        ],
+        "reason": "从开头到结尾的语体、视角、力度和节奏高度协调，无跳跃。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "末段以‘守护看病钱救命钱’收束，并明确监管方向和制度价值"
+        ],
+        "reason": "在论证基础上推进，以明确主体和公共价值克制收束，有力且不空泛。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [
+          "标题正文完整，用词准确，句法自然流畅，衔接顺畅"
+        ],
+        "reason": "表达精炼准确，成文质量高，无格式或语病问题。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，论证深刻结构清晰，语言精准符合澎湃社论语体，是一篇几乎无缺陷的优秀生成结果。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_060"
+}

@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-077",
+  "method": "P3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "75e5f28ed9ebfefc3476",
+  "permutation": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立多部门联合监管机制",
+          "reason": "直接回应了问题中关于如何应对新型成瘾物质伪装成日常产品的挑战，主张紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "需要建立多部门联合监管机制，包括公安、市场监管、教育等部门",
+          "reason": "明确提出了具体的监管部门和措施，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "典型案例表明，新型成瘾物质如笑气被包装成日常产品，增加了监管难度。因此，需要建立多部门联合监管机制",
+          "reason": "理由合理支持结论，解释了为什么需要多部门联合监管。"
+        },
+        "grounding": {
+          "quote": "[PP-OP-077-E05]",
+          "reason": "依据材料中的案例支持主张，使用准确。"
+        },
+        "boundaries": {
+          "quote": "确保只有合法持证企业才能销售这些物质，减少未成年人受到侵害的风险",
+          "reason": "指出了监管的目标和限制，但未详细讨论实施中的具体挑战。"
+        },
+        "clarity": {
+          "quote": "建立多部门联合监管机制，包括公安、市场监管、教育等部门，共同加强对这些产品的市场监督和执法力度",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制定详细的公众教育计划",
+          "reason": "直接回应了问题中关于如何减少未成年人受到新型成瘾物质侵害的需求。"
+        },
+        "specificity": {
+          "quote": "具体措施包括制作教育视频、发放宣传手册、定期举办讲座",
+          "reason": "提出了具体的教育措施，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "案例中提到，部分未成年人因猎奇心理受到新型成瘾物质的侵害。因此，禁毒工作应通过学校、社区和媒体等渠道，开展针对性的公众教育和宣传",
+          "reason": "理由合理支持结论，解释了为什么需要公众教育。"
+        },
+        "grounding": {
+          "quote": "[PP-OP-077-E05]",
+          "reason": "依据材料中的案例支持主张，使用准确。"
+        },
+        "boundaries": {
+          "quote": "特别是加强对未成年人及其家长的教育，提高他们对这些物质危害的认识",
+          "reason": "指出了教育的目标群体，但未详细讨论实施中的具体挑战。"
+        },
+        "clarity": {
+          "quote": "禁毒工作应通过学校、社区和媒体等渠道，开展针对性的公众教育和宣传",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "实施具体的技术监控措施",
+          "reason": "直接回应了问题中关于如何应对新型成瘾物质伪装成日常产品的挑战，主张紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "建议建立一个全国性的成瘾物质监测系统，整合公安、市场监管、医疗等多部门的数据，利用大数据分析和人工智能技术",
+          "reason": "明确提出了具体的技术措施，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "新型成瘾物质如笑气和含依托咪酯成分的电子烟，往往通过伪装成日常产品的方式进入市场，给监管带来了巨大挑战。建议建立一个全国性的成瘾物质监测系统",
+          "reason": "理由合理支持结论，解释了为什么需要技术监控。"
+        },
+        "grounding": {
+          "quote": "[PP-OP-077-E02, PP-OP-077-E05]",
+          "reason": "依据材料中的案例支持主张，使用准确。"
+        },
+        "boundaries": {
+          "quote": "实时监控和预警新型成瘾物质的非法销售行为",
+          "reason": "指出了监控的目标，但未详细讨论实施中的具体挑战。"
+        },
+        "clarity": {
+          "quote": "建议建立一个全国性的成瘾物质监测系统，整合公安、市场监管、医疗等多部门的数据",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立成瘾物质快速反应和法律评估团队",
+          "reason": "直接回应了问题中关于如何应对新型成瘾物质伪装成日常产品的挑战，主张紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "禁毒工作应建立一个快速反应和法律评估团队，一旦发现新型成瘾物质，立即进行法律评估和市场监督",
+          "reason": "明确提出了具体的团队职能和措施，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "新型成瘾物质不断涌现，如笑气和含依托咪酯成分的电子烟，这些物质往往以日常产品的形式出现，增加了识别和监管的难度。因此，禁毒工作应建立一个快速反应和法律评估团队",
+          "reason": "理由合理支持结论，解释了为什么需要快速反应团队。"
+        },
+        "grounding": {
+          "quote": "[PP-OP-077-E02, PP-OP-077-E05]",
+          "reason": "依据材料中的案例支持主张，使用准确。"
+        },
+        "boundaries": {
+          "quote": "确保及时采取有效措施，防止其扩散和滥用",
+          "reason": "指出了团队的目标，但未详细讨论实施中的具体挑战。"
+        },
+        "clarity": {
+          "quote": "禁毒工作应建立一个快速反应和法律评估团队，一旦发现新型成瘾物质，立即进行法律评估和市场监督",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立多部门联合监管机制\",\n          \"reason\": \"直接回应了问题中关于如何应对新型成瘾物质伪装成日常产品的挑战，主张紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"需要建立多部门联合监管机制，包括公安、市场监管、教育等部门\",\n          \"reason\": \"明确提出了具体的监管部门和措施，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例表明，新型成瘾物质如笑气被包装成日常产品，增加了监管难度。因此，需要建立多部门联合监管机制\",\n          \"reason\": \"理由合理支持结论，解释了为什么需要多部门联合监管。\"\n        },\n        \"grounding\": {\n          \"quote\": \"[PP-OP-077-E05]\",\n          \"reason\": \"依据材料中的案例支持主张，使用准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保只有合法持证企业才能销售这些物质，减少未成年人受到侵害的风险\",\n          \"reason\": \"指出了监管的目标和限制，但未详细讨论实施中的具体挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立多部门联合监管机制，包括公安、市场监管、教育等部门，共同加强对这些产品的市场监督和执法力度\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制定详细的公众教育计划\",\n          \"reason\": \"直接回应了问题中关于如何减少未成年人受到新型成瘾物质侵害的需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体措施包括制作教育视频、发放宣传手册、定期举办讲座\",\n          \"reason\": \"提出了具体的教育措施，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"案例中提到，部分未成年人因猎奇心理受到新型成瘾物质的侵害。因此，禁毒工作应通过学校、社区和媒体等渠道，开展针对性的公众教育和宣传\",\n          \"reason\": \"理由合理支持结论，解释了为什么需要公众教育。\"\n        },\n        \"grounding\": {\n          \"quote\": \"[PP-OP-077-E05]\",\n          \"reason\": \"依据材料中的案例支持主张，使用准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"特别是加强对未成年人及其家长的教育，提高他们对这些物质危害的认识\",\n          \"reason\": \"指出了教育的目标群体，但未详细讨论实施中的具体挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"禁毒工作应通过学校、社区和媒体等渠道，开展针对性的公众教育和宣传\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"实施具体的技术监控措施\",\n          \"reason\": \"直接回应了问题中关于如何应对新型成瘾物质伪装成日常产品的挑战，主张紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议建立一个全国性的成瘾物质监测系统，整合公安、市场监管、医疗等多部门的数据，利用大数据分析和人工智能技术\",\n          \"reason\": \"明确提出了具体的技术措施，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"新型成瘾物质如笑气和含依托咪酯成分的电子烟，往往通过伪装成日常产品的方式进入市场，给监管带来了巨大挑战。建议建立一个全国性的成瘾物质监测系统\",\n          \"reason\": \"理由合理支持结论，解释了为什么需要技术监控。\"\n        },\n        \"grounding\": {\n          \"quote\": \"[PP-OP-077-E02, PP-OP-077-E05]\",\n          \"reason\": \"依据材料中的案例支持主张，使用准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"实时监控和预警新型成瘾物质的非法销售行为\",\n          \"reason\": \"指出了监控的目标，但未详细讨论实施中的具体挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建议建立一个全国性的成瘾物质监测系统，整合公安、市场监管、医疗等多部门的数据\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立成瘾物质快速反应和法律评估团队\",\n          \"reason\": \"直接回应了问题中关于如何应对新型成瘾物质伪装成日常产品的挑战，主张紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"禁毒工作应建立一个快速反应和法律评估团队，一旦发现新型成瘾物质，立即进行法律评估和市场监督\",\n          \"reason\": \"明确提出了具体的团队职能和措施，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"新型成瘾物质不断涌现，如笑气和含依托咪酯成分的电子烟，这些物质往往以日常产品的形式出现，增加了识别和监管的难度。因此，禁毒工作应建立一个快速反应和法律评估团队\",\n          \"reason\": \"理由合理支持结论，解释了为什么需要快速反应团队。\"\n        },\n        \"grounding\": {\n          \"quote\": \"[PP-OP-077-E02, PP-OP-077-E05]\",\n          \"reason\": \"依据材料中的案例支持主张，使用准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保及时采取有效措施，防止其扩散和滥用\",\n          \"reason\": \"指出了团队的目标，但未详细讨论实施中的具体挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"禁毒工作应建立一个快速反应和法律评估团队，一旦发现新型成瘾物质，立即进行法律评估和市场监督\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2741,
+    "completion_tokens": 1608,
+    "request_seconds": 53.87370807956904,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

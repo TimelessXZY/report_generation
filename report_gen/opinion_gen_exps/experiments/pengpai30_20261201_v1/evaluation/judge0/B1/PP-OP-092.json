@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-092",
+  "method": "B1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "9526616d10d87a71fc59",
+  "permutation": [
+    3,
+    0,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "国家发改委制定具体行动方案，推动政策落地见效",
+          "reason": "直接回应了如何将支持民营经济的政策落实到企业的问题，紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "具体行动方案将包括强化项目和资金监管、推动配套政策出台实施等措施",
+          "reason": "提供了具体的措施和安排，能够与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "国家发改委正在会同有关方面，抓紧制定具体行动方案，以改革办法和市场化举措，统筹硬投资和软制度建设，推动政策落地见效。",
+          "reason": "推理环节完整，理由足以支持结论，但未展开所有关键环节。"
+        },
+        "grounding": {
+          "quote": "国家发改委正在会同有关方面，抓紧制定具体行动方案",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "此外，国家发改委还将解决全国统一大市场建设中的突出问题",
+          "reason": "指出了实质相关的适用条件和限制，但未充分讨论权衡。"
+        },
+        "clarity": {
+          "quote": "国家发改委制定具体行动方案，推动政策落地见效",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府增加投资规模，引导金融机构支持民间投资",
+          "reason": "回应了问题中的具体对象，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "今年中央预算内投资和新增地方政府专项债券规模都比去年有所增加",
+          "reason": "明确说明了具体内容点，但未详细解释影响机制。"
+        },
+        "reasoning": {
+          "quote": "政府将通过增加中央预算内投资和地方政府专项债券规模，以及发挥投贷联动机制作用，来引导金融机构支持民间投资",
+          "reason": "有一条合理的支持链，但未展开所有关键环节。"
+        },
+        "grounding": {
+          "quote": "根据《政府工作报告》和计划报告",
+          "reason": "与背景一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "这些措施不仅增加了政府投资规模，也为民间投资提供了更多机会和支持",
+          "reason": "遗漏了重要约束和权衡，如可能的风险和代价。"
+        },
+        "clarity": {
+          "quote": "政府增加投资规模，引导金融机构支持民间投资",
+          "reason": "表达清楚、结构紧凑，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化投资方向和要素配置，提高民营企业投资效益",
+          "reason": "直接回应了如何提高民营企业投资效益的问题，紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "用地、用能等要素将优先支持符合国家发展战略、具有较高经济效益和社会效益的优质项目",
+          "reason": "提供了具体的标准和机制，能够与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持力度",
+          "reason": "推理环节完整，理由足以支持结论，但未展开所有关键环节。"
+        },
+        "grounding": {
+          "quote": "政府将确保投资方向更加精准",
+          "reason": "与背景一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "这些措施将为民营企业创造更好的投资环境，提高其投资效益，降低投资成本",
+          "reason": "指出了实质相关的适用条件，但未充分讨论权衡。"
+        },
+        "clarity": {
+          "quote": "优化投资方向和要素配置，提高民营企业投资效益",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "实施新机制，鼓励民营企业参与国家重大工程项目",
+          "reason": "准确抓住了该题核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "政府将持续向民间资本推介优质项目，用好全国融资信用服务平台，加强重点项目融资和要素保障",
+          "reason": "提供了具体的措施和安排，能够与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "政府将通过实施新的政府和社会资本合作机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设",
+          "reason": "推理环节完整，理由足以支持结论，但未展开所有关键环节。"
+        },
+        "grounding": {
+          "quote": "政府将通过实施新的政府和社会资本合作机制",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "这些措施旨在为民营企业提供更多的参与机会，增强其在国家重大工程项目中的作用",
+          "reason": "指出了实质相关的适用条件，但未充分讨论权衡。"
+        },
+        "clarity": {
+          "quote": "实施新机制，鼓励民营企业参与国家重大工程项目",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"国家发改委制定具体行动方案，推动政策落地见效\",\n          \"reason\": \"直接回应了如何将支持民营经济的政策落实到企业的问题，紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体行动方案将包括强化项目和资金监管、推动配套政策出台实施等措施\",\n          \"reason\": \"提供了具体的措施和安排，能够与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"国家发改委正在会同有关方面，抓紧制定具体行动方案，以改革办法和市场化举措，统筹硬投资和软制度建设，推动政策落地见效。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开所有关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国家发改委正在会同有关方面，抓紧制定具体行动方案\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"此外，国家发改委还将解决全国统一大市场建设中的突出问题\",\n          \"reason\": \"指出了实质相关的适用条件和限制，但未充分讨论权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"国家发改委制定具体行动方案，推动政策落地见效\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府增加投资规模，引导金融机构支持民间投资\",\n          \"reason\": \"回应了问题中的具体对象，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"今年中央预算内投资和新增地方政府专项债券规模都比去年有所增加\",\n          \"reason\": \"明确说明了具体内容点，但未详细解释影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"政府将通过增加中央预算内投资和地方政府专项债券规模，以及发挥投贷联动机制作用，来引导金融机构支持民间投资\",\n          \"reason\": \"有一条合理的支持链，但未展开所有关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《政府工作报告》和计划报告\",\n          \"reason\": \"与背景一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些措施不仅增加了政府投资规模，也为民间投资提供了更多机会和支持\",\n          \"reason\": \"遗漏了重要约束和权衡，如可能的风险和代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府增加投资规模，引导金融机构支持民间投资\",\n          \"reason\": \"表达清楚、结构紧凑，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化投资方向和要素配置，提高民营企业投资效益\",\n          \"reason\": \"直接回应了如何提高民营企业投资效益的问题，紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"用地、用能等要素将优先支持符合国家发展战略、具有较高经济效益和社会效益的优质项目\",\n          \"reason\": \"提供了具体的标准和机制，能够与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持力度\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开所有关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府将确保投资方向更加精准\",\n          \"reason\": \"与背景一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些措施将为民营企业创造更好的投资环境，提高其投资效益，降低投资成本\",\n          \"reason\": \"指出了实质相关的适用条件，但未充分讨论权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化投资方向和要素配置，提高民营企业投资效益\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"实施新机制，鼓励民营企业参与国家重大工程项目\",\n          \"reason\": \"准确抓住了该题核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府将持续向民间资本推介优质项目，用好全国融资信用服务平台，加强重点项目融资和要素保障\",\n          \"reason\": \"提供了具体的措施和安排，能够与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"政府将通过实施新的政府和社会资本合作机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开所有关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府将通过实施新的政府和社会资本合作机制\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些措施旨在为民营企业提供更多的参与机会，增强其在国家重大工程项目中的作用\",\n          \"reason\": \"指出了实质相关的适用条件，但未充分讨论权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"实施新机制，鼓励民营企业参与国家重大工程项目\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2748,
+    "completion_tokens": 1539,
+    "request_seconds": 61.977320002391934,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

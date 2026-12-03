@@ -1,0 +1,38 @@
+{
+  "relevance": {
+    "n": 476,
+    "MAE": 0.5777310924369747,
+    "within_one": 0.9894957983193278,
+    "quadratic_weighted_kappa": 0.29558011049723765
+  },
+  "specificity": {
+    "n": 476,
+    "MAE": 0.3172268907563025,
+    "within_one": 0.9915966386554622,
+    "quadratic_weighted_kappa": 0.3528184430154604
+  },
+  "reasoning": {
+    "n": 476,
+    "MAE": 0.3235294117647059,
+    "within_one": 0.9894957983193278,
+    "quadratic_weighted_kappa": 0.3882515202808602
+  },
+  "grounding": {
+    "n": 476,
+    "MAE": 0.3550420168067227,
+    "within_one": 0.9936974789915967,
+    "quadratic_weighted_kappa": 0.6697956141880856
+  },
+  "boundaries": {
+    "n": 476,
+    "MAE": 0.3445378151260504,
+    "within_one": 0.9810924369747899,
+    "quadratic_weighted_kappa": 0.2763298583266506
+  },
+  "clarity": {
+    "n": 476,
+    "MAE": 0.5357142857142857,
+    "within_one": 0.9957983193277311,
+    "quadratic_weighted_kappa": 0.12787209960384827
+  }
+}

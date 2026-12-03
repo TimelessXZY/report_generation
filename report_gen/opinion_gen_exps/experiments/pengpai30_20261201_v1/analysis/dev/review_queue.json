@@ -1,0 +1,687 @@
+[
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-003",
+    "opinion_index": 3,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "发展宠物保险市场有助于降低犬只伤人纠纷的社会成本"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-006",
+    "opinion_index": 0,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "人脸识别技术不应作为唯一验证方式"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-006",
+    "opinion_index": 1,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "个人知情同意是应用人脸识别技术的前提"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-030",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        5.0,
+        4.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "分区管理政策短期内对就业和消费产生负面影响"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-030",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        4.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "三区管理政策对居民行动的约束较强"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-030",
+    "opinion_index": 3,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "三区管理政策基于历史防疫经验"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-034",
+    "opinion_index": 0,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted",
+      "judge_requests_review"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "制度约束限制政策效果"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-034",
+    "opinion_index": 1,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted",
+      "judge_requests_review"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "外部依赖加剧经济不确定性"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-061",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "审批报备制度的路径依赖性"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-061",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "减少形式主义将提高教师的教学效率和质量"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-061",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "规范社会事务进校园将优化教育产业资源配置"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-061",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "历史合作模式影响政策执行效果"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-077",
+    "opinion_index": 3,
+    "reasons": [
+      "grounding_at_most_1",
+      "central_fact_unverified_or_contradicted",
+      "judge_requests_review"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      [
+        3.0,
+        3.0,
+        2.0,
+        1.0,
+        4.0,
+        3.0
+      ]
+    ],
+    "claim": "禁毒政策应避免对合法产业造成过度冲击"
+  },
+  {
+    "method": "B1",
+    "id": "PP-OP-061",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "全面摸排社会事务，制定科学准入标准"
+  },
+  {
+    "method": "B1",
+    "id": "PP-OP-061",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "建立审批报备制度，严控社会事务总量"
+  },
+  {
+    "method": "B1",
+    "id": "PP-OP-061",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "审核活动方案，提升进校园活动质量"
+  },
+  {
+    "method": "B1",
+    "id": "PP-OP-061",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "常态化监测和核查，确保措施持续有效"
+  },
+  {
+    "method": "B2",
+    "id": "PP-OP-006",
+    "opinion_index": 3,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        4.0,
+        2.0,
+        4.0
+      ],
+      [
+        3.0,
+        2.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "中国的人脸识别技术应用标准可能影响国际隐私保护政策"
+  },
+  {
+    "method": "B2",
+    "id": "PP-OP-030",
+    "opinion_index": 0,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        3.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "三区管理体现政府精准化防控策略"
+  },
+  {
+    "method": "B2",
+    "id": "PP-OP-030",
+    "opinion_index": 2,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "三区管理对服务业和中小微企业产生负面影响"
+  },
+  {
+    "method": "B2",
+    "id": "PP-OP-034",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        5.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "加大对中小微企业和特困行业的扶持力度"
+  },
+  {
+    "method": "B2",
+    "id": "PP-OP-061",
+    "opinion_index": 3,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ],
+      [
+        5.0,
+        3.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "需要社会各界广泛认同和支持，确保政策有效实施"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-003",
+    "opinion_index": 1,
+    "reasons": [
+      "qualification_disagreement"
+    ],
+    "scores": [
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      [
+        3.0,
+        2.0,
+        2.0,
+        3.0,
+        1.0,
+        4.0
+      ]
+    ],
+    "claim": "设立养犬行为奖励机制"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-006",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "人脸识别技术应用应结合行业标准评估最小影响并确保透明公正"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-077",
+    "opinion_index": 3,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        3.0,
+        4.0,
+        3.0,
+        4.0,
+        2.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "经济处罚应与销售规模挂钩"
+  }
+]

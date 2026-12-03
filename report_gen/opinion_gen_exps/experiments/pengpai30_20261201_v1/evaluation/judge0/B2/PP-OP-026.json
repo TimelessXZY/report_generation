@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-026",
+  "method": "B2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "e7bad296f9151c8d3bee",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购扩围增强社会对医疗公平性的认同",
+          "reason": "直接回应了药品集中采购对患者和社会的影响，与问题相关。"
+        },
+        "specificity": {
+          "quote": "药品集中采购政策显著降低了药品价格，提升了药品的可及性",
+          "reason": "提到了具体的影响（价格降低、可及性提升），但未详细说明如何增强认同。"
+        },
+        "reasoning": {
+          "quote": "药品集中采购政策显著降低了药品价格，提升了药品的可及性，得到了公众的广泛支持",
+          "reason": "提供了合理的支持链，但未详细解释公众支持如何增强认同。"
+        },
+        "grounding": {
+          "quote": "药品价格平均降幅53%；医保基金预付30%",
+          "reason": "依据材料中的事实，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "增强了社会对医疗公平性和可及性的认同",
+          "reason": "指出了政策的社会影响，但未讨论可能的限制或反对意见。"
+        },
+        "clarity": {
+          "quote": "药品集中采购扩围增强社会对医疗公平性的认同",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "药品价格平均降幅53%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E01"
+        },
+        {
+          "claim": "医保基金预付30%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购扩围提升医药企业生产质量水平",
+          "reason": "直接回应了药品集中采购对企业的影响，与问题相关。"
+        },
+        "specificity": {
+          "quote": "医保局和药监部门对中选企业进行生产动态监测和全覆盖监督检查，推动企业进行技术改造和智能化生产",
+          "reason": "详细说明了政策如何提升生产质量水平。"
+        },
+        "reasoning": {
+          "quote": "医保局和药监部门对中选企业进行生产动态监测和全覆盖监督检查，推动企业进行技术改造和智能化生产，提升生产质量水平",
+          "reason": "推理严密，关键环节完整。"
+        },
+        "grounding": {
+          "quote": "医保局和药监部门对中选企业进行生产动态监测和全覆盖监督检查",
+          "reason": "依据材料中的事实，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "提升生产质量水平",
+          "reason": "指出了政策的积极影响，但未讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "药品集中采购扩围提升医药企业生产质量水平",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "医保局和药监部门对中选企业进行生产动态监测和全覆盖监督检查",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E03"
+        },
+        {
+          "claim": "推动企业进行技术改造和智能化生产",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购扩围优化医保基金使用效率",
+          "reason": "直接回应了药品集中采购对医保基金的影响，与问题相关。"
+        },
+        "specificity": {
+          "quote": "医保基金预付30%的药款，确保药款及时回款，减少资金占用",
+          "reason": "详细说明了政策如何优化医保基金使用效率。"
+        },
+        "reasoning": {
+          "quote": "医保基金预付30%的药款，确保药款及时回款，减少资金占用，有助于医保基金的可持续运行，提高财政资金的使用效率",
+          "reason": "推理严密，关键环节完整。"
+        },
+        "grounding": {
+          "quote": "医保基金预付30%",
+          "reason": "依据材料中的事实，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "优化医保基金使用效率",
+          "reason": "指出了政策的积极影响，但未讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "药品集中采购扩围优化医保基金使用效率",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "医保基金预付30%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购扩围显著降低患者经济负担",
+          "reason": "准确抓住了问题的核心需求，直接回应了药品集中采购对患者的影响。"
+        },
+        "specificity": {
+          "quote": "通过国家层面的集中采购，药品价格平均降幅达到53%，患者能够以更低的成本获得必要的治疗",
+          "reason": "详细说明了政策如何降低患者经济负担。"
+        },
+        "reasoning": {
+          "quote": "通过国家层面的集中采购，药品价格平均降幅达到53%，患者能够以更低的成本获得必要的治疗，减轻了经济负担",
+          "reason": "推理严密，关键环节完整。"
+        },
+        "grounding": {
+          "quote": "药品价格平均降幅53%",
+          "reason": "依据材料中的事实，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "显著降低患者经济负担",
+          "reason": "指出了政策的积极影响，但未讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "药品集中采购扩围显著降低患者经济负担",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "药品价格平均降幅53%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购扩围增强社会对医疗公平性的认同\",\n          \"reason\": \"直接回应了药品集中采购对患者和社会的影响，与问题相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"药品集中采购政策显著降低了药品价格，提升了药品的可及性\",\n          \"reason\": \"提到了具体的影响（价格降低、可及性提升），但未详细说明如何增强认同。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"药品集中采购政策显著降低了药品价格，提升了药品的可及性，得到了公众的广泛支持\",\n          \"reason\": \"提供了合理的支持链，但未详细解释公众支持如何增强认同。\"\n        },\n        \"grounding\": {\n          \"quote\": \"药品价格平均降幅53%；医保基金预付30%\",\n          \"reason\": \"依据材料中的事实，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"增强了社会对医疗公平性和可及性的认同\",\n          \"reason\": \"指出了政策的社会影响，但未讨论可能的限制或反对意见。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购扩围增强社会对医疗公平性的认同\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"药品价格平均降幅53%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E01\"\n        },\n        {\n          \"claim\": \"医保基金预付30%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购扩围提升医药企业生产质量水平\",\n          \"reason\": \"直接回应了药品集中采购对企业的影响，与问题相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"医保局和药监部门对中选企业进行生产动态监测和全覆盖监督检查，推动企业进行技术改造和智能化生产\",\n          \"reason\": \"详细说明了政策如何提升生产质量水平。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"医保局和药监部门对中选企业进行生产动态监测和全覆盖监督检查，推动企业进行技术改造和智能化生产，提升生产质量水平\",\n          \"reason\": \"推理严密，关键环节完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"医保局和药监部门对中选企业进行生产动态监测和全覆盖监督检查\",\n          \"reason\": \"依据材料中的事实，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提升生产质量水平\",\n          \"reason\": \"指出了政策的积极影响，但未讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购扩围提升医药企业生产质量水平\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"医保局和药监部门对中选企业进行生产动态监测和全覆盖监督检查\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E03\"\n        },\n        {\n          \"claim\": \"推动企业进行技术改造和智能化生产\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购扩围优化医保基金使用效率\",\n          \"reason\": \"直接回应了药品集中采购对医保基金的影响，与问题相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"医保基金预付30%的药款，确保药款及时回款，减少资金占用\",\n          \"reason\": \"详细说明了政策如何优化医保基金使用效率。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"医保基金预付30%的药款，确保药款及时回款，减少资金占用，有助于医保基金的可持续运行，提高财政资金的使用效率\",\n          \"reason\": \"推理严密，关键环节完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"医保基金预付30%\",\n          \"reason\": \"依据材料中的事实，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化医保基金使用效率\",\n          \"reason\": \"指出了政策的积极影响，但未讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购扩围优化医保基金使用效率\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"医保基金预付30%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购扩围显著降低患者经济负担\",\n          \"reason\": \"准确抓住了问题的核心需求，直接回应了药品集中采购对患者的影响。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过国家层面的集中采购，药品价格平均降幅达到53%，患者能够以更低的成本获得必要的治疗\",\n          \"reason\": \"详细说明了政策如何降低患者经济负担。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过国家层面的集中采购，药品价格平均降幅达到53%，患者能够以更低的成本获得必要的治疗，减轻了经济负担\",\n          \"reason\": \"推理严密，关键环节完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"药品价格平均降幅53%\",\n          \"reason\": \"依据材料中的事实，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"显著降低患者经济负担\",\n          \"reason\": \"指出了政策的积极影响，但未讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购扩围显著降低患者经济负担\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"药品价格平均降幅53%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2535,
+    "completion_tokens": 1745,
+    "request_seconds": 77.63846698403358,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

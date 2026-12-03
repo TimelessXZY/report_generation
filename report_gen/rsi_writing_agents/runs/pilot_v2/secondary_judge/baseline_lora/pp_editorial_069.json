@@ -1,0 +1,78 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "各章节核心事实、关系、问题与行动方向全部保留，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实（数据、案例、政策）均受草稿支持，未发现未授权细节或幻觉。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以具体数据起笔，前段即点明‘目的地不再只是大城市’的核心变化"
+        ],
+        "reason": "事件型开篇，前20%清楚建立核心判断，自然有吸引力。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "引入数据→点明变化→分析原因→案例举证→建议支撑→收束升华"
+        ],
+        "reason": "引入、问题、分析、深化、建议层层推进，事实判断交替，个案自然上升。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "分析政策如何影响行程安排，探讨小城游价值从‘看到’到‘体验’的转变"
+        ],
+        "reason": "能解释变化原因、机制与深层价值，证据有效支持推导。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、有立场且克制，如‘提示我们’、‘取决于’等表述，无公文腔"
+        ],
+        "reason": "新闻评论语体鲜明，句式有节奏，符合澎湃社论风格。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、力度、立场协调一致，无跳跃或拼接感。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "收束于‘从到此一游走向留下记忆’，在论证上推进半步，以公共价值克制收束"
+        ],
+        "reason": "结尾有实质方向，从个案收束到公共价值，自然有力。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确，句法自然，衔接顺畅，节奏良好。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，结构严谨，论证深入，语言精准克制，完美符合澎湃社论风格与质量标准。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_069"
+}

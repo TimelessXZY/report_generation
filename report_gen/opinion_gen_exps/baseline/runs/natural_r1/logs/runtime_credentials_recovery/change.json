@@ -1,0 +1,4 @@
+{
+  "time": "2026-12-01T11:29:32+0800",
+  "reason": "Production config changed externally to import modules.runtime_secrets while experiments were running. Load isolated runtime helper directly to avoid namespace collision with frozen workflow. No generation/evaluation prompt or scoring change."
+}

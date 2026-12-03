@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-085",
+  "method": "P2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "ae0dd2c48293ab736062",
+  "permutation": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "构建智能化线索管理系统，增强监督效能",
+          "reason": "直接回应了问题中关于监督的重点，与材料中提到的线索管理和监督机制相关。"
+        },
+        "specificity": {
+          "quote": "利用大数据和人工智能技术提高线索分析和处理的效率",
+          "reason": "提出了具体的实施方法，明确了技术手段和目标。"
+        },
+        "reasoning": {
+          "quote": "最高检2024年收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办，显示了线索管理在发现和处理问题中的关键作用。",
+          "reason": "理由充分，基于材料中的事实支持了主张。"
+        },
+        "grounding": {
+          "quote": "未来应构建智能化线索管理系统",
+          "reason": "主张基于材料中的线索管理需求，没有编造事实。"
+        },
+        "boundaries": {
+          "quote": "确保监督工作的精准性和及时性",
+          "reason": "提到了监督工作的目标，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "构建智能化线索管理系统，增强监督效能",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化重点案件交办督办流程，确保案件高效处理",
+          "reason": "直接回应了问题中关于监督的重点，与材料中提到的案件处理机制相关。"
+        },
+        "specificity": {
+          "quote": "应进一步优化流程，明确时限和责任，设立专门的督办小组",
+          "reason": "提出了具体的优化措施，明确了责任和时限。"
+        },
+        "reasoning": {
+          "quote": "最高检2024年通过重点案件交办督办机制办结了21件案件，取得了显著成效。",
+          "reason": "理由充分，基于材料中的事实支持了主张。"
+        },
+        "grounding": {
+          "quote": "为确保所有重点案件都能得到高效处理",
+          "reason": "主张基于材料中的案件处理成效，没有编造事实。"
+        },
+        "boundaries": {
+          "quote": "确保案件处理的透明度和公正性",
+          "reason": "提到了案件处理的目标，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "优化重点案件交办督办流程，确保案件高效处理",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化涉企案件监督，保障企业合法权益",
+          "reason": "直接回应了问题中关于监督的重点，与材料中提到的涉企案件监督相关。"
+        },
+        "specificity": {
+          "quote": "特别是针对违法查扣冻企业财产的行为",
+          "reason": "明确了监督的具体对象和行为。"
+        },
+        "reasoning": {
+          "quote": "最高检2024年监督撤案400余件涉企刑事案件，并监督返还不当查扣冻财产2500余万元，有效保护了企业的合法权益。",
+          "reason": "理由充分，基于材料中的事实支持了主张。"
+        },
+        "grounding": {
+          "quote": "未来应进一步强化对涉企案件的监督",
+          "reason": "主张基于材料中的涉企案件监督成效，没有编造事实。"
+        },
+        "boundaries": {
+          "quote": "确保企业在法律面前享有平等的保护",
+          "reason": "提到了监督的目标，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "强化涉企案件监督，保障企业合法权益",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "深化跨部门协作，建立联合监督机制",
+          "reason": "直接回应了问题中关于监督的重点，与材料中提到的跨部门协作机制相关。"
+        },
+        "specificity": {
+          "quote": "建立跨部门联合监督小组，定期会商，共享信息，联合调查",
+          "reason": "提出了具体的协作措施，明确了小组的职能和活动。"
+        },
+        "reasoning": {
+          "quote": "趋利性执法司法问题涉及多个部门，最高检提出2025年将进一步健全跨部门协作机制。",
+          "reason": "理由充分，基于材料中的事实支持了主张。"
+        },
+        "grounding": {
+          "quote": "未来应深化这一机制",
+          "reason": "主张基于材料中的跨部门协作需求，没有编造事实。"
+        },
+        "boundaries": {
+          "quote": "确保监督工作的全面性和深入性",
+          "reason": "提到了监督的目标，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "深化跨部门协作，建立联合监督机制",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"构建智能化线索管理系统，增强监督效能\",\n          \"reason\": \"直接回应了问题中关于监督的重点，与材料中提到的线索管理和监督机制相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"利用大数据和人工智能技术提高线索分析和处理的效率\",\n          \"reason\": \"提出了具体的实施方法，明确了技术手段和目标。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"最高检2024年收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办，显示了线索管理在发现和处理问题中的关键作用。\",\n          \"reason\": \"理由充分，基于材料中的事实支持了主张。\"\n        },\n        \"grounding\": {\n          \"quote\": \"未来应构建智能化线索管理系统\",\n          \"reason\": \"主张基于材料中的线索管理需求，没有编造事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保监督工作的精准性和及时性\",\n          \"reason\": \"提到了监督工作的目标，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"构建智能化线索管理系统，增强监督效能\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化重点案件交办督办流程，确保案件高效处理\",\n          \"reason\": \"直接回应了问题中关于监督的重点，与材料中提到的案件处理机制相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"应进一步优化流程，明确时限和责任，设立专门的督办小组\",\n          \"reason\": \"提出了具体的优化措施，明确了责任和时限。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"最高检2024年通过重点案件交办督办机制办结了21件案件，取得了显著成效。\",\n          \"reason\": \"理由充分，基于材料中的事实支持了主张。\"\n        },\n        \"grounding\": {\n          \"quote\": \"为确保所有重点案件都能得到高效处理\",\n          \"reason\": \"主张基于材料中的案件处理成效，没有编造事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保案件处理的透明度和公正性\",\n          \"reason\": \"提到了案件处理的目标，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化重点案件交办督办流程，确保案件高效处理\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化涉企案件监督，保障企业合法权益\",\n          \"reason\": \"直接回应了问题中关于监督的重点，与材料中提到的涉企案件监督相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"特别是针对违法查扣冻企业财产的行为\",\n          \"reason\": \"明确了监督的具体对象和行为。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"最高检2024年监督撤案400余件涉企刑事案件，并监督返还不当查扣冻财产2500余万元，有效保护了企业的合法权益。\",\n          \"reason\": \"理由充分，基于材料中的事实支持了主张。\"\n        },\n        \"grounding\": {\n          \"quote\": \"未来应进一步强化对涉企案件的监督\",\n          \"reason\": \"主张基于材料中的涉企案件监督成效，没有编造事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保企业在法律面前享有平等的保护\",\n          \"reason\": \"提到了监督的目标，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化涉企案件监督，保障企业合法权益\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"深化跨部门协作，建立联合监督机制\",\n          \"reason\": \"直接回应了问题中关于监督的重点，与材料中提到的跨部门协作机制相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立跨部门联合监督小组，定期会商，共享信息，联合调查\",\n          \"reason\": \"提出了具体的协作措施，明确了小组的职能和活动。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"趋利性执法司法问题涉及多个部门，最高检提出2025年将进一步健全跨部门协作机制。\",\n          \"reason\": \"理由充分，基于材料中的事实支持了主张。\"\n        },\n        \"grounding\": {\n          \"quote\": \"未来应深化这一机制\",\n          \"reason\": \"主张基于材料中的跨部门协作需求，没有编造事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保监督工作的全面性和深入性\",\n          \"reason\": \"提到了监督的目标，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"深化跨部门协作，建立联合监督机制\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2375,
+    "completion_tokens": 1465,
+    "request_seconds": 46.98209001775831,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

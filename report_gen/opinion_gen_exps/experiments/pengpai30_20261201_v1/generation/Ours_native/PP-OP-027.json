@@ -1,0 +1,641 @@
+{
+  "id": "PP-OP-027",
+  "method": "Ours_native",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "医疗资源分配不均将影响政策实施效果",
+      "reasoning": "一次挂号多日有效政策的推广需要医疗机构根据自身实际情况设计流程，充分预留回（复）诊号。然而，在医疗资源分配不均的地区，即使预留号源，也可能因资源紧张而难以满足所有患者的需求，导致政策效果受限。因此，政策实施时需特别关注资源紧张地区的实际情况，采取额外措施如增加远程医疗服务、优化预约流程等，确保政策的有效性。",
+      "evidence_ids": [
+        "PP-OP-027-E03"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.7,
+      "stance": "critical"
+    },
+    {
+      "claim": "政策将优化医疗资源配置，提高医疗服务效率",
+      "reasoning": "医疗机构需关注门诊分时段预约诊疗率、回（复）诊预约率等指标，并通过信息化手段优化患者流量管理，合理安排检验检查项目，提高医疗服务效率。这将有助于更好地利用现有医疗资源，减少浪费。",
+      "evidence_ids": [
+        "PP-OP-027-E03",
+        "PP-OP-027-E05"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.85,
+      "stance": "supportive"
+    },
+    {
+      "claim": "政策执行需关注地区差异和群众反响",
+      "reasoning": "各地卫生健康部门需进行现场调研和督促指导，了解群众反响，不断完善政策措施。这表明政策的推广需要根据各地区的实际情况进行调整，以应对历史路径依赖和资源分配不均的问题。",
+      "evidence_ids": [
+        "PP-OP-027-E02"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.6,
+      "stance": "supportive"
+    },
+    {
+      "claim": "历史路径依赖将制约政策的全面推广",
+      "reasoning": "医疗机构在实施一次挂号多日有效政策时，需要完成信息系统改造升级和稳定性、安全性测试。在技术基础薄弱的地区，如偏远农村和经济欠发达地区，这些改造和测试可能面临较大挑战，影响政策的顺利实施。虽然政策支持和技术援助可以部分缓解这些问题，但具体的技术基础薄弱地区和面临的挑战仍需进一步调研和明确。",
+      "evidence_ids": [
+        "PP-OP-027-E02"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.55,
+      "stance": "cautious"
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "医疗资源分配不均将影响政策实施效果",
+        "explanation": "一次挂号多日有效政策的推广需要医疗机构根据自身实际情况设计流程，充分预留回（复）诊号。然而，在医疗资源分配不均的地区，即使预留号源，也可能因资源紧张而难以满足所有患者的需求，导致政策效果受限。因此，政策实施时需特别关注资源紧张地区的实际情况，采取额外措施如增加远程医疗服务、优化预约流程等，确保政策的有效性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-027-E03",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）各地、各单位要提高政治站位，切实履行责任，督促医疗机构落实工作举措；各医疗机构要根据自身实际情况设计流程，在不影响医疗服务效率的基础上，充分预留足够的回（复）诊号；要重点关注门诊分时段预约诊疗率、回（复）诊预约率、回（复）诊患者预就诊占比、患者门诊满意度等监测指标，及时优化工作流程。",
+            "score": 1.0
+          }
+        ],
+        "stance": "critical",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "政策将优化医疗资源配置，提高医疗服务效率",
+        "explanation": "医疗机构需关注门诊分时段预约诊疗率、回（复）诊预约率等指标，并通过信息化手段优化患者流量管理，合理安排检验检查项目，提高医疗服务效率。这将有助于更好地利用现有医疗资源，减少浪费。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-027-E03",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）各地、各单位要提高政治站位，切实履行责任，督促医疗机构落实工作举措；各医疗机构要根据自身实际情况设计流程，在不影响医疗服务效率的基础上，充分预留足够的回（复）诊号；要重点关注门诊分时段预约诊疗率、回（复）诊预约率、回（复）诊患者预就诊占比、患者门诊满意度等监测指标，及时优化工作流程。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-027-E05",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）“智慧医院”“互联网医院”等信息化平台，探索人工智能分诊，加强“预约挂号、在线分诊、择时复诊、门诊及住院缴费、查看检查检验报告”等就医环节的信息化支撑。对于诊断明确且因相同疾病就诊的复诊患者，探索通过互联网医院或预约诊疗平台，预约回（复）诊所需的检查检验，并根据检查检验报告时间，匹配回（复）诊号源，提供预约诊疗服务。各医疗机构要加强患者流量监测，统筹调配人力资源，实行弹性排班，合理安排各类检验检查项目，提高检验检查效率，尽可能缩短患者等候时间。首诊患者就诊尽量前置，便于首诊患者进行下一步检查。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      },
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "政策执行需关注地区差异和群众反响",
+        "explanation": "各地卫生健康部门需进行现场调研和督促指导，了解群众反响，不断完善政策措施。这表明政策的推广需要根据各地区的实际情况进行调整，以应对历史路径依赖和资源分配不均的问题。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-027-E02",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）医疗机构完善院内“一次挂号管三天”就医流程，完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行。（三）全面实施（5月7日以后）。各医疗机构安排人员开展导医指引、“一站式”服务，确保实事项目落实到位。各地卫生健康部门开展现场调研、督促指导，了解群众反响，不断完善政策措施。我委将加强对附属市属医院督促指导，定期调度全市工作开展情况，做好省级督导迎检工作，总结面上经验，组织效果评估，选树典型事例，推广群众反映好、社会影响好的经验做法。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.6
+      },
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "历史路径依赖将制约政策的全面推广",
+        "explanation": "医疗机构在实施一次挂号多日有效政策时，需要完成信息系统改造升级和稳定性、安全性测试。在技术基础薄弱的地区，如偏远农村和经济欠发达地区，这些改造和测试可能面临较大挑战，影响政策的顺利实施。虽然政策支持和技术援助可以部分缓解这些问题，但具体的技术基础薄弱地区和面临的挑战仍需进一步调研和明确。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-027-E02",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）医疗机构完善院内“一次挂号管三天”就医流程，完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行。（三）全面实施（5月7日以后）。各医疗机构安排人员开展导医指引、“一站式”服务，确保实事项目落实到位。各地卫生健康部门开展现场调研、督促指导，了解群众反响，不断完善政策措施。我委将加强对附属市属医院督促指导，定期调度全市工作开展情况，做好省级督导迎检工作，总结面上经验，组织效果评估，选树典型事例，推广群众反映好、社会影响好的经验做法。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.55
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：医疗资源分配不均的问题确实存在，但材料 [PP-OP-027-E03] 中提到各医疗机构需‘充分预留足够的回（复）诊号’，这表明政策设计时已经考虑到资源分配的问题。因此，该观点虽然指出了一个潜在的问题，但没有充分说明为何预留号源无法解决这一问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：历史路径依赖确实可能影响政策的实施，材料 [PP-OP-027-E02] 也提到了需要‘完成信息系统改造升级，进行稳定性、安全性测试’。然而，该观点没有具体说明技术基础薄弱和历史路径依赖如何具体阻碍了这些改造和测试的完成，以及这种阻碍是否无法通过政策支持和技术援助来克服。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：虽然材料 [PP-OP-027-E05] 提到了‘智慧医院’‘互联网医院’等信息化平台的建设，但该观点将此直接与医疗信息化产业的发展联系起来，缺乏直接证据支持。政策的实施确实可能带来信息化需求的增加，但是否能显著促进产业发展，还需要更多的市场分析和数据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：材料 [PP-OP-027-E06] 和 [PP-OP-027-E04] 提到了政策宣传和流程优化的重要性，但该观点认为政策实施将显著提高患者满意度并促进良性竞争，这在一定程度上是基于假设的推论。没有具体的数据或案例支持这种结论，尤其是在考虑到不同地区和医院的实际情况可能存在的巨大差异时。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：医疗资源分配不均的问题确实存在，但材料 [PP-OP-027-E03] 中提到各医疗机构需根据自身实际情况设计流程，充分预留回（复）诊号，这表明政策已经考虑到资源分配不均的问题，并要求医疗机构采取相应措施。然而，材料并未提供具体实施效果的数据，因此该观点的证据尚不充分。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：材料 [PP-OP-027-E02] 确实提到医疗机构需要完成信息系统改造升级和稳定性、安全性测试，这在技术基础薄弱的地区确实可能面临挑战。但该观点提到的历史路径依赖问题，材料中并未直接提及，属于推论，缺乏直接证据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：材料 [PP-OP-027-E05] 提到“智慧医院”“互联网医院”等信息化平台的建设，以及探索人工智能分诊等措施，这确实可能促进医疗信息化产业的发展。但材料中并未具体说明这些措施将如何推动经济增长，因此该观点的推论部分证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：材料 [PP-OP-027-E01] 和 [PP-OP-027-E06] 提到患者三日内回（复）诊免缴普通门诊诊察费，以及医疗机构需通过多种途径宣传挂号流程和回（复）诊政策。这些措施确实有助于提高患者满意度，但材料中并未提供患者满意度的具体数据或政策实施后的效果评估，因此该观点的推论部分证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "一次挂号多日有效政策的推广需要医疗机构根据自身实际情况设计流程，充分预留回（复）诊号。然而，在医疗资源分配不均的地区，即使预留号源，也可能因资源紧张而难以满足所有患者的需求，导致政策效果受限。因此，政策实施时需特别关注资源紧张地区的实际情况，采取额外措施确保政策的有效性。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "医疗机构在实施一次挂号多日有效政策时，需要完成信息系统改造升级和稳定性、安全性测试。在技术基础薄弱的地区，这些改造和测试可能面临较大挑战，影响政策的顺利实施。虽然政策支持和技术援助可以部分缓解这些问题，但历史路径依赖和技术基础的差异仍可能对政策的全面推广构成障碍。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "医疗机构需要加强信息化平台建设，探索人工智能分诊，提供在线分诊、预约诊疗等服务。这些措施确实可能增加对医疗信息化技术和服务的需求，但是否能显著促进医疗信息化产业的发展，还需要进一步的市场分析和数据支持。政策的实施为医疗信息化产业提供了新的机遇，但具体效果仍有待观察。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "患者在同一疾病、同一院区、同一科室三日内回（复）诊免缴普通门诊诊察费，且医疗机构需通过多种途径宣传挂号流程和回（复）诊政策。这些措施有助于提高患者满意度，但具体效果还需根据各地区的实际情况和患者反馈进行评估。政策的实施可能促进医疗服务业的良性竞争，但需要更多的数据和案例来验证这一推论。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：医疗资源分配不均的问题确实存在，但该观点没有具体说明哪些额外措施可以确保政策在资源紧张地区的有效性。例如，是否可以通过增加远程医疗服务来缓解资源紧张？",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：历史路径依赖和技术基础差异确实可能影响政策的实施，但该观点没有提供具体的例子或数据来支持这一点。例如，哪些地区的技术基础较为薄弱，具体面临哪些挑战？",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：虽然政策的实施可能增加对医疗信息化技术和服务的需求，但该观点没有具体说明这些需求如何转化为产业发展的动力。例如，政策是否包含对医疗信息化企业的直接支持措施？",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：优化医疗资源配置和提高医疗服务效率是政策的目标之一，但该观点没有详细说明具体如何通过信息化手段实现这些目标。例如，信息化手段如何具体帮助医疗机构合理安排检验检查项目，提高效率？",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：医疗资源分配不均的问题确实存在，但材料中并未具体说明资源紧张地区的实际情况和可能采取的额外措施，存在证据不足的情况。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：历史路径依赖和技术基础差异对政策实施的影响是合理的推论，但材料中并未提供具体的技术基础薄弱地区面临的挑战细节，存在证据不足的情况。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：政策确实可能促进医疗信息化产业的发展，但材料中并未提供具体的市场分析和数据支持，存在证据不足的情况。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：提高患者满意度和促进医疗服务业良性竞争的推论合理，但材料中并未提供具体的患者反馈和实际效果数据，存在证据不足的情况。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "一次挂号多日有效政策的推广需要医疗机构根据自身实际情况设计流程，充分预留回（复）诊号。然而，在医疗资源分配不均的地区，即使预留号源，也可能因资源紧张而难以满足所有患者的需求，导致政策效果受限。因此，政策实施时需特别关注资源紧张地区的实际情况，采取额外措施如增加远程医疗服务、优化预约流程等，确保政策的有效性。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "医疗机构在实施一次挂号多日有效政策时，需要完成信息系统改造升级和稳定性、安全性测试。在技术基础薄弱的地区，如偏远农村和经济欠发达地区，这些改造和测试可能面临较大挑战，影响政策的顺利实施。虽然政策支持和技术援助可以部分缓解这些问题，但历史路径依赖和技术基础的差异仍可能对政策的全面推广构成障碍。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "医疗机构需要加强信息化平台建设，探索人工智能分诊，提供在线分诊、预约诊疗等服务。这些措施确实可能增加对医疗信息化技术和服务的需求，但该政策是否能显著促进医疗信息化产业的发展，还需要进一步的市场分析和数据支持。例如，政策是否包含对医疗信息化企业的直接支持措施，如资金补贴、技术培训等，这些因素将影响产业发展的动力。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "患者在同一疾病、同一院区、同一科室三日内回（复）诊免缴普通门诊诊察费，且医疗机构需通过多种途径宣传挂号流程和回（复）诊政策。这些措施有助于提高患者满意度，但具体效果还需根据各地区的实际情况和患者反馈进行评估。政策的实施可能促进医疗服务业的良性竞争，但需要更多的数据和案例来验证这一推论，例如患者满意度调查和医疗服务改进的实际案例。",
+        "target_claim_id": "topic_economic_expert_2"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.6125,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.5/10, S=0.613, band=pass",
+          "[A支持视角] 医疗资源分配不均的具体情况和额外措施的可行性需要进一步说明",
+          "[B质疑视角] 证据不足，未提供具体实施效果的数据",
+          "[B质疑视角] 未具体说明资源紧张地区的实际情况和可能采取的额外措施"
+        ],
+        "revised_text": "一次挂号多日有效政策的推广需要医疗机构根据自身实际情况设计流程，充分预留回（复）诊号。然而，在医疗资源分配不均的地区，预留号源可能因资源紧张而难以满足所有患者的需求，导致政策效果受限。因此，政策实施时需特别关注资源紧张地区的实际情况，采取额外措施如增加远程医疗服务、优化预约流程等，确保政策的有效性。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.0/10, S=0.537, band=conditional",
+          "[A支持视角] 缺乏具体的技术基础薄弱地区和挑战细节",
+          "[B质疑视角] 观点提到的历史路径依赖问题，材料中并未直接提及，属于推论，缺乏直接证据支持。",
+          "[B质疑视角] 观点没有提供具体的例子或数据来支持技术基础薄弱地区面临的挑战。"
+        ],
+        "revised_text": "医疗机构在实施一次挂号多日有效政策时，需要完成信息系统改造升级和稳定性、安全性测试。在技术基础薄弱的地区，如偏远农村和经济欠发达地区，这些改造和测试可能面临较大挑战，影响政策的顺利实施。虽然政策支持和技术援助可以部分缓解这些问题，但具体的技术基础薄弱地区和面临的挑战仍需进一步调研和明确。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[B质疑视角] 政策设计时已经考虑到资源分配的问题，但没有充分说明为何预留号源无法解决这一问题",
+          "[B质疑视角] 技术基础薄弱和历史路径依赖如何具体阻碍了信息系统改造和测试的完成，以及这种阻碍是否无法通过政策支持和技术援助来克服"
+        ],
+        "revised_text": "各地卫生健康部门需进行现场调研和督促指导，了解群众反响，不断完善政策措施。这表明政策的推广需要根据各地区的实际情况进行调整，以应对资源分配不均的问题。尽管政策设计时已预留足够的复诊号源，但实际操作中仍需关注地区差异，确保资源合理分配。同时，技术基础薄弱和历史路径依赖可能会影响信息系统改造和测试的完成，需要通过政策支持和技术援助来克服这些障碍。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.375,
+        "issues": [
+          "[零和汇总] Sa=3.8/10, Sb=3.8/10, S=0.375, band=reject",
+          "[A支持视角] 缺乏直接证据支持政策对医疗信息化产业的显著促进作用",
+          "[A支持视角] 未具体说明需求如何转化为产业发展的动力",
+          "[B质疑视角] 缺乏直接证据支持政策对医疗信息化产业的显著促进作用",
+          "[B质疑视角] 未具体说明需求如何转化为产业发展的动力",
+          "[B质疑视角] 未提供具体的市场分析和数据支持"
+        ],
+        "revised_text": "医疗机构需要加强信息化平台建设，探索人工智能分诊，提供在线分诊、预约诊疗等服务。这些措施确实可能增加对医疗信息化技术和服务的需求，但该政策是否能显著促进医疗信息化产业的发展，还需要进一步的市场分析和数据支持。",
+        "band": "reject",
+        "judge_a_support": 3.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": false,
+        "score": 0.4625,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=4.0/10, S=0.463, band=conditional",
+          "[A支持视角] 缺乏具体数据和案例支持患者满意度和良性竞争的推论",
+          "[B质疑视角] 缺乏具体患者满意度数据",
+          "[B质疑视角] 缺乏政策实施后的效果评估",
+          "[B质疑视角] 不同地区和医院的实际情况差异未充分考虑"
+        ],
+        "revised_text": "患者在同一疾病、同一院区、同一科室三日内回（复）诊免缴普通门诊诊察费，且医疗机构需通过多种途径宣传挂号流程和回（复）诊政策。这些措施有助于提高患者满意度，但具体效果还需根据各地区的实际情况和患者反馈进行评估。政策的实施可能促进医疗服务业的良性竞争，但需要更多的数据和案例来验证这一推论。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 具体如何通过信息化手段合理安排检验检查项目，提高效率需要进一步说明",
+          "[B质疑视角] 具体如何通过信息化手段合理安排检验检查项目，提高效率的细节不足"
+        ],
+        "revised_text": "医疗机构需关注门诊分时段预约诊疗率、回（复）诊预约率等指标，并通过信息化手段优化患者流量管理。例如，利用‘智慧医院’和‘互联网医院’平台，探索人工智能分诊，加强‘预约挂号、在线分诊、择时复诊、门诊及住院缴费、查看检查检验报告’等就医环节的信息化支撑。这将有助于更好地利用现有医疗资源，减少浪费。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 一次挂号多日有效政策推广需关注的问题\n\n#### 医疗资源分配不均的影响\n一次挂号多日有效政策的推广需要医疗机构根据自身实际情况设计流程，充分预留回（复）诊号。然而，在医疗资源分配不均的地区，预留号源可能因资源紧张而难以满足所有患者的需求，导致政策效果受限。因此，政策实施时需特别关注资源紧张地区的实际情况，采取额外措施如增加远程医疗服务、优化预约流程等，确保政策的有效性。[材料ID: PP-OP-027-E03]\n\n#### 信息化手段优化医疗服务\n医疗机构需关注门诊分时段预约诊疗率、回（复）诊预约率等指标，并通过信息化手段优化患者流量管理。例如，利用‘智慧医院’和‘互联网医院’平台，探索人工智能分诊，加强‘预约挂号、在线分诊、择时复诊、门诊及住院缴费、查看检查检验报告’等就医环节的信息化支撑。这将有助于更好地利用现有医疗资源，减少浪费。[材料ID: PP-OP-027-E05]\n\n#### 地区差异和群众反响\n各地卫生健康部门需进行现场调研和督促指导，了解群众反响，不断完善政策措施。这表明政策的推广需要根据各地区的实际情况进行调整，以应对资源分配不均的问题。尽管政策设计时已预留足够的复诊号源，但实际操作中仍需关注地区差异，确保资源合理分配。同时，技术基础薄弱和历史路径依赖可能会影响信息系统改造和测试的完成，需要通过政策支持和技术援助来克服这些障碍。[材料ID: PP-OP-027-E02, PP-OP-027-E03]\n\n#### 历史路径依赖的挑战\n医疗机构在实施一次挂号多日有效政策时，需要完成信息系统改造升级和稳定性、安全性测试。在技术基础薄弱的地区，如偏远农村和经济欠发达地区，这些改造和测试可能面临较大挑战，影响政策的顺利实施。虽然政策支持和技术援助可以部分缓解这些问题，但具体的技术基础薄弱地区和面临的挑战仍需进一步调研和明确。[材料ID: PP-OP-027-E02]\n\n### 风险与限制\n- **医疗资源分配不均**：尽管政策要求医疗机构预留足够的复诊号源，但在资源紧张的地区，这一要求可能难以实现，需要额外的措施来确保政策的有效性。[材料ID: PP-OP-027-E03]\n- **信息化改造难度**：技术基础薄弱的地区在信息系统改造和测试方面可能面临较大挑战，影响政策的顺利实施。政策支持和技术援助虽能部分缓解这些问题，但具体效果仍需进一步验证。[材料ID: PP-OP-027-E02]\n- **群众反响和适应性**：政策的推广需要充分考虑各地区的实际情况和群众的反响，确保措施的合理性和可行性。不同地区和医院的实际情况可能存在巨大差异，需要灵活调整政策。[材料ID: PP-OP-027-E03]\n- **信息化需求与产业发展**：虽然政策的实施可能带来医疗信息化需求的增加，但是否能显著促进医疗信息化产业的发展，仍需更多的市场分析和数据支持。[材料ID: PP-OP-027-E05]",
+        "tweets": [
+          {
+            "id": "PP-OP-027-E01",
+            "content_id": "PP-OP-027-E01",
+            "text": "（资料日期：2024-04-28）全市二级以上公立医疗机构（包括中医医院、妇幼保健院）。鼓励民营医疗机构参与。全市二级以上公立医疗机构普通门诊（不包括急诊、多学科诊疗门诊、特需门诊、跨科室跨专业就诊等）患者同一疾病在同一院区、同一科室，就诊当日因检验、检查不能完成或不能获取报告的，在三日内（含首次就诊当日），携检查、检验结果到相应院区、相应科室回（复）诊时，享受免缴普通门诊诊察费（挂号费）。患者可通过各医疗机构提供的诊间、“一站式”服务中心、互联网诊疗等多种预约方式，获取回（复）诊号，得到连续有效诊治。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-027-E02",
+            "content_id": "PP-OP-027-E02",
+            "text": "（资料日期：2024-04-28）医疗机构完善院内“一次挂号管三天”就医流程，完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行。（三）全面实施（5月7日以后）。各医疗机构安排人员开展导医指引、“一站式”服务，确保实事项目落实到位。各地卫生健康部门开展现场调研、督促指导，了解群众反响，不断完善政策措施。我委将加强对附属市属医院督促指导，定期调度全市工作开展情况，做好省级督导迎检工作，总结面上经验，组织效果评估，选树典型事例，推广群众反映好、社会影响好的经验做法。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-027-E03",
+            "content_id": "PP-OP-027-E03",
+            "text": "（资料日期：2024-04-28）各地、各单位要提高政治站位，切实履行责任，督促医疗机构落实工作举措；各医疗机构要根据自身实际情况设计流程，在不影响医疗服务效率的基础上，充分预留足够的回（复）诊号；要重点关注门诊分时段预约诊疗率、回（复）诊预约率、回（复）诊患者预就诊占比、患者门诊满意度等监测指标，及时优化工作流程。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-027-E04",
+            "content_id": "PP-OP-027-E04",
+            "text": "（资料日期：2024-04-28）各医疗机构要加强对医护人员、导医、助医、志愿者等的全员培训，讲清项目适用对象、内容、免费政策及就诊流程，做到“人人知晓”。要教育引导接诊医师根据患者实际就诊情况，积极主动为有回（复）诊需求的患者做好诊间预约服务。要严格落实首诊负责制，做好首诊、回（复）诊的环节衔接，引导患者分时分流分段有序就诊，保障诊疗质量。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-027-E05",
+            "content_id": "PP-OP-027-E05",
+            "text": "（资料日期：2024-04-28）“智慧医院”“互联网医院”等信息化平台，探索人工智能分诊，加强“预约挂号、在线分诊、择时复诊、门诊及住院缴费、查看检查检验报告”等就医环节的信息化支撑。对于诊断明确且因相同疾病就诊的复诊患者，探索通过互联网医院或预约诊疗平台，预约回（复）诊所需的检查检验，并根据检查检验报告时间，匹配回（复）诊号源，提供预约诊疗服务。各医疗机构要加强患者流量监测，统筹调配人力资源，实行弹性排班，合理安排各类检验检查项目，提高检验检查效率，尽可能缩短患者等候时间。首诊患者就诊尽量前置，便于首诊患者进行下一步检查。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "一次挂号多日有效：推广需关注的四大问题",
+      "global_thesis": "一次挂号多日有效政策的推广需要综合考虑医疗资源分配、信息化手段优化、地区差异和群众反响，以确保政策的有效性和可行性。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "政策背景与意义",
+          "goal": "简要介绍一次挂号多日有效政策的背景和意义，为后续讨论铺垫。",
+          "key_points": [
+            "一次挂号多日有效政策旨在减少患者重复挂号的不便，提高医疗资源利用效率。"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "医疗资源分配不均的影响",
+          "goal": "探讨医疗资源分配不均对政策实施的挑战，引用相关材料。",
+          "key_points": [
+            "在医疗资源紧张的地区，预留复诊号源可能难以满足所有患者的需求。",
+            "需要采取额外措施如增加远程医疗服务、优化预约流程等。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-027-E03"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "信息化手段优化医疗服务",
+          "goal": "分析信息化手段在优化医疗服务中的作用，引用相关材料。",
+          "key_points": [
+            "利用‘智慧医院’和‘互联网医院’平台，探索人工智能分诊。",
+            "加强预约挂号、在线分诊、择时复诊等环节的信息化支撑。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-027-E05"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "地区差异和群众反响",
+          "goal": "讨论政策推广过程中需关注的地区差异和群众反响，引用相关材料。",
+          "key_points": [
+            "各地卫生健康部门需进行现场调研和督促指导。",
+            "不同地区和医院的实际情况可能存在巨大差异，需要灵活调整政策。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-027-E02",
+            "PP-OP-027-E03"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "历史路径依赖的挑战",
+          "goal": "分析技术基础薄弱地区在信息系统改造和测试方面面临的挑战，引用相关材料。",
+          "key_points": [
+            "技术基础薄弱的地区如偏远农村和经济欠发达地区可能面临较大挑战。",
+            "政策支持和技术援助可以部分缓解这些问题，但具体效果仍需进一步验证。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-027-E02"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束与展望",
+          "goal": "总结全文观点，展望未来政策实施的方向和建议。",
+          "key_points": [
+            "一次挂号多日有效政策的推广需综合考虑医疗资源分配、信息化手段优化、地区差异和群众反响。",
+            "未来应进一步加强政策支持和技术援助，确保政策在各地区的有效实施。"
+          ],
+          "related_cluster_ids": []
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 406.4097155891359,
+  "cost": {
+    "calls": 23,
+    "prompt_tokens": 25854,
+    "completion_tokens": 6726,
+    "request_seconds": 723.6896425802261,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

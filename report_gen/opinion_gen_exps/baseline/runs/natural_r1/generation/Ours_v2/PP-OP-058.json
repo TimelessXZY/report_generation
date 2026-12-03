@@ -1,0 +1,799 @@
+{
+  "id": "PP-OP-058",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "工伤保险的明确规定有助于超龄劳动者的安全与健康保障",
+      "reasoning": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费。明确工伤保险的规定可以确保超龄劳动者在工作中受到伤害或患职业病时，能够获得相应的工伤保障待遇，从而保护其安全与健康。",
+      "evidence_ids": [
+        "PP-OP-058-E04"
+      ]
+    },
+    {
+      "claim": "超龄劳动者权益保障增加企业用工成本",
+      "reasoning": "用人单位需要为超龄劳动者缴纳工伤保险费，这直接增加了企业的用工成本。此外，未享受基本养老保险和医疗保险待遇的超龄劳动者，用人单位可以选择为其缴纳相关费用，这也可能增加企业的经济负担。这些额外的成本需要企业在制定用工策略时进行评估。",
+      "evidence_ids": [
+        "PP-OP-058-E04",
+        "PP-OP-058-E05"
+      ]
+    },
+    {
+      "claim": "超龄劳动者权益保障制度可能提高企业的长期效益",
+      "reasoning": "但这些保障措施可以提高超龄劳动者的满意度和忠诚度，减少劳动争议和法律风险。长期来看，这可能有助于企业稳定员工队伍，提高生产效率和企业形象。因此，企业在评估成本时，也应考虑这些潜在的长期效益。",
+      "evidence_ids": [
+        "PP-OP-058-E04",
+        "PP-OP-058-E05",
+        "PP-OP-058-E06"
+      ]
+    },
+    {
+      "claim": "超龄劳动者的工作岗位和劳动强度需严格评估，实施定期体检",
+      "reasoning": "用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。这表明超龄劳动者的工作安全和健康保护需要更加严格的标准和监督机制，如定期体检、岗位评估等，以确保其身体状况能够适应工作要求，避免因劳动强度过大或工作环境不安全导致的健康风险。",
+      "evidence_ids": [
+        "PP-OP-058-E04"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "工伤保险的明确规定有助于超龄劳动者的安全与健康保障",
+        "explanation": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费。明确工伤保险的规定可以确保超龄劳动者在工作中受到伤害或患职业病时，能够获得相应的工伤保障待遇，从而保护其安全与健康。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-058-E04",
+            "article_id": "3999de2ee4134616",
+            "text": "（资料日期：2026-05-26）用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，执行安全生产、职业卫生的规程和标准，预防事故和职业病发生。用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，个人不缴纳工伤保险费。超龄劳动者因工作原因受到事故伤害或者患职业病的，按照规定进行工伤认定、劳动能力鉴定并享受相应的工伤保障待遇。超龄劳动者工伤保障办法另行制定。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.9
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "超龄劳动者权益保障增加企业用工成本",
+        "explanation": "用人单位需要为超龄劳动者缴纳工伤保险费，这直接增加了企业的用工成本。此外，未享受基本养老保险和医疗保险待遇的超龄劳动者，用人单位可以选择为其缴纳相关费用，这也可能增加企业的经济负担。这些额外的成本需要企业在制定用工策略时进行评估。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-058-E04",
+            "article_id": "3999de2ee4134616",
+            "text": "（资料日期：2026-05-26）用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，执行安全生产、职业卫生的规程和标准，预防事故和职业病发生。用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，个人不缴纳工伤保险费。超龄劳动者因工作原因受到事故伤害或者患职业病的，按照规定进行工伤认定、劳动能力鉴定并享受相应的工伤保障待遇。超龄劳动者工伤保障办法另行制定。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-058-E05",
+            "article_id": "3999de2ee4134616",
+            "text": "（资料日期：2026-05-26）超龄劳动者已享受基本养老保险待遇继续工作的，不改变其享受基本养老保险待遇。超龄劳动者未享受基本养老保险待遇、选择继续参加职工基本养老保险的，可以个人身份继续缴纳职工基本养老保险费；经与用人单位协商一致，用人单位也可以按照规定为其缴纳职工基本养老保险费，个人应当缴纳的职工基本养老保险费由用人单位代扣代缴。超龄劳动者已享受职工基本医疗保险退休人员待遇继续工作的，不改变其享受职工基本医疗保险待遇。超龄劳动者未享受职工基本医疗保险退休人员待遇、选择继续参加职工基本医疗保险的，可以个人身份继续缴纳职工基本医疗保险费；经与用人单位协商一致，用人单位也可以按照有关规定为其缴纳职工基本医疗保险费，个人应当缴纳的职工基本医疗保险费由用人单位代扣代缴。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "超龄劳动者权益保障制度可能提高企业的长期效益",
+        "explanation": "但这些保障措施可以提高超龄劳动者的满意度和忠诚度，减少劳动争议和法律风险。长期来看，这可能有助于企业稳定员工队伍，提高生产效率和企业形象。因此，企业在评估成本时，也应考虑这些潜在的长期效益。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-058-E04",
+            "article_id": "3999de2ee4134616",
+            "text": "（资料日期：2026-05-26）用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，执行安全生产、职业卫生的规程和标准，预防事故和职业病发生。用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，个人不缴纳工伤保险费。超龄劳动者因工作原因受到事故伤害或者患职业病的，按照规定进行工伤认定、劳动能力鉴定并享受相应的工伤保障待遇。超龄劳动者工伤保障办法另行制定。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-058-E05",
+            "article_id": "3999de2ee4134616",
+            "text": "（资料日期：2026-05-26）超龄劳动者已享受基本养老保险待遇继续工作的，不改变其享受基本养老保险待遇。超龄劳动者未享受基本养老保险待遇、选择继续参加职工基本养老保险的，可以个人身份继续缴纳职工基本养老保险费；经与用人单位协商一致，用人单位也可以按照规定为其缴纳职工基本养老保险费，个人应当缴纳的职工基本养老保险费由用人单位代扣代缴。超龄劳动者已享受职工基本医疗保险退休人员待遇继续工作的，不改变其享受职工基本医疗保险待遇。超龄劳动者未享受职工基本医疗保险退休人员待遇、选择继续参加职工基本医疗保险的，可以个人身份继续缴纳职工基本医疗保险费；经与用人单位协商一致，用人单位也可以按照有关规定为其缴纳职工基本医疗保险费，个人应当缴纳的职工基本医疗保险费由用人单位代扣代缴。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-058-E06",
+            "article_id": "3999de2ee4134616",
+            "text": "（资料日期：2026-05-26）社会保险经办机构应当优化经办流程，为超龄劳动者和用人单位提供便捷服务。社会保险经办机构应当完善适老化设施设备，为超龄劳动者提供便利。因本规定明确的劳动报酬、休息休假、劳动安全卫生、工伤保障发生争议的，依照《中华人民共和国劳动争议调解仲裁法》处理。因其他事项发生争议的，当事人可以依法向人民法院提起诉讼。根据国家有关规定弹性延迟退休的劳动者，在弹性延迟退休期间，适用《中华人民共和国劳动合同法》、《事业单位人事管理条例》等法律法规规定。本规定自2026年7月1日起施行。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.6
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "超龄劳动者的工作岗位和劳动强度需严格评估，实施定期体检",
+        "explanation": "用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。这表明超龄劳动者的工作安全和健康保护需要更加严格的标准和监督机制，如定期体检、岗位评估等，以确保其身体状况能够适应工作要求，避免因劳动强度过大或工作环境不安全导致的健康风险。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-058-E04",
+            "article_id": "3999de2ee4134616",
+            "text": "（资料日期：2026-05-26）用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，执行安全生产、职业卫生的规程和标准，预防事故和职业病发生。用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，个人不缴纳工伤保险费。超龄劳动者因工作原因受到事故伤害或者患职业病的，按照规定进行工伤认定、劳动能力鉴定并享受相应的工伤保障待遇。超龄劳动者工伤保障办法另行制定。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：明确劳动关系性质确实有助于保障超龄劳动者的基本权益，但材料 [PP-OP-058-E01] 中并未具体说明如何在实际操作中确保这些权益的实现，存在执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：材料 [PP-OP-058-E02] 强调了书面用工协议的重要性，但未提及如果用人单位未遵守此规定，将面临何种法律后果或处罚措施，这可能导致政策的执行力度不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：材料 [PP-OP-058-E02] 确实提到合理安排超龄劳动者的工作时间和休息休假，但并未提供具体指导或标准，这可能导致企业在实际操作中难以把握，进而影响用工灵活性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：材料 [PP-OP-058-E04] 提到用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，但具体工伤保障办法另行制定，这意味着当前的规定在工伤保险的覆盖范围和待遇方面还不够明确，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于[PP-OP-058-E01]，明确劳动关系性质确实有助于保障超龄劳动者的基本权益，但未具体说明如何在实践中界定劳动关系性质，以及在界定过程中可能遇到的法律和技术障碍。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点基于[PP-OP-058-E04]和[PP-OP-058-E05]，指出超龄劳动者权益保障增加企业用工成本，但未提供具体数据支持这一结论，且未探讨政府补贴或税收减免等可能减轻企业负担的措施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点基于[PP-OP-058-E02]，认为超龄劳动者权益保障可能影响企业用工灵活性，但未充分论证为何这些规定会显著影响企业的灵活性，以及是否有其他方式可以平衡劳动者权益与企业需求。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点基于[PP-OP-058-E04]，指出工伤保险的覆盖范围和待遇需进一步明确，但未具体说明当前规定中哪些部分需要细化，以及细化这些规定的具体建议和预期效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "超龄劳动者受用人单位劳动管理、从事有报酬的劳动，适用特定规定。明确劳动关系性质可以确保超龄劳动者在劳动报酬、休息休假、劳动安全卫生等方面的基本权益得到法律支持，但实际操作中需注意界定劳动关系性质的法律和技术障碍，以确保权益实现。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "用人单位应当与超龄劳动者订立书面用工协议，明确双方的权利和义务。书面协议可以提供明确的法律依据，确保超龄劳动者在工作时间、休息休假、劳动报酬等方面的权利得到保障，减少因口头约定导致的争议。但需明确未遵守此规定的法律后果或处罚措施，以增强政策执行力度。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "用人单位需要与超龄劳动者订立书面用工协议，并且合理安排工作时间和休息休假，一般不安排超龄劳动者加班。这些规定限制了企业在用工安排上的灵活性，可能影响企业在高峰期或紧急情况下的生产效率。但具体指导和标准的缺失可能导致企业在实际操作中难以把握，建议政府提供更详细的指导文件。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，但具体工伤保障办法另行制定。这表明当前的规定在工伤保险的覆盖范围和待遇方面还不够明确，需要进一步细化和明确。具体建议包括明确工伤保险的覆盖范围、待遇标准和申请流程，以确保超龄劳动者在工伤后能够获得及时和充分的保障，减少其经济和健康风险。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：观点中提到的‘明确劳动关系性质可以确保超龄劳动者在劳动报酬、休息休假、劳动安全卫生等方面的基本权益得到法律支持’，但根据[PP-OP-058-E01]，虽然规定了超龄劳动者的基本权益，却没有具体说明如何界定劳动关系性质，以及在界定过程中可能遇到的法律和技术障碍。因此，该观点在实际操作中的可行性和效果存在不确定性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点强调了书面用工协议的重要性，但根据[PP-OP-058-E02]，虽然规定了书面协议的内容，但未提及未遵守此规定的具体法律后果或处罚措施。这可能不足以增强政策执行力度，导致企业忽视书面协议的签订。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：观点指出‘用人单位需要与超龄劳动者订立书面用工协议，并且合理安排工作时间和休息休假，一般不安排超龄劳动者加班’，这确实限制了企业的用工灵活性。然而，根据[PP-OP-058-E02]，企业可以在特定情况下安排超龄劳动者加班，只要遵守相关法律规定。因此，该观点在描述企业用工灵活性受限时过于绝对，忽略了政策中已有的灵活性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：观点提到‘用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，但具体工伤保障办法另行制定’，根据[PP-OP-058-E04]，虽然明确了工伤保险的必要性，但确实没有详细说明覆盖范围、待遇标准和申请流程。这可能导致超龄劳动者在实际申请工伤保险时遇到困难，增加其经济和健康风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了明确劳动关系性质的重要性，但未具体说明如何克服界定劳动关系性质的法律和技术障碍，存在执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点指出书面用工协议的重要性，但未详细说明如何明确未遵守规定的法律后果或处罚措施，可能影响政策的执行力度。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点基于超龄劳动者权益保障会增加企业用工成本的推论，但未提供具体数据支持这一成本增加的程度，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点认为超龄劳动者权益保障可能影响企业用工灵活性，但未提供具体案例或数据支持这一观点，存在证据不足的问题。同时，建议政府提供更详细的指导文件，但未明确指出需要哪些具体指导。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提出了超龄劳动者权益保障可能提高企业长期效益的观点，但未提供具体证据或案例支持这一推论，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点强调了超龄劳动者的工作岗位和劳动强度需严格评估，但未具体说明如何实施这一评估，存在执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点指出强化超龄劳动者的安全生产和职业卫生培训的重要性，但未提供具体培训内容或标准，存在执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提出了工伤保险覆盖范围和待遇需进一步明确的具体建议，但未说明这些具体建议如何实施或监督，存在执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "超龄劳动者受用人单位劳动管理、从事有报酬的劳动，适用特定规定。明确劳动关系性质可以确保超龄劳动者在劳动报酬、休息休假、劳动安全卫生等方面的基本权益得到法律支持，但实际操作中需注意界定劳动关系性质的法律和技术障碍，如如何界定‘有报酬的劳动’和‘劳动管理’等，以确保权益实现。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "用人单位应当与超龄劳动者订立书面用工协议，明确双方的权利和义务。书面协议可以提供明确的法律依据，确保超龄劳动者在工作时间、休息休假、劳动报酬等方面的权利得到保障，减少因口头约定导致的争议。但需明确未遵守此规定的法律后果或处罚措施，如罚款、整改要求等，以增强政策执行力度。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "用人单位需要与超龄劳动者订立书面用工协议，并且合理安排工作时间和休息休假，一般不安排超龄劳动者加班。这些规定在一定程度上限制了企业在用工安排上的灵活性，可能影响企业在高峰期或紧急情况下的生产效率。但根据[PP-OP-058-E02]，企业在特定情况下仍可安排超龄劳动者加班，只要遵守相关法律规定。建议政府提供更详细的指导文件，明确在特定情况下如何合理安排超龄劳动者的工作时间。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。这表明超龄劳动者的工作安全和健康保护需要更加严格的标准和监督机制，如定期体检、岗位评估等，以确保其身体状况能够适应工作要求，避免因劳动强度过大或工作环境不安全导致的健康风险。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，执行安全生产、职业卫生的规程和标准，预防事故和职业病发生。这说明超龄劳动者在培训和教育方面需要更多的关注和投入，如定期培训、安全演练等，以提高其安全意识和操作技能，减少工作中的安全隐患。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，但具体工伤保障办法另行制定。这表明当前的规定在工伤保险的覆盖范围和待遇方面还不够明确，需要进一步细化和明确。具体建议包括明确工伤保险的覆盖范围、待遇标准和申请流程，并建立监督机制，确保超龄劳动者在工伤后能够获得及时和充分的保障，减少其经济和健康风险。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 如何界定‘有报酬的劳动’和‘劳动管理’等，以确保权益实现的具体方法未明确",
+          "[B质疑视角] 如何在实际操作中确保这些权益的实现存在执行风险",
+          "[B质疑视角] 未具体说明如何在实践中界定劳动关系性质，以及在界定过程中可能遇到的法律和技术障碍"
+        ],
+        "revised_text": "明确劳动关系性质确实有助于保障超龄劳动者的基本权益，但实际操作中需注意界定劳动关系性质的法律和技术障碍，如如何界定‘有报酬的劳动’和‘劳动管理’等，以确保权益实现。建议相关部门出台具体实施细则，明确界定标准，减少执行风险。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未详细说明未遵守规定的法律后果或处罚措施",
+          "[B质疑视角] 未明确未遵守规定的法律后果或处罚措施"
+        ],
+        "revised_text": "用人单位应当与超龄劳动者订立书面用工协议，明确协议期限、工作内容、工作地点、工作时间、休息休假、劳动报酬、社会保险、劳动保护、劳动条件、职业危害防护等事项。书面协议可以提供明确的法律依据，确保超龄劳动者在工作时间、休息休假、劳动报酬等方面的权利得到保障，减少因口头约定导致的争议。建议在政策中明确未遵守此规定的法律后果或处罚措施，如罚款、整改要求等，以增强政策执行力度。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass",
+          "[B质疑视角] 材料 [PP-OP-058-E04] 中提到的工伤保险规定较为明确，但未具体说明工伤保障办法如何另行制定，可能存在执行上的不确定性。"
+        ],
+        "revised_text": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费。明确工伤保险的规定可以确保超龄劳动者在工作中受到伤害或患职业病时，能够获得相应的工伤保障待遇，从而保护其安全与健康。具体工伤保障办法另行制定，以确保政策的可操作性和执行力度。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 未提供具体数据支持成本增加的程度",
+          "[A支持视角] 未探讨政府补贴或税收减免等可能减轻企业负担的措施",
+          "[B质疑视角] 未提供具体数据支持成本增加的程度",
+          "[B质疑视角] 未探讨政府补贴或税收减免等可能减轻企业负担的措施"
+        ],
+        "revised_text": "用人单位需要为超龄劳动者缴纳工伤保险费，这直接增加了企业的用工成本。此外，未享受基本养老保险和医疗保险待遇的超龄劳动者，用人单位可以选择为其缴纳相关费用，这也可能增加企业的经济负担。这些额外的成本需要企业在制定用工策略时进行评估，但具体增加的成本程度需进一步研究。同时，政府补贴或税收减免等措施可能有助于减轻企业的经济负担，这方面的政策也值得探讨。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.55,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.2/10, S=0.550, band=pass",
+          "[A支持视角] 观点在描述企业用工灵活性受限时过于绝对，忽略了政策中已有的灵活性。",
+          "[A支持视角] 未提供具体案例或数据支持这一观点，存在证据不足的问题。",
+          "[B质疑视角] 观点在描述企业用工灵活性受限时过于绝对，忽略了政策中已有的灵活性。",
+          "[B质疑视角] 观点未提供具体案例或数据支持，存在证据不足的问题。",
+          "[B质疑视角] 建议政府提供更详细的指导文件，但未明确指出需要哪些具体指导。"
+        ],
+        "revised_text": "用人单位需要与超龄劳动者订立书面用工协议，并且合理安排工作时间和休息休假，一般不安排超龄劳动者加班。这些规定在一定程度上限制了企业在用工安排上的灵活性，可能影响企业在高峰期或紧急情况下的生产效率。但根据[PP-OP-058-E02]，企业在特定情况下仍可安排超龄劳动者加班，只要遵守相关法律规定。建议政府提供更详细的指导文件，明确在特定情况下如何合理安排超龄劳动者的工作时间，例如在高峰期或紧急情况下，如何平衡劳动者权益与企业需求。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 4.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.5875,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.0/10, S=0.588, band=pass",
+          "[A支持视角] 未提供具体证据或案例支持长期效益的推论",
+          "[B质疑视角] 观点提出了超龄劳动者权益保障可能提高企业长期效益的推论，但缺乏具体的数据或案例支持这一结论。"
+        ],
+        "revised_text": "超龄劳动者权益保障措施可以提高劳动者的满意度和忠诚度，减少劳动争议和法律风险。长期来看，这可能有助于企业稳定员工队伍，提高生产效率和企业形象。因此，企业在评估成本时，也应考虑这些潜在的长期效益。然而，具体效益的实现程度需要进一步的数据和案例支持。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 5.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何实施这一评估，存在执行风险",
+          "[B质疑视角] 未具体说明如何实施这一评估，存在执行风险"
+        ],
+        "revised_text": "用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。建议通过定期体检、岗位评估等具体措施，确保超龄劳动者的工作安全和健康保护。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未提供具体培训内容或标准",
+          "[B质疑视角] 未提供具体培训内容或标准，存在执行风险"
+        ],
+        "revised_text": "用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，执行安全生产、职业卫生的规程和标准，预防事故和职业病发生。建议培训内容包括但不限于安全操作规程、紧急情况应对措施、职业卫生知识等，并定期进行安全演练，以提高其安全意识和操作技能，减少工作中的安全隐患。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 具体工伤保障办法另行制定，但未具体说明哪些部分需要细化，以及细化这些规定的具体建议和预期效果。",
+          "[B质疑视角] 具体工伤保障办法另行制定，但未具体说明哪些部分需要细化，以及细化这些规定的具体建议和预期效果。",
+          "[B质疑视角] 未说明具体建议如何实施或监督，存在执行风险。"
+        ],
+        "revised_text": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，但具体工伤保障办法另行制定。这表明当前的规定在工伤保险的覆盖范围和待遇方面还不够明确，需要进一步细化和明确。具体建议包括明确工伤保险的覆盖范围、待遇标准和申请流程，并建立监督机制，确保超龄劳动者在工伤后能够获得及时和充分的保障，减少其经济和健康风险。例如，可以设立专门的工伤保险咨询窗口，提供详细的申请指南和流程说明，同时建立定期检查和评估机制，确保用人单位遵守相关规定。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 超龄劳动者权益保障制度的完善\n\n#### 工伤保险的明确规定有助于超龄劳动者的安全与健康保障\n根据材料 [PP-OP-058-E01]，用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费。这一规定可以确保超龄劳动者在工作中受到伤害或患职业病时，能够获得相应的工伤保障待遇，从而保护其安全与健康。然而，材料并未具体说明如何在实际操作中确保这些权益的实现，存在执行风险。具体工伤保障办法需另行制定，以确保政策的可操作性和执行力度。\n\n#### 超龄劳动者权益保障增加企业用工成本\n根据材料 [PP-OP-058-E02]，用人单位需要为超龄劳动者缴纳工伤保险费，这直接增加了企业的用工成本。此外，未享受基本养老保险和医疗保险待遇的超龄劳动者，用人单位可以选择为其缴纳相关费用，这也可能增加企业的经济负担。这些额外的成本需要企业在制定用工策略时进行评估，但具体增加的成本程度需进一步研究。同时，政府补贴或税收减免等措施可能有助于减轻企业的经济负担，这方面的政策也值得探讨。\n\n#### 超龄劳动者权益保障制度可能提高企业的长期效益\n根据材料 [PP-OP-058-E02]，超龄劳动者权益保障措施可以提高劳动者的满意度和忠诚度，减少劳动争议和法律风险。长期来看，这可能有助于企业稳定员工队伍，提高生产效率和企业形象。因此，企业在评估成本时，也应考虑这些潜在的长期效益。然而，具体效益的实现程度需要进一步的数据和案例支持。\n\n#### 超龄劳动者的工作岗位和劳动强度需严格评估，实施定期体检\n根据材料 [PP-OP-058-E04]，用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。建议通过定期体检、岗位评估等具体措施，确保超龄劳动者的工作安全和健康保护。但材料中提到的具体工伤保障办法另行制定，这意味着当前的规定在工伤保险的覆盖范围和待遇方面还不够明确，存在政策执行风险。",
+        "tweets": [
+          {
+            "id": "PP-OP-058-E01",
+            "content_id": "PP-OP-058-E01",
+            "text": "（资料日期：2026-05-26）（2026年5月10日人力资源社会保障部、国家卫生健康委、应急管理部、国家税务总局、国家医保局令第56号公布 自2026年7月1日起施行）中华人民共和国境内的用人单位招用超过法定退休年龄的劳动者（以下简称超龄劳动者），超龄劳动者受用人单位劳动管理、从事用人单位安排的有报酬的劳动，适用本规定。符合规定已提前退休的劳动者，退休后被用人单位招用的，依照本规定执行。用人单位和超龄劳动者遵循合法、公平、平等自愿、协商一致、诚实信用的原则，确定双方的权利和义务。用人单位应当保障超龄劳动者获得劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益。",
+            "article_id": "3999de2ee4134616",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-058-E02",
+            "content_id": "PP-OP-058-E02",
+            "text": "（资料日期：2026-05-26）用人单位应当与超龄劳动者订立书面用工协议，明确协议期限、工作内容、工作地点、工作时间、休息休假、劳动报酬、社会保险、劳动保护、劳动条件、职业危害防护等事项。用人单位应当依照《国务院关于职工工作时间的规定》、《全国年节及纪念日放假办法》的规定，合理安排超龄劳动者的工作时间和休息休假，一般不安排超龄劳动者加班。用人单位安排超龄劳动者加班，应当遵守《中华人民共和国劳动法》第四十一条、第四十二条和第四十四条的规定。",
+            "article_id": "3999de2ee4134616",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-058-E03",
+            "content_id": "PP-OP-058-E03",
+            "text": "（资料日期：2026-05-26）用人单位应当与超龄劳动者明确约定劳动报酬的具体数额或者计酬标准、支付周期、支付时间、支付方式等事项。超龄劳动者提供了正常劳动的，用人单位支付的劳动报酬不得低于当地最低工资标准。用人单位应当以货币形式按约定及时足额将劳动报酬支付给超龄劳动者本人，至少每月支付一次，不得以实物或者有价证券等其他形式替代，不得克扣或者无故拖欠。",
+            "article_id": "3999de2ee4134616",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-058-E04",
+            "content_id": "PP-OP-058-E04",
+            "text": "（资料日期：2026-05-26）用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，执行安全生产、职业卫生的规程和标准，预防事故和职业病发生。用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，个人不缴纳工伤保险费。超龄劳动者因工作原因受到事故伤害或者患职业病的，按照规定进行工伤认定、劳动能力鉴定并享受相应的工伤保障待遇。超龄劳动者工伤保障办法另行制定。",
+            "article_id": "3999de2ee4134616",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-058-E05",
+            "content_id": "PP-OP-058-E05",
+            "text": "（资料日期：2026-05-26）超龄劳动者已享受基本养老保险待遇继续工作的，不改变其享受基本养老保险待遇。超龄劳动者未享受基本养老保险待遇、选择继续参加职工基本养老保险的，可以个人身份继续缴纳职工基本养老保险费；经与用人单位协商一致，用人单位也可以按照规定为其缴纳职工基本养老保险费，个人应当缴纳的职工基本养老保险费由用人单位代扣代缴。超龄劳动者已享受职工基本医疗保险退休人员待遇继续工作的，不改变其享受职工基本医疗保险待遇。超龄劳动者未享受职工基本医疗保险退休人员待遇、选择继续参加职工基本医疗保险的，可以个人身份继续缴纳职工基本医疗保险费；经与用人单位协商一致，用人单位也可以按照有关规定为其缴纳职工基本医疗保险费，个人应当缴纳的职工基本医疗保险费由用人单位代扣代缴。",
+            "article_id": "3999de2ee4134616",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "超龄劳动者权益保障：制度如何补齐缺口",
+      "global_thesis": "完善超龄劳动者权益保障制度，不仅能够保护其安全与健康，还能为企业带来长期效益，但需平衡企业成本与政策执行风险。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景介绍",
+          "goal": "简要介绍超龄劳动者权益保障的背景和重要性，引出主题。",
+          "key_points": [
+            "超龄劳动者在劳动力市场中的重要性",
+            "当前制度存在的主要问题"
+          ],
+          "related_cluster_ids": [
+            "cluster_0"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "工伤保险的明确规定",
+          "goal": "详细阐述工伤保险对超龄劳动者的具体规定及其重要性，指出执行风险。",
+          "key_points": [
+            "用人单位应为超龄劳动者参加工伤保险并缴纳费用",
+            "工伤保险的具体保障内容",
+            "执行风险及需要进一步明确的政策"
+          ],
+          "related_cluster_ids": [
+            "cluster_0"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "企业用工成本的增加",
+          "goal": "分析超龄劳动者权益保障措施对企业用工成本的影响，探讨可能的缓解措施。",
+          "key_points": [
+            "工伤保险费的增加",
+            "基本养老保险和医疗保险的潜在成本",
+            "政府补贴或税收减免的可行性"
+          ],
+          "related_cluster_ids": [
+            "cluster_1"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "长期效益的考量",
+          "goal": "讨论超龄劳动者权益保障措施可能为企业带来的长期效益，强调综合评估的重要性。",
+          "key_points": [
+            "提高劳动者满意度和忠诚度",
+            "减少劳动争议和法律风险",
+            "稳定员工队伍和提高生产效率"
+          ],
+          "related_cluster_ids": [
+            "cluster_2"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "定期体检与岗位评估",
+          "goal": "提出定期体检和岗位评估的具体措施，确保超龄劳动者的工作安全和健康保护。",
+          "key_points": [
+            "定期体检的重要性",
+            "岗位评估的具体方法",
+            "确保政策执行的具体建议"
+          ],
+          "related_cluster_ids": [
+            "cluster_3"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "未来展望",
+          "goal": "总结全文，展望未来超龄劳动者权益保障制度的发展方向，提出建议。",
+          "key_points": [
+            "制度完善的重要性",
+            "政府、企业和劳动者三方的共同努力",
+            "持续监测和评估政策效果"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_1",
+            "cluster_2",
+            "cluster_3"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 37450,
+    "completion_tokens": 8538,
+    "request_seconds": 522.746624126099,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 367.407451457344
+}

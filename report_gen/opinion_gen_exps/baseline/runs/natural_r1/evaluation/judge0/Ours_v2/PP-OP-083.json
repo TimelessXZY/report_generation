@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-083",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "38514efe66ad2313c04b",
+  "permutation": [
+    0,
+    3,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "整合录用手续需加强数据安全措施",
+          "reason": "直接回应了问题中关于员工录用手续整合的影响，特别是数据安全方面。"
+        },
+        "specificity": {
+          "quote": "需要加强系统和数据安全防护，采用脱敏加密等技术，确保个人信息的安全。",
+          "reason": "提出了具体的措施（脱敏加密）来应对数据安全风险。"
+        },
+        "reasoning": {
+          "quote": "这增加了个人信息在多个部门间传输的风险，因此需要加强系统和数据安全防护。",
+          "reason": "合理地从数据共享机制推导出数据安全风险，并提出了相应的解决方案。"
+        },
+        "grounding": {
+          "quote": "实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用。",
+          "reason": "依据材料中的具体规定，支持了数据共享和安全的必要性。"
+        },
+        "boundaries": {
+          "quote": "需要加强系统和数据安全防护，采用脱敏加密等技术，确保个人信息的安全。",
+          "reason": "指出了数据安全的重要性，但未深入讨论实施中的具体挑战或限制。"
+        },
+        "clarity": {
+          "quote": "整合录用手续需加强数据安全措施",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "跨部门合作需明确数据安全责任",
+          "reason": "直接回应了问题中关于跨部门合作的影响，特别是数据安全责任方面。"
+        },
+        "specificity": {
+          "quote": "各部门在合作过程中明确数据安全责任，确保在数据共享和传输过程中，各方都能遵守商业秘密和个人信息保护规定。",
+          "reason": "提出了具体的责任分配要求，以保障数据安全。"
+        },
+        "reasoning": {
+          "quote": "人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。这要求各部门在合作过程中明确数据安全责任。",
+          "reason": "合理地从部门合作机制推导出数据安全责任的必要性。"
+        },
+        "grounding": {
+          "quote": "人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。",
+          "reason": "依据材料中的具体规定，支持了部门合作和数据安全责任的必要性。"
+        },
+        "boundaries": {
+          "quote": "各部门在合作过程中明确数据安全责任，确保在数据共享和传输过程中，各方都能遵守商业秘密和个人信息保护规定。",
+          "reason": "指出了数据安全责任的重要性，但未深入讨论实施中的具体挑战或限制。"
+        },
+        "clarity": {
+          "quote": "跨部门合作需明确数据安全责任",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "整合录用手续理论上降低企业成本",
+          "reason": "直接回应了问题中关于员工录用手续整合的影响，特别是企业成本方面。"
+        },
+        "specificity": {
+          "quote": "将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素，理论上可以减少企业在办理录用手续时的重复工作和时间成本。",
+          "reason": "具体说明了整合如何降低企业成本，包括减少重复工作和时间成本。"
+        },
+        "reasoning": {
+          "quote": "将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素，理论上可以减少企业在办理录用手续时的重复工作和时间成本。",
+          "reason": "合理地从整合措施推导出企业成本的降低，并指出了理论上的效果。"
+        },
+        "grounding": {
+          "quote": "将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素。",
+          "reason": "依据材料中的具体规定，支持了整合措施的理论效果。"
+        },
+        "boundaries": {
+          "quote": "然而，实际成本降低的程度需要进一步评估，特别是在不同地区实施效果可能存在差异的情况下。",
+          "reason": "指出了理论效果的局限性，并提出了实际评估的必要性。"
+        },
+        "clarity": {
+          "quote": "整合录用手续理论上降低企业成本",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E01"
+        },
+        {
+          "claim": "按照减环节、减材料、减时限、减跑动次数的要求，对“一件事”关联事项，厘清内在逻辑，优化办理流程。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "跨部门数据共享提升公平性",
+          "reason": "直接回应了问题中关于员工录用手续整合的影响，特别是公平性方面。"
+        },
+        "specificity": {
+          "quote": "建立跨部门数据共享交换机制，实现一次采集、多方共用，可以减少企业和群众重复提交材料的负担，提升办事的公平性和透明度。",
+          "reason": "具体说明了数据共享如何提升公平性和透明度。"
+        },
+        "reasoning": {
+          "quote": "建立跨部门数据共享交换机制，实现一次采集、多方共用，可以减少企业和群众重复提交材料的负担，提升办事的公平性和透明度。",
+          "reason": "合理地从数据共享机制推导出公平性和透明度的提升。"
+        },
+        "grounding": {
+          "quote": "建立跨部门数据共享交换机制，实现一次采集、多方共用。",
+          "reason": "依据材料中的具体规定，支持了数据共享的公平性效果。"
+        },
+        "boundaries": {
+          "quote": "加强系统和数据安全防护，确保商业秘密和个人信息的保护，有助于维护各方的合法权益。",
+          "reason": "指出了数据安全的重要性，但未深入讨论实施中的具体挑战或限制。"
+        },
+        "clarity": {
+          "quote": "跨部门数据共享提升公平性",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "建立跨部门数据共享交换机制，实现一次采集、多方共用。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"整合录用手续需加强数据安全措施\",\n          \"reason\": \"直接回应了问题中关于员工录用手续整合的影响，特别是数据安全方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"需要加强系统和数据安全防护，采用脱敏加密等技术，确保个人信息的安全。\",\n          \"reason\": \"提出了具体的措施（脱敏加密）来应对数据安全风险。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这增加了个人信息在多个部门间传输的风险，因此需要加强系统和数据安全防护。\",\n          \"reason\": \"合理地从数据共享机制推导出数据安全风险，并提出了相应的解决方案。\"\n        },\n        \"grounding\": {\n          \"quote\": \"实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用。\",\n          \"reason\": \"依据材料中的具体规定，支持了数据共享和安全的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需要加强系统和数据安全防护，采用脱敏加密等技术，确保个人信息的安全。\",\n          \"reason\": \"指出了数据安全的重要性，但未深入讨论实施中的具体挑战或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"整合录用手续需加强数据安全措施\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"跨部门合作需明确数据安全责任\",\n          \"reason\": \"直接回应了问题中关于跨部门合作的影响，特别是数据安全责任方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"各部门在合作过程中明确数据安全责任，确保在数据共享和传输过程中，各方都能遵守商业秘密和个人信息保护规定。\",\n          \"reason\": \"提出了具体的责任分配要求，以保障数据安全。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。这要求各部门在合作过程中明确数据安全责任。\",\n          \"reason\": \"合理地从部门合作机制推导出数据安全责任的必要性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。\",\n          \"reason\": \"依据材料中的具体规定，支持了部门合作和数据安全责任的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"各部门在合作过程中明确数据安全责任，确保在数据共享和传输过程中，各方都能遵守商业秘密和个人信息保护规定。\",\n          \"reason\": \"指出了数据安全责任的重要性，但未深入讨论实施中的具体挑战或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"跨部门合作需明确数据安全责任\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"整合录用手续理论上降低企业成本\",\n          \"reason\": \"直接回应了问题中关于员工录用手续整合的影响，特别是企业成本方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素，理论上可以减少企业在办理录用手续时的重复工作和时间成本。\",\n          \"reason\": \"具体说明了整合如何降低企业成本，包括减少重复工作和时间成本。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素，理论上可以减少企业在办理录用手续时的重复工作和时间成本。\",\n          \"reason\": \"合理地从整合措施推导出企业成本的降低，并指出了理论上的效果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素。\",\n          \"reason\": \"依据材料中的具体规定，支持了整合措施的理论效果。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，实际成本降低的程度需要进一步评估，特别是在不同地区实施效果可能存在差异的情况下。\",\n          \"reason\": \"指出了理论效果的局限性，并提出了实际评估的必要性。\"\n        },\n        \"clarity\": {\n          \"quote\": \"整合录用手续理论上降低企业成本\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E01\"\n        },\n        {\n          \"claim\": \"按照减环节、减材料、减时限、减跑动次数的要求，对“一件事”关联事项，厘清内在逻辑，优化办理流程。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"跨部门数据共享提升公平性\",\n          \"reason\": \"直接回应了问题中关于员工录用手续整合的影响，特别是公平性方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立跨部门数据共享交换机制，实现一次采集、多方共用，可以减少企业和群众重复提交材料的负担，提升办事的公平性和透明度。\",\n          \"reason\": \"具体说明了数据共享如何提升公平性和透明度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"建立跨部门数据共享交换机制，实现一次采集、多方共用，可以减少企业和群众重复提交材料的负担，提升办事的公平性和透明度。\",\n          \"reason\": \"合理地从数据共享机制推导出公平性和透明度的提升。\"\n        },\n        \"grounding\": {\n          \"quote\": \"建立跨部门数据共享交换机制，实现一次采集、多方共用。\",\n          \"reason\": \"依据材料中的具体规定，支持了数据共享的公平性效果。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强系统和数据安全防护，确保商业秘密和个人信息的保护，有助于维护各方的合法权益。\",\n          \"reason\": \"指出了数据安全的重要性，但未深入讨论实施中的具体挑战或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"跨部门数据共享提升公平性\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"建立跨部门数据共享交换机制，实现一次采集、多方共用。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2742,
+    "completion_tokens": 1948,
+    "request_seconds": 66.742108091712,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

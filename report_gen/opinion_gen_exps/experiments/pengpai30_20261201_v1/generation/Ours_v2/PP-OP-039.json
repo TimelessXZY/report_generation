@@ -1,0 +1,782 @@
+{
+  "id": "PP-OP-039",
+  "method": "Ours_v2",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "财产性判项履行的激励机制应明确不履行的后果",
+      "reasoning": "必须明确告知罪犯不履行财产性判项可能承担的不利后果，包括不予减刑假释或撤销减刑假释裁定。这种透明的后果告知机制可以增强罪犯的履行意愿，提高司法判决的执行率。",
+      "evidence_ids": [
+        "PP-OP-039-E02",
+        "PP-OP-039-E05"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.9
+    },
+    {
+      "claim": "财产性判项履行与减刑假释挂钩需综合评估罪犯经济能力",
+      "reasoning": "财产性判项的履行情况是减刑假释的重要考量因素，但必须综合评估罪犯的经济能力，包括财产申报、实际拥有财产情况以及监狱内消费情况。这有助于避免对经济能力有限的罪犯造成不合理的负担，确保激励机制的公平性和有效性。",
+      "evidence_ids": [
+        "PP-OP-039-E01",
+        "PP-OP-039-E03"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.8
+    },
+    {
+      "claim": "财产性判项执行情况需明确具体应用标准",
+      "reasoning": "财产性判项的执行情况是判断罪犯是否确有悔改表现的因素之一，但悔改表现还应包括遵守监规、接受教育改造等方面。根据[PP-OP-039-E03]，‘确有履行能力而不履行’的标准包括拒不交代赃款、隐瞒财产等情形，但这些标准在实际操作中的具体应用和判断标准仍需进一步明确，以避免不一致性和主观性。",
+      "evidence_ids": [
+        "PP-OP-039-E03"
+      ],
+      "role": "regional_expert",
+      "stance": "supportive",
+      "confidence": 0.75
+    },
+    {
+      "claim": "撤销减刑假释裁定需提供心理支持",
+      "reasoning": "人民法院在办理减刑、假释案件中发现罪犯虚假申报、故意隐瞒财产且情节严重的，应当撤销该减刑、假释裁定。这表明司法系统对虚假申报行为的零容忍态度，有助于维护司法权威和减刑假释制度的公平性。但撤销裁定后的具体处理措施和对罪犯的影响需要进一步探讨，例如提供心理辅导和支持，以确保这一措施不会导致罪犯的极端行为或心理问题。",
+      "evidence_ids": [
+        "PP-OP-039-E05"
+      ],
+      "role": "security_expert",
+      "stance": "supportive",
+      "confidence": 0.85
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "财产性判项履行的激励机制应明确不履行的后果",
+        "explanation": "必须明确告知罪犯不履行财产性判项可能承担的不利后果，包括不予减刑假释或撤销减刑假释裁定。这种透明的后果告知机制可以增强罪犯的履行意愿，提高司法判决的执行率。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-039-E02",
+            "article_id": "d371c37875183345",
+            "text": "（资料日期：2024-04-30）第五条  财产性判项未执行完毕的减刑、假释案件，人民法院在受理时应当重点审查下列材料：（一）执行裁定、缴付款票据、有无拒不履行或者妨害执行行为等有关财产性判项执行情况的材料；（二）罪犯对其个人财产的申报材料；（三）有关组织、单位对罪犯实际拥有财产情况的说明；（四）不履行财产性判项可能承担不利后果的告知材料；（五）反映罪犯在监狱、看守所内消费及账户余额情况的材料；（六）其他反映罪犯财产性判项执行情况的材料。上述材料不齐备的，应当通知报请减刑、假释的刑罚执行机关在七日内补送，逾期未补送的，不予立案。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-039-E05",
+            "article_id": "d371c37875183345",
+            "text": "（资料日期：2024-04-30）执行财产性判项的人民法院收到刑罚执行机关核实罪犯财产性判项执行情况的公函后，应当在七日内出具相关证明，已经执行结案的，应当附有关法律文书。第十四条  人民法院办理减刑、假释案件中发现罪犯确有履行能力而不履行的，裁定不予减刑、假释，或者依法由刑罚执行机关撤回减刑、假释建议。罪犯被裁定减刑、假释后，发现其确有履行能力的，人民法院应当继续执行财产性判项；发现其虚假申报、故意隐瞒财产，情节严重的，人民法院应当撤销该减刑、假释裁定。第十五条  本规定自2024年5月1日起施行，此前发布的司法解释与本规定不一致的，以本规定为准。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.9
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "财产性判项履行与减刑假释挂钩需综合评估罪犯经济能力",
+        "explanation": "财产性判项的履行情况是减刑假释的重要考量因素，但必须综合评估罪犯的经济能力，包括财产申报、实际拥有财产情况以及监狱内消费情况。这有助于避免对经济能力有限的罪犯造成不合理的负担，确保激励机制的公平性和有效性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-039-E01",
+            "article_id": "d371c37875183345",
+            "text": "（资料日期：2024-04-30）第一条  人民法院办理减刑、假释案件必须审查原生效刑事或者刑事附带民事裁判中财产性判项的执行情况，以此作为判断罪犯是否确有悔改表现的因素之一。财产性判项是指生效刑事或者刑事附带民事裁判中确定罪犯承担的被依法追缴、责令退赔、罚金、没收财产判项，以及民事赔偿义务等判项。第三条  财产性判项未执行完毕的，人民法院应当着重审查罪犯的履行能力。罪犯的履行能力应根据财产性判项的实际执行情况，并结合罪犯的财产申报、实际拥有财产情况，以及监狱或者看守所内消费、账户余额等予以判断。第四条  罪犯有财产性判项履行能力的，应在履行后方可减刑、假释。罪犯确有履行能力而不履行的，不予认定其确有悔改表现，除法律规定情形外，一般不予减刑、假释。罪犯确无履行能力的，不影响对其确有悔改表现的认定。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-039-E03",
+            "article_id": "d371c37875183345",
+            "text": "（资料日期：2024-04-30）第六条  财产性判项未履行完毕，具有下列情形之一的，应当认定罪犯确有履行能力而不履行：（一）拒不交代赃款、赃物去向的；（二）隐瞒、藏匿、转移财产的；（三）妨害财产性判项执行的；（四）拒不申报或者虚假申报财产情况的。罪犯采取借名、虚报用途等手段在监狱、看守所内消费的，或者无特殊原因明显超出刑罚执行机关规定额度标准消费的，视为其确有履行能力而不履行。上述情形消失或者罪犯财产性判项执行完毕六个月后方可依法减刑、假释。第七条  罪犯经执行法院查控未发现有可供执行财产，且不具有本规定第六条所列情形的，应认定其确无履行能力。第八条  罪犯被判处的罚金被执行法院裁定免除的，其他财产性判项未履行完毕不影响对其确有悔改表现的认定，但罪犯确有履行能力的除外。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "财产性判项执行情况需明确具体应用标准",
+        "explanation": "财产性判项的执行情况是判断罪犯是否确有悔改表现的因素之一，但悔改表现还应包括遵守监规、接受教育改造等方面。根据[PP-OP-039-E03]，‘确有履行能力而不履行’的标准包括拒不交代赃款、隐瞒财产等情形，但这些标准在实际操作中的具体应用和判断标准仍需进一步明确，以避免不一致性和主观性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-039-E03",
+            "article_id": "d371c37875183345",
+            "text": "（资料日期：2024-04-30）第六条  财产性判项未履行完毕，具有下列情形之一的，应当认定罪犯确有履行能力而不履行：（一）拒不交代赃款、赃物去向的；（二）隐瞒、藏匿、转移财产的；（三）妨害财产性判项执行的；（四）拒不申报或者虚假申报财产情况的。罪犯采取借名、虚报用途等手段在监狱、看守所内消费的，或者无特殊原因明显超出刑罚执行机关规定额度标准消费的，视为其确有履行能力而不履行。上述情形消失或者罪犯财产性判项执行完毕六个月后方可依法减刑、假释。第七条  罪犯经执行法院查控未发现有可供执行财产，且不具有本规定第六条所列情形的，应认定其确无履行能力。第八条  罪犯被判处的罚金被执行法院裁定免除的，其他财产性判项未履行完毕不影响对其确有悔改表现的认定，但罪犯确有履行能力的除外。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "撤销减刑假释裁定需提供心理支持",
+        "explanation": "人民法院在办理减刑、假释案件中发现罪犯虚假申报、故意隐瞒财产且情节严重的，应当撤销该减刑、假释裁定。这表明司法系统对虚假申报行为的零容忍态度，有助于维护司法权威和减刑假释制度的公平性。但撤销裁定后的具体处理措施和对罪犯的影响需要进一步探讨，例如提供心理辅导和支持，以确保这一措施不会导致罪犯的极端行为或心理问题。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-039-E05",
+            "article_id": "d371c37875183345",
+            "text": "（资料日期：2024-04-30）执行财产性判项的人民法院收到刑罚执行机关核实罪犯财产性判项执行情况的公函后，应当在七日内出具相关证明，已经执行结案的，应当附有关法律文书。第十四条  人民法院办理减刑、假释案件中发现罪犯确有履行能力而不履行的，裁定不予减刑、假释，或者依法由刑罚执行机关撤回减刑、假释建议。罪犯被裁定减刑、假释后，发现其确有履行能力的，人民法院应当继续执行财产性判项；发现其虚假申报、故意隐瞒财产，情节严重的，人民法院应当撤销该减刑、假释裁定。第十五条  本规定自2024年5月1日起施行，此前发布的司法解释与本规定不一致的，以本规定为准。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点认为财产性判项的执行情况是判断罪犯是否确有悔改表现的因素之一，但未充分说明为何财产性判项的执行情况能够直接反映罪犯的悔改态度。根据[PP-OP-039-E01]，虽然财产性判项的执行情况是减刑假释的考量因素之一，但悔改表现还应包括其他方面，如遵守监规、接受教育改造等。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点提到的‘明确界定‘确有履行能力而不履行’的标准’，虽然有助于防止不公正待遇，但具体标准的制定和执行难度较大，且标准的合理性需要进一步论证。根据[PP-OP-039-E03]，标准包括‘拒不交代赃款、赃物去向’、‘隐瞒、藏匿、转移财产’等，但这些标准在实际操作中如何界定‘确有履行能力’，仍存在一定的模糊性和主观性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点强调了严格审查财产申报材料的重要性，但未考虑到审查过程中可能存在的资源和成本问题。根据[PP-OP-039-E02]，人民法院需要审查大量材料，包括执行裁定、缴付款票据、财产申报材料等，这可能对司法资源造成较大压力。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提出发现虚假申报应撤销减刑假释裁定，但未讨论撤销裁定后的具体处理措施和对罪犯的影响。根据[PP-OP-039-E15]，撤销减刑假释裁定后，罪犯的减刑假释权益将被取消，但如何确保这一措施不会导致罪犯的极端行为或心理问题，需要进一步探讨。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了财产性判项履行情况作为判断罪犯悔改表现的因素之一，但未充分讨论如何界定‘确有履行能力而不履行’的标准，可能造成执行中的主观判断差异。材料 [PP-OP-039-E03] 提供了一些具体情形，但这些情形是否全面覆盖所有可能的情况，仍需进一步探讨。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点提出民事赔偿义务应优先于罚金或没收财产，但材料 [PP-OP-039-E04] 第十条和第十一条已经明确规定了这一点。因此，该观点缺乏新的论据支持，且未进一步讨论在实际操作中的具体执行细节和可能的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点强调了综合评估罪犯经济能力的重要性，但材料 [PP-OP-039-E02] 和 [PP-OP-039-E03] 已经详细规定了评估的具体内容和方法。因此，该观点缺乏新的论据支持，且未进一步讨论如何确保评估的准确性和公正性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点与 topic_economic_expert_1 重复，都强调了综合评估罪犯经济能力的重要性。材料 [PP-OP-039-E02] 和 [PP-OP-039-E03] 已经详细规定了评估的具体内容和方法。因此，该观点缺乏新的论据支持，且未进一步讨论如何确保评估的准确性和公正性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "财产性判项的执行情况是判断罪犯是否确有悔改表现的因素之一，但悔改表现还应包括遵守监规、接受教育改造等方面。财产性判项的执行情况有助于确保司法判决的完整执行，但需明确界定‘确有履行能力而不履行’的标准，以避免对罪犯的不公正待遇。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "明确界定‘确有履行能力而不履行’的标准，如拒不交代赃款、隐瞒财产等，有助于防止对罪犯的不公正待遇，确保减刑假释的公平性。然而，这些标准在实际操作中如何界定‘确有履行能力’，仍存在一定的模糊性和主观性，需要进一步细化和明确。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "严格审查财产申报材料有助于防止虚假申报，确保司法判决的完整性和公正性。然而，审查过程中可能存在的资源和成本问题也需要考虑，以确保审查的效率和可行性。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "人民法院在办理减刑、假释案件中发现罪犯虚假申报、故意隐瞒财产且情节严重的，应当撤销该减刑、假释裁定。这表明司法系统对虚假申报行为的零容忍态度，有助于维护司法权威和减刑假释制度的公平性。但撤销裁定后的具体处理措施和对罪犯的影响需要进一步探讨，以确保这一措施不会导致罪犯的极端行为或心理问题。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到财产性判项的执行情况有助于确保司法判决的完整执行，但未具体说明如何界定‘确有履行能力而不履行’的标准，这可能导致实际操作中的不一致性和主观性。根据[PP-OP-039-E03]，虽然列出了几种情形，但这些标准是否足够全面和明确，仍值得商榷。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了明确‘确有履行能力而不履行’标准的重要性，但未提出具体的细化建议。根据[PP-OP-039-E03]，虽然规定了具体情形，但在实际操作中如何准确判断罪犯的履行能力，仍存在挑战。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点指出严格审查财产申报材料有助于防止虚假申报，但未充分讨论资源和成本问题。根据[PP-OP-039-E02]，虽然规定了需要审查的材料，但这些材料的收集和审查过程可能耗费大量资源，影响审查效率。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到撤销减刑假释裁定需考虑后续影响，但未具体说明如何处理撤销裁定后的具体问题。根据[PP-OP-039-E05]，虽然规定了撤销裁定的情形，但未详细说明撤销裁定后的具体处理措施，这可能导致实际操作中的困难。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：观点中提到的‘确有履行能力而不履行’的标准需要进一步明确，虽然材料 [PP-OP-039-E01] 和 [PP-OP-039-E03] 提供了一些标准，但这些标准在实际操作中的具体应用和判断标准仍可能存在模糊性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点中提到的标准在实际操作中的模糊性和主观性问题，材料 [PP-OP-039-E03] 已经提供了一些具体情形，但这些情形是否能够全面覆盖实际操作中的所有情况，仍需进一步探讨。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：观点中提到的特殊情况下的灵活性，材料 [PP-OP-039-E04] 确实提到了一些特殊情况，但这些特殊情况是否足够全面，以及在这些情况下如何具体操作，仍需进一步明确。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：观点中提到的资源和成本问题，材料 [PP-OP-039-E02] 和 [PP-OP-039-E05] 提到了需要审查的材料和时间限制，但这些措施是否能够有效控制资源和成本，以及在实际操作中是否可行，仍需进一步评估。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "财产性判项的执行情况是判断罪犯是否确有悔改表现的因素之一，但悔改表现还应包括遵守监规、接受教育改造等方面。根据[PP-OP-039-E03]，‘确有履行能力而不履行’的标准包括拒不交代赃款、隐瞒财产等情形，但这些标准在实际操作中的具体应用和判断标准仍需进一步明确，以避免不一致性和主观性。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "明确界定‘确有履行能力而不履行’的标准，如拒不交代赃款、隐瞒财产等，有助于防止对罪犯的不公正待遇，确保减刑假释的公平性。然而，这些标准在实际操作中如何准确判断罪犯的履行能力，仍存在挑战，需要进一步细化和明确，例如通过引入第三方评估机制。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "严格审查财产申报材料有助于防止虚假申报，确保司法判决的完整性和公正性。然而，审查过程中可能存在的资源和成本问题也需要考虑，以确保审查的效率和可行性。根据[PP-OP-039-E02]，虽然规定了需要审查的材料，但这些材料的收集和审查过程可能耗费大量资源，因此需要优化审查流程，例如通过信息化手段提高效率。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "人民法院在办理减刑、假释案件中发现罪犯虚假申报、故意隐瞒财产且情节严重的，应当撤销该减刑、假释裁定。这表明司法系统对虚假申报行为的零容忍态度，有助于维护司法权威和减刑假释制度的公平性。但撤销裁定后的具体处理措施和对罪犯的影响需要进一步探讨，例如提供心理辅导和支持，以确保这一措施不会导致罪犯的极端行为或心理问题。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "在某些特殊情况下，如全额履行民事赔偿义务但原告人下落不明或拒绝接受，或原告人书面放弃民事赔偿，罪犯的减刑假释不应受到影响。这种灵活性可以避免因不可控因素导致的不公正待遇，确保激励机制的合理性和人性化。根据[PP-OP-039-E04]，虽然提到了一些特殊情况，但这些特殊情况是否足够全面，以及在这些情况下如何具体操作，仍需进一步明确，例如制定详细的实施细则。",
+        "target_claim_id": "topic_economic_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 观点中提到的标准需要进一步明确，但未具体说明如何进一步明确这些标准。",
+          "[A支持视角] 观点未充分讨论标准的全面性和明确性，可能导致实际操作中的主观判断差异。",
+          "[B质疑视角] 观点未充分说明财产性判项的执行情况如何直接反映罪犯的悔改态度",
+          "[B质疑视角] 观点未具体讨论‘确有履行能力而不履行’的标准是否全面覆盖所有可能的情况"
+        ],
+        "revised_text": "财产性判项的执行情况是判断罪犯是否确有悔改表现的因素之一，但悔改表现还应包括遵守监规、接受教育改造等方面。根据[PP-OP-039-E03]，‘确有履行能力而不履行’的标准包括拒不交代赃款、隐瞒财产等情形，但这些标准在实际操作中的具体应用和判断标准仍需进一步明确，以避免不一致性和主观性。同时，财产性判项的执行情况应与其他悔改表现因素综合考虑，以更全面地评估罪犯的悔改态度。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 具体标准的制定和执行难度较大",
+          "[A支持视角] 标准的合理性需要进一步论证",
+          "[A支持视角] 未提出具体的细化建议",
+          "[B质疑视角] 标准的模糊性和主观性问题需要进一步探讨",
+          "[B质疑视角] 未提出具体的细化建议"
+        ],
+        "revised_text": "明确界定‘确有履行能力而不履行’的标准，如拒不交代赃款、赃物去向的；隐瞒、藏匿、转移财产的；妨害财产性判项执行的；拒不申报或者虚假申报财产情况的。这些标准有助于防止对罪犯的不公正待遇，确保减刑假释的公平性。然而，这些标准在实际操作中如何准确判断罪犯的履行能力，仍存在挑战，需要进一步细化和明确，例如通过引入第三方评估机制。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": false,
+        "score": 0.3,
+        "issues": [
+          "[零和汇总] Sa=3.5/10, Sb=2.5/10, S=0.300, band=reject",
+          "[A支持视角] 该观点未提供新的论据支持，且未进一步讨论实际操作中的具体执行细节和可能的风险",
+          "[B质疑视角] 该观点未提供新的论据支持，且未进一步讨论实际操作中的具体执行细节和可能的风险"
+        ],
+        "revised_text": "承担民事赔偿义务的罪犯，同时被判处罚金或者没收财产的，应当先承担民事赔偿义务。这体现了对受害人权益的优先保护，确保司法判决的公平性和合理性。然而，实际操作中需要进一步明确具体的执行细节和可能的风险，以确保这一原则的有效实施。",
+        "band": "reject",
+        "judge_a_support": 3.5,
+        "judge_b_support": 2.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.0,
+            "evidence_challenge": 7.0,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.5
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 2.0,
+            "evidence_challenge": 8.0,
+            "reasoning_support": 3.0,
+            "reasoning_challenge": 7.0,
+            "support_strength": 2.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 质询中提到的材料 [PP-OP-039-E02] 未在主张中引用，但质询中引用了 [PP-OP-039-E03]，该材料确实详细规定了评估的具体内容和方法。",
+          "[B质疑视角] 缺乏新的论据支持，未进一步讨论如何确保评估的准确性和公正性"
+        ],
+        "revised_text": "财产性判项的履行情况是减刑假释的重要考量因素，但必须综合评估罪犯的经济能力，包括财产申报、实际拥有财产情况以及监狱内消费情况。这有助于避免对经济能力有限的罪犯造成不合理的负担，确保激励机制的公平性和有效性。同时，应进一步探讨如何确保评估的准确性和公正性，以防止误判。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 明确界定‘确有履行能力而不履行’的标准在实际操作中存在一定的模糊性和主观性",
+          "[B质疑视角] 确有履行能力的界定标准存在模糊性和主观性",
+          "[B质疑视角] 审查过程中可能存在的资源和成本问题"
+        ],
+        "revised_text": "必须明确告知罪犯不履行财产性判项可能承担的不利后果，包括不予减刑假释或撤销减刑假释裁定。这种透明的后果告知机制可以增强罪犯的履行意愿，提高司法判决的执行率。同时，应制定明确、合理的标准来界定‘确有履行能力而不履行’，并考虑审查过程中可能存在的资源和成本问题。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 材料 [PP-OP-039-E04] 提到的特殊情况是否足够全面需要进一步讨论",
+          "[B质疑视角] 如何具体操作这些特殊情况仍需明确"
+        ],
+        "revised_text": "在某些特殊情况下，如全额履行民事赔偿义务但原告人下落不明或拒绝接受，或原告人书面放弃民事赔偿，罪犯的减刑假释不应受到影响。这种灵活性可以避免因不可控因素导致的不公正待遇，确保激励机制的合理性和人性化。根据[PP-OP-039-E04]，虽然提到了一些特殊情况，但这些特殊情况是否足够全面，以及在这些情况下如何具体操作，仍需进一步明确，例如制定详细的实施细则。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[B质疑视角] 资源和成本问题的具体评估不足"
+        ],
+        "revised_text": "严格审查财产申报材料有助于防止虚假申报，确保司法判决的完整性和公正性。然而，审查过程中可能存在的资源和成本问题也需要考虑，以确保审查的效率和可行性。根据[PP-OP-039-E02]，虽然规定了需要审查的材料，但这些材料的收集和审查过程可能耗费大量资源。因此，需要优化审查流程，例如通过信息化手段提高效率，同时对资源和成本问题进行具体评估，确保措施的可行性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 观点提到撤销裁定后的具体处理措施和对罪犯的影响，但未具体说明如何实施心理辅导和支持。",
+          "[A支持视角] 观点未详细讨论撤销裁定后的实际操作困难，尤其是在具体处理措施方面。",
+          "[B质疑视角] 观点未具体说明如何处理撤销裁定后的具体问题，可能导致实际操作中的困难。",
+          "[B质疑视角] 观点提到提供心理辅导和支持，但未提供具体的操作方案或依据。"
+        ],
+        "revised_text": "人民法院在办理减刑、假释案件中发现罪犯虚假申报、故意隐瞒财产且情节严重的，应当撤销该减刑、假释裁定。这表明司法系统对虚假申报行为的零容忍态度，有助于维护司法权威和减刑假释制度的公平性。但撤销裁定后的具体处理措施和对罪犯的影响需要进一步探讨，例如提供心理辅导和支持，以确保这一措施不会导致罪犯的极端行为或心理问题。具体的心理支持措施可以包括定期的心理评估、专业的心理咨询服务等，以确保罪犯的心理健康。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.6125,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.5/10, S=0.613, band=pass",
+          "[A支持视角] 该观点与 topic_economic_expert_1 有部分重复，但提供了更具体的法律依据和评估方法。",
+          "[B质疑视角] 观点与 topic_economic_expert_1 重复，缺乏新的论据支持",
+          "[B质疑视角] 未进一步讨论如何确保评估的准确性和公正性"
+        ],
+        "revised_text": "人民法院在审查财产性判项执行情况时，应综合评估罪犯的经济能力，包括财产申报、实际拥有财产情况以及监狱内消费情况。这有助于避免对经济能力有限的罪犯造成不合理的负担，确保减刑假释制度的公平性和有效性。同时，应建立透明的评估机制，确保评估的准确性和公正性，防止滥用权力。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 财产性判项履行与减刑假释关联的正当性和边界\n\n#### 共同主题\n将财产性判项的履行情况与减刑假释挂钩，旨在通过经济激励和惩罚机制促进罪犯的悔改和判决的执行，但这一做法的正当性和边界需要综合考虑罪犯的经济能力、司法资源的合理利用以及罪犯的心理健康。\n\n#### 主要论点\n\n1. **明确告知不履行的后果**\n   - **证据依据**：[economic_expert] 提出，必须明确告知罪犯不履行财产性判项可能承担的不利后果，包括不予减刑假释或撤销减刑假释裁定。这种透明的后果告知机制可以增强罪犯的履行意愿，提高司法判决的执行率。\n   - **风险与限制**：制定明确、合理的标准来界定‘确有履行能力而不履行’，并考虑审查过程中可能存在的资源和成本问题。如果标准模糊或执行成本过高，可能会导致不一致性和主观性，影响司法公正。\n\n2. **综合评估罪犯的经济能力**\n   - **证据依据**：[economic_expert] 强调，财产性判项的履行情况是减刑假释的重要考量因素，但必须综合评估罪犯的经济能力，包括财产申报、实际拥有财产情况以及监狱内消费情况。这有助于避免对经济能力有限的罪犯造成不合理的负担，确保激励机制的公平性和有效性。\n   - **风险与限制**：评估的准确性和公正性需要进一步探讨，以防止误判。如果评估标准不明确或执行过程中存在偏差，可能会对经济能力有限的罪犯造成不公平待遇。\n\n3. **明确具体应用标准**\n   - **证据依据**：[regional_expert] 指出，财产性判项的执行情况是判断罪犯是否确有悔改表现的因素之一，但悔改表现还应包括遵守监规、接受教育改造等方面。根据[PP-OP-039-E03]，‘确有履行能力而不履行’的标准包括拒不交代赃款、隐瞒财产等情形，但这些标准在实际操作中的具体应用和判断标准仍需进一步明确。\n   - **风险与限制**：具体标准的制定和执行难度较大，且标准的合理性需要进一步论证。如果标准过于模糊或主观，可能会导致不一致性和误判，影响司法公正。\n\n4. **提供心理支持**\n   - **证据依据**：[security_expert] 提出，人民法院在办理减刑、假释案件中发现罪犯虚假申报、故意隐瞒财产且情节严重的，应当撤销该减刑、假释裁定。这表明司法系统对虚假申报行为的零容忍态度，有助于维护司法权威和减刑假释制度的公平性。\n   - **风险与限制**：撤销裁定后的具体处理措施和对罪犯的影响需要进一步探讨。例如，提供心理辅导和支持，以确保这一措施不会导致罪犯的极端行为或心理问题。具体的心理支持措施可以包括定期的心理评估、专业的心理咨询服务等，以确保罪犯的心理健康。\n\n#### 总结\n将财产性判项履行情况与减刑假释挂钩，可以增强罪犯的履行意愿和司法判决的执行率，但必须综合考虑罪犯的经济能力、司法资源的合理利用以及罪犯的心理健康。明确告知不履行的后果、综合评估经济能力、制定具体应用标准和提供心理支持，是确保这一机制正当性和有效性的关键。然而，这些措施在实际操作中仍面临标准模糊、资源紧张和心理支持不足等风险，需要进一步完善和论证。",
+        "tweets": [
+          {
+            "id": "PP-OP-039-E01",
+            "content_id": "PP-OP-039-E01",
+            "text": "（资料日期：2024-04-30）第一条  人民法院办理减刑、假释案件必须审查原生效刑事或者刑事附带民事裁判中财产性判项的执行情况，以此作为判断罪犯是否确有悔改表现的因素之一。财产性判项是指生效刑事或者刑事附带民事裁判中确定罪犯承担的被依法追缴、责令退赔、罚金、没收财产判项，以及民事赔偿义务等判项。第三条  财产性判项未执行完毕的，人民法院应当着重审查罪犯的履行能力。罪犯的履行能力应根据财产性判项的实际执行情况，并结合罪犯的财产申报、实际拥有财产情况，以及监狱或者看守所内消费、账户余额等予以判断。第四条  罪犯有财产性判项履行能力的，应在履行后方可减刑、假释。罪犯确有履行能力而不履行的，不予认定其确有悔改表现，除法律规定情形外，一般不予减刑、假释。罪犯确无履行能力的，不影响对其确有悔改表现的认定。",
+            "article_id": "d371c37875183345",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-039-E02",
+            "content_id": "PP-OP-039-E02",
+            "text": "（资料日期：2024-04-30）第五条  财产性判项未执行完毕的减刑、假释案件，人民法院在受理时应当重点审查下列材料：（一）执行裁定、缴付款票据、有无拒不履行或者妨害执行行为等有关财产性判项执行情况的材料；（二）罪犯对其个人财产的申报材料；（三）有关组织、单位对罪犯实际拥有财产情况的说明；（四）不履行财产性判项可能承担不利后果的告知材料；（五）反映罪犯在监狱、看守所内消费及账户余额情况的材料；（六）其他反映罪犯财产性判项执行情况的材料。上述材料不齐备的，应当通知报请减刑、假释的刑罚执行机关在七日内补送，逾期未补送的，不予立案。",
+            "article_id": "d371c37875183345",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-039-E03",
+            "content_id": "PP-OP-039-E03",
+            "text": "（资料日期：2024-04-30）第六条  财产性判项未履行完毕，具有下列情形之一的，应当认定罪犯确有履行能力而不履行：（一）拒不交代赃款、赃物去向的；（二）隐瞒、藏匿、转移财产的；（三）妨害财产性判项执行的；（四）拒不申报或者虚假申报财产情况的。罪犯采取借名、虚报用途等手段在监狱、看守所内消费的，或者无特殊原因明显超出刑罚执行机关规定额度标准消费的，视为其确有履行能力而不履行。上述情形消失或者罪犯财产性判项执行完毕六个月后方可依法减刑、假释。第七条  罪犯经执行法院查控未发现有可供执行财产，且不具有本规定第六条所列情形的，应认定其确无履行能力。第八条  罪犯被判处的罚金被执行法院裁定免除的，其他财产性判项未履行完毕不影响对其确有悔改表现的认定，但罪犯确有履行能力的除外。",
+            "article_id": "d371c37875183345",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-039-E04",
+            "content_id": "PP-OP-039-E04",
+            "text": "（资料日期：2024-04-30）第十条  承担民事赔偿义务的罪犯，具有下列情形之一的，不影响对其确有悔改表现的认定：（一）全额履行民事赔偿义务，附带民事诉讼原告人下落不明或者拒绝接受，对履行款项予以提存的；（二）分期履行民事赔偿义务，没有出现期满未履行情形的；（三）附带民事诉讼原告人对罪犯表示谅解，并书面放弃民事赔偿的。第十一条  因犯罪行为造成损害，受害人单独提起民事赔偿诉讼的，人民法院办理减刑、假释案件时应对相关生效民事判决确定的赔偿义务判项执行情况进行审查，并结合本规定综合判断罪犯是否确有悔改表现。承担民事赔偿义务的罪犯，同时被判处罚金或者没收财产的，应当先承担民事赔偿义务。对财产不足以承担全部民事赔偿义务及罚金、没收财产的罪犯，如能积极履行民事赔偿义务的，在认定其是否确有悔改表现时应予以考虑。",
+            "article_id": "d371c37875183345",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-039-E05",
+            "content_id": "PP-OP-039-E05",
+            "text": "（资料日期：2024-04-30）执行财产性判项的人民法院收到刑罚执行机关核实罪犯财产性判项执行情况的公函后，应当在七日内出具相关证明，已经执行结案的，应当附有关法律文书。第十四条  人民法院办理减刑、假释案件中发现罪犯确有履行能力而不履行的，裁定不予减刑、假释，或者依法由刑罚执行机关撤回减刑、假释建议。罪犯被裁定减刑、假释后，发现其确有履行能力的，人民法院应当继续执行财产性判项；发现其虚假申报、故意隐瞒财产，情节严重的，人民法院应当撤销该减刑、假释裁定。第十五条  本规定自2024年5月1日起施行，此前发布的司法解释与本规定不一致的，以本规定为准。",
+            "article_id": "d371c37875183345",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "财产性判项履行与减刑假释：正当性与边界",
+      "global_thesis": "将财产性判项履行情况与减刑假释挂钩，旨在通过经济激励和惩罚机制促进罪犯的悔改和判决的执行，但必须综合考虑罪犯的经济能力、司法资源的合理利用以及罪犯的心理健康，确保机制的正当性和有效性。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景介绍",
+          "goal": "简要介绍将财产性判项履行情况与减刑假释挂钩的政策背景和目的。",
+          "key_points": [
+            "财产性判项的履行情况与减刑假释挂钩的政策背景",
+            "政策目的：通过经济激励和惩罚机制促进罪犯的悔改和判决的执行"
+          ],
+          "related_cluster_ids": [
+            "cluster_0"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "事实铺陈",
+          "goal": "详细列举当前政策的具体规定和实施情况，包括相关标准和程序。",
+          "key_points": [
+            "明确告知不履行的后果",
+            "综合评估罪犯的经济能力",
+            "具体应用标准",
+            "提供心理支持"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "分析展开",
+          "goal": "分析将财产性判项履行情况与减刑假释挂钩的正当性，包括法律依据和理论支持。",
+          "key_points": [
+            "法律依据：财产性判项的履行是减刑假释的重要考量因素",
+            "理论支持：经济激励和惩罚机制有助于罪犯的悔改和判决的执行"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_3"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "问题张力",
+          "goal": "探讨这一机制在实际操作中可能存在的问题和风险，包括标准模糊、资源紧张和心理支持不足等。",
+          "key_points": [
+            "标准模糊可能导致不一致性和主观性",
+            "资源紧张影响审查的准确性和公正性",
+            "心理支持不足可能引发罪犯的极端行为或心理问题"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "路径回应",
+          "goal": "提出改进措施和建议，以确保这一机制的正当性和有效性。",
+          "key_points": [
+            "制定明确、合理的标准来界定‘确有履行能力而不履行’",
+            "加强经济能力的综合评估",
+            "明确具体应用标准和判断标准",
+            "提供心理辅导和支持"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束展望",
+          "goal": "总结全文，展望未来改进的方向和可能的成效。",
+          "key_points": [
+            "综合考虑经济能力、司法资源和心理健康的重要性",
+            "未来改进的方向：明确标准、加强评估、提供心理支持",
+            "可能的成效：提高司法判决的执行率，促进罪犯的悔改"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 42237,
+    "completion_tokens": 9275,
+    "request_seconds": 4029.2003350239247,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 2203.9861662210897
+}

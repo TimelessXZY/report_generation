@@ -1,0 +1,18 @@
+{
+  "id": "PP-OP-067",
+  "method": "P4",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "failed",
+  "opinions": [],
+  "error": "JSONDecodeError: Expecting value: line 1 column 24 (char 23)",
+  "cost": {
+    "calls": 19,
+    "prompt_tokens": 42800,
+    "completion_tokens": 12753,
+    "request_seconds": 1082.6912660859525,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 1082.7121127294376
+}

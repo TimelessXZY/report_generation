@@ -1,0 +1,58 @@
+{
+  "checked_local": "2026-11-24T00:30:15.228582+08:00",
+  "outputs": 200,
+  "tasks": 50,
+  "methods": 4,
+  "failures": 0,
+  "duplicates": 0,
+  "empty_outputs": 0,
+  "all_expected_keys_present": true,
+  "frozen_code_unchanged": true,
+  "inherited_outputs_unchanged": true,
+  "generation_freeze_hash_valid": true,
+  "manifest_freeze_hash_valid": true,
+  "dataset_hash_valid": true,
+  "first_four_judgments_unchanged": true,
+  "review_batches_lossless": true,
+  "judge_packets": 800,
+  "judgments_complete": 800,
+  "judgments_pending": 0,
+  "each_output_has_four_judgments": true,
+  "position_agreement": {
+    "IF": {
+      "n": 200,
+      "same": 195,
+      "agreement": 0.975,
+      "opposite": 0
+    },
+    "Quality": {
+      "n": 200,
+      "same": 174,
+      "agreement": 0.87,
+      "opposite": 6
+    }
+  },
+  "length_gate_diagnostics": {
+    "B0": {
+      "length_failures": 35,
+      "non_losing_before_length_gate": 16,
+      "non_losing_changed_to_loss_by_length": 11
+    },
+    "B1": {
+      "length_failures": 25,
+      "non_losing_before_length_gate": 13,
+      "non_losing_changed_to_loss_by_length": 5
+    },
+    "B2": {
+      "length_failures": 32,
+      "non_losing_before_length_gate": 9,
+      "non_losing_changed_to_loss_by_length": 7
+    },
+    "Ours": {
+      "length_failures": 34,
+      "non_losing_before_length_gate": 7,
+      "non_losing_changed_to_loss_by_length": 5
+    }
+  },
+  "limitation": "Same-assistant same-context order agreement, not independent inter-rater reliability."
+}

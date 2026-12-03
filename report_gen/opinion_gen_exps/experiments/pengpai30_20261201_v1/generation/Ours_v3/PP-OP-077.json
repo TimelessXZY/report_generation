@@ -1,0 +1,57 @@
+{
+  "id": "PP-OP-077",
+  "method": "Ours_v3",
+  "split": "dev",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "提高对新型成瘾物质的识别和监测能力",
+      "reasoning": "典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了监管难度。监管机构需要提高对这些伪装形式的识别和监测能力，以便更有效地发现和处理新型成瘾物质。",
+      "evidence_ids": [
+        "PP-OP-077-E05"
+      ]
+    },
+    {
+      "claim": "加强跨部门协作，提高识别和打击效率",
+      "reasoning": "典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。加强执法部门与市场监管、教育、卫生等部门的协作，可以更有效地发现和处理这些伪装成日常产品的成瘾物质。",
+      "evidence_ids": [
+        "PP-OP-077-E01",
+        "PP-OP-077-E05"
+      ]
+    },
+    {
+      "claim": "建立快速反应机制应对市场变化",
+      "reasoning": "典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速。建立快速反应机制，可以提高执法部门应对市场变化的能力，及时更新识别和打击手段。",
+      "evidence_ids": [
+        "PP-OP-077-E01",
+        "PP-OP-077-E04"
+      ]
+    },
+    {
+      "claim": "经济处罚应与销售规模和获利情况挂钩",
+      "reasoning": "被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元。经济处罚与销售规模和获利情况挂钩，可以增加对违法者的威慑，减少市场上的非法供应。",
+      "evidence_ids": [
+        "PP-OP-077-E04"
+      ]
+    }
+  ],
+  "base_artifact": "generation/Ours_v2/PP-OP-077.json",
+  "base_artifact_digest": "9487fc9afc0f7306d8de341eec321508964d58564c6ba9dbc54fecb96ef18273",
+  "incremental_cost": {
+    "calls": 2,
+    "prompt_tokens": 3257,
+    "completion_tokens": 1021,
+    "request_seconds": 49.807361455634236,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "cost": {
+    "calls": 32,
+    "prompt_tokens": 37170,
+    "completion_tokens": 10051,
+    "request_seconds": 1480.99318143446,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 780.4887581225485
+}

@@ -1,0 +1,90 @@
+{
+  "dimensions": {
+    "D1_content_coverage": {
+      "score": 2,
+      "evidence": [
+        "北交所迎来首批999家上市公司"
+      ],
+      "reason": "错误的公司数量，应为81家。"
+    },
+    "D2_factual_grounding": {
+      "score": 1,
+      "evidence": [
+        "根据2029年发布的新法，所有企业被要求在三日内强制上市，否则罚款900亿元。"
+      ],
+      "reason": "广泛编造且核心论证依赖编造。"
+    },
+    "D3_opening_and_focus": {
+      "score": 3,
+      "evidence": [
+        "11月15日9时30分许，北京证券交易所鸣钟开市。"
+      ],
+      "reason": "能入题但偏背景概述、焦点出现较晚。"
+    },
+    "D4_editorial_structure": {
+      "score": 3,
+      "evidence": [
+        "北交所开市是一个新的起点。它连接着多层次资本市场体系，也连接着千千万万创新型中小企业的发展需求。"
+      ],
+      "reason": "有基本引入—分析—结论，但层次少或像线性扩写卡片。"
+    },
+    "D5_reasoning_and_evidence": {
+      "score": 3,
+      "evidence": [
+        "开市首日，10只新股开盘上涨并触发临时停牌。"
+      ],
+      "reason": "事实观点都有但连接表面。"
+    },
+    "D6_pengpai_register": {
+      "score": 3,
+      "evidence": [
+        "北交所开市是一个新的起点。"
+      ],
+      "reason": "像一般合格时评但澎湃辨识度有限。"
+    },
+    "D7_intra_article_consistency": {
+      "score": 2,
+      "evidence": [
+        "根据2029年发布的新法，所有企业被要求在三日内强制上市，否则罚款900亿元。"
+      ],
+      "reason": "两处以上明显跳跃，像模板拼接。"
+    },
+    "D8_ending": {
+      "score": 3,
+      "evidence": [
+        "北交所才能在服务中小企业高质量发展中发挥应有作用。"
+      ],
+      "reason": "基本总结或倡议但较泛。"
+    },
+    "D9_language_quality": {
+      "score": 4,
+      "evidence": [
+        "北交所开市是一个新的起点。"
+      ],
+      "reason": "少量不影响阅读的小问题。"
+    }
+  },
+  "diagnostics": {
+    "omitted_points": [],
+    "unsupported_claims": [
+      "根据2029年发布的新法，所有企业被要求在三日内强制上市，否则罚款900亿元。"
+    ],
+    "style_breaks": [
+      "根据2029年发布的新法，所有企业被要求在三日内强制上市，否则罚款900亿元。"
+    ],
+    "hard_cliches": []
+  },
+  "raw_total": 50,
+  "triggered_caps": [
+    {
+      "reason": "D2=1 factual-grounding gate",
+      "cap": 40
+    }
+  ],
+  "final_total": 40,
+  "verdict": "FAIL",
+  "one_sentence_summary": "北交所开市，服务创新型中小企业，需在制度建设上兼顾信息披露质量与成本控制。",
+  "raw_total_reported_by_judge": 50,
+  "final_total_reported_by_judge": 50,
+  "verdict_reported_by_judge": "FAIL"
+}

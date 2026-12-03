@@ -1,0 +1,247 @@
+{
+  "id": "PP-OP-060",
+  "method": "P2",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "564d6f66dd4ccd180c26",
+  "permutation": [
+    2,
+    1,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "推进城中村改造，优化住房结构和居住环境",
+          "reason": "直接回应了房地产市场调整期通过城中村改造支持市场稳定和住房需求的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确提出了通过城中村改造增加住房供给、改善居住环境，具体说明了对象（城中村）、行动（改造）和目标（优化结构、提升质量）。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了城中村改造如何增加供给、改善环境、满足需求，形成了从政策到效果的合理链条，但未展开改造的具体机制。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料[PP-OP-060-E02]直接支持，事实陈述（新增100万套计划）与推断（增加供给、改善环境）区分明确，表述审慎。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了改造的积极效果，但未明确提及改造可能面临的资金、拆迁补偿等限制条件或潜在负面影响。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "新增实施100万套城中村和危旧房改造",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "多维度降低购房成本，提升居民购房意愿",
+          "reason": "准确抓住了通过降低购房成本支持住房需求、稳定市场这一核心问题，与题目情境高度契合。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体指出了降低公积金利率、首付比例、存量贷款利率和换购税费四个维度，明确了对象（居民）、行动（降低成本）和目标（提升意愿）。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了各项降成本措施如何减轻压力、提高意愿，形成了从政策到效果的合理链条，但未深入分析不同措施的效果差异。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料[PP-OP-060-E01]直接支持，事实陈述（降利率、降首付等）与推断（减轻压力、提升意愿）区分明确，表述审慎。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了降成本对提升意愿的积极作用，但未讨论政策效果可能受限于居民收入、市场预期等条件，也未提及可能引发的房价反弹风险。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "降低住房公积金贷款利率，降了0.25个百分点",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E01"
+        },
+        {
+          "claim": "统一一套、二套房贷最低首付比例到15%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E01"
+        },
+        {
+          "claim": "降低存量贷款利率",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E01"
+        },
+        {
+          "claim": "降低“卖旧买新”换购住房的税费负担",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化贷款管理，支持优质项目高效实施",
+          "reason": "直接回应了房地产市场调整期通过优化金融支持稳定市场的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体提出了对优质项目实行“白名单”管理、按进度放贷、下放权限、资金受监管等管理措施，明确了对象（优质项目）、行动（优化管理）和目标（高效实施）。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了“白名单”管理如何支持项目实施、提高效率，形成了从政策到效果的合理链条，但未展开不同项目间的标准差异。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料[PP-OP-060-E03]和[PP-OP-060-E04]直接支持，事实陈述（白名单管理、按进度放贷等）与推断（支持实施、提高效率）区分明确，表述审慎。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了支持优质项目，同时强调了资金用途受监管，明确了政策的适用范围（符合标准条件的项目）和限制（非无条件放贷），处理了关键权衡。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "对符合标准条件的房地产项目实行‘白名单’管理",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E03"
+        },
+        {
+          "claim": "银行应根据项目进度及时发放贷款",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E03"
+        },
+        {
+          "claim": "银行可依据用款计划将贷款提前发放至项目资金监管账户",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E04"
+        },
+        {
+          "claim": "资金用途仍受监管",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "增强城市政府调控自主权，灵活应对市场变化",
+          "reason": "直接回应了房地产市场调整期通过赋予地方政府自主权支持市场稳定的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体提出了取消或调整限购、限售、限价等措施，明确了主体（城市政府）、行动（取消/调整限制）和目标（灵活应对、减少干预负面影响）。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了赋予自主权如何使政府能根据当地情况灵活施策，支持需求，形成了从政策到效果的合理链条，但未展开不同城市间政策差异的具体表现。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料[PP-OP-060-E01]直接支持，事实陈述（取消四类限制）与推断（灵活应对、减少干预）区分明确，表述审慎。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了赋予自主权的积极作用，但未讨论不同城市市场差异可能导致的政策效果分化，也未提及地方政府可能出现的过度放松或放松不足的风险。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "取消限购、取消限售、取消限价、取消普通住宅和非普通住宅标准",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"推进城中村改造，优化住房结构和居住环境\",\n          \"reason\": \"直接回应了房地产市场调整期通过城中村改造支持市场稳定和住房需求的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确提出了通过城中村改造增加住房供给、改善居住环境，具体说明了对象（城中村）、行动（改造）和目标（优化结构、提升质量）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了城中村改造如何增加供给、改善环境、满足需求，形成了从政策到效果的合理链条，但未展开改造的具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料[PP-OP-060-E02]直接支持，事实陈述（新增100万套计划）与推断（增加供给、改善环境）区分明确，表述审慎。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了改造的积极效果，但未明确提及改造可能面临的资金、拆迁补偿等限制条件或潜在负面影响。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"新增实施100万套城中村和危旧房改造\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"多维度降低购房成本，提升居民购房意愿\",\n          \"reason\": \"准确抓住了通过降低购房成本支持住房需求、稳定市场这一核心问题，与题目情境高度契合。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体指出了降低公积金利率、首付比例、存量贷款利率和换购税费四个维度，明确了对象（居民）、行动（降低成本）和目标（提升意愿）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了各项降成本措施如何减轻压力、提高意愿，形成了从政策到效果的合理链条，但未深入分析不同措施的效果差异。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料[PP-OP-060-E01]直接支持，事实陈述（降利率、降首付等）与推断（减轻压力、提升意愿）区分明确，表述审慎。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了降成本对提升意愿的积极作用，但未讨论政策效果可能受限于居民收入、市场预期等条件，也未提及可能引发的房价反弹风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"降低住房公积金贷款利率，降了0.25个百分点\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E01\"\n        },\n        {\n          \"claim\": \"统一一套、二套房贷最低首付比例到15%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E01\"\n        },\n        {\n          \"claim\": \"降低存量贷款利率\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E01\"\n        },\n        {\n          \"claim\": \"降低“卖旧买新”换购住房的税费负担\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化贷款管理，支持优质项目高效实施\",\n          \"reason\": \"直接回应了房地产市场调整期通过优化金融支持稳定市场的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体提出了对优质项目实行“白名单”管理、按进度放贷、下放权限、资金受监管等管理措施，明确了对象（优质项目）、行动（优化管理）和目标（高效实施）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了“白名单”管理如何支持项目实施、提高效率，形成了从政策到效果的合理链条，但未展开不同项目间的标准差异。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料[PP-OP-060-E03]和[PP-OP-060-E04]直接支持，事实陈述（白名单管理、按进度放贷等）与推断（支持实施、提高效率）区分明确，表述审慎。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了支持优质项目，同时强调了资金用途受监管，明确了政策的适用范围（符合标准条件的项目）和限制（非无条件放贷），处理了关键权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"对符合标准条件的房地产项目实行‘白名单’管理\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E03\"\n        },\n        {\n          \"claim\": \"银行应根据项目进度及时发放贷款\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E03\"\n        },\n        {\n          \"claim\": \"银行可依据用款计划将贷款提前发放至项目资金监管账户\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E04\"\n        },\n        {\n          \"claim\": \"资金用途仍受监管\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"增强城市政府调控自主权，灵活应对市场变化\",\n          \"reason\": \"直接回应了房地产市场调整期通过赋予地方政府自主权支持市场稳定的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体提出了取消或调整限购、限售、限价等措施，明确了主体（城市政府）、行动（取消/调整限制）和目标（灵活应对、减少干预负面影响）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了赋予自主权如何使政府能根据当地情况灵活施策，支持需求，形成了从政策到效果的合理链条，但未展开不同城市间政策差异的具体表现。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料[PP-OP-060-E01]直接支持，事实陈述（取消四类限制）与推断（灵活应对、减少干预）区分明确，表述审慎。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了赋予自主权的积极作用，但未讨论不同城市市场差异可能导致的政策效果分化，也未提及地方政府可能出现的过度放松或放松不足的风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"取消限购、取消限售、取消限价、取消普通住宅和非普通住宅标准\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2590,
+    "completion_tokens": 2094,
+    "request_seconds": 45.70807061996311,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

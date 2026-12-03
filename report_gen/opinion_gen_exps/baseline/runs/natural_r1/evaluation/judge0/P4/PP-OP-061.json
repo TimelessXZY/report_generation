@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-061",
+  "method": "P4",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "5c8f75aa1ea48af5d941",
+  "permutation": [
+    4,
+    3,
+    1,
+    0,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "效果评估与持续改进",
+          "reason": "直接回应了如何通过评估和改进来减轻教师负担的问题。"
+        },
+        "specificity": {
+          "quote": "具体措施包括每学期进行一次问卷调查，每学年组织一次教师访谈",
+          "reason": "提供了具体的评估方法和频率。"
+        },
+        "reasoning": {
+          "quote": "定期评估可以及时发现和解决存在的问题",
+          "reason": "逻辑合理，评估与改进之间的联系清晰。"
+        },
+        "grounding": {
+          "quote": "根据《通知》要求，以师生获得感检验专项整治成效",
+          "reason": "依据材料中的要求，支持了评估的必要性。"
+        },
+        "boundaries": {
+          "quote": "确保教师的非教学负担得到有效减轻",
+          "reason": "提到了减轻负担的目标，但未深入讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "通过问卷调查、教师访谈等方式定期评估规范社会事务进校园的效果",
+          "reason": "表达清晰，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "核查与通报，杜绝形式主义",
+          "reason": "直接回应了如何通过监督防止形式主义的问题。"
+        },
+        "specificity": {
+          "quote": "核查内容应包括活动的实际效果、教师和学生的反馈等",
+          "reason": "明确了核查的具体内容。"
+        },
+        "reasoning": {
+          "quote": "通过核查和通报的方式，可以确保各项措施的落实",
+          "reason": "逻辑合理，监督与落实之间的联系清晰。"
+        },
+        "grounding": {
+          "quote": "2019年的意见已经明确要求不得简单以留痕评判工作成效",
+          "reason": "依据材料中的要求，支持了核查的必要性。"
+        },
+        "boundaries": {
+          "quote": "确保活动的实效性",
+          "reason": "提到了实效性，但未深入讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "核查内容应包括活动的实际效果、教师和学生的反馈等",
+          "reason": "表达清晰，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立审核机制与整合活动",
+          "reason": "直接回应了如何通过审核和整合减轻教师负担的问题。"
+        },
+        "specificity": {
+          "quote": "审核内容包括活动目的、内容、形式和预期效果等",
+          "reason": "提供了审核的具体内容。"
+        },
+        "reasoning": {
+          "quote": "对相似的活动进行整合，减少重复工作",
+          "reason": "逻辑合理，整合与减轻负担之间的联系清晰。"
+        },
+        "grounding": {
+          "quote": "《通知》明确要求对社会事务进校园的具体方案进行审核",
+          "reason": "依据材料中的要求，支持了审核的必要性。"
+        },
+        "boundaries": {
+          "quote": "提升活动的质量和实际效果",
+          "reason": "提到了质量提升，但未深入讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "建立社会事务进校园的具体方案审核机制",
+          "reason": "表达清晰，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "系统摸排与严格审批报备制度相结合",
+          "reason": "直接回应了如何通过摸排和审批减轻教师负担的问题。"
+        },
+        "specificity": {
+          "quote": "建立严格的社会事务进校园审批报备制度",
+          "reason": "提供了具体的审批报备制度。"
+        },
+        "reasoning": {
+          "quote": "通过系统摸排近年来社会事务进校园的情况，可以全面了解现状",
+          "reason": "逻辑合理，摸排与审批之间的联系清晰。"
+        },
+        "grounding": {
+          "quote": "《通知》明确要求建立社会事务进校园审批报备制度",
+          "reason": "依据材料中的要求，支持了审批报备的必要性。"
+        },
+        "boundaries": {
+          "quote": "避免随意进入校园的情况",
+          "reason": "提到了避免随意进入，但未深入讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "通过系统摸排近年来社会事务进校园的情况",
+          "reason": "表达清晰，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 4,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "常态化监测与反馈机制",
+          "reason": "直接回应了如何通过监测和反馈减轻教师负担的问题。"
+        },
+        "specificity": {
+          "quote": "具体措施包括定期检查、设立反馈渠道等",
+          "reason": "提供了具体的监测和反馈措施。"
+        },
+        "reasoning": {
+          "quote": "通过常态化监测社会事务进校园工作，可以及时发现和纠正问题",
+          "reason": "逻辑合理，监测与反馈之间的联系清晰。"
+        },
+        "grounding": {
+          "quote": "《通知》明确要求通过监测、核查、通报等方式，常态化规范社会事务进校园工作",
+          "reason": "依据材料中的要求，支持了监测的必要性。"
+        },
+        "boundaries": {
+          "quote": "防止形式主义和表面文章",
+          "reason": "提到了防止形式主义，但未深入讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "通过常态化监测社会事务进校园工作",
+          "reason": "表达清晰，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"效果评估与持续改进\",\n          \"reason\": \"直接回应了如何通过评估和改进来减轻教师负担的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体措施包括每学期进行一次问卷调查，每学年组织一次教师访谈\",\n          \"reason\": \"提供了具体的评估方法和频率。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"定期评估可以及时发现和解决存在的问题\",\n          \"reason\": \"逻辑合理，评估与改进之间的联系清晰。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《通知》要求，以师生获得感检验专项整治成效\",\n          \"reason\": \"依据材料中的要求，支持了评估的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保教师的非教学负担得到有效减轻\",\n          \"reason\": \"提到了减轻负担的目标，但未深入讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"通过问卷调查、教师访谈等方式定期评估规范社会事务进校园的效果\",\n          \"reason\": \"表达清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"核查与通报，杜绝形式主义\",\n          \"reason\": \"直接回应了如何通过监督防止形式主义的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"核查内容应包括活动的实际效果、教师和学生的反馈等\",\n          \"reason\": \"明确了核查的具体内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过核查和通报的方式，可以确保各项措施的落实\",\n          \"reason\": \"逻辑合理，监督与落实之间的联系清晰。\"\n        },\n        \"grounding\": {\n          \"quote\": \"2019年的意见已经明确要求不得简单以留痕评判工作成效\",\n          \"reason\": \"依据材料中的要求，支持了核查的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保活动的实效性\",\n          \"reason\": \"提到了实效性，但未深入讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"核查内容应包括活动的实际效果、教师和学生的反馈等\",\n          \"reason\": \"表达清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立审核机制与整合活动\",\n          \"reason\": \"直接回应了如何通过审核和整合减轻教师负担的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"审核内容包括活动目的、内容、形式和预期效果等\",\n          \"reason\": \"提供了审核的具体内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"对相似的活动进行整合，减少重复工作\",\n          \"reason\": \"逻辑合理，整合与减轻负担之间的联系清晰。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《通知》明确要求对社会事务进校园的具体方案进行审核\",\n          \"reason\": \"依据材料中的要求，支持了审核的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提升活动的质量和实际效果\",\n          \"reason\": \"提到了质量提升，但未深入讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立社会事务进校园的具体方案审核机制\",\n          \"reason\": \"表达清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"系统摸排与严格审批报备制度相结合\",\n          \"reason\": \"直接回应了如何通过摸排和审批减轻教师负担的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立严格的社会事务进校园审批报备制度\",\n          \"reason\": \"提供了具体的审批报备制度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过系统摸排近年来社会事务进校园的情况，可以全面了解现状\",\n          \"reason\": \"逻辑合理，摸排与审批之间的联系清晰。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《通知》明确要求建立社会事务进校园审批报备制度\",\n          \"reason\": \"依据材料中的要求，支持了审批报备的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"避免随意进入校园的情况\",\n          \"reason\": \"提到了避免随意进入，但未深入讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"通过系统摸排近年来社会事务进校园的情况\",\n          \"reason\": \"表达清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 4,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"常态化监测与反馈机制\",\n          \"reason\": \"直接回应了如何通过监测和反馈减轻教师负担的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体措施包括定期检查、设立反馈渠道等\",\n          \"reason\": \"提供了具体的监测和反馈措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过常态化监测社会事务进校园工作，可以及时发现和纠正问题\",\n          \"reason\": \"逻辑合理，监测与反馈之间的联系清晰。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《通知》明确要求通过监测、核查、通报等方式，常态化规范社会事务进校园工作\",\n          \"reason\": \"依据材料中的要求，支持了监测的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"防止形式主义和表面文章\",\n          \"reason\": \"提到了防止形式主义，但未深入讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"通过常态化监测社会事务进校园工作\",\n          \"reason\": \"表达清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2717,
+    "completion_tokens": 1670,
+    "request_seconds": 89.49699728004634,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

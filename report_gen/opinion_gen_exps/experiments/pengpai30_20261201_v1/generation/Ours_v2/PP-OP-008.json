@@ -1,0 +1,825 @@
+{
+  "id": "PP-OP-008",
+  "method": "Ours_v2",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "完善反食品浪费制度，加强社会监督",
+      "reasoning": "国家正在完善餐饮行业反食品浪费制度，鼓励餐饮服务经营者提供适量服务，并通过媒体和消费者监督餐饮浪费行为。同时，制定粮食安全保障法，建立全链条粮食损失浪费评估机制。这些制度的具体操作方法包括制定行业标准、服务规范，提供适量服务提示，以及建立评估机制。然而，实际执行中可能面临监督机制的有效性和法规执行力度等问题。",
+      "evidence_ids": [
+        "PP-OP-008-E05",
+        "PP-OP-008-E06"
+      ],
+      "role": "regional_expert",
+      "stance": "supportive",
+      "confidence": 0.75
+    },
+    {
+      "claim": "建立评估机制，确保标准执行",
+      "reasoning": "国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估。这些措施有助于确保适度加工标准的有效执行，及时发现和纠正过度加工现象，从而减少粮食浪费。评估机制的具体内容包括调查评估方法、评价标准和定期数据汇总分析，以确保评估结果的公正性和准确性。",
+      "evidence_ids": [
+        "PP-OP-008-E06"
+      ],
+      "role": "security_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    },
+    {
+      "claim": "合理确定加工精度，平衡营养与成本",
+      "reasoning": "国家正在制定修订小麦粉等口粮、食用油加工标准，合理确定加工精度等指标。这表明在规范加工行业的同时，需要平衡粮食营养保留和加工成本，以确保标准的可行性和企业的参与积极性。尽管具体数据尚未公布，但合理确定加工精度是实现这一平衡的关键。",
+      "evidence_ids": [
+        "PP-OP-008-E04"
+      ],
+      "role": "security_expert",
+      "stance": "cautious",
+      "confidence": 0.65
+    },
+    {
+      "claim": "数字化管理可优化粮食加工流程",
+      "reasoning": "提升粮食加工行业数字化管理水平，推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，这些措施可以优化生产流程，减少不必要的浪费。尽管具体应用效果数据尚未公布，但数字化管理有望在长期中实现经济效益的提升。",
+      "evidence_ids": [
+        "PP-OP-008-E04"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "完善反食品浪费制度，加强社会监督",
+        "explanation": "国家正在完善餐饮行业反食品浪费制度，鼓励餐饮服务经营者提供适量服务，并通过媒体和消费者监督餐饮浪费行为。同时，制定粮食安全保障法，建立全链条粮食损失浪费评估机制。这些制度的具体操作方法包括制定行业标准、服务规范，提供适量服务提示，以及建立评估机制。然而，实际执行中可能面临监督机制的有效性和法规执行力度等问题。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-008-E05",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（十二）加强餐饮行业经营行为管理。完善餐饮行业反食品浪费制度，健全行业标准、服务规范。鼓励引导餐饮服务经营者主动提示消费者适量点餐，主动提供“小份菜”、“小份饭”等服务，在菜单或网络餐饮服务平台的展示页面上向消费者提供食品分量、规格或者建议消费人数等信息。充分发挥媒体、消费者等社会监督作用，鼓励通过服务热线反映举报餐饮服务经营者浪费行为。对餐饮服务经营者食品浪费违法行为，依法严肃查处。（十六）减少家庭和个人食品浪费。加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯，鼓励家庭科学制定膳食计划，按需采买食品，充分利用食材。提倡采用小分量、多样化、营养搭配的烹饪方式。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-008-E06",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（二十六）完善制度标准。强化依法管粮节粮，全面落实《中华人民共和国反食品浪费法》，制定粮食安全保障法。完善相关配套制度，加快建立符合节粮减损要求的粮食全产业链标准，制定促进粮食节约的国家标准和行业标准。行业协会要制定发布全链条减损降耗的团体标准，对不执行团体标准、造成粮食过度损耗的企业和行为按规定进行严格约束。（二十七）建立调查评估机制。探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准。研究建立全链条粮食损失浪费评估指标体系，定期开展数据汇总和分析评估。开展食品浪费统计研究。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "建立评估机制，确保标准执行",
+        "explanation": "国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估。这些措施有助于确保适度加工标准的有效执行，及时发现和纠正过度加工现象，从而减少粮食浪费。评估机制的具体内容包括调查评估方法、评价标准和定期数据汇总分析，以确保评估结果的公正性和准确性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-008-E06",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（二十六）完善制度标准。强化依法管粮节粮，全面落实《中华人民共和国反食品浪费法》，制定粮食安全保障法。完善相关配套制度，加快建立符合节粮减损要求的粮食全产业链标准，制定促进粮食节约的国家标准和行业标准。行业协会要制定发布全链条减损降耗的团体标准，对不执行团体标准、造成粮食过度损耗的企业和行为按规定进行严格约束。（二十七）建立调查评估机制。探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准。研究建立全链条粮食损失浪费评估指标体系，定期开展数据汇总和分析评估。开展食品浪费统计研究。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_security_expert_3",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "合理确定加工精度，平衡营养与成本",
+        "explanation": "国家正在制定修订小麦粉等口粮、食用油加工标准，合理确定加工精度等指标。这表明在规范加工行业的同时，需要平衡粮食营养保留和加工成本，以确保标准的可行性和企业的参与积极性。尽管具体数据尚未公布，但合理确定加工精度是实现这一平衡的关键。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-008-E04",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（九）提高粮油加工转化率。制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，引导消费者逐步走出过度追求“精米白面”的饮食误区，提高粮油出品率。提升粮食加工行业数字化管理水平。推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，引导油料油脂适度加工。发展全谷物产业，启动“国家全谷物行动计划”。创新食品加工配送模式，支持餐饮单位充分利用中央厨房，加快主食配送中心和冷链配套体系建设。（十一）加强粮食资源综合利用。有效利用米糠、麸皮、胚芽、油料粕、薯渣薯液等粮油加工副产物，生产食用产品、功能物质及工业制品。对以粮食为原料的生物质能源加工业发展进行调控。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.65
+      },
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "数字化管理可优化粮食加工流程",
+        "explanation": "提升粮食加工行业数字化管理水平，推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，这些措施可以优化生产流程，减少不必要的浪费。尽管具体应用效果数据尚未公布，但数字化管理有望在长期中实现经济效益的提升。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-008-E04",
+            "article_id": "08b64b590e1c00ac",
+            "text": "（资料日期：2021-11-03）（九）提高粮油加工转化率。制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，引导消费者逐步走出过度追求“精米白面”的饮食误区，提高粮油出品率。提升粮食加工行业数字化管理水平。推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，引导油料油脂适度加工。发展全谷物产业，启动“国家全谷物行动计划”。创新食品加工配送模式，支持餐饮单位充分利用中央厨房，加快主食配送中心和冷链配套体系建设。（十一）加强粮食资源综合利用。有效利用米糠、麸皮、胚芽、油料粕、薯渣薯液等粮油加工副产物，生产食用产品、功能物质及工业制品。对以粮食为原料的生物质能源加工业发展进行调控。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到国家正在研发推广适度加工技术，并制定科学加工标准，但未提供具体数据或案例证明这些措施已经或能够有效减少过度加工，提高粮食利用效率。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：虽然国家启动了“国家全谷物行动计划”并鼓励利用副产品，但缺乏具体实施成效的数据支持，无法直接证明这些措施能有效减少粮食浪费，提高资源利用效率。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点强调了完善反食品浪费制度的重要性，但未详细说明这些制度如何具体操作，以及在实际执行中可能遇到的问题，如监督机制的有效性、法规的执行力度等。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：观点中提到推广适度加工技术会增加初期投资成本，但未提供具体数据支持这一论点，也未详细说明如何平衡初期投资与长期效益。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：虽然数字化管理有助于优化生产流程，但该观点未提供具体案例或数据证明其在粮食加工行业的实际应用效果，以及可能面临的挑战，如技术成本、农户接受度等。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点指出制定适度加工标准需要考虑农户和企业的成本激励，但未具体说明如何设计激励机制，以及这些机制在实际操作中的可行性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点认为立法规范加工标准有助于减少粮食损失，但未提供相关法律实施后的具体成效数据，无法直接证明其有效性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：虽然建立评估机制有助于确保标准执行，但该观点未详细说明评估机制的具体内容和操作方法，以及如何确保评估结果的公正性和准确性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提到合理确定加工精度可以平衡营养与成本，但未提供具体数据或案例证明这一平衡点的科学性和可行性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于国家正在研发推广适度加工技术，并制定科学加工标准的事实，但未提供具体数据或案例证明这些措施能够有效减少过度加工，提高粮食利用效率。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点提到国家启动了“国家全谷物行动计划”，并鼓励有效利用副产物，但未具体说明这些措施如何减少粮食浪费，提高资源利用效率，存在一定的推论成分。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点指出推广适度加工技术和设备会增加初期投资成本，但长期可以减少资源浪费，提高经济效益。然而，该观点未提供具体数据支持长期效益的论断，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提到按要求使用科学储粮装具的农户，储粮损失从平均8%降至2%以内，但这一数据与加工标准的制定和修订直接关联性不强，存在概念偷换的嫌疑。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "原粮加工成成品粮过程中存在过度加工现象，导致粮食和营养的损失。国家正在研发推广适度加工技术，并制定科学加工标准，以提高成品粮出品率和副产品利用率。尽管具体成效数据尚未公布，但这些措施的实施有望有效减少过度加工，提高粮食利用效率。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国家启动了‘国家全谷物行动计划’，旨在发展全谷物产业。同时，鼓励有效利用米糠、麸皮、胚芽等副产物，生产食用产品和工业制品。虽然具体实施成效数据尚未公布，但这些措施有望减少粮食浪费，提高资源利用效率。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国家正在完善餐饮行业反食品浪费制度，鼓励餐饮服务经营者提供适量服务，并通过媒体和消费者监督餐饮浪费行为。同时，制定粮食安全保障法，建立全链条粮食损失浪费评估机制。这些制度的具体操作方法包括制定行业标准、服务规范，提供适量服务提示，以及建立评估机制。然而，实际执行中可能面临监督机制的有效性和法规执行力度等问题。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "推广适度加工技术和设备虽然会增加初期投资成本，但长期来看可以减少资源浪费，提高经济效益。例如，国家正在研发推广适度加工技术、升级设备，并制定科学加工标准，以提高成品粮出品率和副产品利用率。尽管具体数据尚未公布，但这些措施有望降低整体生产成本，提高资源利用效率。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "提升粮食加工行业数字化管理水平，推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，这些措施可以优化生产流程，减少不必要的浪费。尽管具体应用效果数据尚未公布，但数字化管理有望在长期中实现经济效益的提升。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "制定和修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，这些措施需要考虑农户和企业的成本激励。例如，按要求使用科学储粮装具的农户，储粮损失从平均8%降至2%以内，这表明适度加工标准的制定应同时考虑减少损失和降低初期投资成本，以提高各方的参与积极性。然而，储粮损失的减少与加工标准的直接关联性需要进一步研究。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国家正在制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标。这些措施有助于引导消费者逐步走出过度追求‘精米白面’的饮食误区，从而减少原粮加工过程中的粮食和营养损失，提高粮油出品率。尽管具体成效数据尚未公布，但这些措施有望在长期中减少粮食损失。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估。这些措施有助于确保适度加工标准的有效执行，及时发现和纠正过度加工现象，从而减少粮食浪费。评估机制的具体内容包括调查评估方法、评价标准和定期数据汇总分析，以确保评估结果的公正性和准确性。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国家正在制定修订小麦粉等口粮、食用油加工标准，合理确定加工精度等指标。这表明在规范加工行业的同时，需要平衡粮食营养保留和加工成本，以确保标准的可行性和企业的参与积极性。尽管具体数据尚未公布，但合理确定加工精度是实现这一平衡的关键。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：尽管国家正在研发推广适度加工技术，并制定科学加工标准，但该观点缺乏具体实施成效的数据支持，无法直接证明这些措施能够有效减少过度加工，提高粮食利用效率。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：国家启动‘国家全谷物行动计划’，旨在发展全谷物产业，但该观点同样缺乏具体实施成效的数据支持，无法直接证明这些措施能够减少粮食浪费，提高资源利用效率。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提到按要求使用科学储粮装具的农户，储粮损失从平均8%降至2%以内，但储粮损失的减少与加工标准的直接关联性需要进一步研究，不能直接推断出适度加工标准的制定会减少储粮损失。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点认为制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，有助于引导消费者逐步走出过度追求‘精米白面’的饮食误区，但缺乏直接证据证明标准的制定和修订能够改变消费者的饮食习惯，减少粮食和营养损失。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到国家正在研发推广适度加工技术，并制定科学加工标准，但未提供具体成效数据，存在证据不足的问题。尽管这些措施有望减少过度加工，提高粮食利用效率，但实际效果需要进一步观察和评估。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点提到国家启动了‘国家全谷物行动计划’，旨在发展全谷物产业，同时鼓励有效利用副产物。然而，具体实施成效数据尚未公布，存在证据不足的问题。此外，该观点未详细说明如何确保这些措施能够有效减少粮食浪费，提高资源利用效率。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提到按要求使用科学储粮装具的农户，储粮损失从平均8%降至2%以内，但储粮损失的减少与加工标准的直接关联性需要进一步研究，存在逻辑跳跃的问题。此外，该观点未具体说明如何平衡成本激励，以提高各方的参与积极性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估。然而，评估机制的具体内容和操作方法需要进一步明确，以确保评估结果的公正性和准确性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "原粮加工成成品粮过程中存在过度加工现象，导致粮食和营养的损失。国家正在研发推广适度加工技术，并制定科学加工标准，以提高成品粮出品率和副产品利用率。尽管具体成效数据尚未公布，但这些措施的实施有望有效减少过度加工，提高粮食利用效率。实际效果需要进一步观察和评估。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国家启动了‘国家全谷物行动计划’，旨在发展全谷物产业。同时，鼓励有效利用米糠、麸皮、胚芽等副产物，生产食用产品和工业制品。尽管具体实施成效数据尚未公布，但这些措施有望减少粮食浪费，提高资源利用效率。具体操作方法和效果需要进一步明确和评估。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "制定和修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，这些措施需要考虑农户和企业的成本激励。例如，按要求使用科学储粮装具的农户，储粮损失从平均8%降至2%以内，这表明适度加工标准的制定应同时考虑减少损失和降低初期投资成本，以提高各方的参与积极性。然而，储粮损失的减少与加工标准的直接关联性需要进一步研究。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国家正在制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标。这些措施有助于引导消费者逐步走出过度追求‘精米白面’的饮食误区，从而减少原粮加工过程中的粮食和营养损失，提高粮油出品率。然而，缺乏直接证据证明标准的制定和修订能够改变消费者的饮食习惯，减少粮食和营养损失。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估。这些措施有助于确保适度加工标准的有效执行，及时发现和纠正过度加工现象，从而减少粮食浪费。评估机制的具体内容包括调查评估方法、评价标准和定期数据汇总分析，以确保评估结果的公正性和准确性。",
+        "target_claim_id": "topic_security_expert_2"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.4,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=4.0/10, S=0.400, band=conditional",
+          "[A支持视角] 缺乏具体实施成效的数据支持",
+          "[B质疑视角] 缺乏具体实施成效的数据支持",
+          "[B质疑视角] 未提供具体数据或案例证明这些措施能够有效减少过度加工，提高粮食利用效率"
+        ],
+        "revised_text": "原粮加工成成品粮过程中存在过度加工现象，导致粮食和营养的损失。国家正在研发推广适度加工技术，并制定科学加工标准，以提高成品粮出品率和副产品利用率。这些措施的实施有望有效减少过度加工，提高粮食利用效率，但实际效果需要进一步观察和评估。",
+        "band": "conditional",
+        "judge_a_support": 4.0,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=3.8/10, S=0.525, band=conditional",
+          "[A支持视角] 具体实施成效数据尚未公布，存在证据不足的问题",
+          "[B质疑视角] 缺乏具体实施成效的数据支持",
+          "[B质疑视角] 未详细说明如何确保措施有效减少粮食浪费，提高资源利用效率"
+        ],
+        "revised_text": "国家启动了‘国家全谷物行动计划’，旨在发展全谷物产业。同时，鼓励有效利用米糠、麸皮、胚芽等副产物，生产食用产品和工业制品。这些措施有望减少粮食浪费，提高资源利用效率，但具体实施方法和效果需要进一步明确和评估。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 实际执行中可能面临监督机制的有效性和法规执行力度等问题",
+          "[B质疑视角] 实际执行中可能面临监督机制的有效性和法规执行力度等问题"
+        ],
+        "revised_text": "国家正在完善餐饮行业反食品浪费制度，鼓励餐饮服务经营者提供适量服务，并通过媒体和消费者监督餐饮浪费行为。同时，制定粮食安全保障法，建立全链条粮食损失浪费评估机制。这些制度的具体操作方法包括制定行业标准、服务规范，提供适量服务提示，以及建立评估机制。然而，实际执行中可能需要进一步加强监督机制的有效性和法规的执行力度，以确保这些制度能够真正发挥作用。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.6125,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.5/10, S=0.613, band=pass",
+          "[A支持视角] 未提供具体数据支持初期投资成本和长期效益的论断",
+          "[B质疑视角] 未提供具体数据支持初期投资成本增加和长期效益的论断"
+        ],
+        "revised_text": "推广适度加工技术和设备虽然会增加初期投资成本，但长期来看可以减少资源浪费，提高经济效益。例如，国家正在研发推广适度加工技术、升级设备，并制定科学加工标准，以提高成品粮出品率和副产品利用率。这些措施有望降低整体生产成本，提高资源利用效率，但具体的投资成本和效益数据尚需进一步研究和公布。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 具体应用效果数据尚未公布",
+          "[A支持视角] 可能面临的挑战，如技术成本、农户接受度等未详细说明",
+          "[B质疑视角] 具体应用效果数据尚未公布",
+          "[B质疑视角] 技术成本和农户接受度未详细讨论"
+        ],
+        "revised_text": "提升粮食加工行业数字化管理水平，推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，这些措施可以优化生产流程，减少不必要的浪费。虽然具体应用效果数据尚未公布，但基于其他行业数字化管理的成功案例，数字化管理有望在长期中实现经济效益的提升。同时，需要关注技术成本和农户接受度等实际问题，确保措施的可行性和普及性。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.5875,
+        "issues": [
+          "[零和汇总] Sa=6.2/10, Sb=5.5/10, S=0.588, band=pass",
+          "[A支持视角] 储粮损失减少与加工标准的直接关联性需要进一步研究",
+          "[B质疑视角] 储粮损失减少与加工标准的直接关联性需要进一步研究",
+          "[B质疑视角] 未具体说明如何设计激励机制及实际操作中的可行性"
+        ],
+        "revised_text": "制定和修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，这些措施需要考虑农户和企业的成本激励。例如，按要求使用科学储粮装具的农户，储粮损失从平均8%降至2%以内，这表明适度加工标准的制定应同时考虑减少损失和降低初期投资成本，以提高各方的参与积极性。然而，储粮损失的减少与加工标准的直接关联性需要进一步研究，同时需要设计具体的激励机制以确保这些措施在实际操作中的可行性。",
+        "band": "pass",
+        "judge_a_support": 6.25,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 6.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.6,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.2/10, S=0.600, band=pass",
+          "[A支持视角] 缺乏直接证据证明标准的制定和修订能够改变消费者的饮食习惯，减少粮食和营养损失",
+          "[B质疑视角] 缺乏直接证据证明标准的制定和修订能够改变消费者的饮食习惯，减少粮食和营养损失。"
+        ],
+        "revised_text": "国家正在制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标。这些措施旨在引导消费者逐步走出过度追求‘精米白面’的饮食误区，从而减少原粮加工过程中的粮食和营养损失，提高粮油出品率。然而，目前尚无直接证据表明这些标准的制定和修订能够有效改变消费者的饮食习惯，减少粮食和营养损失。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 4.0,
+            "evidence_challenge": 6.0,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 5.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 评估机制的具体内容和操作方法需要进一步明确",
+          "[B质疑视角] 评估机制的具体内容和操作方法需要进一步明确"
+        ],
+        "revised_text": "国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估。这些措施有助于确保适度加工标准的有效执行，及时发现和纠正过度加工现象，从而减少粮食浪费。然而，评估机制的具体内容和操作方法需要进一步明确，以确保评估结果的公正性和准确性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 未提供具体数据或案例证明这一平衡点的科学性和可行性",
+          "[B质疑视角] 未提供具体数据或案例证明这一平衡点的科学性和可行性"
+        ],
+        "revised_text": "国家正在制定修订小麦粉等口粮、食用油加工标准，合理确定加工精度等指标。这表明在规范加工行业的同时，需要平衡粮食营养保留和加工成本，以确保标准的可行性和企业的参与积极性。尽管具体数据尚未公布，合理确定加工精度是实现这一平衡的关键，但其科学性和可行性仍需进一步研究和验证。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 粮食生产和消费对精米精面等精细加工食品消费需求的回应\n\n#### 完善反食品浪费制度，加强社会监督\n国家正在完善餐饮行业反食品浪费制度，鼓励餐饮服务经营者提供适量服务，并通过媒体和消费者监督餐饮浪费行为。同时，制定粮食安全保障法，建立全链条粮食损失浪费评估机制。这些制度的具体操作方法包括制定行业标准、服务规范，提供适量服务提示，以及建立评估机制。然而，实际执行中可能需要进一步加强监督机制的有效性和法规的执行力度，以确保这些制度能够真正发挥作用。[材料ID: regional_expert]\n\n#### 建立评估机制，确保标准执行\n国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估。这些措施有助于确保适度加工标准的有效执行，及时发现和纠正过度加工现象，从而减少粮食浪费。然而，评估机制的具体内容和操作方法需要进一步明确，以确保评估结果的公正性和准确性。[材料ID: security_expert]\n\n#### 合理确定加工精度，平衡营养与成本\n国家正在制定修订小麦粉等口粮、食用油加工标准，合理确定加工精度等指标。这表明在规范加工行业的同时，需要平衡粮食营养保留和加工成本，以确保标准的可行性和企业的参与积极性。尽管具体数据尚未公布，合理确定加工精度是实现这一平衡的关键，但其科学性和可行性仍需进一步研究和验证。[材料ID: security_expert]\n\n#### 数字化管理可优化粮食加工流程\n提升粮食加工行业数字化管理水平，推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，这些措施可以优化生产流程，减少不必要的浪费。虽然具体应用效果数据尚未公布，但基于其他行业数字化管理的成功案例，数字化管理有望在长期中实现经济效益的提升。同时，需要关注技术成本和农户接受度等实际问题，确保措施的可行性和普及性。[材料ID: economic_expert]\n\n### 风险与限制\n- **制度执行的有效性**：尽管国家在完善反食品浪费制度和建立评估机制方面做出了努力，但这些制度的实际执行效果和监督机制的有效性仍需进一步验证。\n- **技术成本与农户接受度**：推广适度加工技术和数字化管理措施可能会增加初期投资成本，农户的接受度和技术普及速度也是影响这些措施实施效果的重要因素。\n- **科学性和可行性**：合理确定加工精度的标准需要更多的科学研究和实际验证，以确保其在减少粮食浪费的同时，不会对粮食的营养价值和企业的经济效益产生负面影响。",
+        "tweets": [
+          {
+            "id": "PP-OP-008-E01",
+            "content_id": "PP-OP-008-E01",
+            "text": "（资料日期：2023-05-11）2023年5月11日上午10时，国新办举行粮食安全发布会，由国家粮食和物资储备局有关负责人介绍情况。",
+            "article_id": "186b6d17827a987d",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-008-E02",
+            "content_id": "PP-OP-008-E02",
+            "text": "（资料日期：2023-05-11）发布会介绍，粮食产后服务中心提供清理、干燥、储存服务；按要求使用科学储粮装具的农户，储粮损失从平均8%降至2%以内。国有粮库采用储粮新技术后，储藏周期综合损失率降至1%以内。这些数据分别对应不同储粮主体和条件。",
+            "article_id": "186b6d17827a987d",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-008-E03",
+            "content_id": "PP-OP-008-E03",
+            "text": "（资料日期：2023-05-11）发布会指出，原粮加工成成品粮的过程中存在过度加工现象，既损失粮食也损失营养；正在研发推广适度加工技术、升级设备，并制定科学加工标准，提高成品粮出品率和副产品利用率。",
+            "article_id": "186b6d17827a987d",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-008-E04",
+            "content_id": "PP-OP-008-E04",
+            "text": "（资料日期：2021-11-03）（九）提高粮油加工转化率。制定修订小麦粉等口粮、食用油加工标准，完善适度加工标准，合理确定加工精度等指标，引导消费者逐步走出过度追求“精米白面”的饮食误区，提高粮油出品率。提升粮食加工行业数字化管理水平。推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备，引导油料油脂适度加工。发展全谷物产业，启动“国家全谷物行动计划”。创新食品加工配送模式，支持餐饮单位充分利用中央厨房，加快主食配送中心和冷链配套体系建设。（十一）加强粮食资源综合利用。有效利用米糠、麸皮、胚芽、油料粕、薯渣薯液等粮油加工副产物，生产食用产品、功能物质及工业制品。对以粮食为原料的生物质能源加工业发展进行调控。",
+            "article_id": "08b64b590e1c00ac",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-008-E05",
+            "content_id": "PP-OP-008-E05",
+            "text": "（资料日期：2021-11-03）（十二）加强餐饮行业经营行为管理。完善餐饮行业反食品浪费制度，健全行业标准、服务规范。鼓励引导餐饮服务经营者主动提示消费者适量点餐，主动提供“小份菜”、“小份饭”等服务，在菜单或网络餐饮服务平台的展示页面上向消费者提供食品分量、规格或者建议消费人数等信息。充分发挥媒体、消费者等社会监督作用，鼓励通过服务热线反映举报餐饮服务经营者浪费行为。对餐饮服务经营者食品浪费违法行为，依法严肃查处。（十六）减少家庭和个人食品浪费。加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯，鼓励家庭科学制定膳食计划，按需采买食品，充分利用食材。提倡采用小分量、多样化、营养搭配的烹饪方式。",
+            "article_id": "08b64b590e1c00ac",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "精米精面消费需求下的粮食生产和消费策略",
+      "global_thesis": "在满足消费者对精米精面等精细加工食品需求的同时，应通过完善制度、优化技术和合理标准，减少粮食浪费，确保粮食安全和营养均衡。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：精米精面消费需求的背景",
+          "goal": "简要介绍精米精面等精细加工食品的消费需求现状，引出讨论主题。",
+          "key_points": [
+            "精米精面等精细加工食品在市场上的需求持续增长",
+            "这一需求对粮食生产和消费提出了新的挑战"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "事实铺陈：国家政策与措施",
+          "goal": "列举国家在反食品浪费和粮食安全保障方面的具体政策和措施，为后续分析提供事实基础。",
+          "key_points": [
+            "国家正在完善餐饮行业反食品浪费制度",
+            "制定粮食安全保障法，建立全链条粮食损失浪费评估机制",
+            "探索粮食损失浪费调查评估方法，建立评价标准"
+          ],
+          "related_cluster_ids": [
+            "regional_expert",
+            "security_expert"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "分析展开：制度执行的有效性",
+          "goal": "分析当前制度执行的有效性和潜在问题，探讨如何加强监督机制。",
+          "key_points": [
+            "尽管制度已出台，实际执行效果仍需验证",
+            "监督机制的有效性是确保制度发挥作用的关键"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "问题张力：技术成本与农户接受度",
+          "goal": "讨论推广适度加工技术和数字化管理措施可能面临的挑战，特别是技术成本和农户接受度问题。",
+          "key_points": [
+            "推广适度加工技术和数字化管理措施可能增加初期投资成本",
+            "农户的接受度和技术普及速度是影响措施实施效果的重要因素"
+          ],
+          "related_cluster_ids": [
+            "economic_expert"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "路径回应：合理确定加工精度",
+          "goal": "探讨合理确定加工精度的标准，平衡粮食营养保留和加工成本，确保标准的可行性和企业的参与积极性。",
+          "key_points": [
+            "合理确定加工精度是实现平衡的关键",
+            "需要更多的科学研究和实际验证以确保标准的科学性和可行性"
+          ],
+          "related_cluster_ids": [
+            "security_expert"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束展望：综合策略与未来方向",
+          "goal": "总结全文观点，提出综合策略和未来发展方向，呼吁各方共同努力。",
+          "key_points": [
+            "通过完善制度、优化技术和合理标准，减少粮食浪费",
+            "未来应加强监督机制、降低技术成本、提高农户接受度",
+            "确保粮食安全和营养均衡，实现可持续发展"
+          ],
+          "related_cluster_ids": [
+            "regional_expert",
+            "security_expert",
+            "economic_expert"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 35757,
+    "completion_tokens": 8992,
+    "request_seconds": 1704.867909247987,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 597.6880779471248
+}

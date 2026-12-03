@@ -1,0 +1,103 @@
+{
+  "id": "PP-OP-067",
+  "question": "将适龄女孩HPV疫苗接种纳入国家免疫规划，应如何理解其价值与落实重点？",
+  "background": "2025年10月底，文章报道年满13周岁女孩免费接种双价HPV疫苗的全国政策拟于11月启动。",
+  "background_source_sids": [
+    0
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-067-C1",
+      "perspective": "预防优先",
+      "claim": "青春期接种体现预防优于治疗，将宫颈癌防控关口前移。",
+      "evidence_spans": [
+        {
+          "sid": 2,
+          "text": "这既是响应世界卫生组织“消除宫颈癌”倡议，也将防控关口前移至青春期。",
+          "start": 138,
+          "end": 172
+        },
+        {
+          "sid": 5,
+          "text": "将疫苗接种纳入国家免疫规划，正是基于“预防优于治疗”的科学逻辑——通过为13岁女孩（性活跃前）接种，可在病毒暴露前构筑免疫屏障，其抗体水平可达成年人的两倍以上，保护效力可持续十年以上。",
+          "start": 296,
+          "end": 388
+        },
+        {
+          "sid": 6,
+          "text": "这不仅是医学进步的成果，更是对公共卫生规律的遵循。",
+          "start": 388,
+          "end": 413
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-067-C2",
+      "perspective": "保障公平",
+      "claim": "国家统一部署有助于扩大覆盖，将弱势群体健康权益纳入制度保障。",
+      "evidence_spans": [
+        {
+          "sid": 10,
+          "text": "而这一次，国家层面统一部署，依托医保基金与财政补贴实现全覆盖，既是落实“健康中国2030”战略，更是对弱势群体权益的制度性保障。",
+          "start": 597,
+          "end": 661
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-067-C3",
+      "perspective": "服务落实",
+      "claim": "免费政策须配合接种点、时间、家长知晓度和学校参与改善，加强卫生教育部门协作。",
+      "evidence_spans": [
+        {
+          "sid": 11,
+          "text": "好政策也必须实施好。",
+          "start": 661,
+          "end": 671
+        },
+        {
+          "sid": 12,
+          "text": "从之前接种实践来看，在HPV疫苗被纳入地方公费接种项目后，一些地方的接种率依然不高。",
+          "start": 671,
+          "end": 713
+        },
+        {
+          "sid": 13,
+          "text": "这也是因为HPV疫苗接种对象为低龄幼女，部分学校的参与度不高，导致疫苗较难进入校门；接种点少，接种时间难以匹配；部分家长知晓、配合度也不高，这些也是突出问题。",
+          "start": 713,
+          "end": 792
+        },
+        {
+          "sid": 14,
+          "text": "所以，当HPV疫苗正式成为我国首个面向青少年人群接种的免疫规划疫苗之后，接种实施也对疾控部门、卫生健康、教育部门的跨部门合作提出了新的要求。",
+          "start": 792,
+          "end": 862
+        },
+        {
+          "sid": 15,
+          "text": "财政到位，补贴到位，接种服务工作也要到位。",
+          "start": 862,
+          "end": 883
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-067-C4",
+      "perspective": "公共成本",
+      "claim": "精准年龄与疫苗选择需要兼顾免疫规律和公共卫生成本可控。",
+      "evidence_spans": [
+        {
+          "sid": 17,
+          "text": "“13岁精准接种+双价疫苗替代”，既契合青少年免疫的医学规律，也实现了公共卫生成本可控。",
+          "start": 926,
+          "end": 970
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

@@ -1,0 +1,26 @@
+{
+  "data_sha256": {
+    "native_inputs.jsonl": "d6e760f0710e7e0090c5c1ae0238059f76f8193b52e5b9bb8f0d82af465bcf7f",
+    "EVIDENCE_README.md": "93a9d9597ad2e822802f4aba8e53639c28cf6c74bea2fb5c925fe77cdfbb053e",
+    "gold.jsonl": "54a61914b22f9921988d1d991b9e452d0ff00f01f91fa617d739573ce8955984",
+    "screening_100.jsonl": "23db63eca9fdbd7c544c3bce76c473fff5ec280bd7535e7310c1b787bd983542",
+    "inputs.jsonl": "22a0489613440326ca5275643e21b01059f1d1f1b891f5e77e5ab9496796848b",
+    "provenance.jsonl": "6e1dbf51b21ac8f88db127e9484b7ec83db30b0d6cbe38de722207ac11b2cc15",
+    "source_manifest.json": "bbb8907ba64e64bf57028c6f28bd455ae33cfcb15bac0e5fb6da5822add80146"
+  },
+  "project_code_sha256": {
+    "modules/agentic_report/llm_judge.py": "ce96cd20f549003af7e8c3e848bd2ba398053203650ae50109880b038e893de9",
+    "modules/agentic_report/fact_judge.py": "ac659455bb7167887c33b3d49be1479444438d103f2d21d0475cd0945d35c742",
+    "modules/agentic_report/payoff.py": "12bb271f7561ccf8fd4c0c17b3f5dfe914fdb98449906dc105f347f5ff787f9c",
+    "modules/agentic_report/metrics.py": "f1aa296e169c692656924472e342c11fa26cc4ae630a450b8887f0c8362cf535",
+    "modules/agentic_report/roles.py": "cbac2518cdd1922bf8d163f61cb4f35af10f8d1d723baa93b745239da2e6bf37",
+    "modules/agentic_report/__init__.py": "64fedbda68ffc721acdde8a4b04dd10dc753fce76d8ed37a20ece33163c19671",
+    "modules/agentic_report/debate.py": "faa75d530c82f246820d6fa2f1c544ce374ee6fe3300d8f5892fb85bbe3557c1",
+    "modules/agentic_report/persona.py": "83b6790be65232a90b80557fd7492ee6ee673ac890152189735f411ce3683511",
+    "modules/agentic_report/workflow.py": "77b7e3dcc2b4b3fa193801cb667905fae27e5895d1b906e617448623f74d994c",
+    "modules/agentic_report/models.py": "ccdd574f3420d295e123f84b0e29abfcd3be0e5a969edd42b4c6023ac9dcd242",
+    "modules/agentic_report/rag_context.py": "17e17555532e0b08e13e66ba3626e05a189d4cd74a85fd0ce3398e1714abb6d9",
+    "modules/agentic_report/rhetoric.py": "64e3ee5d3f217b6c20a5590cb1246b26e706cb86a46d5a460132d49e9c75ff68"
+  },
+  "config_sha256": "d08f123013a44cc253aefc9485ace2eacdb3645447be11e943cc5309932b908b"
+}

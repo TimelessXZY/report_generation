@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-084",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "04aa0441465d99c85c32",
+  "permutation": [
+    1,
+    3,
+    0,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立全民阅读经费审计机制，确保资金透明使用",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "建立专门的审计机制，定期对经费使用情况进行审计，并公开审计结果，接受社会监督",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "为确保这些经费的合理使用，防止滥用职权和玩忽职守，应建立专门的审计机制",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "根据《全民阅读促进条例》，县级以上人民政府应当将全民阅读促进工作所需经费纳入本级预算",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "防止滥用职权和玩忽职守",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "建立全民阅读经费审计机制，确保资金透明使用",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "县级以上人民政府应当将全民阅读促进工作所需经费纳入本级预算",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "科学规划全民阅读设施，确保城乡全覆盖并有效收集民意",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "应通过政府公告、社区会议等方式收集不同地区居民的实际需求和参与意见，制定具体规划标准和方法",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "为确保规划的科学性和合理性，应通过政府公告、社区会议等方式收集不同地区居民的实际需求和参与意见",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "根据《全民阅读促进条例》，县级以上地方人民政府应当科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "确保规划的科学性和合理性",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "科学规划全民阅读设施，确保城乡全覆盖并有效收集民意",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "县级以上地方人民政府应当科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府应建立绩效评估机制，激励实体书店提升服务质量",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "建立绩效评估机制可以对实体书店的服务质量进行定期评估，通过奖励优秀书店和督促落后书店改进",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "建立绩效评估机制可以对实体书店的服务质量进行定期评估，通过奖励优秀书店和督促落后书店改进",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "《全民阅读促进条例》要求全民阅读设施管理单位提高服务水平和阅读服务效能",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "激励书店不断提升服务质量",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "政府应建立绩效评估机制，激励实体书店提升服务质量",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "全民阅读设施管理单位提高服务水平和阅读服务效能",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E02"
+        },
+        {
+          "claim": "鼓励实体书店改善阅读条件、开展阅读活动，发挥全民阅读服务功能",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 2,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府应支持实体书店发展，发挥其全民阅读服务功能",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "实体书店不仅是图书销售的场所，还能提供阅读环境和活动，增强社区的文化氛围",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "实体书店不仅是图书销售的场所，还能提供阅读环境和活动，增强社区的文化氛围",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "条例明确县级以上人民政府应当采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "政府的支持可以促进实体书店的可持续发展",
+          "reason": "只说“也有风险”“因地制宜”，未指出具体条件，或仍遗漏重要约束。"
+        },
+        "clarity": {
+          "quote": "政府应支持实体书店发展，发挥其全民阅读服务功能",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "县级以上人民政府应当采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立全民阅读经费审计机制，确保资金透明使用\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立专门的审计机制，定期对经费使用情况进行审计，并公开审计结果，接受社会监督\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为确保这些经费的合理使用，防止滥用职权和玩忽职守，应建立专门的审计机制\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《全民阅读促进条例》，县级以上人民政府应当将全民阅读促进工作所需经费纳入本级预算\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"防止滥用职权和玩忽职守\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立全民阅读经费审计机制，确保资金透明使用\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"县级以上人民政府应当将全民阅读促进工作所需经费纳入本级预算\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"科学规划全民阅读设施，确保城乡全覆盖并有效收集民意\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"应通过政府公告、社区会议等方式收集不同地区居民的实际需求和参与意见，制定具体规划标准和方法\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为确保规划的科学性和合理性，应通过政府公告、社区会议等方式收集不同地区居民的实际需求和参与意见\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《全民阅读促进条例》，县级以上地方人民政府应当科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保规划的科学性和合理性\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"科学规划全民阅读设施，确保城乡全覆盖并有效收集民意\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"县级以上地方人民政府应当科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府应建立绩效评估机制，激励实体书店提升服务质量\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立绩效评估机制可以对实体书店的服务质量进行定期评估，通过奖励优秀书店和督促落后书店改进\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"建立绩效评估机制可以对实体书店的服务质量进行定期评估，通过奖励优秀书店和督促落后书店改进\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《全民阅读促进条例》要求全民阅读设施管理单位提高服务水平和阅读服务效能\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"激励书店不断提升服务质量\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府应建立绩效评估机制，激励实体书店提升服务质量\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"全民阅读设施管理单位提高服务水平和阅读服务效能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E02\"\n        },\n        {\n          \"claim\": \"鼓励实体书店改善阅读条件、开展阅读活动，发挥全民阅读服务功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 2,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府应支持实体书店发展，发挥其全民阅读服务功能\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"实体书店不仅是图书销售的场所，还能提供阅读环境和活动，增强社区的文化氛围\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"实体书店不仅是图书销售的场所，还能提供阅读环境和活动，增强社区的文化氛围\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"条例明确县级以上人民政府应当采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"政府的支持可以促进实体书店的可持续发展\",\n          \"reason\": \"只说“也有风险”“因地制宜”，未指出具体条件，或仍遗漏重要约束。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府应支持实体书店发展，发挥其全民阅读服务功能\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"县级以上人民政府应当采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3053,
+    "completion_tokens": 1954,
+    "request_seconds": 60.19897618331015,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

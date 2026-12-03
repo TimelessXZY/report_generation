@@ -1,0 +1,85 @@
+{
+  "id": "PP-OP-091",
+  "question": "一季度经济数据回升后，怎样把复苏迹象转化为持续的市场信心？",
+  "background": "2023年一季度GDP同比增长4.5%，消费回升，同时社会对复苏与低物价走势有不同判断。",
+  "background_source_sids": [
+    0,
+    2,
+    5
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-091-C1",
+      "perspective": "数据预期",
+      "claim": "经济数据反映过去，关键还在政策能否持续推动企业家与消费者信心。",
+      "evidence_spans": [
+        {
+          "sid": 7,
+          "text": "其实，经济数据这个“幡”，只是对历史的反映。",
+          "start": 413,
+          "end": 435
+        },
+        {
+          "sid": 8,
+          "text": "从一季度经济数据来看，中国经济出现一定程度的复苏，“幡”已经动了，人们更关注的是，当前各项推动复苏的政策之“风”，是否会一直吹下去，并且带动企业家、消费者“心动”？",
+          "start": 435,
+          "end": 517
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-091-C2",
+      "perspective": "民营支持",
+      "claim": "应持续改善民营企业的舆论、政策和金融环境，帮助其从疫情冲击中恢复。",
+      "evidence_spans": [
+        {
+          "sid": 16,
+          "text": "疫情三年，民营企业确实受到了很大影响，但也要看到，当前从中央到地方，都形成了“拼经济”的舆论氛围，推出了诸多惠企政策，营商环境不断得到改善。",
+          "start": 760,
+          "end": 830
+        },
+        {
+          "sid": 18,
+          "text": "因此，我们有理由相信，只要政策持续发力，不断倡导对民营企业家的友好舆论环境、政策环境、金融环境，民营企业不仅会满血复活，还会迎来进一步的快速增长。",
+          "start": 854,
+          "end": 927
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-091-C3",
+      "perspective": "政策耐心",
+      "claim": "面对复苏进程应保持信心与耐心，争取全面持久而非短暂的经济恢复。",
+      "evidence_spans": [
+        {
+          "sid": 13,
+          "text": "事实上，自改革开放以来，中国经济出现过多次比较复杂严峻的局面，但最后都顺利走出来了。",
+          "start": 671,
+          "end": 713
+        },
+        {
+          "sid": 14,
+          "text": "今天，我们更应该有信心走出疫情后的经济困局。",
+          "start": 713,
+          "end": 735
+        },
+        {
+          "sid": 15,
+          "text": "当前的中国经济，特别需要在政策层面保持信心、耐心。",
+          "start": 735,
+          "end": 760
+        },
+        {
+          "sid": 21,
+          "text": "在国际竞争日趋激烈的当下，中国非常需要一场全面的、持久的经济复苏，社会各界也正在为这样的复苏拼尽全力。",
+          "start": 968,
+          "end": 1019
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

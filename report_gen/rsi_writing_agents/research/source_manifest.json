@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/facebookresearch/HyperAgents",
+  "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+  "paper": "https://arxiv.org/html/2603.19461v1",
+  "paper_sha256": "5a7a8aa6c17f4c593ee9470ce4181fabba8bab3b122c7229a63c37191b1fb13c",
+  "license": "CC-BY-NC-SA-4.0 (upstream); local harness written independently",
+  "date": "2026-10-17"
+}

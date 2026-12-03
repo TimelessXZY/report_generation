@@ -1,0 +1,759 @@
+{
+  "id": "PP-OP-084",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "政府应建立绩效评估机制，激励实体书店提升服务质量",
+      "reasoning": "《全民阅读促进条例》要求全民阅读设施管理单位提高服务水平和阅读服务效能。建立绩效评估机制可以对实体书店的服务质量进行定期评估，通过奖励优秀书店和督促落后书店改进，激励书店不断提升服务质量，更好地发挥其全民阅读服务功能。",
+      "evidence_ids": [
+        "PP-OP-084-E02",
+        "PP-OP-084-E03"
+      ]
+    },
+    {
+      "claim": "建立全民阅读经费审计机制，确保资金透明使用",
+      "reasoning": "根据《全民阅读促进条例》，县级以上人民政府应当将全民阅读促进工作所需经费纳入本级预算。为确保这些经费的合理使用，防止滥用职权和玩忽职守，应建立专门的审计机制，定期对经费使用情况进行审计，并公开审计结果，接受社会监督。这有助于提高资金使用的透明度和公信力，确保全民阅读工作的顺利推进。",
+      "evidence_ids": [
+        "PP-OP-084-E01"
+      ]
+    },
+    {
+      "claim": "政府应支持实体书店发展，发挥其全民阅读服务功能",
+      "reasoning": "条例明确县级以上人民政府应当采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动。实体书店不仅是图书销售的场所，还能提供阅读环境和活动，增强社区的文化氛围。政府的支持可以促进实体书店的可持续发展，为公众提供更多阅读选择。",
+      "evidence_ids": [
+        "PP-OP-084-E03"
+      ]
+    },
+    {
+      "claim": "科学规划全民阅读设施，确保城乡全覆盖并有效收集民意",
+      "reasoning": "根据《全民阅读促进条例》，县级以上地方人民政府应当科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利。为确保规划的科学性和合理性，应通过政府公告、社区会议等方式收集不同地区居民的实际需求和参与意见，制定具体规划标准和方法，并建立由政府、社区代表和专业人士组成的监督小组，确保规划的有效实施。",
+      "evidence_ids": [
+        "PP-OP-084-E02"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "政府应建立绩效评估机制，激励实体书店提升服务质量",
+        "explanation": "《全民阅读促进条例》要求全民阅读设施管理单位提高服务水平和阅读服务效能。建立绩效评估机制可以对实体书店的服务质量进行定期评估，通过奖励优秀书店和督促落后书店改进，激励书店不断提升服务质量，更好地发挥其全民阅读服务功能。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-084-E02",
+            "article_id": "fc808c6f30b7cf19",
+            "text": "（资料日期：2025-12-16）县级以上地方人民政府应当根据基本公共文化服务有关要求，加强相关场所、设施统筹利用，科学合理规划全民阅读设施建设，有计划地设置覆盖城乡、实用便利、服务高效的全民阅读设施。全民阅读设施管理单位应当根据全民阅读设施的功能、特点，向公众提供阅读、借阅、阅读指导、阅读能力培训等服务，公示服务项目，改善服务条件，提高服务水平。公共图书馆应当免费向公众开放阅览室、自习室，配备书桌、座椅，提供相关阅读服务。全民阅读设施管理单位应当按照国家规定的标准，配置和更新必需的服务内容和设备，加强全民阅读设施经常性维护管理工作，保障全民阅读设施的正常运行和使用。符合条件的全民阅读设施应当按照国家有关规定免费或者优惠向公众开放，公示开放时间；有条件的全民阅读设施可以在国家法定节假日、休息日和学校寒暑假期间适当延长开放时间。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-084-E03",
+            "article_id": "fc808c6f30b7cf19",
+            "text": "（资料日期：2025-12-16）县级以上人民政府根据实际情况，采取政策措施支持实体书店发展；鼓励实体书店改善阅读条件、开展阅读活动，发挥全民阅读服务功能。国家鼓励和支持与全民阅读促进相关的文化产业高质量发展；鼓励和支持社会力量参与建设公共阅读空间，开展旧书交换流通，创新阅读服务模式，丰富全民阅读场景。国家鼓励和支持社会力量依法通过兴办实体、资助项目、赞助活动、提供设施、捐赠出版物等多种方式，参与提供阅读服务。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "建立全民阅读经费审计机制，确保资金透明使用",
+        "explanation": "根据《全民阅读促进条例》，县级以上人民政府应当将全民阅读促进工作所需经费纳入本级预算。为确保这些经费的合理使用，防止滥用职权和玩忽职守，应建立专门的审计机制，定期对经费使用情况进行审计，并公开审计结果，接受社会监督。这有助于提高资金使用的透明度和公信力，确保全民阅读工作的顺利推进。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-084-E01",
+            "article_id": "fc808c6f30b7cf19",
+            "text": "（资料日期：2025-12-16）《全民阅读促进条例》已经2025年11月27日国务院第73次常务会议通过，现予公布，自2026年2月1日起施行。县级以上地方人民政府应当加强对本行政区域内全民阅读促进工作的统筹协调。国家新闻出版主管部门负责全国全民阅读促进工作。国务院有关部门在各自职责范围内负责相关全民阅读促进工作。县级以上地方新闻出版主管部门负责本行政区域内全民阅读促进工作。县级以上地方人民政府有关部门在各自职责范围内负责相关全民阅读促进工作。县级以上人民政府应当结合实际情况将全民阅读促进工作所需经费纳入本级预算，完善阅读服务体系，创造良好阅读环境，提高阅读服务效能。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.9
+      },
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "政府应支持实体书店发展，发挥其全民阅读服务功能",
+        "explanation": "条例明确县级以上人民政府应当采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动。实体书店不仅是图书销售的场所，还能提供阅读环境和活动，增强社区的文化氛围。政府的支持可以促进实体书店的可持续发展，为公众提供更多阅读选择。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-084-E03",
+            "article_id": "fc808c6f30b7cf19",
+            "text": "（资料日期：2025-12-16）县级以上人民政府根据实际情况，采取政策措施支持实体书店发展；鼓励实体书店改善阅读条件、开展阅读活动，发挥全民阅读服务功能。国家鼓励和支持与全民阅读促进相关的文化产业高质量发展；鼓励和支持社会力量参与建设公共阅读空间，开展旧书交换流通，创新阅读服务模式，丰富全民阅读场景。国家鼓励和支持社会力量依法通过兴办实体、资助项目、赞助活动、提供设施、捐赠出版物等多种方式，参与提供阅读服务。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "科学规划全民阅读设施，确保城乡全覆盖并有效收集民意",
+        "explanation": "根据《全民阅读促进条例》，县级以上地方人民政府应当科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利。为确保规划的科学性和合理性，应通过政府公告、社区会议等方式收集不同地区居民的实际需求和参与意见，制定具体规划标准和方法，并建立由政府、社区代表和专业人士组成的监督小组，确保规划的有效实施。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-084-E02",
+            "article_id": "fc808c6f30b7cf19",
+            "text": "（资料日期：2025-12-16）县级以上地方人民政府应当根据基本公共文化服务有关要求，加强相关场所、设施统筹利用，科学合理规划全民阅读设施建设，有计划地设置覆盖城乡、实用便利、服务高效的全民阅读设施。全民阅读设施管理单位应当根据全民阅读设施的功能、特点，向公众提供阅读、借阅、阅读指导、阅读能力培训等服务，公示服务项目，改善服务条件，提高服务水平。公共图书馆应当免费向公众开放阅览室、自习室，配备书桌、座椅，提供相关阅读服务。全民阅读设施管理单位应当按照国家规定的标准，配置和更新必需的服务内容和设备，加强全民阅读设施经常性维护管理工作，保障全民阅读设施的正常运行和使用。符合条件的全民阅读设施应当按照国家有关规定免费或者优惠向公众开放，公示开放时间；有条件的全民阅读设施可以在国家法定节假日、休息日和学校寒暑假期间适当延长开放时间。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了科学规划全民阅读设施的重要性，但未具体说明如何确保规划的科学性和合理性，也未提及规划过程中如何充分考虑不同地区居民的实际需求和参与意见。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点提到了加强全民阅读设施的维护与管理，但未详细说明具体的维护管理标准和措施，以及如何评估维护管理的效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点提出了政府应提供税收优惠以降低实体书店运营成本，但未提供具体税收优惠的种类、幅度和实施条件，也未讨论税收优惠可能带来的财政压力和公平性问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点建议设立全民阅读工作监督委员会，但未明确委员会的组成人员、运作机制和监督范围，也未说明如何确保委员会的有效性和独立性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于《全民阅读促进条例》提出科学规划全民阅读设施，确保城乡全覆盖，符合政策规定，但未具体说明如何实现‘科学合理规划’，例如规划的具体标准、方法和监督机制。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提出政府应设立专项基金支持实体书店创新阅读服务模式，符合《全民阅读促进条例》的精神，但未详细说明资金的来源、分配标准和管理机制，可能引发资金使用不当的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点建议设立全民阅读工作监督委员会，加强多方监督，符合条例要求，但未明确委员会的组成人员、工作职责、监督流程和具体实施方式，可能导致监督机制流于形式。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提出完善全民阅读设施管理单位的问责制度，提升服务效能，符合条例规定，但未具体说明如何‘完善问责制度’，例如责任追究的具体标准、程序和执行机构，可能影响问责制度的实际效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "根据《全民阅读促进条例》，县级以上地方人民政府应当科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利。为确保规划的科学性和合理性，应充分考虑不同地区居民的实际需求和参与意见，通过公开听证、问卷调查等方式收集民意，制定具体规划标准和方法，并建立监督机制确保规划的有效实施。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "条例要求全民阅读设施管理单位按照国家规定的标准配置和更新服务内容和设备，加强设施的经常性维护管理工作。为确保维护管理的效果，应明确具体的维护管理标准和措施，如定期检查、设备更新周期等，并建立评估机制，通过第三方机构或公众反馈定期评估维护管理的效果，确保设施的正常运行和使用。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "根据《全民阅读促进条例》，县级以上人民政府应当采取政策措施支持实体书店发展。税收优惠可以显著降低实体书店的运营成本，提高其盈利能力，从而激励书店改善阅读环境和开展阅读活动。具体税收优惠的种类、幅度和实施条件需要结合书店的实际运营情况和财政状况进行合理设计，同时应评估税收优惠可能带来的财政压力和公平性问题，确保政策的可持续性和公平性。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《全民阅读促进条例》要求县级以上地方人民政府加强对全民阅读促进工作的统筹协调。为确保这一工作的有效实施，应设立全民阅读工作监督委员会，由政府、新闻出版主管部门、社会力量和公众代表组成，共同监督全民阅读工作的进展和经费使用情况。委员会的具体组成人员、工作职责、监督流程和实施方式应明确，确保其有效性和独立性，防止监督机制流于形式。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《全民阅读促进条例》鼓励和支持社会力量参与建设公共阅读空间，开展旧书交换流通，创新阅读服务模式。设立专项基金可以为实体书店提供必要的资金支持，帮助其开发新的阅读服务项目，提高服务质量和吸引力。基金的来源、分配标准和管理机制应明确，确保资金的合理使用，防止资金使用不当的风险。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《全民阅读促进条例》规定，全民阅读设施管理单位未按要求向公众开放、未公示服务项目、开放时间等事项，或者未建立安全管理制度的，将由其主管部门责令限期改正，造成严重后果的将依法给予处分。为确保这些规定的落实，应进一步完善问责制度，明确具体的责任追究标准、程序和执行机构，确保管理单位的服务质量和效能。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：观点中提到的‘通过公开听证、问卷调查等方式收集民意’，虽然合理，但材料中并未具体提及这些方法，存在一定的推论成分。此外，如何确保收集到的民意能够真实反映大多数人的需求，以及监督机制的具体构建方式，材料中也缺乏明确说明。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点强调了‘明确具体的维护管理标准和措施’，但材料中并未详细列出这些标准和措施，这可能导致在实际操作中难以执行。同时，‘通过第三方机构或公众反馈定期评估维护管理的效果’虽然有助于监督，但材料中没有说明第三方机构的选择标准和公众反馈的收集方式，存在执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：材料中确实提到了政府应采取措施支持实体书店发展，但‘具体税收优惠的种类、幅度和实施条件需要结合书店的实际运营情况和财政状况进行合理设计’这一建议缺乏具体指导，可能导致政策执行的复杂性和不确定性。此外，‘评估税收优惠可能带来的财政压力和公平性问题’虽然重要，但材料中没有提供评估的具体方法或标准。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：材料中提到对于未按要求提供服务的全民阅读设施管理单位将依法给予处分，但‘进一步完善问责制度，明确具体的责任追究标准、程序和执行机构’的具体内容在材料中并未详细说明，这可能会影响问责制度的实际效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了科学规划全民阅读设施的重要性，并提出了具体的规划方法和监督机制，但未具体说明如何确保不同地区居民的实际需求和参与意见能够被有效收集和反映，存在概念偷换的风险，即假设了民意收集方式的有效性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点基于《全民阅读促进条例》提出了政府应提供税收优惠以支持实体书店发展的建议，但未提供关于税收优惠对财政压力的具体评估方法或数据支持，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点建议设立全民阅读工作监督委员会，但未详细说明委员会如何保持其独立性和有效性，以及如何避免监督机制流于形式的具体措施，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提出了完善全民阅读设施管理单位的问责制度，但未具体说明如何界定‘造成严重后果’的标准，以及如何确保问责程序的公正性和透明度，存在立场偏差的风险，即假设了当前问责制度的不足之处而未提供具体证据。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "根据《全民阅读促进条例》，县级以上地方人民政府应当科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利。为确保规划的科学性和合理性，应通过政府公告、社区会议等方式收集不同地区居民的实际需求和参与意见，制定具体规划标准和方法，并建立由政府、社区代表和专业人士组成的监督小组，确保规划的有效实施。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "条例要求全民阅读设施管理单位按照国家规定的标准配置和更新服务内容和设备，加强设施的经常性维护管理工作。为确保维护管理的效果，应明确具体的维护管理标准和措施，如定期检查、设备更新周期等，并通过政府指定的第三方机构或公开的公众反馈渠道定期评估维护管理的效果，确保设施的正常运行和使用。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "根据《全民阅读促进条例》，县级以上人民政府应当采取政策措施支持实体书店发展。税收优惠可以显著降低实体书店的运营成本，提高其盈利能力，从而激励书店改善阅读环境和开展阅读活动。具体税收优惠的种类、幅度和实施条件需要结合书店的实际运营情况和财政状况进行合理设计，并参考国内外成功案例，同时应评估税收优惠可能带来的财政压力和公平性问题，确保政策的可持续性和公平性。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《全民阅读促进条例》要求县级以上地方人民政府加强对全民阅读促进工作的统筹协调。为确保这一工作的有效实施，应设立全民阅读工作监督委员会，由政府、新闻出版主管部门、社会力量和公众代表组成，共同监督全民阅读工作的进展和经费使用情况。委员会的具体组成人员、工作职责、监督流程和实施方式应明确，并通过公开透明的方式确保其独立性和有效性，防止监督机制流于形式。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《全民阅读促进条例》规定，全民阅读设施管理单位未按要求向公众开放、未公示服务项目、开放时间等事项，或者未建立安全管理制度的，将由其主管部门责令限期改正，造成严重后果的将依法给予处分。为确保这些规定的落实，应进一步完善问责制度，明确具体的责任追究标准、程序和执行机构，如通过制定详细的处罚细则和公开透明的问责流程，确保管理单位的服务质量和效能。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 观点中提到的民意收集方式和监督机制的具体构建方式在材料中缺乏明确说明",
+          "[B质疑视角] 未具体说明如何确保规划的科学性和合理性",
+          "[B质疑视角] 未具体说明如何实现‘科学合理规划’的具体标准、方法和监督机制",
+          "[B质疑视角] 观点中提到的‘通过公开听证、问卷调查等方式收集民意’存在一定的推论成分"
+        ],
+        "revised_text": "根据《全民阅读促进条例》，县级以上地方人民政府应当科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利。为确保规划的科学性和合理性，建议通过政府公告、社区会议等方式收集不同地区居民的实际需求和参与意见，制定具体规划标准和方法，并建立由政府、社区代表和专业人士组成的监督小组，确保规划的有效实施。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 材料中未详细列出具体的维护管理标准和措施，以及第三方机构的选择标准和公众反馈的收集方式。",
+          "[B质疑视角] 具体的维护管理标准和措施未详细列出",
+          "[B质疑视角] 第三方机构的选择标准和公众反馈的收集方式未明确"
+        ],
+        "revised_text": "条例要求全民阅读设施管理单位按照国家规定的标准配置和更新服务内容和设备，加强设施的经常性维护管理工作。为确保维护管理的效果，应明确具体的维护管理标准和措施，如定期检查、设备更新周期等，并通过政府指定的第三方机构或公开的公众反馈渠道定期评估维护管理的效果，确保设施的正常运行和使用。具体标准和措施以及第三方机构的选择标准和公众反馈的收集方式需进一步明确和细化。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未具体说明政府支持的具体措施和标准",
+          "[B质疑视角] 未讨论支持措施可能带来的财政压力和公平性问题"
+        ],
+        "revised_text": "条例明确县级以上人民政府应当采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动。实体书店不仅是图书销售的场所，还能提供阅读环境和活动，增强社区的文化氛围。政府的支持可以促进实体书店的可持续发展，为公众提供更多阅读选择。然而，具体的支持措施和标准需要进一步明确，同时应考虑支持措施可能带来的财政压力和公平性问题。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 具体税收优惠的种类、幅度和实施条件需要进一步明确",
+          "[A支持视角] 评估税收优惠可能带来的财政压力和公平性问题的具体方法或标准需要补充",
+          "[B质疑视角] 具体税收优惠的种类、幅度和实施条件需要结合书店的实际运营情况和财政状况进行合理设计，但缺乏具体指导",
+          "[B质疑视角] 评估税收优惠可能带来的财政压力和公平性问题，但材料中没有提供评估的具体方法或标准"
+        ],
+        "revised_text": "根据《全民阅读促进条例》，县级以上人民政府应当采取政策措施支持实体书店发展。税收优惠可以显著降低实体书店的运营成本，提高其盈利能力，从而激励书店改善阅读环境和开展阅读活动。具体税收优惠的种类、幅度和实施条件需要结合书店的实际运营情况和财政状况进行合理设计，并参考国内外成功案例。同时，应评估税收优惠可能带来的财政压力和公平性问题，确保政策的可持续性和公平性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 资金的来源、分配标准和管理机制未详细说明",
+          "[B质疑视角] 未详细说明资金的来源、分配标准和管理机制，可能引发资金使用不当的风险"
+        ],
+        "revised_text": "政府应设立专项基金，支持实体书店创新阅读服务模式并明确管理机制。设立专项基金可以为实体书店提供必要的资金支持，帮助其开发新的阅读服务项目，提高服务质量和吸引力。基金的来源可以是政府财政拨款和社会捐赠，分配标准应基于书店的创新能力和实际需求，管理机制应包括透明的申请流程、严格的审核制度和定期的绩效评估，确保资金的合理使用，防止资金使用不当的风险。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未具体说明绩效评估机制的实施细节，如评估标准、奖励措施等"
+        ],
+        "revised_text": "政府应建立绩效评估机制，激励实体书店提升服务质量。具体来说，可以对实体书店的服务质量进行定期评估，评估标准包括但不限于服务项目公示、开放时间延长、阅读条件改善等。通过奖励优秀书店和督促落后书店改进，激励书店不断提升服务质量，更好地发挥其全民阅读服务功能。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass",
+          "[B质疑视角] 未具体说明审计机制的实施细节，如审计频率、公开方式等"
+        ],
+        "revised_text": "根据《全民阅读促进条例》，县级以上人民政府应当将全民阅读促进工作所需经费纳入本级预算。为确保这些经费的合理使用，防止滥用职权和玩忽职守，应建立专门的审计机制，每半年对经费使用情况进行审计，并通过政府网站等渠道公开审计结果，接受社会监督。这有助于提高资金使用的透明度和公信力，确保全民阅读工作的顺利推进。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未明确委员会的组成人员、工作职责、监督流程和具体实施方式",
+          "[A支持视角] 未详细说明委员会如何保持其独立性和有效性",
+          "[B质疑视角] 未明确委员会的组成人员、运作机制和监督范围",
+          "[B质疑视角] 未详细说明委员会如何保持其独立性和有效性"
+        ],
+        "revised_text": "《全民阅读促进条例》要求县级以上地方人民政府加强对全民阅读促进工作的统筹协调。为确保这一工作的有效实施，应设立全民阅读工作监督委员会，由政府、新闻出版主管部门、社会力量和公众代表组成，共同监督全民阅读工作的进展和经费使用情况。委员会的具体组成人员、工作职责、监督流程和实施方式应明确，并通过公开透明的方式确保其独立性和有效性，防止监督机制流于形式。建议在条例中进一步明确委员会的组成人员、运作机制和监督范围，以及具体的独立性和有效性保障措施。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何完善问责制度的具体内容，如责任追究的具体标准、程序和执行机构",
+          "[A支持视角] 未具体说明如何界定‘造成严重后果’的标准，以及如何确保问责程序的公正性和透明度",
+          "[B质疑视角] 未具体说明如何完善问责制度的具体标准、程序和执行机构",
+          "[B质疑视角] 未具体说明如何界定‘造成严重后果’的标准",
+          "[B质疑视角] 未提供当前问责制度不足的具体证据"
+        ],
+        "revised_text": "《全民阅读促进条例》规定，全民阅读设施管理单位未按要求向公众开放、未公示服务项目、开放时间等事项，或者未建立安全管理制度的，将由其主管部门责令限期改正，造成严重后果的将依法给予处分。为确保这些规定的落实，应进一步完善问责制度，明确具体的责任追究标准、程序和执行机构。例如，制定详细的处罚细则，明确不同违规行为的具体处罚措施；建立公开透明的问责流程，确保公众可以监督问责过程；设立专门的执行机构，负责监督和执行问责制度，确保管理单位的服务质量和效能。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 推进全民阅读的制度措施\n\n#### 共同主题：制度保障与激励机制\n\n#### 主要论点\n\n1. **建立绩效评估机制，激励实体书店提升服务质量**（材料ID: [economic_expert]）\n   - 根据《全民阅读促进条例》，政府应通过绩效评估机制激励实体书店提升服务质量。评估标准包括服务项目公示、开放时间延长、阅读条件改善等。通过奖励优秀书店和督促落后书店改进，可以促进实体书店的可持续发展，更好地发挥其全民阅读服务功能。\n   - **风险与限制**：具体评估标准和奖励措施需要进一步明确，以避免评估过程中的主观性和不公平性。此外，奖励机制可能会增加财政负担，需要平衡激励效果和财政压力。\n\n2. **建立全民阅读经费审计机制，确保资金透明使用**（材料ID: [security_expert]）\n   - 《全民阅读促进条例》规定，县级以上人民政府应当将全民阅读促进工作所需经费纳入本级预算。为确保这些经费的合理使用，防止滥用职权和玩忽职守，应建立专门的审计机制，每半年对经费使用情况进行审计，并通过政府网站等渠道公开审计结果，接受社会监督。\n   - **风险与限制**：审计机制的组成人员、运作机制和监督范围需要明确，以确保其有效性和独立性。此外，审计结果的公开透明度和实际执行效果也需要进一步监督和评估。\n\n3. **政府支持实体书店发展，发挥其全民阅读服务功能**（材料ID: [regional_expert]）\n   - 条例明确县级以上人民政府应当采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动。实体书店不仅是图书销售的场所，还能提供阅读环境和活动，增强社区的文化氛围。政府的支持可以促进实体书店的可持续发展，为公众提供更多阅读选择。\n   - **风险与限制**：具体的支持措施和标准需要进一步明确，同时应考虑支持措施可能带来的财政压力和公平性问题。例如，税收优惠的种类、幅度和实施条件需要详细规定，以避免不公平竞争和财政负担过重。\n\n4. **科学规划全民阅读设施，确保城乡全覆盖并有效收集民意**（材料ID: [regional_expert]）\n   - 《全民阅读促进条例》要求县级以上地方人民政府科学合理规划全民阅读设施建设，确保设施覆盖城乡，实用便利。为确保规划的科学性和合理性，建议通过政府公告、社区会议等方式收集不同地区居民的实际需求和参与意见，制定具体规划标准和方法，并建立由政府、社区代表和专业人士组成的监督小组，确保规划的有效实施。\n   - **风险与限制**：规划的具体标准、方法和监督机制需要进一步明确，以确保规划的科学性和合理性。此外，收集民意的过程需要透明和公正，避免信息不对称和利益冲突。\n\n#### 总结\n\n推进全民阅读不仅需要倡导个人读书，还需要通过建立绩效评估机制、经费审计机制、支持实体书店发展和科学规划全民阅读设施等制度措施，确保全民阅读工作的有效性和可持续性。这些措施在实施过程中需要明确具体标准和方法，同时考虑财政压力和公平性问题，确保政策的科学性和合理性。",
+        "tweets": [
+          {
+            "id": "PP-OP-084-E01",
+            "content_id": "PP-OP-084-E01",
+            "text": "（资料日期：2025-12-16）《全民阅读促进条例》已经2025年11月27日国务院第73次常务会议通过，现予公布，自2026年2月1日起施行。县级以上地方人民政府应当加强对本行政区域内全民阅读促进工作的统筹协调。国家新闻出版主管部门负责全国全民阅读促进工作。国务院有关部门在各自职责范围内负责相关全民阅读促进工作。县级以上地方新闻出版主管部门负责本行政区域内全民阅读促进工作。县级以上地方人民政府有关部门在各自职责范围内负责相关全民阅读促进工作。县级以上人民政府应当结合实际情况将全民阅读促进工作所需经费纳入本级预算，完善阅读服务体系，创造良好阅读环境，提高阅读服务效能。",
+            "article_id": "fc808c6f30b7cf19",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-084-E02",
+            "content_id": "PP-OP-084-E02",
+            "text": "（资料日期：2025-12-16）县级以上地方人民政府应当根据基本公共文化服务有关要求，加强相关场所、设施统筹利用，科学合理规划全民阅读设施建设，有计划地设置覆盖城乡、实用便利、服务高效的全民阅读设施。全民阅读设施管理单位应当根据全民阅读设施的功能、特点，向公众提供阅读、借阅、阅读指导、阅读能力培训等服务，公示服务项目，改善服务条件，提高服务水平。公共图书馆应当免费向公众开放阅览室、自习室，配备书桌、座椅，提供相关阅读服务。全民阅读设施管理单位应当按照国家规定的标准，配置和更新必需的服务内容和设备，加强全民阅读设施经常性维护管理工作，保障全民阅读设施的正常运行和使用。符合条件的全民阅读设施应当按照国家有关规定免费或者优惠向公众开放，公示开放时间；有条件的全民阅读设施可以在国家法定节假日、休息日和学校寒暑假期间适当延长开放时间。",
+            "article_id": "fc808c6f30b7cf19",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-084-E03",
+            "content_id": "PP-OP-084-E03",
+            "text": "（资料日期：2025-12-16）县级以上人民政府根据实际情况，采取政策措施支持实体书店发展；鼓励实体书店改善阅读条件、开展阅读活动，发挥全民阅读服务功能。国家鼓励和支持与全民阅读促进相关的文化产业高质量发展；鼓励和支持社会力量参与建设公共阅读空间，开展旧书交换流通，创新阅读服务模式，丰富全民阅读场景。国家鼓励和支持社会力量依法通过兴办实体、资助项目、赞助活动、提供设施、捐赠出版物等多种方式，参与提供阅读服务。",
+            "article_id": "fc808c6f30b7cf19",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-084-E04",
+            "content_id": "PP-OP-084-E04",
+            "text": "（资料日期：2025-12-16）国家加强全民阅读保障，扩大全民阅读覆盖面，重点扶助农村地区、革命老区、民族地区、边疆地区、欠发达地区的全民阅读，促进全民阅读均衡协调发展。国家新闻出版主管部门会同国务院有关部门制定少年儿童阅读计划，针对少年儿童的心智发展水平、认知理解能力推广阶梯阅读，开展与其阅读特点和规律相适应的阅读指导活动。出版单位应当根据阶梯阅读的要求，有针对性地出版适宜不同年龄段少年儿童阅读的出版物。政府设立的公共图书馆应当设置少年儿童阅览区域，根据少年儿童的特点配备相应的专业人员，开展面向少年儿童的阅读指导。",
+            "article_id": "fc808c6f30b7cf19",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-084-E05",
+            "content_id": "PP-OP-084-E05",
+            "text": "（资料日期：2025-12-16）国家鼓励为阅读障碍者提供有声、大字、盲文、电子等无障碍格式版本的出版物，支持全民阅读无障碍设施建设。残疾人服务机构应当为残疾人提供必要阅读辅助设施和相应服务。全民阅读设施管理单位应当考虑老年人阅读需求和特点，提供适老阅读内容，优化适老服务标准，为老年人提供阅读便利。有条件的老年大学（学校）、为老服务机构等应当开展老年人阅读活动，提高阅读服务水平。",
+            "article_id": "fc808c6f30b7cf19",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "推进全民阅读：制度保障与激励机制",
+      "global_thesis": "推进全民阅读不仅需要倡导个人读书，还需要通过建立绩效评估机制、经费审计机制、支持实体书店发展和科学规划全民阅读设施等制度措施，确保全民阅读工作的有效性和可持续性。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：全民阅读的重要性",
+          "goal": "简要说明全民阅读的意义，引出制度措施的必要性。",
+          "key_points": [
+            "全民阅读对个人和社会发展的重要性",
+            "制度措施在推进全民阅读中的作用"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "绩效评估机制的建立",
+          "goal": "详细阐述建立绩效评估机制的具体内容和必要性，引用相关材料。",
+          "key_points": [
+            "绩效评估机制的内容",
+            "评估标准和奖励措施",
+            "激励实体书店提升服务质量"
+          ],
+          "related_cluster_ids": [
+            "economic_expert"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "经费审计机制的必要性",
+          "goal": "说明建立全民阅读经费审计机制的必要性，引用相关材料。",
+          "key_points": [
+            "经费纳入预算的规定",
+            "审计机制的内容和作用",
+            "确保资金透明使用"
+          ],
+          "related_cluster_ids": [
+            "security_expert"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "政府支持实体书店发展",
+          "goal": "探讨政府支持实体书店的具体措施及其重要性，引用相关材料。",
+          "key_points": [
+            "政府支持措施的内容",
+            "实体书店的全民阅读服务功能",
+            "促进社区文化氛围"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "科学规划全民阅读设施",
+          "goal": "分析科学规划全民阅读设施的具体方法和重要性，引用相关材料。",
+          "key_points": [
+            "科学规划的要求",
+            "收集民意的途径和方法",
+            "确保城乡全覆盖"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "总结与展望",
+          "goal": "总结全文主要观点，展望未来全民阅读工作的方向。",
+          "key_points": [
+            "制度措施的综合效果",
+            "实施过程中的挑战与应对",
+            "全民阅读工作的可持续发展"
+          ],
+          "related_cluster_ids": []
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 38008,
+    "completion_tokens": 8595,
+    "request_seconds": 496.9242788851261,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 365.4628627439961
+}

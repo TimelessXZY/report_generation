@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-083",
+  "method": "Ours_native",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "5420feb7b9ea0953b9ad",
+  "permutation": [
+    1,
+    0,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "简化录用手续将显著降低企业招聘成本",
+          "reason": "直接回应了员工录用手续整合对就业市场的作用，聚焦企业成本问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "简化录用手续将显著降低企业招聘成本",
+          "reason": "明确指出企业招聘成本将降低，并提及减少环节、材料和跑动次数等具体内容，有实质判断。"
+        },
+        "reasoning": {
+          "quote": "通过整合多个单项事为一件事办理，减少环节、材料和跑动次数，企业将节省时间和金钱成本，提高招聘效率。",
+          "reason": "理由解释了“为什么”成本会降低，从整合手续到节省时间金钱的链条基本完整，但未展开具体数据或案例。"
+        },
+        "grounding": {
+          "quote": "根据PP-OP-083-E02中提到的简化行政手续政策，简化手续通常能够显著减少企业的行政负担，从而降低招聘成本。",
+          "reason": "引用材料E02支持简化手续的普遍效果，与材料E01整合事项的描述一致，依据使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "虽然具体降低幅度的数据尚未公布，但根据类似政策的实施经验...",
+          "reason": "指出了“具体降低幅度数据尚未公布”这一限制，对结论强度有所保留，但未深入讨论其他潜在条件或代价。"
+        },
+        "clarity": {
+          "quote": "简化录用手续将显著降低企业招聘成本",
+          "reason": "表达简洁，主张和理由衔接自然，普通读者能迅速抓住要点，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "简化录用手续将显著降低企业招聘成本",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E01, PP-OP-083-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政策实施效果依赖于地方执行力度",
+          "reason": "直接回应了员工录用手续整合对就业市场的作用，从地方执行角度分析政策效果，与题目核心需求相关。"
+        },
+        "specificity": {
+          "quote": "政策实施效果依赖于地方执行力度",
+          "reason": "明确指出政策效果与地方执行力度相关，并提及财政支持、技术资源等具体因素，有实质判断。"
+        },
+        "reasoning": {
+          "quote": "实施意见要求各地建立健全服务评价机制和工作台账，但不同地区的执行力度和资源投入存在差异，这可能导致政策在某些地区的效果不如预期。",
+          "reason": "理由解释了“为什么”效果依赖执行力度，从实施意见到地区差异的链条基本完整，但未展开具体案例或数据。"
+        },
+        "grounding": {
+          "quote": "根据PP-OP-083-E06的报告，一些地区可能缺乏足够的财政支持和技术资源...",
+          "reason": "引用材料E06支持地方执行差异的观点，与材料描述一致，依据使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "因此，需要持续的监督和优化，确保政策在各地的实施效果。",
+          "reason": "指出了政策效果需要监督和优化的边界条件，对结论强度有所保留，并提出了缓解方式。"
+        },
+        "clarity": {
+          "quote": "政策实施效果依赖于地方执行力度",
+          "reason": "表达清楚，主张和理由衔接自然，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "政策实施效果依赖于地方执行力度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高招聘效率将增强企业竞争力",
+          "reason": "直接回应了员工录用手续整合对就业市场的作用，聚焦企业竞争力问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "提高招聘效率将增强企业竞争力",
+          "reason": "明确指出招聘效率提升将增强企业竞争力，并提及减少招聘延迟等具体影响，有实质判断。"
+        },
+        "reasoning": {
+          "quote": "简化和优化员工录用手续将使企业能够更快地完成招聘流程，减少因繁琐手续导致的招聘延迟。",
+          "reason": "理由解释了“为什么”竞争力会增强，从简化手续到减少延迟的链条基本完整，但未展开具体数据或案例。"
+        },
+        "grounding": {
+          "quote": "根据PP-OP-083-E02的分析，提高招聘效率有助于企业更好地应对市场变化...",
+          "reason": "引用材料E02支持提高招聘效率的普遍效果，与材料E01整合事项的描述一致，依据使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "然而，这一推论需要更多具体案例和数据支持，以证明招聘效率的提升确实对企业竞争力有显著正面影响。",
+          "reason": "指出了“需要更多具体案例和数据支持”这一限制，对结论强度有所保留，但未深入讨论其他潜在条件或代价。"
+        },
+        "clarity": {
+          "quote": "提高招聘效率将增强企业竞争力",
+          "reason": "表达清楚，主张和理由衔接自然，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "提高招聘效率将增强企业竞争力",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E01, PP-OP-083-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制度差异和路径依赖影响政策统一实施",
+          "reason": "直接回应了员工录用手续整合对就业市场的作用，从制度差异角度分析政策实施，与题目核心需求相关。"
+        },
+        "specificity": {
+          "quote": "制度差异和路径依赖影响政策统一实施",
+          "reason": "明确指出制度差异和路径依赖将影响政策实施，并提及信息化建设水平等具体因素，有实质判断。"
+        },
+        "reasoning": {
+          "quote": "尽管实施意见要求各地将多个单项事整合为一件事办理，但由于不同地区在人力资源社会保障、住房城乡建设、医保等部门的制度和流程存在差异，这可能导致政策在实际操作中难以统一实施。",
+          "reason": "理由解释了“为什么”政策难以统一实施，从制度差异到实施困难的链条基本完整，但未展开具体案例或数据。"
+        },
+        "grounding": {
+          "quote": "根据PP-OP-083-E01的报告，某些地区的信息化建设水平较低...",
+          "reason": "引用材料E01支持制度差异的观点，与材料描述一致，依据使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "因此，政策效果可能因地区差异而有所不同。",
+          "reason": "指出了政策效果可能因地区差异而不同的边界条件，对结论强度有所保留。"
+        },
+        "clarity": {
+          "quote": "制度差异和路径依赖影响政策统一实施",
+          "reason": "表达清楚，主张和理由衔接自然，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "制度差异和路径依赖影响政策统一实施",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"简化录用手续将显著降低企业招聘成本\",\n          \"reason\": \"直接回应了员工录用手续整合对就业市场的作用，聚焦企业成本问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"简化录用手续将显著降低企业招聘成本\",\n          \"reason\": \"明确指出企业招聘成本将降低，并提及减少环节、材料和跑动次数等具体内容，有实质判断。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过整合多个单项事为一件事办理，减少环节、材料和跑动次数，企业将节省时间和金钱成本，提高招聘效率。\",\n          \"reason\": \"理由解释了“为什么”成本会降低，从整合手续到节省时间金钱的链条基本完整，但未展开具体数据或案例。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据PP-OP-083-E02中提到的简化行政手续政策，简化手续通常能够显著减少企业的行政负担，从而降低招聘成本。\",\n          \"reason\": \"引用材料E02支持简化手续的普遍效果，与材料E01整合事项的描述一致，依据使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"虽然具体降低幅度的数据尚未公布，但根据类似政策的实施经验...\",\n          \"reason\": \"指出了“具体降低幅度数据尚未公布”这一限制，对结论强度有所保留，但未深入讨论其他潜在条件或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"简化录用手续将显著降低企业招聘成本\",\n          \"reason\": \"表达简洁，主张和理由衔接自然，普通读者能迅速抓住要点，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"简化录用手续将显著降低企业招聘成本\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E01, PP-OP-083-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政策实施效果依赖于地方执行力度\",\n          \"reason\": \"直接回应了员工录用手续整合对就业市场的作用，从地方执行角度分析政策效果，与题目核心需求相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政策实施效果依赖于地方执行力度\",\n          \"reason\": \"明确指出政策效果与地方执行力度相关，并提及财政支持、技术资源等具体因素，有实质判断。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"实施意见要求各地建立健全服务评价机制和工作台账，但不同地区的执行力度和资源投入存在差异，这可能导致政策在某些地区的效果不如预期。\",\n          \"reason\": \"理由解释了“为什么”效果依赖执行力度，从实施意见到地区差异的链条基本完整，但未展开具体案例或数据。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据PP-OP-083-E06的报告，一些地区可能缺乏足够的财政支持和技术资源...\",\n          \"reason\": \"引用材料E06支持地方执行差异的观点，与材料描述一致，依据使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"因此，需要持续的监督和优化，确保政策在各地的实施效果。\",\n          \"reason\": \"指出了政策效果需要监督和优化的边界条件，对结论强度有所保留，并提出了缓解方式。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政策实施效果依赖于地方执行力度\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"政策实施效果依赖于地方执行力度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高招聘效率将增强企业竞争力\",\n          \"reason\": \"直接回应了员工录用手续整合对就业市场的作用，聚焦企业竞争力问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"提高招聘效率将增强企业竞争力\",\n          \"reason\": \"明确指出招聘效率提升将增强企业竞争力，并提及减少招聘延迟等具体影响，有实质判断。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"简化和优化员工录用手续将使企业能够更快地完成招聘流程，减少因繁琐手续导致的招聘延迟。\",\n          \"reason\": \"理由解释了“为什么”竞争力会增强，从简化手续到减少延迟的链条基本完整，但未展开具体数据或案例。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据PP-OP-083-E02的分析，提高招聘效率有助于企业更好地应对市场变化...\",\n          \"reason\": \"引用材料E02支持提高招聘效率的普遍效果，与材料E01整合事项的描述一致，依据使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，这一推论需要更多具体案例和数据支持，以证明招聘效率的提升确实对企业竞争力有显著正面影响。\",\n          \"reason\": \"指出了“需要更多具体案例和数据支持”这一限制，对结论强度有所保留，但未深入讨论其他潜在条件或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"提高招聘效率将增强企业竞争力\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"提高招聘效率将增强企业竞争力\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E01, PP-OP-083-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制度差异和路径依赖影响政策统一实施\",\n          \"reason\": \"直接回应了员工录用手续整合对就业市场的作用，从制度差异角度分析政策实施，与题目核心需求相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"制度差异和路径依赖影响政策统一实施\",\n          \"reason\": \"明确指出制度差异和路径依赖将影响政策实施，并提及信息化建设水平等具体因素，有实质判断。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"尽管实施意见要求各地将多个单项事整合为一件事办理，但由于不同地区在人力资源社会保障、住房城乡建设、医保等部门的制度和流程存在差异，这可能导致政策在实际操作中难以统一实施。\",\n          \"reason\": \"理由解释了“为什么”政策难以统一实施，从制度差异到实施困难的链条基本完整，但未展开具体案例或数据。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据PP-OP-083-E01的报告，某些地区的信息化建设水平较低...\",\n          \"reason\": \"引用材料E01支持制度差异的观点，与材料描述一致，依据使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"因此，政策效果可能因地区差异而有所不同。\",\n          \"reason\": \"指出了政策效果可能因地区差异而不同的边界条件，对结论强度有所保留。\"\n        },\n        \"clarity\": {\n          \"quote\": \"制度差异和路径依赖影响政策统一实施\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"制度差异和路径依赖影响政策统一实施\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2914,
+    "completion_tokens": 1992,
+    "request_seconds": 45.185065421275795,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

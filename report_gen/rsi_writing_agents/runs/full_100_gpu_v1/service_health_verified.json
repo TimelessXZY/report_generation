@@ -1,0 +1,6 @@
+{
+  "HTTP_status": 200,
+  "model": "Qwen2.5-7B-Instruct-pengpai-lora-v2",
+  "weights_present": true,
+  "restored": true
+}

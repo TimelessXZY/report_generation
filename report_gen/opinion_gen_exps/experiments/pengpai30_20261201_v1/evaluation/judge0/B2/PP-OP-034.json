@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-034",
+  "method": "B2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "d7db76c1a07e074294d5",
+  "permutation": [
+    1,
+    2,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化复工达产政策，保障货运通畅",
+          "reason": "直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。"
+        },
+        "specificity": {
+          "quote": "完善对“白名单”企业的服务、取消来自疫情低风险地区的通行限制、取消不合理限高等规定和收费",
+          "reason": "提供了具体的实施措施，明确了对象和行动。"
+        },
+        "reasoning": {
+          "quote": "可以确保货物的顺畅流通，降低企业的运营成本，提升贸易和投资的效率",
+          "reason": "理由合理，解释了措施如何帮助市场主体。"
+        },
+        "grounding": {
+          "quote": "PP-OP-034-E03",
+          "reason": "依据材料中的具体政策，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "无",
+          "reason": "没有明确提到措施的潜在限制或代价。"
+        },
+        "clarity": {
+          "quote": "优化复工达产政策，保障货运通畅",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加大对中小微企业和特困行业的扶持力度",
+          "reason": "直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。"
+        },
+        "specificity": {
+          "quote": "实施存量和增量全额留抵退税、缓缴社保费等措施",
+          "reason": "提供了具体的实施措施，明确了对象和行动。"
+        },
+        "reasoning": {
+          "quote": "可以有效减轻这些企业的资金压力，帮助它们渡过难关，从而稳定产业链",
+          "reason": "理由合理，解释了措施如何帮助市场主体。"
+        },
+        "grounding": {
+          "quote": "PP-OP-034-E01",
+          "reason": "依据材料中的具体政策，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "无",
+          "reason": "没有明确提到措施的潜在限制或代价。"
+        },
+        "clarity": {
+          "quote": "加大对中小微企业和特困行业的扶持力度",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化地方执行力度，确保政策有效落地",
+          "reason": "直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。"
+        },
+        "specificity": {
+          "quote": "国务院常务会议强调了各地各部门要增强紧迫感，狠抓落实，并将对地方落实稳经济举措进行督查",
+          "reason": "提供了具体的实施措施，明确了对象和行动。"
+        },
+        "reasoning": {
+          "quote": "政策虽好，但若地方执行不力，政策效果将大打折扣",
+          "reason": "理由合理，解释了措施如何帮助市场主体。"
+        },
+        "grounding": {
+          "quote": "PP-OP-034-E05",
+          "reason": "依据材料中的具体政策，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "无",
+          "reason": "没有明确提到措施的潜在限制或代价。"
+        },
+        "clarity": {
+          "quote": "强化地方执行力度，确保政策有效落地",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财政和货币政策协调稳经济",
+          "reason": "直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。"
+        },
+        "specificity": {
+          "quote": "增加退税、缓缴社保费、增加专项债支持等",
+          "reason": "提供了具体的实施措施，明确了对象和行动。"
+        },
+        "reasoning": {
+          "quote": "有助于缓解企业资金压力，促进经济复苏",
+          "reason": "理由合理，解释了措施如何帮助市场主体。"
+        },
+        "grounding": {
+          "quote": "PP-OP-034-E01, PP-OP-034-E02",
+          "reason": "依据材料中的具体政策，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "无",
+          "reason": "没有明确提到措施的潜在限制或代价。"
+        },
+        "clarity": {
+          "quote": "财政和货币政策协调稳经济",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化复工达产政策，保障货运通畅\",\n          \"reason\": \"直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"完善对“白名单”企业的服务、取消来自疫情低风险地区的通行限制、取消不合理限高等规定和收费\",\n          \"reason\": \"提供了具体的实施措施，明确了对象和行动。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以确保货物的顺畅流通，降低企业的运营成本，提升贸易和投资的效率\",\n          \"reason\": \"理由合理，解释了措施如何帮助市场主体。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-034-E03\",\n          \"reason\": \"依据材料中的具体政策，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"无\",\n          \"reason\": \"没有明确提到措施的潜在限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化复工达产政策，保障货运通畅\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加大对中小微企业和特困行业的扶持力度\",\n          \"reason\": \"直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"实施存量和增量全额留抵退税、缓缴社保费等措施\",\n          \"reason\": \"提供了具体的实施措施，明确了对象和行动。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以有效减轻这些企业的资金压力，帮助它们渡过难关，从而稳定产业链\",\n          \"reason\": \"理由合理，解释了措施如何帮助市场主体。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-034-E01\",\n          \"reason\": \"依据材料中的具体政策，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"无\",\n          \"reason\": \"没有明确提到措施的潜在限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加大对中小微企业和特困行业的扶持力度\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化地方执行力度，确保政策有效落地\",\n          \"reason\": \"直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国务院常务会议强调了各地各部门要增强紧迫感，狠抓落实，并将对地方落实稳经济举措进行督查\",\n          \"reason\": \"提供了具体的实施措施，明确了对象和行动。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"政策虽好，但若地方执行不力，政策效果将大打折扣\",\n          \"reason\": \"理由合理，解释了措施如何帮助市场主体。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-034-E05\",\n          \"reason\": \"依据材料中的具体政策，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"无\",\n          \"reason\": \"没有明确提到措施的潜在限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化地方执行力度，确保政策有效落地\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财政和货币政策协调稳经济\",\n          \"reason\": \"直接回应了问题中关于如何帮助市场主体渡过难关的具体措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"增加退税、缓缴社保费、增加专项债支持等\",\n          \"reason\": \"提供了具体的实施措施，明确了对象和行动。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"有助于缓解企业资金压力，促进经济复苏\",\n          \"reason\": \"理由合理，解释了措施如何帮助市场主体。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-034-E01, PP-OP-034-E02\",\n          \"reason\": \"依据材料中的具体政策，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"无\",\n          \"reason\": \"没有明确提到措施的潜在限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"财政和货币政策协调稳经济\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2836,
+    "completion_tokens": 1346,
+    "request_seconds": 43.09455637820065,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

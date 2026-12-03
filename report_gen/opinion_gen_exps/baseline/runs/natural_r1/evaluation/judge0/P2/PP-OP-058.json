@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-058",
+  "method": "P2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "b1b04064c89f1763fbb4",
+  "permutation": [
+    0,
+    3,
+    1,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善超龄劳动者健康评估与岗位调整机制",
+          "reason": "直接回应了超龄劳动者权益保障的具体问题，紧密围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "用人单位应定期对超龄劳动者进行健康评估，并根据评估结果调整其工作岗位和劳动强度",
+          "reason": "主张具体，明确了实施主体和具体行动，但未详细说明评估标准和调整机制。"
+        },
+        "reasoning": {
+          "quote": "确保其工作安排既符合个人健康状况又满足工作需求，减少职业伤害风险，同时提高工作效率",
+          "reason": "推理合理，解释了健康评估与岗位调整的必要性和预期效果，但未展开具体实施步骤。"
+        },
+        "grounding": {
+          "quote": "用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度",
+          "reason": "依据材料PP-OP-058-E04，主张有合理支持，但未引用具体评估标准。"
+        },
+        "boundaries": {
+          "quote": "减少职业伤害风险，同时提高工作效率",
+          "reason": "指出了健康评估的积极效果，但未讨论可能的实施障碍或成本。"
+        },
+        "clarity": {
+          "quote": "用人单位应定期对超龄劳动者进行健康评估，并根据评估结果调整其工作岗位和劳动强度",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "构建超龄劳动者权益争议快速响应体系",
+          "reason": "回应了超龄劳动者权益保障的问题，但未直接涉及题目中的制度缺口。"
+        },
+        "specificity": {
+          "quote": "应构建专门的快速响应体系，简化仲裁和诉讼流程",
+          "reason": "主张具体，明确了争议解决的具体方向，但未详细说明响应体系的具体构成。"
+        },
+        "reasoning": {
+          "quote": "减少超龄劳动者在争议解决过程中的时间和精力负担，维护其合法权益",
+          "reason": "推理合理，解释了快速响应体系的必要性和预期效果，但未展开具体实施步骤。"
+        },
+        "grounding": {
+          "quote": "因本规定明确的劳动报酬、休息休假、劳动安全卫生、工伤保障发生争议的，依照《中华人民共和国劳动争议调解仲裁法》处理",
+          "reason": "依据材料PP-OP-058-E06，主张有合理支持，但未引用具体简化流程的措施。"
+        },
+        "boundaries": {
+          "quote": "减少超龄劳动者在争议解决过程中的时间和精力负担",
+          "reason": "指出了快速响应体系的积极效果，但未讨论可能的实施障碍或成本。"
+        },
+        "clarity": {
+          "quote": "应构建专门的快速响应体系，简化仲裁和诉讼流程",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化超龄劳动者社会保险缴纳与享受流程",
+          "reason": "直接回应了超龄劳动者权益保障的具体问题，紧密围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "社会保险经办机构应进一步优化超龄劳动者的社会保险缴纳和享受流程，提供适老化设施设备",
+          "reason": "主张具体，明确了实施主体和具体行动，但未详细说明优化流程的具体措施。"
+        },
+        "reasoning": {
+          "quote": "确保超龄劳动者能够便捷地享受基本养老保险和医疗保险待遇，减轻其经济负担，提高其参保积极性",
+          "reason": "推理合理，解释了优化流程的必要性和预期效果，但未展开具体实施步骤。"
+        },
+        "grounding": {
+          "quote": "社会保险经办机构应当优化经办流程，为超龄劳动者和用人单位提供便捷服务。社会保险经办机构应当完善适老化设施设备，为超龄劳动者提供便利",
+          "reason": "依据材料PP-OP-058-E05和PP-OP-058-E06，主张有充分支持。"
+        },
+        "boundaries": {
+          "quote": "减轻其经济负担，提高其参保积极性",
+          "reason": "指出了优化流程的积极效果，但未讨论可能的实施障碍或成本。"
+        },
+        "clarity": {
+          "quote": "社会保险经办机构应进一步优化超龄劳动者的社会保险缴纳和享受流程，提供适老化设施设备",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强超龄劳动者权益保障的法律执行力度",
+          "reason": "直接回应了超龄劳动者权益保障的具体问题，紧密围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "需进一步加强法律执行力度，确保这些权益得到实际落实",
+          "reason": "主张具体，明确了需要加强的方向，但未详细说明具体执行措施。"
+        },
+        "reasoning": {
+          "quote": "避免超龄劳动者因法律执行不力而权益受损",
+          "reason": "推理合理，解释了加强法律执行的必要性和预期效果，但未展开具体实施步骤。"
+        },
+        "grounding": {
+          "quote": "用人单位应当保障超龄劳动者获得劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益",
+          "reason": "依据材料PP-OP-058-E01、PP-OP-058-E03和PP-OP-058-E04，主张有充分支持。"
+        },
+        "boundaries": {
+          "quote": "避免超龄劳动者因法律执行不力而权益受损",
+          "reason": "指出了加强法律执行的积极效果，但未讨论可能的实施障碍或成本。"
+        },
+        "clarity": {
+          "quote": "需进一步加强法律执行力度，确保这些权益得到实际落实",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善超龄劳动者健康评估与岗位调整机制\",\n          \"reason\": \"直接回应了超龄劳动者权益保障的具体问题，紧密围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"用人单位应定期对超龄劳动者进行健康评估，并根据评估结果调整其工作岗位和劳动强度\",\n          \"reason\": \"主张具体，明确了实施主体和具体行动，但未详细说明评估标准和调整机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保其工作安排既符合个人健康状况又满足工作需求，减少职业伤害风险，同时提高工作效率\",\n          \"reason\": \"推理合理，解释了健康评估与岗位调整的必要性和预期效果，但未展开具体实施步骤。\"\n        },\n        \"grounding\": {\n          \"quote\": \"用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度\",\n          \"reason\": \"依据材料PP-OP-058-E04，主张有合理支持，但未引用具体评估标准。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减少职业伤害风险，同时提高工作效率\",\n          \"reason\": \"指出了健康评估的积极效果，但未讨论可能的实施障碍或成本。\"\n        },\n        \"clarity\": {\n          \"quote\": \"用人单位应定期对超龄劳动者进行健康评估，并根据评估结果调整其工作岗位和劳动强度\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"构建超龄劳动者权益争议快速响应体系\",\n          \"reason\": \"回应了超龄劳动者权益保障的问题，但未直接涉及题目中的制度缺口。\"\n        },\n        \"specificity\": {\n          \"quote\": \"应构建专门的快速响应体系，简化仲裁和诉讼流程\",\n          \"reason\": \"主张具体，明确了争议解决的具体方向，但未详细说明响应体系的具体构成。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"减少超龄劳动者在争议解决过程中的时间和精力负担，维护其合法权益\",\n          \"reason\": \"推理合理，解释了快速响应体系的必要性和预期效果，但未展开具体实施步骤。\"\n        },\n        \"grounding\": {\n          \"quote\": \"因本规定明确的劳动报酬、休息休假、劳动安全卫生、工伤保障发生争议的，依照《中华人民共和国劳动争议调解仲裁法》处理\",\n          \"reason\": \"依据材料PP-OP-058-E06，主张有合理支持，但未引用具体简化流程的措施。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减少超龄劳动者在争议解决过程中的时间和精力负担\",\n          \"reason\": \"指出了快速响应体系的积极效果，但未讨论可能的实施障碍或成本。\"\n        },\n        \"clarity\": {\n          \"quote\": \"应构建专门的快速响应体系，简化仲裁和诉讼流程\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化超龄劳动者社会保险缴纳与享受流程\",\n          \"reason\": \"直接回应了超龄劳动者权益保障的具体问题，紧密围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"社会保险经办机构应进一步优化超龄劳动者的社会保险缴纳和享受流程，提供适老化设施设备\",\n          \"reason\": \"主张具体，明确了实施主体和具体行动，但未详细说明优化流程的具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保超龄劳动者能够便捷地享受基本养老保险和医疗保险待遇，减轻其经济负担，提高其参保积极性\",\n          \"reason\": \"推理合理，解释了优化流程的必要性和预期效果，但未展开具体实施步骤。\"\n        },\n        \"grounding\": {\n          \"quote\": \"社会保险经办机构应当优化经办流程，为超龄劳动者和用人单位提供便捷服务。社会保险经办机构应当完善适老化设施设备，为超龄劳动者提供便利\",\n          \"reason\": \"依据材料PP-OP-058-E05和PP-OP-058-E06，主张有充分支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减轻其经济负担，提高其参保积极性\",\n          \"reason\": \"指出了优化流程的积极效果，但未讨论可能的实施障碍或成本。\"\n        },\n        \"clarity\": {\n          \"quote\": \"社会保险经办机构应进一步优化超龄劳动者的社会保险缴纳和享受流程，提供适老化设施设备\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强超龄劳动者权益保障的法律执行力度\",\n          \"reason\": \"直接回应了超龄劳动者权益保障的具体问题，紧密围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"需进一步加强法律执行力度，确保这些权益得到实际落实\",\n          \"reason\": \"主张具体，明确了需要加强的方向，但未详细说明具体执行措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"避免超龄劳动者因法律执行不力而权益受损\",\n          \"reason\": \"推理合理，解释了加强法律执行的必要性和预期效果，但未展开具体实施步骤。\"\n        },\n        \"grounding\": {\n          \"quote\": \"用人单位应当保障超龄劳动者获得劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益\",\n          \"reason\": \"依据材料PP-OP-058-E01、PP-OP-058-E03和PP-OP-058-E04，主张有充分支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"避免超龄劳动者因法律执行不力而权益受损\",\n          \"reason\": \"指出了加强法律执行的积极效果，但未讨论可能的实施障碍或成本。\"\n        },\n        \"clarity\": {\n          \"quote\": \"需进一步加强法律执行力度，确保这些权益得到实际落实\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2951,
+    "completion_tokens": 1668,
+    "request_seconds": 62.72736453451216,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

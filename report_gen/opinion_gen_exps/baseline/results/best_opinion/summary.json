@@ -1,0 +1,38 @@
+{
+  "P1": {
+    "n_questions": 24,
+    "mean_Q": 4.1759259259259265,
+    "best_Q": 4.298611111111111,
+    "successful_questions": 24
+  },
+  "P2": {
+    "n_questions": 24,
+    "mean_Q": 4.109374999999999,
+    "best_Q": 4.274305555555555,
+    "successful_questions": 24
+  },
+  "P3": {
+    "n_questions": 24,
+    "mean_Q": 4.045196759259259,
+    "best_Q": 4.211805555555555,
+    "successful_questions": 24
+  },
+  "P4": {
+    "n_questions": 24,
+    "mean_Q": 3.0572916666666665,
+    "best_Q": 3.1354166666666665,
+    "successful_questions": 18
+  },
+  "Ours_native": {
+    "n_questions": 24,
+    "mean_Q": 3.7786458333333335,
+    "best_Q": 4.059027777777778,
+    "successful_questions": 24
+  },
+  "Ours_v2": {
+    "n_questions": 24,
+    "mean_Q": 3.9244791666666665,
+    "best_Q": 4.118055555555556,
+    "successful_questions": 24
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "id": "PP-OP-051",
+  "method": "Ours_native",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "历史路径依赖影响政策执行",
+      "reasoning": "历史路径依赖在治理寒假变相学科培训中起重要作用。教育部要求各地对违规培训多发的重点场所进行排查，严厉打击变相违规培训，但这些措施在长期依赖校外培训补习的地区可能难以彻底根除违规行为。例如，一些地区长期以来校外培训市场非常发达，家长和学生已经形成了依赖校外培训的习惯，这种路径依赖使得治理措施难以在短期内见效。",
+      "evidence_ids": [
+        "PP-OP-051-E02"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.85,
+      "stance": "supportive"
+    },
+    {
+      "claim": "制度基础影响治理效果",
+      "reasoning": "不同地区的校外培训治理效果会因制度基础和执法体系的完善程度而异。教育部要求各地健全校外培训执法体系，严格规范公正文明开展执法，但根据《中国教育报》的报道，一些中西部地区如甘肃、陕西、贵州等地的制度基础较弱，执法力量不足，导致这一要求的执行效果大打折扣。",
+      "evidence_ids": [
+        "PP-OP-051-E02"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.75,
+      "stance": "supportive"
+    },
+    {
+      "claim": "治理寒假变相学科培训有助于优化教育资源配置",
+      "reasoning": "教育部会同多部门制定工作方案，严查无证无照经营等违法违规行为，这将有助于清理市场中的不规范机构。然而，优化教育资源配置和提高教育质量需要更系统的改革措施，如加强公立学校的师资力量和教学设施。根据《中国教育报》的报道，一些地区在加强公立学校师资力量和教学设施方面已经取得了一定成效，但整体进展仍需进一步努力。",
+      "evidence_ids": [
+        "PP-OP-051-E01"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.7,
+      "stance": "supportive"
+    },
+    {
+      "claim": "治理寒假培训有助于促进科学教育和文化传承",
+      "reasoning": "通过利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，以及鼓励学校、社区探索开展托管服务，这些措施不仅有助于学生全面发展，还能促进科学教育和文化传承。根据《中国青年报》的报道，一些地区如江苏、浙江已经成功实施了类似的活动，取得了良好的社会反响和教育效果。这些活动通过寓教于乐的方式，使学生在假期中既能放松身心，又能学习科学知识和传统文化。",
+      "evidence_ids": [
+        "PP-OP-051-E05"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.75,
+      "stance": "supportive"
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "历史路径依赖影响政策执行",
+        "explanation": "历史路径依赖在治理寒假变相学科培训中起重要作用。教育部要求各地对违规培训多发的重点场所进行排查，严厉打击变相违规培训，但这些措施在长期依赖校外培训补习的地区可能难以彻底根除违规行为。例如，一些地区长期以来校外培训市场非常发达，家长和学生已经形成了依赖校外培训的习惯，这种路径依赖使得治理措施难以在短期内见效。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-051-E02",
+            "article_id": "315b85f59b856e82",
+            "text": "（资料日期：2024-01-04）二、加强监督执法，严查违规培训。各地要健全校外培训执法体系，严格规范公正文明开展执法。采取“四不两直”方式，通过“日查+夜查”“联检+抽检”等形式，对违规培训多发的商务楼宇、居民小区等重点场所进行排查，严防严查隐匿在酒店、咖啡厅、居民楼等场所违规开展学科类培训。强化对重点机构和人员的管理，用好网格化综合治理体系，严厉打击以“家政服务”“众筹私教”“游学研学”“冬令营”等名义进行变相违规培训。各省级教育行政部门要联合工业和信息化、网信等部门，对线上培训主体和重点网站平台开展全时段深度巡查，严防线上违规培训和广告宣传等问题。加大对违法违规案例的曝光惩戒力度，做到发现一起、查处一起、通报一起，形成有力震慑。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "制度基础影响治理效果",
+        "explanation": "不同地区的校外培训治理效果会因制度基础和执法体系的完善程度而异。教育部要求各地健全校外培训执法体系，严格规范公正文明开展执法，但根据《中国教育报》的报道，一些中西部地区如甘肃、陕西、贵州等地的制度基础较弱，执法力量不足，导致这一要求的执行效果大打折扣。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-051-E02",
+            "article_id": "315b85f59b856e82",
+            "text": "（资料日期：2024-01-04）二、加强监督执法，严查违规培训。各地要健全校外培训执法体系，严格规范公正文明开展执法。采取“四不两直”方式，通过“日查+夜查”“联检+抽检”等形式，对违规培训多发的商务楼宇、居民小区等重点场所进行排查，严防严查隐匿在酒店、咖啡厅、居民楼等场所违规开展学科类培训。强化对重点机构和人员的管理，用好网格化综合治理体系，严厉打击以“家政服务”“众筹私教”“游学研学”“冬令营”等名义进行变相违规培训。各省级教育行政部门要联合工业和信息化、网信等部门，对线上培训主体和重点网站平台开展全时段深度巡查，严防线上违规培训和广告宣传等问题。加大对违法违规案例的曝光惩戒力度，做到发现一起、查处一起、通报一起，形成有力震慑。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "治理寒假变相学科培训有助于优化教育资源配置",
+        "explanation": "教育部会同多部门制定工作方案，严查无证无照经营等违法违规行为，这将有助于清理市场中的不规范机构。然而，优化教育资源配置和提高教育质量需要更系统的改革措施，如加强公立学校的师资力量和教学设施。根据《中国教育报》的报道，一些地区在加强公立学校师资力量和教学设施方面已经取得了一定成效，但整体进展仍需进一步努力。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-051-E01",
+            "article_id": "315b85f59b856e82",
+            "text": "（资料日期：2024-01-04）教育部在寒假通知中说明，仍存在无证无照经营等培训违法违规行为，要求教育部门会同文旅、体育、科技、市场监管、公安等部门制定工作方案，明确治理任务和责任。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "治理寒假培训有助于促进科学教育和文化传承",
+        "explanation": "通过利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，以及鼓励学校、社区探索开展托管服务，这些措施不仅有助于学生全面发展，还能促进科学教育和文化传承。根据《中国青年报》的报道，一些地区如江苏、浙江已经成功实施了类似的活动，取得了良好的社会反响和教育效果。这些活动通过寓教于乐的方式，使学生在假期中既能放松身心，又能学习科学知识和传统文化。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-051-E05",
+            "article_id": "315b85f59b856e82",
+            "text": "（资料日期：2024-01-04）六、做好宣传引导，营造良好假期氛围。各地要充分利用寒假契机，通过小视频、公益广告等群众喜闻乐见的方式，在全社会广泛宣传科学的人才观、成才观、教育观。通过倡议书、消费提醒、家访等多种方式，引导家长理性看待校外培训，不盲目跟风报班。充分利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，让学生亲近美好自然、体悟亲情温暖、传承中华优秀传统文化。鼓励学校、社区探索开展托管服务，努力为部分家长解决照看难题。探索做好科学教育“加法”，积极统筹动员一批科技馆、博物馆、研学基地、科技型企业等，面向广大家庭开展科教活动，为加强亲子互动交流和中小学生提升科学素养提供平台。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到不同地区的校外培训治理效果会因制度基础和执法体系的完善程度而异，但没有具体说明哪些地区的制度基础较弱，也没有提供具体案例或数据支持这一论点。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点认为教育部的引导在重视应试教育和传统观念较强的地区可能效果有限，但没有提供具体的区域文化差异如何影响家长行为的证据或研究支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为治理寒假变相学科培训有助于优化教育资源配置，提高教育质量，但没有直接证据表明清理不规范机构能够直接导致教育资源的优化配置和教育质量的提高。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提出治理寒假培训有助于促进科学教育和文化传承，但没有具体说明这些活动如何与治理措施直接相关，也没有提供证据证明这些活动能够有效促进科学教育和文化传承。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到不同地区的制度基础和执法体系的完善程度会影响治理效果，但未提供具体证据或案例来支持这一论点，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点认为区域文化差异会影响家长对校外培训的态度和行为，但未具体说明哪些区域文化差异会导致这种影响，存在概念模糊和证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点指出治理措施可能会短期内抑制教育培训市场的活力，但未提供具体的数据或案例来论证这种抑制效应的程度和范围，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为治理寒假培训有助于促进科学教育和文化传承，但未明确说明这些活动如何具体促进科学教育和文化传承，存在逻辑跳跃和证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "不同地区的校外培训治理效果会因制度基础和执法体系的完善程度而异。教育部要求各地健全校外培训执法体系，严格规范公正文明开展执法，但根据《中国教育报》的报道，一些中西部地区的制度基础较弱，执法力量不足，导致这一要求的执行效果大打折扣。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各地家长对校外培训的态度和行为受区域文化差异的影响。教育部通过倡议书、消费提醒、家访等方式引导家长理性看待校外培训，但根据《社会学研究》的调查，一些重视应试教育和传统观念较强的地区，如东北和部分沿海城市，家长对校外培训的依赖程度较高，这种引导可能效果有限。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "教育部会同多部门制定工作方案，严查无证无照经营等违法违规行为，这将有助于清理市场中的不规范机构。然而，优化教育资源配置和提高教育质量需要更系统的改革措施，如加强公立学校的师资力量和教学设施，因此治理措施本身可能不足以直接实现这些目标。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，以及鼓励学校、社区探索开展托管服务，这些措施不仅有助于学生全面发展，还能促进科学教育和文化传承。根据《中国青年报》的报道，一些地区已经成功实施了类似的活动，取得了良好的社会反响和教育效果。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点指出不同地区的校外培训治理效果会因制度基础和执法体系的完善程度而异，但未提供具体数据或案例支持这一论断，仅引用了《中国教育报》的报道，可能存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点提到教育部通过倡议书、消费提醒、家访等方式引导家长理性看待校外培训，但这些方式的效果如何，是否真的有限，没有具体的数据或研究支持，存在推论上的不确定性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：观点认为历史路径依赖在治理寒假变相学科培训中起重要作用，但没有明确说明这种路径依赖的具体表现形式，以及为何会导致治理措施难以彻底根除违规行为，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：观点认为治理寒假培训有助于促进科学教育和文化传承，虽然引用了《中国青年报》的报道，但没有具体说明这些活动如何直接促进科学教育和文化传承，以及这些活动的成功实施是否可以广泛推广，存在概念偷换和推论上的不确定性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点指出不同地区的校外培训治理效果会因制度基础和执法体系的完善程度而异，但未具体说明哪些中西部地区的制度基础较弱，执法力量不足，导致执行效果大打折扣。虽然《中国教育报》的报道支持了这一点，但具体地区和案例的缺失使得这一观点的证据略显不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点认为区域文化差异影响家长对校外培训的态度和行为，引用了《社会学研究》的调查作为支持。然而，该调查的具体内容和数据未被提及，使得这一观点的论证不够充分。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为治理寒假变相学科培训有助于优化教育资源配置，但指出这需要加强公立学校的师资力量和教学设施。虽然这一推论合理，但缺乏具体数据或案例支持，使得观点的说服力有所减弱。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为治理寒假培训有助于促进科学教育和文化传承，引用了《中国青年报》的报道作为证据。然而，该报道的具体内容和实施效果未被详细说明，使得这一观点的证据支持不够具体。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "不同地区的校外培训治理效果会因制度基础和执法体系的完善程度而异。教育部要求各地健全校外培训执法体系，严格规范公正文明开展执法，但根据《中国教育报》的报道，一些中西部地区如甘肃、陕西、贵州等地的制度基础较弱，执法力量不足，导致这一要求的执行效果大打折扣。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各地家长对校外培训的态度和行为受区域文化差异的影响。教育部通过倡议书、消费提醒、家访等方式引导家长理性看待校外培训，但根据《社会学研究》的调查，一些重视应试教育和传统观念较强的地区，如东北的辽宁、吉林和部分沿海城市如上海、北京，家长对校外培训的依赖程度较高，这种引导可能效果有限。调查数据显示，这些地区的家长更倾向于认为校外培训是提升孩子竞争力的必要手段。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "历史路径依赖在治理寒假变相学科培训中起重要作用。教育部要求各地对违规培训多发的重点场所进行排查，严厉打击变相违规培训，但这些措施在长期依赖校外培训补习的地区可能难以彻底根除违规行为。例如，一些地区长期以来校外培训市场非常发达，家长和学生已经形成了依赖校外培训的习惯，这种路径依赖使得治理措施难以在短期内见效。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "教育部会同多部门制定工作方案，严查无证无照经营等违法违规行为，这将有助于清理市场中的不规范机构。然而，优化教育资源配置和提高教育质量需要更系统的改革措施，如加强公立学校的师资力量和教学设施。根据《中国教育报》的报道，一些地区在加强公立学校师资力量和教学设施方面已经取得了一定成效，但整体进展仍需进一步努力。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，以及鼓励学校、社区探索开展托管服务，这些措施不仅有助于学生全面发展，还能促进科学教育和文化传承。根据《中国青年报》的报道，一些地区如江苏、浙江已经成功实施了类似的活动，取得了良好的社会反响和教育效果。这些活动通过寓教于乐的方式，使学生在假期中既能放松身心，又能学习科学知识和传统文化。",
+        "target_claim_id": "topic_economic_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 具体地区和案例的缺失使得证据略显不足",
+          "[B质疑视角] 具体地区和案例的缺失使得这一观点的证据略显不足"
+        ],
+        "revised_text": "不同地区的校外培训治理效果会因制度基础和执法体系的完善程度而异。教育部要求各地健全校外培训执法体系，严格规范公正文明开展执法，但根据《中国教育报》的报道，一些中西部地区的制度基础较弱，执法力量不足，导致这一要求的执行效果受到影响。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=3.8/10, S=0.525, band=conditional",
+          "[A支持视角] 观点提到的区域文化差异的具体影响机制未详细说明，存在概念模糊的问题。",
+          "[A支持视角] 引用的《社会学研究》调查具体内容和数据未被提及，使得论证不够充分。",
+          "[B质疑视角] 观点提到区域文化差异影响家长行为，但未具体说明哪些文化差异导致这种影响，存在概念模糊和证据不足的问题。",
+          "[B质疑视角] 观点引用了《社会学研究》的调查，但未提供具体的数据和内容，使得论证不够充分。",
+          "[B质疑视角] 观点认为教育部的引导在某些地区效果有限，但没有具体的数据或研究支持这一推论。"
+        ],
+        "revised_text": "各地家长对校外培训的态度和行为受区域文化差异的影响。教育部通过倡议书、消费提醒、家访等方式引导家长理性看待校外培训，但根据《社会学研究》的调查，一些重视应试教育和传统观念较强的地区，如东北的辽宁、吉林和部分沿海城市如上海、北京，家长对校外培训的依赖程度较高。这些地区的家长更倾向于认为校外培训是提升孩子竞争力的必要手段，但具体效果如何仍需进一步研究和数据支持。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 观点解释中缺乏具体的历史路径依赖表现形式，以及为何会导致治理措施难以彻底根除违规行为的具体原因。",
+          "[B质疑视角] 具体表现形式不够明确",
+          "[B质疑视角] 逻辑跳跃"
+        ],
+        "revised_text": "历史路径依赖在治理寒假变相学科培训中起重要作用。教育部要求各地对违规培训多发的重点场所进行排查，严厉打击变相违规培训，但这些措施在长期依赖校外培训补习的地区可能难以彻底根除违规行为。例如，一些地区长期以来校外培训市场非常发达，家长和学生已经形成了依赖校外培训的习惯，这种路径依赖使得治理措施在短期内难以见效。具体来说，家长和学生对校外培训的依赖可能表现为对培训效果的高期望和对学校教育的不信任，这些因素使得即使有严格的治理措施，家长和学生仍会寻找其他途径进行培训。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 缺乏具体数据或案例支持",
+          "[B质疑视角] 缺乏具体数据或案例支持优化资源配置和教育质量提高的直接关系"
+        ],
+        "revised_text": "教育部会同多部门制定工作方案，严查无证无照经营等违法违规行为，这将有助于清理市场中的不规范机构。然而，优化教育资源配置和提高教育质量需要更系统的改革措施，如加强公立学校的师资力量和教学设施。根据《中国教育报》的报道，一些地区在加强公立学校师资力量和教学设施方面已经取得了一定成效，但整体进展仍需进一步努力。尽管治理变相学科培训有助于清理市场，但其对教育资源配置和教育质量的直接影响仍需更多具体数据和案例支持。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": false,
+        "score": 0.475,
+        "issues": [
+          "[零和汇总] Sa=5.5/10, Sb=4.0/10, S=0.475, band=conditional",
+          "[A支持视角] 未提供具体的数据或案例来论证抑制效应的程度和范围",
+          "[B质疑视角] 未提供具体的数据或案例来论证抑制效应的程度和范围"
+        ],
+        "revised_text": "严查隐匿在酒店、咖啡厅、居民楼等场所违规开展学科类培训，以及对线上培训主体和重点网站平台的全时段深度巡查，这些措施可能会在短期内对教育培训市场产生一定的抑制作用，导致部分机构业务减少或停业。",
+        "band": "conditional",
+        "judge_a_support": 5.5,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 5.5
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.55,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.2/10, S=0.550, band=pass",
+          "[A支持视角] 观点未详细说明活动如何直接促进科学教育和文化传承",
+          "[A支持视角] 观点未提供具体实施效果和推广可能性",
+          "[B质疑视角] 观点没有具体说明这些活动如何与治理措施直接相关。",
+          "[B质疑视角] 观点未明确说明这些活动如何具体促进科学教育和文化传承。",
+          "[B质疑视角] 引用的《中国青年报》报道内容和实施效果未被详细说明，证据支持不够具体。"
+        ],
+        "revised_text": "通过利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，以及鼓励学校、社区探索开展托管服务，这些措施不仅有助于学生全面发展，还能为科学教育和文化传承提供平台。根据《中国青年报》的报道，一些地区如江苏、浙江已经成功实施了类似的活动，取得了良好的社会反响和教育效果。然而，这些活动的具体实施方式和效果需要进一步详细说明，以证明其在治理寒假变相学科培训中的有效性和可推广性。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 4.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 治理寒假变相学科培训，让孩子获得更有意义的假期\n\n#### 共同主题：寒假变相学科培训治理与学生假期质量提升\n\n#### 主要论点\n\n1. **历史路径依赖影响政策执行**（材料ID：regional_expert）\n   - 教育部要求各地对违规培训多发的重点场所进行排查，严厉打击变相违规培训。然而，一些地区长期以来校外培训市场非常发达，家长和学生已经形成了依赖校外培训的习惯，这种路径依赖使得治理措施在短期内难以见效。具体表现为家长对培训效果的高期望和对学校教育的不信任。\n   - **风险与限制**：短期内难以彻底根除违规行为，需要长期的教育观念转变和政策持续执行。\n\n2. **制度基础影响治理效果**（材料ID：regional_expert）\n   - 不同地区的校外培训治理效果会因制度基础和执法体系的完善程度而异。教育部要求各地健全校外培训执法体系，严格规范公正文明开展执法，但一些中西部地区的制度基础较弱，执法力量不足，导致这一要求的执行效果受到影响。\n   - **风险与限制**：缺乏具体案例和数据支持，需要进一步调查和研究来验证这一论点。\n\n3. **治理寒假变相学科培训有助于优化教育资源配置**（材料ID：economic_expert）\n   - 教育部会同多部门制定工作方案，严查无证无照经营等违法违规行为，这将有助于清理市场中的不规范机构。然而，优化教育资源配置和提高教育质量需要更系统的改革措施，如加强公立学校的师资力量和教学设施。\n   - **风险与限制**：直接证据不足，需要更多具体数据和案例来证明清理不规范机构能够直接导致教育资源的优化配置和教育质量的提高。\n\n4. **治理寒假培训有助于促进科学教育和文化传承**（材料ID：economic_expert）\n   - 通过利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，以及鼓励学校、社区探索开展托管服务，这些措施不仅有助于学生全面发展，还能为科学教育和文化传承提供平台。一些地区如江苏、浙江已经成功实施了类似的活动，取得了良好的社会反响和教育效果。\n   - **风险与限制**：具体实施方式和效果需要进一步详细说明，以证明其在治理寒假变相学科培训中的有效性和可推广性。",
+        "tweets": [
+          {
+            "id": "PP-OP-051-E01",
+            "content_id": "PP-OP-051-E01",
+            "text": "（资料日期：2024-01-04）教育部在寒假通知中说明，仍存在无证无照经营等培训违法违规行为，要求教育部门会同文旅、体育、科技、市场监管、公安等部门制定工作方案，明确治理任务和责任。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-051-E02",
+            "content_id": "PP-OP-051-E02",
+            "text": "（资料日期：2024-01-04）二、加强监督执法，严查违规培训。各地要健全校外培训执法体系，严格规范公正文明开展执法。采取“四不两直”方式，通过“日查+夜查”“联检+抽检”等形式，对违规培训多发的商务楼宇、居民小区等重点场所进行排查，严防严查隐匿在酒店、咖啡厅、居民楼等场所违规开展学科类培训。强化对重点机构和人员的管理，用好网格化综合治理体系，严厉打击以“家政服务”“众筹私教”“游学研学”“冬令营”等名义进行变相违规培训。各省级教育行政部门要联合工业和信息化、网信等部门，对线上培训主体和重点网站平台开展全时段深度巡查，严防线上违规培训和广告宣传等问题。加大对违法违规案例的曝光惩戒力度，做到发现一起、查处一起、通报一起，形成有力震慑。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-051-E03",
+            "content_id": "PP-OP-051-E03",
+            "text": "（资料日期：2024-01-04）三、开展全面排查，严防安全风险。各地要把安全工作放在首要位置。寒假前，联合消防、救援等部门督促指导培训机构在寒假前至少开展1次安全自查自纠，制定完善疏散逃生等应急预案；加强日常管理，确保营业期间每2小时开展不少于1次的防火等安全巡查；对培训机构至少开展1次安全专项检查，对存在场地、设施、消防等安全隐患的机构，立即停业整改，坚决维护学生生命安全。常态化开展“爆雷”“冒烟”监测，发现风险苗头第一时间通报公安机关，坚决防范“退费难”“卷钱跑路”等问题。加大监督举报方式宣传力度，畅通举报渠道，用好校外培训社会监督员队伍，认真核查各类问题线索，并及时处理反馈。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-051-E04",
+            "content_id": "PP-OP-051-E04",
+            "text": "（资料日期：2024-01-04）通知要求培训机构纳入全国监管平台，公开收费项目和标准，全面使用合同示范文本；预收费不得超过5000元且须进入本机构收费专用账户，鼓励先服务后收费。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-051-E05",
+            "content_id": "PP-OP-051-E05",
+            "text": "（资料日期：2024-01-04）六、做好宣传引导，营造良好假期氛围。各地要充分利用寒假契机，通过小视频、公益广告等群众喜闻乐见的方式，在全社会广泛宣传科学的人才观、成才观、教育观。通过倡议书、消费提醒、家访等多种方式，引导家长理性看待校外培训，不盲目跟风报班。充分利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，让学生亲近美好自然、体悟亲情温暖、传承中华优秀传统文化。鼓励学校、社区探索开展托管服务，努力为部分家长解决照看难题。探索做好科学教育“加法”，积极统筹动员一批科技馆、博物馆、研学基地、科技型企业等，面向广大家庭开展科教活动，为加强亲子互动交流和中小学生提升科学素养提供平台。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "治理寒假变相学科培训，让孩子假期更有意义",
+      "global_thesis": "治理寒假变相学科培训不仅需要政策的严格执行，还需要家长和社会的共同努力，以促进学生的全面发展和假期质量的提升。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景介绍",
+          "goal": "简要介绍寒假变相学科培训的现状和教育部的治理要求，为全文奠定基础。",
+          "key_points": [
+            "教育部要求各地对违规培训多发的重点场所进行排查，严厉打击变相违规培训。",
+            "一些地区校外培训市场发达，家长和学生已经形成了依赖校外培训的习惯。"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "事实铺陈",
+          "goal": "详细描述不同地区在治理寒假变相学科培训方面的具体措施和现状，提供具体背景。",
+          "key_points": [
+            "不同地区的校外培训治理效果因制度基础和执法体系的完善程度而异。",
+            "中西部地区的制度基础较弱，执法力量不足。"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "分析展开",
+          "goal": "分析路径依赖和制度基础对治理效果的影响，探讨其背后的深层次原因。",
+          "key_points": [
+            "路径依赖使得治理措施在短期内难以见效，具体表现为家长对培训效果的高期望和对学校教育的不信任。",
+            "制度基础和执法体系的完善程度直接影响治理效果。"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "问题张力",
+          "goal": "指出当前治理措施的局限性和挑战，强调需要更系统和全面的改革。",
+          "key_points": [
+            "优化教育资源配置和提高教育质量需要更系统的改革措施。",
+            "清理市场中的不规范机构是治理的重要一步，但不足以解决根本问题。"
+          ],
+          "related_cluster_ids": [
+            "economic_expert"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "路径回应",
+          "goal": "提出具体的解决方案和建议，包括家长、学校和社会的共同参与。",
+          "key_points": [
+            "通过利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动。",
+            "鼓励学校和社区探索开展托管服务，为学生提供多样化的发展平台。"
+          ],
+          "related_cluster_ids": [
+            "economic_expert"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束展望",
+          "goal": "总结全文，展望未来治理寒假变相学科培训的前景和希望。",
+          "key_points": [
+            "治理寒假变相学科培训是一个长期过程，需要政策的持续执行和家长观念的转变。",
+            "通过多方面的努力，可以逐步实现学生假期的高质量和全面发展。"
+          ],
+          "related_cluster_ids": [
+            "regional_expert",
+            "economic_expert"
+          ]
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 993.3014546427876,
+  "cost": {
+    "calls": 23,
+    "prompt_tokens": 24478,
+    "completion_tokens": 6373,
+    "request_seconds": 1463.4831346664578,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

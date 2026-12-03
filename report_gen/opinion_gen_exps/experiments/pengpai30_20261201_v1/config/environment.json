@@ -1,0 +1,14 @@
+{
+  "python": "3.10.15",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "requests": "2.32.3",
+    "numpy": "1.24.3",
+    "torch": "2.5.1",
+    "sentence-transformers": "4.1.0",
+    "transformers": "4.56.2",
+    "scikit-learn": "1.2.2",
+    "openai": "1.45.0"
+  },
+  "production_git_head": ""
+}

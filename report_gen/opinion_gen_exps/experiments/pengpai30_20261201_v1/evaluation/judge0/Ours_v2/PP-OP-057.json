@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-057",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "5e97982e73b437795546",
+  "permutation": [
+    1,
+    3,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "精准推送政策信息提高企业政策利用率",
+          "reason": "直接回应了题目中关于企业实际体验改善的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "依托电子营业执照开展‘政策速递’精准推送",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "精准推送政策信息，可以提高企业对政策的了解和利用，从而改善其实际体验。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "依托电子营业执照开展‘政策速递’精准推送",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "精准推送政策信息提高企业政策利用率",
+          "reason": "指出了政策推送的适用条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "精准推送政策信息提高企业政策利用率",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "依托电子营业执照开展‘政策速递’精准推送",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "实施‘信用+风险’分级分类监管提高监管效率",
+          "reason": "直接回应了题目中关于企业实际体验改善的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "通过实施‘信用+风险’分级分类监管，可以有效减少不必要的现场检查，提高监管效率，同时减少企业负担。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "实施‘信用+风险’分级分类监管提高监管效率",
+          "reason": "指出了监管效率的提升，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "实施‘信用+风险’分级分类监管提高监管效率",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "构建高效涉企诉求办理机制提升企业满意度",
+          "reason": "直接回应了题目中关于企业实际体验改善的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这种机制通过优化诉求处理流程，减少了企业的等待时间和沟通成本，提高了问题解决效率，从而提升了企业的整体满意度和体验。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "构建高效涉企诉求办理机制提升企业满意度",
+          "reason": "指出了诉求处理流程的优化，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "构建高效涉企诉求办理机制提升企业满意度",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化涉企报表审批机制降低企业成本",
+          "reason": "直接回应了题目中关于企业实际体验改善的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报‘一件事’",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "通过优化审批机制，减少重复填报，可以显著降低企业的制度性交易成本，提高其实际体验。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报‘一件事’",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "优化涉企报表审批机制降低企业成本",
+          "reason": "指出了审批机制的优化，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "优化涉企报表审批机制降低企业成本",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报‘一件事’",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"精准推送政策信息提高企业政策利用率\",\n          \"reason\": \"直接回应了题目中关于企业实际体验改善的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"依托电子营业执照开展‘政策速递’精准推送\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"精准推送政策信息，可以提高企业对政策的了解和利用，从而改善其实际体验。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"依托电子营业执照开展‘政策速递’精准推送\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"精准推送政策信息提高企业政策利用率\",\n          \"reason\": \"指出了政策推送的适用条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"精准推送政策信息提高企业政策利用率\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"依托电子营业执照开展‘政策速递’精准推送\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"实施‘信用+风险’分级分类监管提高监管效率\",\n          \"reason\": \"直接回应了题目中关于企业实际体验改善的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过实施‘信用+风险’分级分类监管，可以有效减少不必要的现场检查，提高监管效率，同时减少企业负担。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"实施‘信用+风险’分级分类监管提高监管效率\",\n          \"reason\": \"指出了监管效率的提升，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"实施‘信用+风险’分级分类监管提高监管效率\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"构建高效涉企诉求办理机制提升企业满意度\",\n          \"reason\": \"直接回应了题目中关于企业实际体验改善的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种机制通过优化诉求处理流程，减少了企业的等待时间和沟通成本，提高了问题解决效率，从而提升了企业的整体满意度和体验。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"构建高效涉企诉求办理机制提升企业满意度\",\n          \"reason\": \"指出了诉求处理流程的优化，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"构建高效涉企诉求办理机制提升企业满意度\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化涉企报表审批机制降低企业成本\",\n          \"reason\": \"直接回应了题目中关于企业实际体验改善的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报‘一件事’\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过优化审批机制，减少重复填报，可以显著降低企业的制度性交易成本，提高其实际体验。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报‘一件事’\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化涉企报表审批机制降低企业成本\",\n          \"reason\": \"指出了审批机制的优化，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化涉企报表审批机制降低企业成本\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报‘一件事’\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3073,
+    "completion_tokens": 1783,
+    "request_seconds": 57.22163937892765,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

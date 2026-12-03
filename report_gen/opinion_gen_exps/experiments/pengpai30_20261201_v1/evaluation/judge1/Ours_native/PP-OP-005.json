@@ -1,0 +1,235 @@
+{
+  "id": "PP-OP-005",
+  "method": "Ours_native",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "ba4edcfc51d4536a61f0",
+  "permutation": [
+    3,
+    2,
+    0,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "规范行政执法可显著降低企业运营成本",
+          "reason": "直接回应了如何通过规范执法改善企业经营环境的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "规范行政执法可显著降低企业运营成本",
+          "reason": "明确指出了乱收费和乱罚款等具体问题，并说明其对企业成本的影响，有实质内容。"
+        },
+        "reasoning": {
+          "quote": "乱收费和乱罚款现象，如违规设立收费项目、未按规定程序实施罚款等，增加了企业的非生产性支出。规范这些行为有助于降低企业成本，提高投资回报率。",
+          "reason": "理由解释了“为什么”规范执法能降低成本，提供了合理的支持链，但未展开具体影响比例的量化依据。"
+        },
+        "grounding": {
+          "quote": "乱收费和乱罚款现象，如违规设立收费项目、未按规定程序实施罚款等",
+          "reason": "依据材料E01中的具体描述，事实断言有明确支持，未将推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "规范行政执法可显著降低企业运营成本",
+          "reason": "指出了规范执法的积极效果，但未明确说明可能存在的条件或限制，如不同行业或规模企业的差异。"
+        },
+        "clarity": {
+          "quote": "规范行政执法可显著降低企业运营成本",
+          "reason": "表达简洁明了，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "乱收费和乱罚款现象，如违规设立收费项目、未按规定程序实施罚款等",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 3
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "历史路径依赖影响行政执法的规范性",
+          "reason": "讨论了执法规范性问题，与题目中如何推进规范执法相关，但未直接回应“改善企业经营环境”的具体任务。"
+        },
+        "specificity": {
+          "quote": "历史路径依赖影响行政执法的规范性",
+          "reason": "指出了执法标准不一致和冲突的问题，但“历史路径依赖”这一概念较为抽象，未具体说明如何影响。"
+        },
+        "reasoning": {
+          "quote": "同一行政执法部门的不同执法人员对同一执法事项的标准不一致，或不同部门对同一企业的执法标准冲突，导致企业无所适从。这种现象反映了长期以来行政执法缺乏统一标准和规范，路径依赖明显。",
+          "reason": "理由解释了标准不一致的原因和影响，但未充分展开“路径依赖”如何具体导致这些问题。"
+        },
+        "grounding": {
+          "quote": "同一行政执法部门的不同执法人员对同一执法事项的标准不一致，或不同部门对同一企业的执法标准冲突",
+          "reason": "依据材料E04中的描述，事实断言有支持，但“路径依赖”这一解释为推断，未明确来源。"
+        },
+        "boundaries": {
+          "quote": "历史路径依赖影响行政执法的规范性",
+          "reason": "未指出解决这一问题的具体条件或限制，如如何打破路径依赖、需要哪些配套措施等。"
+        },
+        "clarity": {
+          "quote": "历史路径依赖影响行政执法的规范性",
+          "reason": "表达基本通顺，但“路径依赖”这一术语可能需要进一步解释才能被普通读者完全理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "同一行政执法部门的不同执法人员对同一执法事项的标准不一致，或不同部门对同一企业的执法标准冲突",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E04"
+        },
+        {
+          "claim": "历史路径依赖",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 3
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "减少执法不作为和多头检查可提升企业效率",
+          "reason": "直接回应了如何通过减少不作为和多头检查来改善企业经营环境的问题，与题目核心需求基本围绕。"
+        },
+        "specificity": {
+          "quote": "减少执法不作为和多头检查可提升企业效率",
+          "reason": "明确指出了执法不作为和多头检查的具体问题，但“提升企业效率”这一效果较为笼统，未说明具体机制。"
+        },
+        "reasoning": {
+          "quote": "执法不作为和多头检查导致企业面临不必要的行政负担，如检查频次高、重复检查等。",
+          "reason": "理由解释了“为什么”减少这些行为能提升效率，但未展开具体影响程度或如何减少的机制。"
+        },
+        "grounding": {
+          "quote": "执法不作为和多头检查导致企业面临不必要的行政负担，如检查频次高、重复检查等",
+          "reason": "依据材料E02和E04中的描述，事实断言有支持，但“提升企业效率”的效果为推断，未明确来源。"
+        },
+        "boundaries": {
+          "quote": "减少执法不作为和多头检查可提升企业效率",
+          "reason": "指出了减少不作为和多头检查的积极效果，但未明确说明可能存在的条件或限制，如如何平衡监管与效率。"
+        },
+        "clarity": {
+          "quote": "减少执法不作为和多头检查可提升企业效率",
+          "reason": "表达基本通顺，主张和理由可辨认，但“提升企业效率”这一表述略显笼统。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "检查频次高，超过行政检查年度频次上限；重复检查、多头检查、运动式检查、以观摩等各种名义变相检查等",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E02"
+        },
+        {
+          "claim": "该立案的不立案；办理案件超出法定期限；对执法中发现的问题不及时解决，推诿扯皮、拖延处理等",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E04"
+        },
+        {
+          "claim": "提升企业效率",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "柔性执法机制有助于改善企业经营环境",
+          "reason": "直接回应了如何通过柔性执法改善企业经营环境的问题，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "柔性执法机制有助于改善企业经营环境",
+          "reason": "明确指出了柔性执法机制的具体措施，如免罚或减轻处罚，并说明其对企业的积极影响。"
+        },
+        "reasoning": {
+          "quote": "一些地方如上海和深圳龙华区探索了柔性执法机制，对轻微违法行为采取免罚或减轻处罚的措施，这不仅减少了企业的罚款负担，还通过执法和服务相结合的方式，提升了企业的合规意识和经营环境。",
+          "reason": "理由解释了“为什么”柔性执法能改善环境，提供了合理的支持链，但未展开具体实施过程和长期效果的细节。"
+        },
+        "grounding": {
+          "quote": "一些地方如上海和深圳龙华区探索了柔性执法机制",
+          "reason": "依据材料E06中的描述，事实断言有支持，但“柔性执法机制”的具体细节为推断，未明确来源。"
+        },
+        "boundaries": {
+          "quote": "柔性执法机制有助于改善企业经营环境",
+          "reason": "指出了柔性执法的积极效果，但未明确说明可能存在的条件或限制，如如何界定“轻微违法行为”。"
+        },
+        "clarity": {
+          "quote": "柔性执法机制有助于改善企业经营环境",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一些地方如上海和深圳龙华区探索了柔性执法机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E06"
+        },
+        {
+          "claim": "柔性执法机制",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"规范行政执法可显著降低企业运营成本\",\n          \"reason\": \"直接回应了如何通过规范执法改善企业经营环境的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"规范行政执法可显著降低企业运营成本\",\n          \"reason\": \"明确指出了乱收费和乱罚款等具体问题，并说明其对企业成本的影响，有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"乱收费和乱罚款现象，如违规设立收费项目、未按规定程序实施罚款等，增加了企业的非生产性支出。规范这些行为有助于降低企业成本，提高投资回报率。\",\n          \"reason\": \"理由解释了“为什么”规范执法能降低成本，提供了合理的支持链，但未展开具体影响比例的量化依据。\"\n        },\n        \"grounding\": {\n          \"quote\": \"乱收费和乱罚款现象，如违规设立收费项目、未按规定程序实施罚款等\",\n          \"reason\": \"依据材料E01中的具体描述，事实断言有明确支持，未将推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"规范行政执法可显著降低企业运营成本\",\n          \"reason\": \"指出了规范执法的积极效果，但未明确说明可能存在的条件或限制，如不同行业或规模企业的差异。\"\n        },\n        \"clarity\": {\n          \"quote\": \"规范行政执法可显著降低企业运营成本\",\n          \"reason\": \"表达简洁明了，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"乱收费和乱罚款现象，如违规设立收费项目、未按规定程序实施罚款等\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 3\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"历史路径依赖影响行政执法的规范性\",\n          \"reason\": \"讨论了执法规范性问题，与题目中如何推进规范执法相关，但未直接回应“改善企业经营环境”的具体任务。\"\n        },\n        \"specificity\": {\n          \"quote\": \"历史路径依赖影响行政执法的规范性\",\n          \"reason\": \"指出了执法标准不一致和冲突的问题，但“历史路径依赖”这一概念较为抽象，未具体说明如何影响。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"同一行政执法部门的不同执法人员对同一执法事项的标准不一致，或不同部门对同一企业的执法标准冲突，导致企业无所适从。这种现象反映了长期以来行政执法缺乏统一标准和规范，路径依赖明显。\",\n          \"reason\": \"理由解释了标准不一致的原因和影响，但未充分展开“路径依赖”如何具体导致这些问题。\"\n        },\n        \"grounding\": {\n          \"quote\": \"同一行政执法部门的不同执法人员对同一执法事项的标准不一致，或不同部门对同一企业的执法标准冲突\",\n          \"reason\": \"依据材料E04中的描述，事实断言有支持，但“路径依赖”这一解释为推断，未明确来源。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"历史路径依赖影响行政执法的规范性\",\n          \"reason\": \"未指出解决这一问题的具体条件或限制，如如何打破路径依赖、需要哪些配套措施等。\"\n        },\n        \"clarity\": {\n          \"quote\": \"历史路径依赖影响行政执法的规范性\",\n          \"reason\": \"表达基本通顺，但“路径依赖”这一术语可能需要进一步解释才能被普通读者完全理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"同一行政执法部门的不同执法人员对同一执法事项的标准不一致，或不同部门对同一企业的执法标准冲突\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E04\"\n        },\n        {\n          \"claim\": \"历史路径依赖\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 3\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"减少执法不作为和多头检查可提升企业效率\",\n          \"reason\": \"直接回应了如何通过减少不作为和多头检查来改善企业经营环境的问题，与题目核心需求基本围绕。\"\n        },\n        \"specificity\": {\n          \"quote\": \"减少执法不作为和多头检查可提升企业效率\",\n          \"reason\": \"明确指出了执法不作为和多头检查的具体问题，但“提升企业效率”这一效果较为笼统，未说明具体机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"执法不作为和多头检查导致企业面临不必要的行政负担，如检查频次高、重复检查等。\",\n          \"reason\": \"理由解释了“为什么”减少这些行为能提升效率，但未展开具体影响程度或如何减少的机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"执法不作为和多头检查导致企业面临不必要的行政负担，如检查频次高、重复检查等\",\n          \"reason\": \"依据材料E02和E04中的描述，事实断言有支持，但“提升企业效率”的效果为推断，未明确来源。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减少执法不作为和多头检查可提升企业效率\",\n          \"reason\": \"指出了减少不作为和多头检查的积极效果，但未明确说明可能存在的条件或限制，如如何平衡监管与效率。\"\n        },\n        \"clarity\": {\n          \"quote\": \"减少执法不作为和多头检查可提升企业效率\",\n          \"reason\": \"表达基本通顺，主张和理由可辨认，但“提升企业效率”这一表述略显笼统。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"检查频次高，超过行政检查年度频次上限；重复检查、多头检查、运动式检查、以观摩等各种名义变相检查等\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E02\"\n        },\n        {\n          \"claim\": \"该立案的不立案；办理案件超出法定期限；对执法中发现的问题不及时解决，推诿扯皮、拖延处理等\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E04\"\n        },\n        {\n          \"claim\": \"提升企业效率\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"柔性执法机制有助于改善企业经营环境\",\n          \"reason\": \"直接回应了如何通过柔性执法改善企业经营环境的问题，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"柔性执法机制有助于改善企业经营环境\",\n          \"reason\": \"明确指出了柔性执法机制的具体措施，如免罚或减轻处罚，并说明其对企业的积极影响。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"一些地方如上海和深圳龙华区探索了柔性执法机制，对轻微违法行为采取免罚或减轻处罚的措施，这不仅减少了企业的罚款负担，还通过执法和服务相结合的方式，提升了企业的合规意识和经营环境。\",\n          \"reason\": \"理由解释了“为什么”柔性执法能改善环境，提供了合理的支持链，但未展开具体实施过程和长期效果的细节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"一些地方如上海和深圳龙华区探索了柔性执法机制\",\n          \"reason\": \"依据材料E06中的描述，事实断言有支持，但“柔性执法机制”的具体细节为推断，未明确来源。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"柔性执法机制有助于改善企业经营环境\",\n          \"reason\": \"指出了柔性执法的积极效果，但未明确说明可能存在的条件或限制，如如何界定“轻微违法行为”。\"\n        },\n        \"clarity\": {\n          \"quote\": \"柔性执法机制有助于改善企业经营环境\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一些地方如上海和深圳龙华区探索了柔性执法机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E06\"\n        },\n        {\n          \"claim\": \"柔性执法机制\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3151,
+    "completion_tokens": 2185,
+    "request_seconds": 56.32550847157836,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

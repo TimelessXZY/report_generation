@@ -1,0 +1,11 @@
+{
+  "test_sha256": "2de17c59551041e1f858517f2e278fd2c94be48c2ded95b280907d592692941e",
+  "test_n": 803,
+  "topics": 82,
+  "pilot_selection": "seed42 shuffled topics, one item per first 50 topics; alternate preferred Stage1/Stage2, fallback if unavailable",
+  "pilot_stages": {
+    "Stage1": 26,
+    "Stage2": 24
+  },
+  "development": "20 manually authored topics; no reference answers; semantic non-overlap reviewed before generation"
+}

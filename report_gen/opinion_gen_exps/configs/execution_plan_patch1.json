@@ -1,0 +1,7 @@
+[
+  {
+    "run": "pilot_v4_patch1",
+    "config": "configs/frozen.json",
+    "split": "pilot"
+  }
+]

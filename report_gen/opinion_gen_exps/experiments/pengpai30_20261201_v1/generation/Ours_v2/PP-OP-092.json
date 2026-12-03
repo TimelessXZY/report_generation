@@ -1,0 +1,876 @@
+{
+  "id": "PP-OP-092",
+  "method": "Ours_v2",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "优化投资环境需整治市场准入和融资问题，提供具体措施",
+      "reasoning": "优化投资环境是提升民间投资的关键。当前投资环境存在的主要问题包括市场准入限制、融资难和成本高。政府将通过整治全国统一大市场建设中的突出问题，深化投融资体制改革，降低投资成本，提高市场空间，从而支持更有效益的投资。具体措施包括简化市场准入程序、提供融资担保和建立透明的融资渠道，以确保政策的有效执行。",
+      "evidence_ids": [
+        "PP-OP-092-E03",
+        "PP-OP-092-E04"
+      ],
+      "role": "regional_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    },
+    {
+      "claim": "提高要素配置效率需透明项目筛选和严格监管，确保有效执行",
+      "reasoning": "提高要素配置效率是扩大民间投资的关键。政府将通过优化用地、用能等要素的配置，确保这些要素跟着好项目走。具体措施包括透明的项目筛选标准和严格的监管机制，以确保地方政府在执行过程中保持公平和透明。同时，将通过第三方评估和公开透明的监督机制，确保这些标准和机制的有效执行。",
+      "evidence_ids": [
+        "PP-OP-092-E03",
+        "PP-OP-092-E05"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.75
+    },
+    {
+      "claim": "支持经营困难企业需提供融资和技术培训，确保措施有效实施",
+      "reasoning": "部分企业经营困难需特别关注。发改委指出，部分企业经营困难是当前扩大民间投资过程中需要关注的风险之一。具体表现形式包括资金短缺、技术落后等。政府将通过提供融资支持、技术培训等措施，帮助这些企业克服困难，确保它们能够顺利参与和受益于国家项目。具体实施方式包括设立专项基金、开展定期培训和评估，以确保措施的有效性。",
+      "evidence_ids": [
+        "PP-OP-092-E04",
+        "PP-OP-092-E05"
+      ],
+      "role": "security_expert",
+      "stance": "cautious",
+      "confidence": 0.7
+    },
+    {
+      "claim": "政策落实和监管并重，确保监管有效透明",
+      "reasoning": "政策落实和监管并重是确保民间投资效果的重要保障。国家发改委正在制定具体行动方案，按程序报批后启动实施。同时，将运用改革办法和市场化举措，统筹好硬投资和软制度建设，强化项目和资金监管。具体措施包括建立监督机制、定期评估和公开透明的监管报告，以确保监管的有效性和透明度。",
+      "evidence_ids": [
+        "PP-OP-092-E05"
+      ],
+      "role": "regional_expert",
+      "stance": "cautious",
+      "confidence": 0.7
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "优化投资环境需整治市场准入和融资问题，提供具体措施",
+        "explanation": "优化投资环境是提升民间投资的关键。当前投资环境存在的主要问题包括市场准入限制、融资难和成本高。政府将通过整治全国统一大市场建设中的突出问题，深化投融资体制改革，降低投资成本，提高市场空间，从而支持更有效益的投资。具体措施包括简化市场准入程序、提供融资担保和建立透明的融资渠道，以确保政策的有效执行。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-092-E03",
+            "article_id": "c451d088e3961b64",
+            "text": "（资料日期：2024-03-06）重点是做到“三个更加”。投资方向要更加精准，加大对补短板、强弱项和培育新动能的支持力度；要素配置要更加高效，让用地、用能等要素跟着好项目走；投资环境要更加便利，深入开展全国统一大市场建设重点领域突出问题整治，深化投融资体制改革，优化营商环境，以更大的市场空间、更低的投资成本支撑更有效益的投资。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-092-E04",
+            "article_id": "c451d088e3961b64",
+            "text": "（资料日期：2024-03-06）发改委在3月6日经济主题记者会上提到持续改善营商环境、扩大开放；同时指出全国统一大市场建设仍有突出问题，部分企业经营困难、部分领域存在风险隐患。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "提高要素配置效率需透明项目筛选和严格监管，确保有效执行",
+        "explanation": "提高要素配置效率是扩大民间投资的关键。政府将通过优化用地、用能等要素的配置，确保这些要素跟着好项目走。具体措施包括透明的项目筛选标准和严格的监管机制，以确保地方政府在执行过程中保持公平和透明。同时，将通过第三方评估和公开透明的监督机制，确保这些标准和机制的有效执行。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-092-E03",
+            "article_id": "c451d088e3961b64",
+            "text": "（资料日期：2024-03-06）重点是做到“三个更加”。投资方向要更加精准，加大对补短板、强弱项和培育新动能的支持力度；要素配置要更加高效，让用地、用能等要素跟着好项目走；投资环境要更加便利，深入开展全国统一大市场建设重点领域突出问题整治，深化投融资体制改革，优化营商环境，以更大的市场空间、更低的投资成本支撑更有效益的投资。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-092-E05",
+            "article_id": "c451d088e3961b64",
+            "text": "（资料日期：2024-03-06）第三，从工作安排看，国家发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施。我们将运用改革办法和市场化举措，统筹好硬投资和软制度建设，一手抓好重点项目建设，强化项目和资金监管，一手推动配套政策出台实施，强化政策的跟踪落实，高质量推动这项重大举措落地见效。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "支持经营困难企业需提供融资和技术培训，确保措施有效实施",
+        "explanation": "部分企业经营困难需特别关注。发改委指出，部分企业经营困难是当前扩大民间投资过程中需要关注的风险之一。具体表现形式包括资金短缺、技术落后等。政府将通过提供融资支持、技术培训等措施，帮助这些企业克服困难，确保它们能够顺利参与和受益于国家项目。具体实施方式包括设立专项基金、开展定期培训和评估，以确保措施的有效性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-092-E04",
+            "article_id": "c451d088e3961b64",
+            "text": "（资料日期：2024-03-06）发改委在3月6日经济主题记者会上提到持续改善营商环境、扩大开放；同时指出全国统一大市场建设仍有突出问题，部分企业经营困难、部分领域存在风险隐患。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-092-E05",
+            "article_id": "c451d088e3961b64",
+            "text": "（资料日期：2024-03-06）第三，从工作安排看，国家发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施。我们将运用改革办法和市场化举措，统筹好硬投资和软制度建设，一手抓好重点项目建设，强化项目和资金监管，一手推动配套政策出台实施，强化政策的跟踪落实，高质量推动这项重大举措落地见效。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "政策落实和监管并重，确保监管有效透明",
+        "explanation": "政策落实和监管并重是确保民间投资效果的重要保障。国家发改委正在制定具体行动方案，按程序报批后启动实施。同时，将运用改革办法和市场化举措，统筹好硬投资和软制度建设，强化项目和资金监管。具体措施包括建立监督机制、定期评估和公开透明的监管报告，以确保监管的有效性和透明度。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-092-E05",
+            "article_id": "c451d088e3961b64",
+            "text": "（资料日期：2024-03-06）第三，从工作安排看，国家发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施。我们将运用改革办法和市场化举措，统筹好硬投资和软制度建设，一手抓好重点项目建设，强化项目和资金监管，一手推动配套政策出台实施，强化政策的跟踪落实，高质量推动这项重大举措落地见效。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.7
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 ID: topic_regional_expert_1：该观点提到政府将指导地方实施政府和社会资本合作新机制，但未具体说明新机制的内容和操作方式，存在概念偷换的风险。此外，虽然鼓励和支持民营企业参与国家重大工程项目和补短板项目建设，但如何确保这些项目对民营企业具有吸引力，以及如何解决民营企业在参与过程中可能遇到的资金、技术等障碍，也未详细阐述，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 ID: topic_regional_expert_2：该观点强调优化投资环境的重要性，但未具体指出当前投资环境存在的主要问题及优化的具体措施，存在证据不足的问题。同时，降低投资成本和提高市场空间的措施如何具体实施，以及这些措施能否有效提升民营企业参与国家重大工程项目和补短板项目的积极性，也未给出明确的论证，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 ID: topic_economic_expert_1：该观点提到提高要素配置效率是扩大民间投资的关键，但未具体说明如何实现用地、用能等要素跟着好项目走，以及如何确保这一过程的透明度和公平性。此外，虽然强调了地方政府的执行力度，但未提及如何监督地方政府的执行情况，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 ID: topic_security_expert_2：该观点指出部分企业经营困难是当前扩大民间投资过程中需要关注的风险之一，但未具体说明这些困难的具体表现形式，以及政府将采取哪些具体措施来支持这些企业。此外，如何平衡支持困难企业与鼓励高效企业之间的关系，也未给出明确的论述，存在立场偏差。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到政府将指导地方实施政府和社会资本合作新机制，但未具体说明如何实施和保障民营企业参与项目的具体措施，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调优化投资环境的重要性，但未详细说明如何具体整治全国统一大市场建设中的突出问题，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点提到政策落实和监管并重，但未具体说明如何确保监管的有效性和透明度，存在监管执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点提到提高要素配置效率是扩大民间投资的关键，但未具体说明如何确保用地、用能等要素的透明度和公平性分配，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提到精准投资方向可以提升民间投资的效益，但未具体说明如何建立项目筛选标准和透明的推介机制，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点与 topic_security_expert_1 重复，均强调强化项目和资金监管的重要性，但未具体说明如何确保监管的有效性和透明度，存在监管执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到部分企业经营困难需特别关注，但未具体说明如何支持这些企业，确保它们能够顺利参与和受益于国家项目，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提到部分领域存在风险隐患需审慎评估，但未具体说明如何加强风险评估和保障措施，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政府将指导地方实施政府和社会资本合作新机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。新机制将包括明确的合作框架、透明的项目推介和融资支持措施，以确保项目对民营企业具有吸引力，并解决资金和技术障碍。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化投资环境是提升民间投资的关键。当前投资环境存在的主要问题包括市场准入限制、融资难和成本高。政府将通过整治全国统一大市场建设中的突出问题，深化投融资体制改革，降低投资成本，提高市场空间，从而支持更有效益的投资。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "提高要素配置效率是扩大民间投资的关键。政府将通过优化用地、用能等要素的配置，确保这些要素跟着好项目走。具体措施包括透明的项目筛选标准和严格的监管机制，以确保地方政府在执行过程中保持公平和透明。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "精准投资方向可以提升民间投资的效益。政府将加大对补短板、强弱项和培育新动能的支持力度。具体措施包括建立明确的项目筛选标准和透明的推介机制，以确保民营企业能够准确识别和参与这些项目。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "部分企业经营困难需特别关注。发改委指出，部分企业经营困难是当前扩大民间投资过程中需要关注的风险之一。具体表现形式包括资金短缺、技术落后等。政府将通过提供融资支持、技术培训等措施，帮助这些企业克服困难，确保它们能够顺利参与和受益于国家项目。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "部分领域存在风险隐患需审慎评估。发改委提到，部分领域存在风险隐患，这是扩大民间投资过程中必须注意的问题。具体措施包括加强重点项目融资和要素保障，以及优化投资环境。政府将通过建立风险评估机制和透明的保障措施，确保投资的安全性和可持续性。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到政府将指导地方实施政府和社会资本合作新机制，但未具体说明如何确保地方在执行过程中不会出现政策偏差或执行不力的情况。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了优化投资环境的重要性，但未提供具体措施如何解决市场准入限制和融资难的问题，存在一定的逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点提到提高要素配置效率需要透明的项目筛选标准和严格的监管机制，但未说明如何确保这些标准和机制能够被有效执行，避免地方政府在实际操作中的不透明和不公平。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点指出支持经营困难企业需要提供融资和技术培训，但未具体说明这些支持措施如何实施，以及如何评估这些措施的有效性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到政府将指导地方实施政府和社会资本合作新机制，但未具体说明如何确保地方在执行过程中不偏离中央政策，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调优化投资环境需整治市场准入和融资问题，但未提供具体整治措施，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点提到政策落实和监管并重，但未具体说明如何确保监管的有效性和透明度，存在监管执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点强调透明项目筛选和严格监管，但未具体说明如何建立和实施这些机制，存在监管执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提到建立明确项目筛选标准，但未具体说明标准的内容和实施方式，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点与 topic_security_expert_1 重复，均强调强化项目和资金监管，但未具体说明如何确保监管的有效性和透明度，存在监管执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点提到强化项目和资金监管是防范投资风险的关键，但未具体说明如何确保监管的有效性和透明度，存在监管执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到支持经营困难企业需提供融资和技术培训，但未具体说明如何确保这些措施能够有效实施，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提到加强风险评估和透明保障措施，但未具体说明如何建立和实施这些机制，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政府将指导地方实施政府和社会资本合作新机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。新机制将包括明确的合作框架、透明的项目推介和融资支持措施，以确保项目对民营企业具有吸引力，并解决资金和技术障碍。同时，将通过建立监督机制和定期评估，确保地方在执行过程中不偏离中央政策，避免政策执行风险。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化投资环境是提升民间投资的关键。当前投资环境存在的主要问题包括市场准入限制、融资难和成本高。政府将通过整治全国统一大市场建设中的突出问题，深化投融资体制改革，降低投资成本，提高市场空间，从而支持更有效益的投资。具体措施包括简化市场准入程序、提供融资担保和建立透明的融资渠道，以确保政策的有效执行。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "提高要素配置效率是扩大民间投资的关键。政府将通过优化用地、用能等要素的配置，确保这些要素跟着好项目走。具体措施包括透明的项目筛选标准和严格的监管机制，以确保地方政府在执行过程中保持公平和透明。同时，将通过第三方评估和公开透明的监督机制，确保这些标准和机制的有效执行。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "部分企业经营困难需特别关注。发改委指出，部分企业经营困难是当前扩大民间投资过程中需要关注的风险之一。具体表现形式包括资金短缺、技术落后等。政府将通过提供融资支持、技术培训等措施，帮助这些企业克服困难，确保它们能够顺利参与和受益于国家项目。具体实施方式包括设立专项基金、开展定期培训和评估，以确保措施的有效性。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政策落实和监管并重是确保民间投资效果的重要保障。国家发改委正在制定具体行动方案，按程序报批后启动实施。同时，将运用改革办法和市场化举措，统筹好硬投资和软制度建设，强化项目和资金监管。具体措施包括建立监督机制、定期评估和公开透明的监管报告，以确保监管的有效性和透明度。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "强化项目和资金监管是确保民间投资效果的重要保障。国家发改委正在制定具体行动方案，强调强化项目和资金监管。这表明，通过严格的监管措施，可以减少投资风险，提高投资的可持续性。具体措施包括建立监督机制、定期评估和公开透明的监管报告，以确保监管的有效性和透明度。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "强化项目和资金监管是防范投资风险的关键。根据发改委的行动方案，强化项目和资金监管是确保民间投资安全的重要手段。这表明政府不仅关注投资的规模和方向，还重视投资过程中的风险控制。具体措施包括建立监督机制、定期评估和公开透明的监管报告，以确保监管的有效性和透明度。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "部分领域存在风险隐患需审慎评估。发改委提到，部分领域存在风险隐患，这是扩大民间投资过程中必须注意的问题。具体措施包括加强重点项目融资和要素保障，以及优化投资环境。政府将通过建立风险评估机制和透明的保障措施，确保投资的安全性和可持续性。具体实施方式包括设立独立的风险评估机构、定期发布风险评估报告和公开透明的保障措施，以确保政策的有效执行。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.6125,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.5/10, S=0.613, band=pass",
+          "[A支持视角] 新机制的具体内容和操作方式未详细说明",
+          "[A支持视角] 如何确保项目对民营企业具有吸引力的具体措施未详细阐述",
+          "[A支持视角] 如何解决民营企业在参与过程中可能遇到的资金、技术等障碍的具体措施未详细阐述",
+          "[B质疑视角] 新机制的具体内容和操作方式未详细说明",
+          "[B质疑视角] 如何确保项目对民营企业具有吸引力未详细阐述",
+          "[B质疑视角] 如何解决民营企业在参与过程中可能遇到的资金、技术等障碍未详细说明"
+        ],
+        "revised_text": "政府将指导地方实施政府和社会资本合作新机制，鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。新机制将包括明确的合作框架、透明的项目推介和融资支持措施，以确保项目对民营企业具有吸引力，并解决资金和技术障碍。同时，将通过建立监督机制和定期评估，确保地方在执行过程中不偏离中央政策，避免政策执行风险。具体行动方案正在制定中，将按程序报批后启动实施。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 具体整治措施未详细说明",
+          "[A支持视角] 政策执行风险未充分论证",
+          "[B质疑视角] 未详细说明具体整治措施",
+          "[B质疑视角] 未提供具体措施如何解决市场准入限制和融资难的问题"
+        ],
+        "revised_text": "优化投资环境是提升民间投资的关键。当前投资环境存在的主要问题包括市场准入限制、融资难和成本高。政府将通过深入开展全国统一大市场建设重点领域突出问题整治，简化市场准入程序、提供融资担保和建立透明的融资渠道，以降低投资成本，提高市场空间，从而支持更有效益的投资。具体措施包括但不限于：1) 简化行政审批流程，减少不必要的行政干预；2) 建立多层次的融资担保体系，降低民营企业融资门槛；3) 优化用地、用能等要素配置，确保好项目能够顺利落地。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何确保监管的有效性和透明度",
+          "[B质疑视角] 未具体说明如何确保监管的有效性和透明度，存在监管执行风险"
+        ],
+        "revised_text": "政策落实和监管并重是确保民间投资效果的重要保障。国家发改委正在制定具体行动方案，按程序报批后启动实施。同时，将运用改革办法和市场化举措，统筹好硬投资和软制度建设，强化项目和资金监管。具体措施包括建立监督机制、定期评估和公开透明的监管报告，以确保监管的有效性和透明度。然而，具体的监管执行细节和评估标准尚需进一步明确，以降低监管执行风险。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何实现用地、用能等要素跟着好项目走的具体措施",
+          "[A支持视角] 未详细说明如何监督地方政府的执行情况",
+          "[B质疑视角] 未具体说明如何实现用地、用能等要素跟着好项目走",
+          "[B质疑视角] 未具体说明如何监督地方政府的执行情况",
+          "[B质疑视角] 未具体说明如何建立和实施透明的项目筛选标准和严格的监管机制"
+        ],
+        "revised_text": "提高要素配置效率是扩大民间投资的关键。政府将通过优化用地、用能等要素的配置，确保这些要素跟着好项目走。具体措施包括制定透明的项目筛选标准和严格的监管机制，以确保地方政府在执行过程中保持公平和透明。同时，将通过第三方评估和公开透明的监督机制，确保这些标准和机制的有效执行。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=7.0/10, S=0.688, band=pass",
+          "[A支持视角] 未具体说明项目筛选标准和透明的推介机制的具体内容和实施方式",
+          "[B质疑视角] 未具体说明项目筛选标准和透明的推介机制的具体内容和实施方式"
+        ],
+        "revised_text": "精准投资方向可以提升民间投资的效益。政府将加大对补短板、强弱项和培育新动能的支持力度。具体措施包括建立明确的项目筛选标准和透明的推介机制，以确保民营企业能够准确识别和参与这些项目。建议政府在制定标准时，明确项目的技术要求、市场前景和政策支持，同时通过公开透明的渠道发布项目信息，增强民营企业参与的信心和积极性。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.6625,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.2/10, S=0.662, band=pass",
+          "[A支持视角] 未具体说明如何确保监管的有效性和透明度，存在监管执行风险",
+          "[B质疑视角] 未具体说明如何确保监管的有效性和透明度，存在监管执行风险"
+        ],
+        "revised_text": "强化项目和资金监管是确保民间投资效果的重要保障。国家发改委正在制定具体行动方案，强调强化项目和资金监管。这表明，通过严格的监管措施，可以减少投资风险，提高投资的可持续性。具体措施包括建立监督机制、定期评估和公开透明的监管报告，以确保监管的有效性和透明度。然而，如何确保这些监管措施在实际执行中的有效性和透明度，仍需进一步明确和细化。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 6.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何确保监管的有效性和透明度",
+          "[B质疑视角] 未具体说明如何确保监管的有效性和透明度，存在监管执行风险"
+        ],
+        "revised_text": "强化项目和资金监管是防范投资风险的关键。根据发改委的行动方案，具体措施包括建立监督机制、定期评估和公开透明的监管报告，以确保监管的有效性和透明度。这些措施将有助于防范投资过程中的风险，但具体实施细节和执行效果仍需进一步明确和监督。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 未具体说明支持措施如何实施，以及如何评估这些措施的有效性",
+          "[A支持视角] 未具体说明如何平衡支持困难企业与鼓励高效企业之间的关系",
+          "[B质疑视角] 未具体说明支持措施的具体实施方式",
+          "[B质疑视角] 未明确如何平衡支持困难企业与鼓励高效企业之间的关系"
+        ],
+        "revised_text": "部分企业经营困难需特别关注。发改委指出，部分企业经营困难是当前扩大民间投资过程中需要关注的风险之一，具体表现形式包括资金短缺、技术落后等。政府将通过提供融资支持、技术培训等措施，帮助这些企业克服困难，确保它们能够顺利参与和受益于国家项目。具体实施方式包括设立专项基金、开展定期培训和评估，以确保措施的有效性。同时，政府需要在支持困难企业和鼓励高效企业之间找到平衡，避免资源错配。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.625,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=5.5/10, S=0.625, band=pass",
+          "[A支持视角] 未具体说明如何建立和实施风险评估和透明保障措施",
+          "[B质疑视角] 未具体说明如何加强风险评估和保障措施",
+          "[B质疑视角] 未具体说明如何建立和实施这些机制"
+        ],
+        "revised_text": "部分领域存在风险隐患需审慎评估。发改委提到，部分领域存在风险隐患，这是扩大民间投资过程中必须注意的问题。具体措施包括加强重点项目融资和要素保障，以及优化投资环境。政府将通过建立风险评估机制和透明的保障措施，确保投资的安全性和可持续性。具体实施方式包括设立独立的风险评估机构、定期发布风险评估报告和公开透明的保障措施，以确保政策的有效执行。然而，这些措施的具体细节和执行方式仍需进一步明确，以确保政策的落地效果。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 聚类观点总结\n\n#### 共同主题：扩大民间投资，落实支持民营经济政策\n\n#### 主要论点\n\n1. **优化投资环境需整治市场准入和融资问题，提供具体措施**（ID: topic_regional_expert_1）\n   - **证据依据**：当前投资环境存在的主要问题包括市场准入限制、融资难和成本高。政府将通过深入开展全国统一大市场建设重点领域突出问题整治，简化市场准入程序、提供融资担保和建立透明的融资渠道，以降低投资成本，提高市场空间。\n   - **风险与限制**：该观点未具体说明新机制的内容和操作方式，存在概念偷换的风险。此外，如何确保这些项目对民营企业具有吸引力，以及如何解决民营企业在参与过程中可能遇到的资金、技术等障碍，也未详细阐述，存在政策执行风险。\n\n2. **提高要素配置效率需透明项目筛选和严格监管，确保有效执行**（ID: topic_economic_expert_1）\n   - **证据依据**：政府将通过优化用地、用能等要素的配置，确保这些要素跟着好项目走。具体措施包括制定透明的项目筛选标准和严格的监管机制，以确保地方政府在执行过程中保持公平和透明。\n   - **风险与限制**：该观点未具体说明如何实现用地、用能等要素跟着好项目走，以及如何确保这一过程的透明度和公平性。此外，虽然强调了地方政府的执行力度，但未提及如何监督地方政府的执行情况，存在政策执行风险。\n\n3. **支持经营困难企业需提供融资和技术培训，确保措施有效实施**（ID: topic_security_expert_2）\n   - **证据依据**：发改委指出，部分企业经营困难是当前扩大民间投资过程中需要关注的风险之一，具体表现形式包括资金短缺、技术落后等。政府将通过提供融资支持、技术培训等措施，帮助这些企业克服困难，确保它们能够顺利参与和受益于国家项目。\n   - **风险与限制**：该观点未具体说明这些困难的具体表现形式，以及政府将采取哪些具体措施来支持这些企业。此外，如何平衡支持困难企业与鼓励高效企业之间的关系，也未给出明确的论述，存在立场偏差。\n\n4. **政策落实和监管并重，确保监管有效透明**（ID: topic_regional_expert_2）\n   - **证据依据**：国家发改委正在制定具体行动方案，按程序报批后启动实施。同时，将运用改革办法和市场化举措，统筹好硬投资和软制度建设，强化项目和资金监管。具体措施包括建立监督机制、定期评估和公开透明的监管报告。\n   - **风险与限制**：具体的监管执行细节和评估标准尚需进一步明确，以降低监管执行风险。此外，如何确保这些监管措施在地方层面得到有效实施，也存在一定的挑战。\n\n#### 总结\n\n扩大民间投资的关键在于优化投资环境、提高要素配置效率、支持经营困难企业和确保政策落实与监管的有效透明。然而，这些措施在具体实施过程中仍面临诸多风险和限制，包括政策执行风险、透明度和公平性问题、以及如何平衡支持困难企业和高效企业之间的关系。因此，政府在制定和实施相关政策时，需要进一步明确具体措施和执行细节，以确保政策的有效性和可持续性。",
+        "tweets": [
+          {
+            "id": "PP-OP-092-E01",
+            "content_id": "PP-OP-092-E01",
+            "text": "（资料日期：2024-03-06）关于你提到的第二个问题，扩大有效投资的重要举措，《政府工作报告》和计划报告都有阐述，概括起来就是要扩大有效益的投资，关键点一个是“扩大”，一个是“有效益”。为此，我们将“提质”、“扩量”并举，突出做好三方面工作。除了刚才提到的超长期特别国债，今年中央预算内投资、新增地方政府专项债券规模都比去年有所增加，去年增发国债大部分也在今年使用，政府投资规模较去年明显增加。我们将统筹用好各类资金，更好发挥政府投资的引导与带动作用，比如，发挥投贷联动机制作用，引导金融机构加大融资支持力度；又如，在专项债的投向领域上，扩大可用作项目资本金的范围，进一步放大专项债带动效果。",
+            "article_id": "c451d088e3961b64",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-092-E02",
+            "content_id": "PP-OP-092-E02",
+            "text": "（资料日期：2024-03-06）民间投资占全部投资的比重在50%以上，发挥好民间投资的作用很重要、也很关键。我们将指导地方实施好政府和社会资本合作新机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。同时，持续向民间资本推介优质项目，用好全国融资信用服务平台，加强重点项目融资和要素保障。",
+            "article_id": "c451d088e3961b64",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-092-E03",
+            "content_id": "PP-OP-092-E03",
+            "text": "（资料日期：2024-03-06）重点是做到“三个更加”。投资方向要更加精准，加大对补短板、强弱项和培育新动能的支持力度；要素配置要更加高效，让用地、用能等要素跟着好项目走；投资环境要更加便利，深入开展全国统一大市场建设重点领域突出问题整治，深化投融资体制改革，优化营商环境，以更大的市场空间、更低的投资成本支撑更有效益的投资。",
+            "article_id": "c451d088e3961b64",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-092-E04",
+            "content_id": "PP-OP-092-E04",
+            "text": "（资料日期：2024-03-06）发改委在3月6日经济主题记者会上提到持续改善营商环境、扩大开放；同时指出全国统一大市场建设仍有突出问题，部分企业经营困难、部分领域存在风险隐患。",
+            "article_id": "c451d088e3961b64",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-092-E05",
+            "content_id": "PP-OP-092-E05",
+            "text": "（资料日期：2024-03-06）第三，从工作安排看，国家发改委正在会同有关方面，抓紧制定形成具体行动方案，按程序报批后启动实施。我们将运用改革办法和市场化举措，统筹好硬投资和软制度建设，一手抓好重点项目建设，强化项目和资金监管，一手推动配套政策出台实施，强化政策的跟踪落实，高质量推动这项重大举措落地见效。",
+            "article_id": "c451d088e3961b64",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "优化民间投资环境，确保政策落地见效",
+      "global_thesis": "扩大民间投资，关键在于优化投资环境、提高要素配置效率、支持经营困难企业和确保政策落实与监管的有效透明。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：民间投资的重要性",
+          "goal": "简要介绍民间投资在经济发展中的作用，引出政策落实的必要性。",
+          "key_points": [
+            "民间投资是推动经济增长的重要动力",
+            "政策支持对于激发民间投资活力至关重要"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "当前投资环境的问题",
+          "goal": "详细描述当前民间投资面临的市场准入和融资问题，为后续分析提供事实基础。",
+          "key_points": [
+            "市场准入限制影响民营企业参与",
+            "融资难和成本高是主要障碍"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "要素配置效率的提升",
+          "goal": "分析政府在提高用地、用能等要素配置效率方面的措施及其必要性。",
+          "key_points": [
+            "优化用地和用能配置",
+            "制定透明的项目筛选标准和严格的监管机制"
+          ],
+          "related_cluster_ids": [
+            "topic_economic_expert_1"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "支持经营困难企业的措施",
+          "goal": "探讨政府如何通过融资和技术培训等措施支持经营困难的民营企业，确保其能够顺利参与国家项目。",
+          "key_points": [
+            "提供融资支持",
+            "开展技术培训",
+            "平衡支持困难企业和高效企业之间的关系"
+          ],
+          "related_cluster_ids": [
+            "topic_security_expert_2"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "政策落实与监管的挑战",
+          "goal": "指出政策落实和监管过程中存在的风险和限制，强调透明度和公平性的重要性。",
+          "key_points": [
+            "政策执行风险",
+            "透明度和公平性问题",
+            "地方层面的监管挑战"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_1",
+            "topic_economic_expert_1",
+            "topic_security_expert_2",
+            "topic_regional_expert_2"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "展望与建议",
+          "goal": "提出具体建议，确保政策的有效性和可持续性，展望未来民间投资的发展前景。",
+          "key_points": [
+            "进一步明确具体措施和执行细节",
+            "建立监督机制和定期评估",
+            "公开透明的监管报告",
+            "持续优化投资环境"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_2"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 32997,
+    "completion_tokens": 9612,
+    "request_seconds": 2399.2594768162817,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 1617.112603542395
+}

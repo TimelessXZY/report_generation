@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-077",
+  "method": "Ours_v3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "7218c214a9c281fed8ee",
+  "permutation": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高对新型成瘾物质的识别和监测能力",
+          "reason": "直接回应了问题中关于新型成瘾物质伪装形式的监管需求。"
+        },
+        "specificity": {
+          "quote": "典型案例中提到笑气被包装成吸气球、奶油气弹",
+          "reason": "具体指出了新型成瘾物质的伪装形式，增加了主张的具体性。"
+        },
+        "reasoning": {
+          "quote": "这表明新型成瘾物质的伪装形式多样，增加了监管难度。监管机构需要提高对这些伪装形式的识别和监测能力",
+          "reason": "理由合理支持了结论，解释了为什么需要提高识别和监测能力。"
+        },
+        "grounding": {
+          "quote": "典型案例中提到笑气被包装成吸气球、奶油气弹",
+          "reason": "依据材料中的具体案例，支持了主张的可靠性。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "虽然指出了监管难度，但没有具体讨论实施中的限制或代价。"
+        },
+        "clarity": {
+          "quote": "提高对新型成瘾物质的识别和监测能力",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气被包装成吸气球、奶油气弹",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强跨部门协作，提高识别和打击效率",
+          "reason": "直接回应了问题中关于新型成瘾物质监管的需求。"
+        },
+        "specificity": {
+          "quote": "加强执法部门与市场监管、教育、卫生等部门的协作",
+          "reason": "具体指出了需要协作的部门，增加了主张的具体性。"
+        },
+        "reasoning": {
+          "quote": "这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。加强执法部门与市场监管、教育、卫生等部门的协作",
+          "reason": "理由合理支持了结论，解释了为什么需要跨部门协作。"
+        },
+        "grounding": {
+          "quote": "典型案例中提到笑气被包装成吸气球、奶油气弹",
+          "reason": "依据材料中的具体案例，支持了主张的可靠性。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "虽然指出了协作的必要性，但没有具体讨论实施中的限制或代价。"
+        },
+        "clarity": {
+          "quote": "加强跨部门协作，提高识别和打击效率",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气被包装成吸气球、奶油气弹",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立快速反应机制应对市场变化",
+          "reason": "直接回应了问题中关于新型成瘾物质市场变化的监管需求。"
+        },
+        "specificity": {
+          "quote": "典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气",
+          "reason": "具体指出了市场变化的案例，增加了主张的具体性。"
+        },
+        "reasoning": {
+          "quote": "说明市场上的新型成瘾物质变化迅速。建立快速反应机制，可以提高执法部门应对市场变化的能力",
+          "reason": "理由合理支持了结论，解释了为什么需要快速反应机制。"
+        },
+        "grounding": {
+          "quote": "典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气",
+          "reason": "依据材料中的具体案例，支持了主张的可靠性。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "虽然指出了市场变化的迅速性，但没有具体讨论实施中的限制或代价。"
+        },
+        "clarity": {
+          "quote": "建立快速反应机制应对市场变化",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "经济处罚应与销售规模和获利情况挂钩",
+          "reason": "直接回应了问题中关于新型成瘾物质非法供应的监管需求。"
+        },
+        "specificity": {
+          "quote": "被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元",
+          "reason": "具体指出了销售规模和获利情况，增加了主张的具体性。"
+        },
+        "reasoning": {
+          "quote": "经济处罚与销售规模和获利情况挂钩，可以增加对违法者的威慑，减少市场上的非法供应",
+          "reason": "理由合理支持了结论，解释了为什么需要挂钩经济处罚。"
+        },
+        "grounding": {
+          "quote": "被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元",
+          "reason": "依据材料中的具体案例，支持了主张的可靠性。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "虽然指出了经济处罚的必要性，但没有具体讨论实施中的限制或代价。"
+        },
+        "clarity": {
+          "quote": "经济处罚应与销售规模和获利情况挂钩",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高对新型成瘾物质的识别和监测能力\",\n          \"reason\": \"直接回应了问题中关于新型成瘾物质伪装形式的监管需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"典型案例中提到笑气被包装成吸气球、奶油气弹\",\n          \"reason\": \"具体指出了新型成瘾物质的伪装形式，增加了主张的具体性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明新型成瘾物质的伪装形式多样，增加了监管难度。监管机构需要提高对这些伪装形式的识别和监测能力\",\n          \"reason\": \"理由合理支持了结论，解释了为什么需要提高识别和监测能力。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中提到笑气被包装成吸气球、奶油气弹\",\n          \"reason\": \"依据材料中的具体案例，支持了主张的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"虽然指出了监管难度，但没有具体讨论实施中的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"提高对新型成瘾物质的识别和监测能力\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气被包装成吸气球、奶油气弹\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强跨部门协作，提高识别和打击效率\",\n          \"reason\": \"直接回应了问题中关于新型成瘾物质监管的需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"加强执法部门与市场监管、教育、卫生等部门的协作\",\n          \"reason\": \"具体指出了需要协作的部门，增加了主张的具体性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。加强执法部门与市场监管、教育、卫生等部门的协作\",\n          \"reason\": \"理由合理支持了结论，解释了为什么需要跨部门协作。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中提到笑气被包装成吸气球、奶油气弹\",\n          \"reason\": \"依据材料中的具体案例，支持了主张的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"虽然指出了协作的必要性，但没有具体讨论实施中的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强跨部门协作，提高识别和打击效率\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气被包装成吸气球、奶油气弹\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立快速反应机制应对市场变化\",\n          \"reason\": \"直接回应了问题中关于新型成瘾物质市场变化的监管需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气\",\n          \"reason\": \"具体指出了市场变化的案例，增加了主张的具体性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"说明市场上的新型成瘾物质变化迅速。建立快速反应机制，可以提高执法部门应对市场变化的能力\",\n          \"reason\": \"理由合理支持了结论，解释了为什么需要快速反应机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气\",\n          \"reason\": \"依据材料中的具体案例，支持了主张的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"虽然指出了市场变化的迅速性，但没有具体讨论实施中的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立快速反应机制应对市场变化\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"经济处罚应与销售规模和获利情况挂钩\",\n          \"reason\": \"直接回应了问题中关于新型成瘾物质非法供应的监管需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元\",\n          \"reason\": \"具体指出了销售规模和获利情况，增加了主张的具体性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"经济处罚与销售规模和获利情况挂钩，可以增加对违法者的威慑，减少市场上的非法供应\",\n          \"reason\": \"理由合理支持了结论，解释了为什么需要挂钩经济处罚。\"\n        },\n        \"grounding\": {\n          \"quote\": \"被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元\",\n          \"reason\": \"依据材料中的具体案例，支持了主张的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"虽然指出了经济处罚的必要性，但没有具体讨论实施中的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"经济处罚应与销售规模和获利情况挂钩\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2634,
+    "completion_tokens": 1699,
+    "request_seconds": 64.21938971336931,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-026",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "10de36e4205d2fdea02d",
+  "permutation": [
+    2,
+    3,
+    0,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购扩围显著降低药品成本",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "药品价格平均降幅53%",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "药品价格下降对药品质量、企业利润及长期供应稳定性的影响需要进一步观察和评估",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "根据医保局政策吹风会介绍，已开展的六批药品集采覆盖234种药品，药品价格平均降幅53%",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "药品价格下降对药品质量、企业利润及长期供应稳定性的影响需要进一步观察和评估",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "药品集中采购扩围显著降低药品成本",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "药品价格平均降幅53%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购促进医药行业技术改造和智能化生产",
+          "reason": "明确回答一个相关方面，存在少量偏题或没有充分适配情境。"
+        },
+        "specificity": {
+          "quote": "推动国家集中采购品种大规模、智能化生产线的建设，支持优势中选企业对现有生产线进行技术改造或建设新的生产线",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这一政策方向有助于医药行业长期健康发展，提高生产效率和产品质量，但实际成效还需依赖政策的执行力度和企业的配合程度",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "医保局提出，将推动国家集中采购品种大规模、智能化生产线的建设，支持优势中选企业对现有生产线进行技术改造或建设新的生产线，提升生产智能化和质量水平",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "实际成效还需依赖政策的执行力度和企业的配合程度",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "药品集中采购促进医药行业技术改造和智能化生产",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "推动国家集中采购品种大规模、智能化生产线的建设",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 2,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制度约束和路径依赖限制药品集中采购的全面实施",
+          "reason": "明确回答一个相关方面，存在少量偏题或没有充分适配情境。"
+        },
+        "specificity": {
+          "quote": "地方医保基金的预付机制存在差异，部分地区的预付比例低于30%，跨地区采购的行政成本问题也可能因地区间政策协调不足而难以在短期内完全解决",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "现有的制度约束和路径依赖可能限制这一过程的顺利进行",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "根据《2021年地方医保基金运行情况报告》，地方医保基金的预付机制存在差异，部分地区的预付比例低于30%",
+          "reason": "有若干无依据的确定性断言、夸大效果或不当事实推断，明显削弱可信度。"
+        },
+        "boundaries": {
+          "quote": "跨地区采购的行政成本问题也可能因地区间政策协调不足而难以在短期内完全解决",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "制度约束和路径依赖限制药品集中采购的全面实施",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "地方医保基金的预付机制存在差异，部分地区的预付比例低于30%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 2,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "医疗资源分配不均影响药品集中采购效果",
+          "reason": "明确回答一个相关方面，存在少量偏题或没有充分适配情境。"
+        },
+        "specificity": {
+          "quote": "经济欠发达地区的医疗机构设备落后、人员不足，难以准确评估药品需求",
+          "reason": "明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "医疗资源分配不均可能导致部分地区医疗机构的申报数据不准确，影响药品的合理分配和使用",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "根据《2021年全国卫生统计年鉴》，经济欠发达地区的医疗机构设备落后、人员不足，难以准确评估药品需求",
+          "reason": "有若干无依据的确定性断言、夸大效果或不当事实推断，明显削弱可信度。"
+        },
+        "boundaries": {
+          "quote": "不同地区医疗机构的适应能力存在差异",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "医疗资源分配不均影响药品集中采购效果",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "经济欠发达地区的医疗机构设备落后、人员不足，难以准确评估药品需求",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购扩围显著降低药品成本\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"药品价格平均降幅53%\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"药品价格下降对药品质量、企业利润及长期供应稳定性的影响需要进一步观察和评估\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据医保局政策吹风会介绍，已开展的六批药品集采覆盖234种药品，药品价格平均降幅53%\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"药品价格下降对药品质量、企业利润及长期供应稳定性的影响需要进一步观察和评估\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购扩围显著降低药品成本\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"药品价格平均降幅53%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购促进医药行业技术改造和智能化生产\",\n          \"reason\": \"明确回答一个相关方面，存在少量偏题或没有充分适配情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"推动国家集中采购品种大规模、智能化生产线的建设，支持优势中选企业对现有生产线进行技术改造或建设新的生产线\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这一政策方向有助于医药行业长期健康发展，提高生产效率和产品质量，但实际成效还需依赖政策的执行力度和企业的配合程度\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"医保局提出，将推动国家集中采购品种大规模、智能化生产线的建设，支持优势中选企业对现有生产线进行技术改造或建设新的生产线，提升生产智能化和质量水平\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"实际成效还需依赖政策的执行力度和企业的配合程度\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购促进医药行业技术改造和智能化生产\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"推动国家集中采购品种大规模、智能化生产线的建设\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 2,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制度约束和路径依赖限制药品集中采购的全面实施\",\n          \"reason\": \"明确回答一个相关方面，存在少量偏题或没有充分适配情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"地方医保基金的预付机制存在差异，部分地区的预付比例低于30%，跨地区采购的行政成本问题也可能因地区间政策协调不足而难以在短期内完全解决\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"现有的制度约束和路径依赖可能限制这一过程的顺利进行\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《2021年地方医保基金运行情况报告》，地方医保基金的预付机制存在差异，部分地区的预付比例低于30%\",\n          \"reason\": \"有若干无依据的确定性断言、夸大效果或不当事实推断，明显削弱可信度。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"跨地区采购的行政成本问题也可能因地区间政策协调不足而难以在短期内完全解决\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"制度约束和路径依赖限制药品集中采购的全面实施\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"地方医保基金的预付机制存在差异，部分地区的预付比例低于30%\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 2,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"医疗资源分配不均影响药品集中采购效果\",\n          \"reason\": \"明确回答一个相关方面，存在少量偏题或没有充分适配情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"经济欠发达地区的医疗机构设备落后、人员不足，难以准确评估药品需求\",\n          \"reason\": \"明确说明谁/什么对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"医疗资源分配不均可能导致部分地区医疗机构的申报数据不准确，影响药品的合理分配和使用\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《2021年全国卫生统计年鉴》，经济欠发达地区的医疗机构设备落后、人员不足，难以准确评估药品需求\",\n          \"reason\": \"有若干无依据的确定性断言、夸大效果或不当事实推断，明显削弱可信度。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"不同地区医疗机构的适应能力存在差异\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"医疗资源分配不均影响药品集中采购效果\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"经济欠发达地区的医疗机构设备落后、人员不足，难以准确评估药品需求\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2767,
+    "completion_tokens": 1911,
+    "request_seconds": 65.10399285983294,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

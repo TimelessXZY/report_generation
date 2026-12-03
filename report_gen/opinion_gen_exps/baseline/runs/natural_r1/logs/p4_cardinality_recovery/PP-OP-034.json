@@ -1,0 +1,18 @@
+{
+  "id": "PP-OP-034",
+  "method": "P4",
+  "run_id": "natural_r1",
+  "split": "dev",
+  "status": "failed",
+  "opinions": [],
+  "error": "ValueError: paragraph reviser must return exactly one opinion",
+  "cost": {
+    "calls": 19,
+    "prompt_tokens": 38359,
+    "completion_tokens": 10967,
+    "request_seconds": 895.892627636902,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 895.9109983863309
+}

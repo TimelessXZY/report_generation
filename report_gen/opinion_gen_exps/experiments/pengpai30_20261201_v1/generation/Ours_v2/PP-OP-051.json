@@ -1,0 +1,759 @@
+{
+  "id": "PP-OP-051",
+  "method": "Ours_v2",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "规范收费行为减少经济风险，需详细论证",
+      "reasoning": "教育部要求培训机构纳入全国监管平台，公开收费项目和标准，并全面使用合同示范文本。预收费不得超过5000元且须进入专用账户，鼓励先服务后收费。这些措施主要减少了家长的经济负担和预付费风险，如‘退费难’或‘卷钱跑路’等问题，但与直接降低安全风险的关联性较弱。因此，应将经济风险和安全风险分开讨论，以确保观点的逻辑严密性。具体如何减少经济风险需要进一步详细论证。",
+      "evidence_ids": [
+        "PP-OP-051-E04",
+        "PP-OP-051-E03"
+      ],
+      "role": "security_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    },
+    {
+      "claim": "宣传引导家长理性看待校外培训有助于减少变相培训",
+      "reasoning": "教育部要求各地通过小视频、公益广告等群众喜闻乐见的方式，宣传科学的人才观、成才观、教育观。通过倡议书、消费提醒、家访等多种方式，引导家长理性看待校外培训，不盲目跟风报班。这有助于从根本上减少变相学科培训的需求，使治理工作更加有效。",
+      "evidence_ids": [
+        "PP-OP-051-E05"
+      ],
+      "role": "regional_expert",
+      "stance": "supportive",
+      "confidence": 0.85
+    },
+    {
+      "claim": "强化培训机构安全自查与巡查，确保学生假期安全",
+      "reasoning": "根据教育部的通知，寒假前培训机构需至少开展1次安全自查自纠，并制定疏散逃生等应急预案。同时，教育部门联合消防、救援等部门加强日常管理，确保每2小时进行1次防火等安全巡查。这些措施可以有效防范培训机构的安全风险，为学生提供一个安全的学习环境，即使是在假期。",
+      "evidence_ids": [
+        "PP-OP-051-E03"
+      ],
+      "role": "security_expert",
+      "stance": "supportive",
+      "confidence": 0.85
+    },
+    {
+      "claim": "公开透明收费增强家长信任",
+      "reasoning": "通过要求培训机构公开收费项目和标准，并全面使用合同示范文本，家长可以更清楚地了解培训费用的合理性和透明度。这不仅减少了家长的经济压力，还增强了他们对合规培训机构的信任，从而更愿意选择其他更有意义的假期活动。",
+      "evidence_ids": [
+        "PP-OP-051-E04"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_security_expert_3",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "规范收费行为减少经济风险，需详细论证",
+        "explanation": "教育部要求培训机构纳入全国监管平台，公开收费项目和标准，并全面使用合同示范文本。预收费不得超过5000元且须进入专用账户，鼓励先服务后收费。这些措施主要减少了家长的经济负担和预付费风险，如‘退费难’或‘卷钱跑路’等问题，但与直接降低安全风险的关联性较弱。因此，应将经济风险和安全风险分开讨论，以确保观点的逻辑严密性。具体如何减少经济风险需要进一步详细论证。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-051-E04",
+            "article_id": "315b85f59b856e82",
+            "text": "（资料日期：2024-01-04）通知要求培训机构纳入全国监管平台，公开收费项目和标准，全面使用合同示范文本；预收费不得超过5000元且须进入本机构收费专用账户，鼓励先服务后收费。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-051-E03",
+            "article_id": "315b85f59b856e82",
+            "text": "（资料日期：2024-01-04）三、开展全面排查，严防安全风险。各地要把安全工作放在首要位置。寒假前，联合消防、救援等部门督促指导培训机构在寒假前至少开展1次安全自查自纠，制定完善疏散逃生等应急预案；加强日常管理，确保营业期间每2小时开展不少于1次的防火等安全巡查；对培训机构至少开展1次安全专项检查，对存在场地、设施、消防等安全隐患的机构，立即停业整改，坚决维护学生生命安全。常态化开展“爆雷”“冒烟”监测，发现风险苗头第一时间通报公安机关，坚决防范“退费难”“卷钱跑路”等问题。加大监督举报方式宣传力度，畅通举报渠道，用好校外培训社会监督员队伍，认真核查各类问题线索，并及时处理反馈。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "宣传引导家长理性看待校外培训有助于减少变相培训",
+        "explanation": "教育部要求各地通过小视频、公益广告等群众喜闻乐见的方式，宣传科学的人才观、成才观、教育观。通过倡议书、消费提醒、家访等多种方式，引导家长理性看待校外培训，不盲目跟风报班。这有助于从根本上减少变相学科培训的需求，使治理工作更加有效。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-051-E05",
+            "article_id": "315b85f59b856e82",
+            "text": "（资料日期：2024-01-04）六、做好宣传引导，营造良好假期氛围。各地要充分利用寒假契机，通过小视频、公益广告等群众喜闻乐见的方式，在全社会广泛宣传科学的人才观、成才观、教育观。通过倡议书、消费提醒、家访等多种方式，引导家长理性看待校外培训，不盲目跟风报班。充分利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，让学生亲近美好自然、体悟亲情温暖、传承中华优秀传统文化。鼓励学校、社区探索开展托管服务，努力为部分家长解决照看难题。探索做好科学教育“加法”，积极统筹动员一批科技馆、博物馆、研学基地、科技型企业等，面向广大家庭开展科教活动，为加强亲子互动交流和中小学生提升科学素养提供平台。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "强化培训机构安全自查与巡查，确保学生假期安全",
+        "explanation": "根据教育部的通知，寒假前培训机构需至少开展1次安全自查自纠，并制定疏散逃生等应急预案。同时，教育部门联合消防、救援等部门加强日常管理，确保每2小时进行1次防火等安全巡查。这些措施可以有效防范培训机构的安全风险，为学生提供一个安全的学习环境，即使是在假期。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-051-E03",
+            "article_id": "315b85f59b856e82",
+            "text": "（资料日期：2024-01-04）三、开展全面排查，严防安全风险。各地要把安全工作放在首要位置。寒假前，联合消防、救援等部门督促指导培训机构在寒假前至少开展1次安全自查自纠，制定完善疏散逃生等应急预案；加强日常管理，确保营业期间每2小时开展不少于1次的防火等安全巡查；对培训机构至少开展1次安全专项检查，对存在场地、设施、消防等安全隐患的机构，立即停业整改，坚决维护学生生命安全。常态化开展“爆雷”“冒烟”监测，发现风险苗头第一时间通报公安机关，坚决防范“退费难”“卷钱跑路”等问题。加大监督举报方式宣传力度，畅通举报渠道，用好校外培训社会监督员队伍，认真核查各类问题线索，并及时处理反馈。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      },
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "公开透明收费增强家长信任",
+        "explanation": "通过要求培训机构公开收费项目和标准，并全面使用合同示范文本，家长可以更清楚地了解培训费用的合理性和透明度。这不仅减少了家长的经济压力，还增强了他们对合规培训机构的信任，从而更愿意选择其他更有意义的假期活动。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-051-E04",
+            "article_id": "315b85f59b856e82",
+            "text": "（资料日期：2024-01-04）通知要求培训机构纳入全国监管平台，公开收费项目和标准，全面使用合同示范文本；预收费不得超过5000元且须进入本机构收费专用账户，鼓励先服务后收费。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点假设多部门联合治理能够有效打击变相学科培训，但未提供具体实施案例或数据支持，存在证据不足的问题。此外，观点中提到的“提高治理效率”和“确保治理效果”等结论缺乏具体的衡量标准，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点认为加强安全监管能够增强家长对合规培训机构的信任，但未说明家长信任度与选择其他假期活动之间的直接联系，存在逻辑跳跃。同时，观点中提到的“减少盲目报班的行为”缺乏具体证据支持，存在推论成分。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提出鼓励先服务后收费可以降低家长风险，但未考虑到培训机构可能因此面临资金流压力，导致服务质量下降或机构运营困难，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点将规范收费行为与降低家长经济和安全风险并列，但未具体解释这两者之间的关联性，存在逻辑不严密的问题。同时，观点中提到的“确保学生在合规培训机构中的安全”与前文提到的“降低家长经济和安全风险”之间缺乏直接的因果关系，存在概念偷换。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到多部门联合治理能有效打击变相学科培训，但未具体说明如何形成合力及提高治理效率的具体机制，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调加强安全监管的重要性，但未提供具体措施如何增强家长对合规培训机构的信任，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提到鼓励先服务后收费可以降低家长风险，但未说明这一措施在实际操作中的可行性和具体实施方式，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点将规范收费行为与降低安全风险结合，但收费规范主要解决的是经济风险，与直接降低安全风险的关联性不强，存在概念偷换。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "教育部要求教育部门会同文旅、体育、科技、市场监管、公安等部门制定工作方案，明确治理任务和责任。这种多部门合作可以形成合力，通过‘四不两直’方式，‘日查+夜查’‘联检+抽检’等形式，对违规培训多发的商务楼宇、居民小区等重点场所进行排查，严防严查隐匿在酒店、咖啡厅、居民楼等场所违规开展学科类培训。这些具体措施有助于提高治理效率，确保治理效果。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "在治理变相学科培训的同时，教育部要求联合消防、救援等部门确保培训机构的安全。寒假前至少开展1次安全自查自纠，并制定完善疏散逃生等应急预案。这些措施可以保障学生的生命安全，增强家长对合规培训机构的信任，从而减少盲目报班的行为。家长信任度的提升有助于他们更理性地选择其他假期活动。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "教育部鼓励培训机构先服务后收费，这一措施可以显著降低家长因预付费而面临的风险，如‘退费难’或‘卷钱跑路’等问题。然而，这一政策的实施需要确保培训机构的资金流稳定，避免因资金压力导致服务质量下降或机构运营困难。相关部门应加强对培训机构的财务监管，确保政策的顺利执行。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "教育部要求培训机构纳入全国监管平台，公开收费项目和标准，并全面使用合同示范文本。预收费不得超过5000元且须进入专用账户，鼓励先服务后收费。这些措施主要减少了家长的经济负担和预付费风险，如‘退费难’或‘卷钱跑路’等问题，但与直接降低安全风险的关联性较弱。因此，应将经济风险和安全风险分开讨论，以确保观点的逻辑严密性。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了多部门联合治理的必要性和具体措施，但未提供具体实施案例或成效数据来支持这些措施的有效性。此外，观点中提到的‘四不两直’方式、‘日查+夜查’‘联检+抽检’等形式虽然具体，但其实际操作性和执行效果需要进一步论证。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点认为加强安全监管可以减少家长盲目报班的行为，但未明确说明家长盲目报班的主要原因是否确实是安全问题。此外，观点中提到的‘增强家长对合规培训机构的信任’与‘减少盲目报班’之间的因果关系需要更充分的证据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提出先服务后收费的措施可以降低家长的风险，但同时也指出这可能带来培训机构的资金流问题。然而，观点中并未详细说明如何具体实施财务监管，以及这种监管是否能够有效避免培训机构因资金压力导致的服务质量下降或运营困难。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点指出规范收费行为主要减少的是经济风险而非安全风险，建议将两者分开讨论。然而，观点中并未明确区分经济风险和安全风险的具体影响，以及两者之间的相互作用。此外，观点中提到的‘与直接降低安全风险的关联性较弱’需要进一步的证据支持，以证明经济风险的管理确实不会直接影响到学生在培训机构中的安全。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点中的多部门联合治理措施具体且明确，但未提供具体实施成效的数据或案例，难以评估其实际效果。此外，观点中提到的‘四不两直’方式虽然有助于提高治理效率，但其具体操作流程和执行标准需要进一步明确，以确保政策的可操作性和公平性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了安全监管对减少盲目报班的间接作用，但缺乏直接证据表明安全措施的加强能够显著影响家长的报班决策。家长的决策可能更多受到培训效果、孩子兴趣等因素的影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提出先服务后收费的措施可以降低家长的风险，但同时也指出了政策执行中的潜在风险，如资金流不稳定可能导致服务质量下降。这需要进一步的财务监管措施来保障，但具体监管措施和执行标准未在材料中提及，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点指出规范收费行为主要减少的是经济风险，而非直接的安全风险，建议将经济风险和安全风险分开讨论。这一区分是合理的，但观点中未提供具体措施如何减少经济风险的详细论证，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "教育部要求教育部门会同文旅、体育、科技、市场监管、公安等部门制定工作方案，明确治理任务和责任。采取‘四不两直’方式，通过‘日查+夜查’‘联检+抽检’等形式，对违规培训多发的商务楼宇、居民小区等重点场所进行排查，严防严查隐匿在酒店、咖啡厅、居民楼等场所违规开展学科类培训。这些措施有助于提高治理效率，但具体实施成效需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "在治理变相学科培训的同时，教育部要求联合消防、救援等部门确保培训机构的安全。寒假前至少开展1次安全自查自纠，并制定完善疏散逃生等应急预案。这些措施可以保障学生的生命安全，但家长盲目报班的主要原因可能更多是培训效果和孩子兴趣，而非安全问题。因此，增强家长对合规培训机构的信任是否能显著减少盲目报班行为需要进一步论证。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "教育部鼓励培训机构先服务后收费，这一措施可以显著降低家长因预付费而面临的风险，如‘退费难’或‘卷钱跑路’等问题。然而，这一政策的实施需要确保培训机构的资金流稳定，避免因资金压力导致服务质量下降或机构运营困难。具体财务监管措施和执行标准需要进一步明确，以确保政策的顺利执行。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "教育部要求培训机构纳入全国监管平台，公开收费项目和标准，并全面使用合同示范文本。预收费不得超过5000元且须进入专用账户，鼓励先服务后收费。这些措施主要减少了家长的经济负担和预付费风险，如‘退费难’或‘卷钱跑路’等问题，但与直接降低安全风险的关联性较弱。因此，应将经济风险和安全风险分开讨论，以确保观点的逻辑严密性。具体如何减少经济风险需要进一步详细论证。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.6125,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.5/10, S=0.613, band=pass",
+          "[A支持视角] 观点中提到的治理措施虽然具体，但缺乏具体实施案例或成效数据来支持其有效性。",
+          "[A支持视角] 观点中提到的‘四不两直’方式、‘日查+夜查’‘联检+抽检’等形式虽然有助于提高治理效率，但其具体操作流程和执行标准需要进一步明确。",
+          "[B质疑视角] 未提供具体实施案例或数据支持",
+          "[B质疑视角] 未具体说明如何形成合力及提高治理效率的具体机制",
+          "[B质疑视角] 实际操作性和执行效果需要进一步论证"
+        ],
+        "revised_text": "教育部要求教育部门会同文旅、体育、科技、市场监管、公安等部门制定工作方案，明确治理任务和责任。采取‘四不两直’方式，通过‘日查+夜查’‘联检+抽检’等形式，对违规培训多发的商务楼宇、居民小区等重点场所进行排查，严防严查隐匿在酒店、咖啡厅、居民楼等场所违规开展学科类培训。这些措施有助于提高治理效率，但具体实施成效需要进一步的数据和案例支持。同时，需要明确各部门之间的协作机制和具体操作流程，以确保政策的可操作性和公平性。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": false,
+        "score": 0.375,
+        "issues": [
+          "[零和汇总] Sa=3.8/10, Sb=3.8/10, S=0.375, band=reject",
+          "[A支持视角] 观点中提到的‘减少盲目报班的行为’缺乏具体证据支持，存在推论成分。",
+          "[A支持视角] 观点未明确说明家长盲目报班的主要原因是否确实是安全问题，存在证据不足。",
+          "[B质疑视角] 观点中提到的‘减少盲目报班的行为’缺乏具体证据支持，存在推论成分。",
+          "[B质疑视角] 观点未明确说明家长盲目报班的主要原因是否确实是安全问题。",
+          "[B质疑视角] 观点中‘增强家长对合规培训机构的信任’与‘减少盲目报班’之间的因果关系需要更充分的证据支持。"
+        ],
+        "revised_text": "在治理变相学科培训的同时，教育部要求联合消防、救援等部门确保培训机构的安全。寒假前至少开展1次安全自查自纠，并制定完善疏散逃生等应急预案。这些措施可以保障学生的生命安全，但家长盲目报班的主要原因可能更多是培训效果和孩子兴趣，而非安全问题。因此，增强家长对合规培训机构的信任可能对减少盲目报班行为有一定帮助，但具体效果需要进一步研究和论证。",
+        "band": "reject",
+        "judge_a_support": 3.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未提供具体实施案例或数据支持，存在证据不足的问题",
+          "[B质疑视角] 未说明家长信任度与选择其他假期活动之间的直接联系，存在逻辑跳跃"
+        ],
+        "revised_text": "教育部要求各地通过小视频、公益广告等群众喜闻乐见的方式，宣传科学的人才观、成才观、教育观。通过倡议书、消费提醒、家访等多种方式，引导家长理性看待校外培训，不盲目跟风报班。这有助于减少家长对变相学科培训的需求，但具体效果还需进一步观察和评估。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未考虑到培训机构可能因此面临资金流压力，导致服务质量下降或机构运营困难"
+        ],
+        "revised_text": "教育部要求培训机构纳入全国监管平台，公开收费项目和标准，预收费不得超过5000元且须进入专用账户。这些措施有助于减少家长因高额培训费用而产生的经济负担，使他们有更多资金用于孩子参与其他有意义的假期活动。然而，这些措施也可能对培训机构的资金流造成压力，需要进一步关注其对服务质量的影响。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[B质疑视角] 未明确说明家长信任度与选择其他假期活动之间的直接联系"
+        ],
+        "revised_text": "通过要求培训机构公开收费项目和标准，并全面使用合同示范文本，家长可以更清楚地了解培训费用的合理性和透明度。这不仅减少了家长的经济压力，还增强了他们对合规培训机构的信任，有助于家长更理性地选择假期活动。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 具体财务监管措施和执行标准未在材料中详细提及",
+          "[B质疑视角] 未详细说明具体财务监管措施和执行标准",
+          "[B质疑视角] 未充分论证先服务后收费在实际操作中的可行性和具体实施方式"
+        ],
+        "revised_text": "教育部鼓励培训机构先服务后收费，这一措施可以显著降低家长因预付费而面临的风险，如‘退费难’或‘卷钱跑路’等问题。然而，这一政策的实施需要确保培训机构的资金流稳定，避免因资金压力导致服务质量下降或机构运营困难。具体财务监管措施和执行标准需要进一步明确，以确保政策的顺利执行。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未说明家长信任度与选择其他假期活动之间的直接联系",
+          "[B质疑视角] 未提供具体实施案例或数据支持"
+        ],
+        "revised_text": "根据教育部的通知，寒假前培训机构需至少开展1次安全自查自纠，并制定疏散逃生等应急预案。同时，教育部门联合消防、救援等部门加强日常管理，确保每2小时进行1次防火等安全巡查。这些措施可以有效防范培训机构的安全风险，为学生提供一个安全的学习环境，即使是在假期。然而，这些措施是否能直接提升家长对合规培训机构的信任，以及家长是否会因此减少盲目报班的行为，仍需进一步的证据支持。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未说明家长信任度与选择其他假期活动之间的直接联系",
+          "[B质疑视角] 减少盲目报班的行为缺乏具体证据支持"
+        ],
+        "revised_text": "教育部要求加大监督举报方式的宣传力度，畅通举报渠道，并用好校外培训社会监督员队伍。这可以确保家长和学生在发现违规培训行为时能够及时举报，相关部门能够迅速核查并处理问题，从而减少学生在不合规培训机构中的安全风险。虽然这可能增强家长对合规培训机构的信任，但具体如何影响家长选择其他假期活动仍需进一步研究。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 观点中提到的‘与直接降低安全风险的关联性较弱’需要进一步的证据支持，以证明经济风险的管理确实不会直接影响到学生在培训机构中的安全。",
+          "[B质疑视角] 观点中提到的‘与直接降低安全风险的关联性较弱’需要进一步的证据支持，以证明经济风险的管理确实不会直接影响到学生在培训机构中的安全。",
+          "[B质疑视角] 观点中未提供具体措施如何减少经济风险的详细论证，存在逻辑跳跃。"
+        ],
+        "revised_text": "教育部要求培训机构纳入全国监管平台，公开收费项目和标准，并全面使用合同示范文本。预收费不得超过5000元且须进入专用账户，鼓励先服务后收费。这些措施主要减少了家长的经济负担和预付费风险，如‘退费难’或‘卷钱跑路’等问题。然而，这些措施与直接降低学生在培训机构中的安全风险的关联性较弱，建议将经济风险和安全风险分开讨论，以确保观点的逻辑严密性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 治理寒假变相学科培训，让孩子获得更有意义的假期\n\n#### 共同主题：寒假期间的学科培训治理与学生假期活动选择\n\n#### 主要论点\n\n1. **规范收费行为减少经济风险**（材料ID: security_expert）\n   教育部要求培训机构纳入全国监管平台，公开收费项目和标准，并全面使用合同示范文本。预收费不得超过5000元且须进入专用账户，鼓励先服务后收费。这些措施主要减少了家长的经济负担和预付费风险，如“退费难”或“卷钱跑路”等问题。然而，这些措施与直接降低学生在培训机构中的安全风险的关联性较弱，建议将经济风险和安全风险分开讨论，以确保观点的逻辑严密性。\n\n2. **宣传引导家长理性看待校外培训**（材料ID: regional_expert）\n   教育部要求各地通过小视频、公益广告等群众喜闻乐见的方式，宣传科学的人才观、成才观、教育观。通过倡议书、消费提醒、家访等多种方式，引导家长理性看待校外培训，不盲目跟风报班。这有助于减少家长对变相学科培训的需求，但具体效果还需进一步观察和评估。\n\n3. **强化培训机构安全自查与巡查**（材料ID: security_expert）\n   根据教育部的通知，寒假前培训机构需至少开展1次安全自查自纠，并制定疏散逃生等应急预案。同时，教育部门联合消防、救援等部门加强日常管理，确保每2小时进行1次防火等安全巡查。这些措施可以有效防范培训机构的安全风险，为学生提供一个安全的学习环境，即使是在假期。然而，这些措施是否能直接提升家长对合规培训机构的信任，以及家长是否会因此减少盲目报班的行为，仍需进一步的证据支持。\n\n4. **公开透明收费增强家长信任**（材料ID: economic_expert）\n   通过要求培训机构公开收费项目和标准，并全面使用合同示范文本，家长可以更清楚地了解培训费用的合理性和透明度。这不仅减少了家长的经济压力，还增强了他们对合规培训机构的信任，有助于家长更理性地选择假期活动。然而，培训机构可能因此面临资金流压力，导致服务质量下降或机构运营困难，存在政策执行风险。\n\n#### 风险与限制\n\n- **经济风险与安全风险的区分**：规范收费行为主要解决的是家长的经济负担和预付费风险，而安全自查与巡查则侧重于学生在培训机构中的安全问题。两者虽然都是治理的重要方面，但应分开讨论，以避免概念混淆。\n- **宣传效果的不确定性**：尽管教育部通过多种方式宣传科学的教育观，但家长对这些宣传的接受程度和实际效果仍需进一步观察和评估。\n- **安全措施的间接影响**：强化培训机构的安全自查与巡查可以有效降低安全风险，但其对家长信任度和选择行为的直接影响尚需更多证据支持。\n- **政策执行的挑战**：鼓励先服务后收费虽然可以降低家长的风险，但可能对培训机构的资金流造成压力，进而影响服务质量或机构运营，需要在政策设计中充分考虑这一风险。",
+        "tweets": [
+          {
+            "id": "PP-OP-051-E01",
+            "content_id": "PP-OP-051-E01",
+            "text": "（资料日期：2024-01-04）教育部在寒假通知中说明，仍存在无证无照经营等培训违法违规行为，要求教育部门会同文旅、体育、科技、市场监管、公安等部门制定工作方案，明确治理任务和责任。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-051-E02",
+            "content_id": "PP-OP-051-E02",
+            "text": "（资料日期：2024-01-04）二、加强监督执法，严查违规培训。各地要健全校外培训执法体系，严格规范公正文明开展执法。采取“四不两直”方式，通过“日查+夜查”“联检+抽检”等形式，对违规培训多发的商务楼宇、居民小区等重点场所进行排查，严防严查隐匿在酒店、咖啡厅、居民楼等场所违规开展学科类培训。强化对重点机构和人员的管理，用好网格化综合治理体系，严厉打击以“家政服务”“众筹私教”“游学研学”“冬令营”等名义进行变相违规培训。各省级教育行政部门要联合工业和信息化、网信等部门，对线上培训主体和重点网站平台开展全时段深度巡查，严防线上违规培训和广告宣传等问题。加大对违法违规案例的曝光惩戒力度，做到发现一起、查处一起、通报一起，形成有力震慑。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-051-E03",
+            "content_id": "PP-OP-051-E03",
+            "text": "（资料日期：2024-01-04）三、开展全面排查，严防安全风险。各地要把安全工作放在首要位置。寒假前，联合消防、救援等部门督促指导培训机构在寒假前至少开展1次安全自查自纠，制定完善疏散逃生等应急预案；加强日常管理，确保营业期间每2小时开展不少于1次的防火等安全巡查；对培训机构至少开展1次安全专项检查，对存在场地、设施、消防等安全隐患的机构，立即停业整改，坚决维护学生生命安全。常态化开展“爆雷”“冒烟”监测，发现风险苗头第一时间通报公安机关，坚决防范“退费难”“卷钱跑路”等问题。加大监督举报方式宣传力度，畅通举报渠道，用好校外培训社会监督员队伍，认真核查各类问题线索，并及时处理反馈。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-051-E04",
+            "content_id": "PP-OP-051-E04",
+            "text": "（资料日期：2024-01-04）通知要求培训机构纳入全国监管平台，公开收费项目和标准，全面使用合同示范文本；预收费不得超过5000元且须进入本机构收费专用账户，鼓励先服务后收费。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-051-E05",
+            "content_id": "PP-OP-051-E05",
+            "text": "（资料日期：2024-01-04）六、做好宣传引导，营造良好假期氛围。各地要充分利用寒假契机，通过小视频、公益广告等群众喜闻乐见的方式，在全社会广泛宣传科学的人才观、成才观、教育观。通过倡议书、消费提醒、家访等多种方式，引导家长理性看待校外培训，不盲目跟风报班。充分利用春节这一传统佳节，组织开展丰富多彩的体育锻炼、社会实践、文化传承活动，让学生亲近美好自然、体悟亲情温暖、传承中华优秀传统文化。鼓励学校、社区探索开展托管服务，努力为部分家长解决照看难题。探索做好科学教育“加法”，积极统筹动员一批科技馆、博物馆、研学基地、科技型企业等，面向广大家庭开展科教活动，为加强亲子互动交流和中小学生提升科学素养提供平台。",
+            "article_id": "315b85f59b856e82",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "寒假培训治理：让孩子拥有更有意义的假期",
+      "global_thesis": "通过规范收费、强化安全、理性宣传等措施，治理寒假变相学科培训，让孩子获得更有意义的假期。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景介绍",
+          "goal": "简要介绍寒假期间学科培训的现状和治理的必要性。",
+          "key_points": [
+            "寒假期间学科培训的普遍现象",
+            "变相学科培训带来的问题"
+          ],
+          "related_cluster_ids": [
+            "cluster_0"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "规范收费行为",
+          "goal": "详细说明教育部关于培训机构收费行为的规范措施及其对家长经济负担的减轻。",
+          "key_points": [
+            "培训机构纳入全国监管平台",
+            "公开收费项目和标准",
+            "预收费不得超过5000元且须进入专用账户",
+            "鼓励先服务后收费"
+          ],
+          "related_cluster_ids": [
+            "cluster_1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "强化安全措施",
+          "goal": "阐述培训机构在寒假前的安全自查与巡查措施，及其对学生安全的保障作用。",
+          "key_points": [
+            "培训机构需至少开展1次安全自查自纠",
+            "制定疏散逃生等应急预案",
+            "教育部门联合消防、救援等部门加强日常管理",
+            "每2小时进行1次防火等安全巡查"
+          ],
+          "related_cluster_ids": [
+            "cluster_3"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "宣传引导家长",
+          "goal": "分析教育部通过多种方式宣传科学教育观的措施，及其对家长理性选择的影响。",
+          "key_points": [
+            "通过小视频、公益广告等方式宣传科学教育观",
+            "通过倡议书、消费提醒、家访等方式引导家长理性看待校外培训",
+            "宣传效果的不确定性"
+          ],
+          "related_cluster_ids": [
+            "cluster_2"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "问题与挑战",
+          "goal": "讨论治理措施在实施过程中可能遇到的问题和挑战，包括经济风险、安全措施的间接影响和政策执行的难度。",
+          "key_points": [
+            "经济风险与安全风险的区分",
+            "安全措施对家长信任度的间接影响",
+            "政策执行的挑战"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "路径与展望",
+          "goal": "提出进一步的治理路径和建议，展望未来孩子假期的积极变化。",
+          "key_points": [
+            "加强监管平台的建设和使用",
+            "持续开展家长教育和宣传",
+            "建立培训机构服务质量评估机制",
+            "鼓励多元化的假期活动"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 37225,
+    "completion_tokens": 8131,
+    "request_seconds": 4013.1779756927863,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 2248.5415787482634
+}

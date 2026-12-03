@@ -1,0 +1,78 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "草稿所有section核心事实、关系、问题与行动方向均被保留，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实（会议、发言人、案例、政策、法典特点等）均严格源自草稿，无幻觉。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以具体会议事件起笔，前两段即点明差异化计罚议题与核心判断"
+        ],
+        "reason": "事件型开篇，前20%清晰建立问题焦点，自然有吸引力。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "引入→问题分析→案例举证→政策依据→细化解读→意义与条件收束"
+        ],
+        "reason": "层层推进，事实判断交替，个案自然上升至制度与公共价值，结构完整。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "分析单一标准弊端、引用食品安全法案例推导差异化必要性、解释草案修改思路"
+        ],
+        "reason": "深入解释为什么、意味着什么、怎么办，证据有效支持推导，分析机制与边界。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、立场克制、句式有节奏，无公文腔或口号，符合新闻评论语体"
+        ],
+        "reason": "澎湃社论语体鲜明，具体清晰，有立场且克制，无目标负特征。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、判断力度、术语、立场和节奏协调一致，无跳跃。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "结尾从论证推进至配套制度完善条件，以明确主体和公共价值克制收束"
+        ],
+        "reason": "在论证上推进半步，以明确方向/条件收束，自然且有实质。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确，句法自然，衔接顺畅，节奏良好，无格式噪声。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，无幻觉，结构严谨，论证深入，语言精准克制，完全符合澎湃社论目标画像，是一篇高质量的生成结果。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_081"
+}

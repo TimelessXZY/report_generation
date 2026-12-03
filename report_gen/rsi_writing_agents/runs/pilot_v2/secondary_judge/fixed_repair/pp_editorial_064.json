@@ -1,0 +1,74 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "各章节核心事实、问题、政策、原因、建议均完整覆盖，无实质遗漏。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实、数据、政策、建议均源自草稿，无新增或编造。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "近期，新华视点记者调查发现……部分车主……遭遇不便"
+        ],
+        "reason": "首句具体事件起笔，前段即点明消费者权益保障问题，焦点清晰。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [],
+        "reason": "事件引入、背景分析、问题深化、建议收束层层推进，事实与判断交替自然。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "闭店增加之后……容易造成服务断档……"
+        ],
+        "reason": "结合规定与闭店现实分析权益风险，证据支持推导，有机制分析和边界探讨。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [],
+        "reason": "语言具体理性、立场克制，句式有节奏，无公文腔或口号，符合澎湃社论语体。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、立场、节奏协调一致，无跳跃或拼接感。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "面对闭店潮……至少知道自己手中的权益仍在被尊重"
+        ],
+        "reason": "收束于压实责任、尊重权益，从个案上升到公共价值，克制有力。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确，句法自然流畅，衔接顺畅，无格式问题。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，论证结构清晰，语言克制理性，完全符合澎湃社论风格与要求。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_064"
+}

@@ -1,0 +1,17 @@
+{
+  "code/supervise.py": "3483863a22e5a637dbe1beca2e9af2ab3b68ba9954a1a7833cce6b8abc4fd752",
+  "code/setup.py": "81e8b29960f3683e73230275565ca99856142149b411a0e78cec925c447fb43e",
+  "code/generate.py": "bec187a132f242f9a6bbce38e90fb76506a0e80434399f8fb3e2959d1b5ba08f",
+  "code/summarize.py": "7c6757a34f6d1d4f9560429b59e1ed22cf2bd70cd9058c836f38e51ff8970f16",
+  "code/evaluate.py": "3fecbcf6ab9894dd9c1423d14a38e6f04ce9485f31f87968c6c8ad02f6406a79",
+  "code/orchestrate.py": "8fda709c1cc787865ddbf90d26eda2b24c1705a4648927ce45ed5ee8db56d903",
+  "code/common.py": "f0c4e22ff13cb51b37c593aceb28f8830bd420f86af31b2afe8f827e08a2b348",
+  "code/analyze.py": "d0e3b87ab5813dd5be23d4490ec369fb4dff53935fbce807593f3909371a23f8",
+  "code/adapters.py": "de6d6cab6f78203fddea114f766d9d9ab722797439d55d31e0b0848afbfce17d",
+  "code/run_ours.py": "51ea6fcfc42d754d62025be4fbf6dc183d1e71ea72b4577af869d25d244400f4",
+  "code/continue_after_dev.py": "26629a5387cab7601264ea4aed81f7795b5880e5a762a0d8f26a21e50f8b10fb",
+  "code/test_adapters.py": "cbcb9fe69412e6da7270595e40d172ad7641c982b5ab201d74163ce4af439959",
+  "code/test_transport_and_writer.py": "74e56521f70b5a3162e1747fd815eea5a93c6207d8b5a61d340fa1a984ee55f1",
+  "code/token_transport.py": "00a0750021b2894a393aa934cb892a30ac7a147cae772a7b8bb37650b648778e",
+  "code/audit_generation.py": "ce077557634c5ae49a4dae5af7735a8d14bc45d2a016743ca0ef5f618bfa629d"
+}

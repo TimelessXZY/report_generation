@@ -1,0 +1,686 @@
+{
+  "id": "PP-OP-085",
+  "method": "Ours_native",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "历史路径依赖影响监督效果",
+      "reasoning": "尽管最高检2024年1—11月收集了大量线索并筛选出重点案件，但截至年底仅有21件办结，另有2件取得重要实质进展。这表明历史路径依赖和旧有制度的惯性对监督效果产生了显著影响，需要更长时间和更深层次的改革。具体而言，改革可能需要5-10年的时间框架，重点在于逐步完善法律法规、优化绩效考核体系和提高执法人员的职业素养。未来需要更多具体案例和数据分析来支持这一时间框架的合理性。[PP-OP-085-E01]",
+      "evidence_ids": [
+        "PP-OP-085-E01"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.7,
+      "stance": "cautious"
+    },
+    {
+      "claim": "不当查扣冻财产对企业财务和运营影响重大",
+      "reasoning": "最高检通报称，2024年1—11月对涉企刑事案件监督撤案400余件，其中湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。这表明不当查扣冻财产对企业财务和运营造成了显著的负面影响。这些不当行为背后的制度原因包括缺乏明确的法律依据、执法过程中的随意性和利益驱动。未来需要更多案例或数据来支持这一普遍性结论，并详细说明执法过程中的随意性和利益驱动的具体表现和影响。[PP-OP-085-E04]",
+      "evidence_ids": [
+        "PP-OP-085-E02"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.8,
+      "stance": "critical"
+    },
+    {
+      "claim": "优化企业营商环境需减少不当刑事插手",
+      "reasoning": "最高检提出2025年整治重点包括以刑事手段插手民事纠纷，这表明不当刑事插手已成为企业营商环境中的一个严重问题。不当刑事插手的具体表现形式包括滥用刑事手段解决经济纠纷、不当查封企业财产等。这些行为不仅损害了企业的合法权益，还可能导致投资信心下降和经济增长放缓。虽然这些推论尚未通过具体数据或研究量化，但最高检将此作为整治重点，是因为这些行为严重影响了企业的正常运营和发展。未来需要更多具体数据和研究来验证这些推论。[PP-OP-085-E04]",
+      "evidence_ids": [
+        "PP-OP-085-E03"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.75,
+      "stance": "supportive"
+    },
+    {
+      "claim": "治理趋利性执法需重视制度路径依赖",
+      "reasoning": "最高检2024年1—11月收集的1500余条趋利性执法司法线索和筛选的31件重点案件，反映出当前执法司法体系中存在路径依赖问题。具体改革方向包括完善绩效考核体系，减少经济利益对执法行为的影响，以及加强执法人员的培训和教育。未来需要更多具体案例和数据来进一步验证这些推论。[PP-OP-085-E01]",
+      "evidence_ids": [
+        "PP-OP-085-E01"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.55,
+      "stance": "supportive"
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "历史路径依赖影响监督效果",
+        "explanation": "尽管最高检2024年1—11月收集了大量线索并筛选出重点案件，但截至年底仅有21件办结，另有2件取得重要实质进展。这表明历史路径依赖和旧有制度的惯性对监督效果产生了显著影响，需要更长时间和更深层次的改革。具体而言，改革可能需要5-10年的时间框架，重点在于逐步完善法律法规、优化绩效考核体系和提高执法人员的职业素养。未来需要更多具体案例和数据分析来支持这一时间框架的合理性。[PP-OP-085-E01]",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-085-E01",
+            "article_id": "399df086a4c2dda5",
+            "text": "（资料日期：2025-02-13）最高检2月13日访谈介绍：2024年1—11月，收集1500余条趋利性执法司法线索，筛选31件重点案件分批交办；截至2024年底，21件办结，另有2件取得重要实质进展。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "不当查扣冻财产对企业财务和运营影响重大",
+        "explanation": "最高检通报称，2024年1—11月对涉企刑事案件监督撤案400余件，其中湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。这表明不当查扣冻财产对企业财务和运营造成了显著的负面影响。这些不当行为背后的制度原因包括缺乏明确的法律依据、执法过程中的随意性和利益驱动。未来需要更多案例或数据来支持这一普遍性结论，并详细说明执法过程中的随意性和利益驱动的具体表现和影响。[PP-OP-085-E04]",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-085-E02",
+            "article_id": "399df086a4c2dda5",
+            "text": "（资料日期：2025-02-13）通报称同期对涉企刑事案件监督撤案400余件；湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。",
+            "score": 1.0
+          }
+        ],
+        "stance": "critical",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "优化企业营商环境需减少不当刑事插手",
+        "explanation": "最高检提出2025年整治重点包括以刑事手段插手民事纠纷，这表明不当刑事插手已成为企业营商环境中的一个严重问题。不当刑事插手的具体表现形式包括滥用刑事手段解决经济纠纷、不当查封企业财产等。这些行为不仅损害了企业的合法权益，还可能导致投资信心下降和经济增长放缓。虽然这些推论尚未通过具体数据或研究量化，但最高检将此作为整治重点，是因为这些行为严重影响了企业的正常运营和发展。未来需要更多具体数据和研究来验证这些推论。[PP-OP-085-E04]",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-085-E03",
+            "article_id": "399df086a4c2dda5",
+            "text": "（资料日期：2025-02-13）最高检提出2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产、违法异地执法、趋利性执法及涉企挂案。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "治理趋利性执法需重视制度路径依赖",
+        "explanation": "最高检2024年1—11月收集的1500余条趋利性执法司法线索和筛选的31件重点案件，反映出当前执法司法体系中存在路径依赖问题。具体改革方向包括完善绩效考核体系，减少经济利益对执法行为的影响，以及加强执法人员的培训和教育。未来需要更多具体案例和数据来进一步验证这些推论。[PP-OP-085-E01]",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-085-E01",
+            "article_id": "399df086a4c2dda5",
+            "text": "（资料日期：2025-02-13）最高检2月13日访谈介绍：2024年1—11月，收集1500余条趋利性执法司法线索，筛选31件重点案件分批交办；截至2024年底，21件办结，另有2件取得重要实质进展。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.55
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了制度路径依赖的问题，但未具体说明旧有制度的哪些方面导致了趋利性执法司法，也未提供改革的具体方向或措施。这可能导致理解上的模糊，难以针对性地提出解决方案。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点中提到的机制建设对于强化监督的重要性是合理的，但缺乏对现有机制为何未能有效遏制趋利性执法的具体分析。此外，机制建设的具体内容和实施步骤也未详细说明，可能影响政策的实际执行效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：虽然指出了历史路径依赖对监督效果的影响，但仅以最高检2024年的数据作为支撑，未能全面展示这一问题的普遍性和长期性。同时，观点中提到的‘更长时间和更深层次的改革’具体指什么，缺乏进一步的阐述。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：观点强调减少不当刑事插手对于优化企业营商环境的重要性，但未探讨为何最高检将此作为2025年的整治重点，以及不当刑事插手的具体表现形式和影响机制。这可能使得观点的说服力不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：健全跨部门协作机制确实有助于提升执法监督效率，但观点未考虑跨部门协作可能面临的障碍，如部门间利益冲突、信息不对称等，也未提出相应的解决策略。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：观点通过具体案例说明了不当查扣冻财产对企业的影响，但未进一步分析这些不当行为背后的制度原因或执法者动机，这可能限制了对问题根源的理解和解决策略的制定。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：解释中提到的'旧有制度的惯性和执法习惯'作为路径依赖问题的根源，虽然合理，但缺乏具体证据支持这一结论。材料[PP-OP-085-E01]仅提供了线索数量和案件办结情况，并未详细说明这些现象背后的具体原因。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：解释中提到的'历史路径依赖和旧有制度的惯性对监督效果产生了显著影响'，虽然与材料[PP-OP-085-E01]中的数据有一定关联，但未能明确证明路径依赖是导致监督效果不佳的主要原因。此外，'需要更长时间和更深层次的改革'这一推论缺乏具体的时间框架和改革方向。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：虽然材料[PP-OP-085-E03]提到最高检2025年的整治重点，但并未提供具体数据或案例证明不当刑事插手已成为企业营商环境中的一个严重问题。这一观点可能需要更多实证支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：材料[PP-OP-085-E04]提到健全机制的计划，但未提供具体证据证明这些机制能够有效减少对企业正常运营的干扰。这一观点虽然合理，但缺乏实证支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检2024年1—11月收集的1500余条趋利性执法司法线索和筛选的31件重点案件，反映出当前执法司法体系中存在严重的路径依赖问题。这些问题的根源在于旧有制度中的绩效考核机制、利益驱动和执法习惯。具体改革方向包括完善绩效考核体系，减少经济利益对执法行为的影响，以及加强执法人员的培训和教育。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检提出2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产等，并计划健全线索管理、重点案件交办督办、跨部门协作等机制。现有机制未能有效遏制趋利性执法的原因在于信息共享不足、部门间协调不畅和监督力度不够。具体措施包括建立统一的线索管理平台、明确跨部门协作的职责分工和加强监督机构的独立性和权威性。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "尽管最高检2024年1—11月收集了大量线索并筛选出重点案件，但截至年底仅有21件办结，另有2件取得重要实质进展。这表明历史路径依赖和旧有制度的惯性对监督效果产生了显著影响，需要更长时间和更深层次的改革。具体而言，改革可能需要5-10年的时间框架，重点在于逐步完善法律法规、优化绩效考核体系和提高执法人员的职业素养。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检提出2025年整治重点包括以刑事手段插手民事纠纷，这表明不当刑事插手已成为企业营商环境中的一个严重问题。不当刑事插手的具体表现形式包括滥用刑事手段解决经济纠纷、不当查封企业财产等。这些行为不仅损害了企业的合法权益，还导致了投资信心下降和经济增长放缓。最高检将此作为整治重点，是因为这些行为严重影响了企业的正常运营和发展。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检下一步拟健全线索管理、重点案件交办督办、跨部门协作等机制，这些措施有助于提高执法监督的效率和效果，减少对企业正常运营的干扰，从而优化营商环境。然而，跨部门协作可能面临部门间利益冲突和信息不对称的障碍。为解决这些问题，建议建立跨部门协调委员会，明确各部门的职责分工，并通过技术手段实现信息共享和透明化管理。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检通报称，2024年1—11月对涉企刑事案件监督撤案400余件，其中湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。这表明不当查扣冻财产对企业财务和运营造成了显著的负面影响。这些不当行为背后的制度原因包括缺乏明确的法律依据、执法过程中的随意性和利益驱动。因此，治理趋利性执法需要从完善相关法律法规和加强执法监督入手。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：最高检2024年1—11月收集的1500余条线索和筛选的31件重点案件，虽然反映了趋利性执法司法的问题，但并未直接证明这些问题的根源在于旧有制度中的绩效考核机制、利益驱动和执法习惯。需要进一步的证据来支持这一推论。[PP-OP-085-E01]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：最高检提出的2025年整治重点和计划健全的机制，虽然在理论上有助于提高执法监督的效率和效果，但缺乏具体实施案例或历史数据来证明这些措施的有效性。此外，关于信息共享不足、部门间协调不畅和监督力度不够的具体表现和影响也未详细说明。[PP-OP-085-E03][PP-OP-085-E04]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：尽管最高检2024年1—11月收集了大量线索并筛选出重点案件，但仅凭办结21件和2件取得重要实质进展的数据，不足以证明历史路径依赖和旧有制度的惯性对监督效果产生了显著影响。需要更多具体案例或数据分析来支持这一观点。[PP-OP-085-E01]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：建立跨部门协调委员会和通过技术手段实现信息共享和透明化管理的建议，虽然在理论上有助于解决跨部门协作中的障碍，但未提供具体的实施路径或成功案例来证明其可行性。此外，关于部门间利益冲突和信息不对称的具体表现也未详细说明。[PP-OP-085-E04]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：解释中提到的旧有制度中的绩效考核机制、利益驱动和执法习惯作为问题根源，但未提供具体证据或案例支持这些结论。尽管最高检收集的线索和重点案件反映了路径依赖问题，但这些线索和案件的具体内容和背景未被详细说明，无法直接证明上述根源。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点中提到的信息共享不足、部门间协调不畅和监督力度不够是现有机制未能有效遏制趋利性执法的原因，但缺乏具体数据或案例来支持这些原因的分析。此外，建立统一的线索管理平台和跨部门协调委员会的具体实施路径和预期效果也未详细论证。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：观点中提出的5-10年的时间框架和逐步完善的改革方向，虽然基于最高检的线索收集和案件办结情况，但未提供具体证据或案例支持这一时间框架的合理性。同时，关于逐步完善法律法规、优化绩效考核体系和提高执法人员职业素养的具体措施和实施路径也未详细说明。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：观点中提到的不当刑事插手导致投资信心下降和经济增长放缓，但缺乏具体的数据或研究支持这些推论。虽然最高检将此作为整治重点，但这些行为对企业营商环境的具体影响程度未被量化。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：观点中提到的跨部门协作可能面临部门间利益冲突和信息不对称的障碍，但未提供具体案例或数据支持这些障碍的存在。此外，建立跨部门协调委员会的具体运作方式和预期效果也未详细论证。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：观点中提到的不当查扣冻财产对企业财务和运营的负面影响，虽然引用了湖北一案的具体数据，但未提供其他案例或数据来支持这一普遍性结论。此外，关于执法过程中的随意性和利益驱动的具体表现和影响也未详细说明。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检2024年1—11月收集的1500余条趋利性执法司法线索和筛选的31件重点案件，反映出当前执法司法体系中存在严重的路径依赖问题。虽然这些问题的具体内容和背景尚未详细说明，但根据最高检的通报，旧有制度中的绩效考核机制、利益驱动和执法习惯可能是问题的根源之一。具体改革方向包括完善绩效考核体系，减少经济利益对执法行为的影响，以及加强执法人员的培训和教育。未来需要更多具体案例和数据来进一步验证这些推",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检提出2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产等，并计划健全线索管理、重点案件交办督办、跨部门协作等机制。这些措施在理论上有助于提高执法监督的效率和效果，但缺乏具体实施案例或历史数据来证明其有效性。此外，信息共享不足、部门间协调不畅和监督力度不够的具体表现和影响也需进一步详细说明。建议通过具体案例分析和历史数据来验证这些措施的实际效果。[PP-OP-085-E03][P",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "尽管最高检2024年1—11月收集了大量线索并筛选出重点案件，但截至年底仅有21件办结，另有2件取得重要实质进展。这表明历史路径依赖和旧有制度的惯性对监督效果产生了显著影响，需要更长时间和更深层次的改革。具体而言，改革可能需要5-10年的时间框架，重点在于逐步完善法律法规、优化绩效考核体系和提高执法人员的职业素养。未来需要更多具体案例和数据分析来支持这一时间框架的合理性。[PP-OP-085-E0",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检提出2025年整治重点包括以刑事手段插手民事纠纷，这表明不当刑事插手已成为企业营商环境中的一个严重问题。不当刑事插手的具体表现形式包括滥用刑事手段解决经济纠纷、不当查封企业财产等。这些行为不仅损害了企业的合法权益，还可能导致投资信心下降和经济增长放缓。虽然这些推论尚未通过具体数据或研究量化，但最高检将此作为整治重点，是因为这些行为严重影响了企业的正常运营和发展。未来需要更多具体数据和研究来验",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检下一步拟健全线索管理、重点案件交办督办、跨部门协作等机制，这些措施有助于提高执法监督的效率和效果，减少对企业正常运营的干扰，从而优化营商环境。然而，跨部门协作可能面临部门间利益冲突和信息不对称的障碍。为解决这些问题，建议建立跨部门协调委员会，明确各部门的职责分工，并通过技术手段实现信息共享和透明化管理。未来需要具体案例或数据来支持这些障碍的存在，并详细论证跨部门协调委员会的具体运作方式和预期",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检通报称，2024年1—11月对涉企刑事案件监督撤案400余件，其中湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。这表明不当查扣冻财产对企业财务和运营造成了显著的负面影响。这些不当行为背后的制度原因包括缺乏明确的法律依据、执法过程中的随意性和利益驱动。未来需要更多案例或数据来支持这一普遍性结论，并详细说明执法过程中的随意性和利益驱动的具体表现和影响。[PP-OP-0",
+        "target_claim_id": "topic_economic_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.0/10, S=0.537, band=conditional",
+          "[A支持视角] 旧有制度的惯性和执法习惯作为路径依赖问题的根源，缺乏具体证据支持这一结论。",
+          "[B质疑视角] 未具体说明旧有制度的哪些方面导致了趋利性执法司法",
+          "[B质疑视角] 缺乏具体证据支持旧有制度的惯性和执法习惯是路径依赖问题的根源",
+          "[B质疑视角] 未提供具体案例或数据来直接证明绩效考核机制、利益驱动和执法习惯是问题根源"
+        ],
+        "revised_text": "最高检2024年1—11月收集的1500余条趋利性执法司法线索和筛选的31件重点案件，反映出当前执法司法体系中存在路径依赖问题。具体改革方向包括完善绩效考核体系，减少经济利益对执法行为的影响，以及加强执法人员的培训和教育。未来需要更多具体案例和数据来进一步验证这些推论。[PP-OP-085-E01]",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": false,
+        "score": 0.4625,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=4.0/10, S=0.463, band=conditional",
+          "[A支持视角] 缺乏具体实施案例或历史数据来证明机制建设的有效性",
+          "[A支持视角] 未详细说明信息共享不足、部门间协调不畅和监督力度不够的具体表现和影响",
+          "[B质疑视角] 缺乏具体实施案例或历史数据来证明机制建设的有效性",
+          "[B质疑视角] 未详细说明信息共享不足、部门间协调不畅和监督力度不够的具体表现和影响",
+          "[B质疑视角] 未详细论证建立统一的线索管理平台和跨部门协调委员会的具体实施路径和预期效果"
+        ],
+        "revised_text": "最高检提出2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产等，并计划健全线索管理、重点案件交办督办、跨部门协作等机制。这些措施在理论上有助于提高执法监督的效率和效果，但现有机制为何未能有效遏制趋利性执法的具体原因需要进一步分析。此外，建议通过具体案例分析和历史数据来验证这些措施的实际效果，并详细说明信息共享不足、部门间协调不畅和监督力度不够的具体表现和影响。[PP-OP-085-E03][PP-OP-085-E04]",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.6125,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.5/10, S=0.613, band=pass",
+          "[A支持视角] 观点中提到的5-10年时间框架和具体改革方向缺乏具体证据支持",
+          "[A支持视角] 未能全面展示历史路径依赖对监督效果影响的普遍性和长期性",
+          "[B质疑视角] 仅以最高检2024年的数据作为支撑，未能全面展示这一问题的普遍性和长期性。",
+          "[B质疑视角] 未能明确证明路径依赖是导致监督效果不佳的主要原因。",
+          "[B质疑视角] 5-10年的时间框架和逐步完善的改革方向缺乏具体证据或案例支持。"
+        ],
+        "revised_text": "尽管最高检2024年1—11月收集了1500余条趋利性执法司法线索并筛选出31件重点案件，但截至年底仅有21件办结，另有2件取得重要实质进展。这表明当前的监督机制存在一定的局限性，需要更长时间和更深层次的改革。具体而言，改革可能需要逐步完善法律法规、优化绩效考核体系和提高执法人员的职业素养。未来需要更多具体案例和数据分析来支持这一时间框架的合理性。[PP-OP-085-E01]",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 观点中提到的不当刑事插手导致投资信心下降和经济增长放缓，但缺乏具体的数据或研究支持这些推论。",
+          "[B质疑视角] 缺乏具体数据或案例支持不当刑事插手对企业营商环境的具体影响"
+        ],
+        "revised_text": "最高检提出2025年整治重点包括以刑事手段插手民事纠纷，这表明不当刑事插手已成为企业营商环境中的一个严重问题。不当刑事插手的具体表现形式包括滥用刑事手段解决经济纠纷、不当查封企业财产等。这些行为不仅损害了企业的合法权益，还可能影响企业的正常运营和发展。未来需要更多具体数据和研究来验证这些行为对企业营商环境的具体影响。[PP-OP-085-E04]",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": false,
+        "score": 0.4,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=4.0/10, S=0.400, band=conditional",
+          "[A支持视角] 观点未提供具体案例或数据支持跨部门协作可能面临的障碍",
+          "[A支持视角] 观点未详细说明建立跨部门协调委员会的具体运作方式和预期效果",
+          "[B质疑视角] 观点未提供具体案例或数据支持跨部门协作可能面临的障碍，如部门间利益冲突、信息不对称等。",
+          "[B质疑视角] 观点未详细说明建立跨部门协调委员会的具体运作方式和预期效果。"
+        ],
+        "revised_text": "最高检下一步拟健全线索管理、重点案件交办督办、跨部门协作等机制，这些措施有助于提高执法监督的效率和效果。然而，跨部门协作可能面临部门间利益冲突和信息不对称的障碍。为解决这些问题，建议建立跨部门协调委员会，明确各部门的职责分工，并通过技术手段实现信息共享和透明化管理。未来需要进一步研究具体案例或数据来支持这些障碍的存在，并详细论证跨部门协调委员会的具体运作方式和预期效果。[PP-OP-085-E04]",
+        "band": "conditional",
+        "judge_a_support": 4.0,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 观点中提到的不当查扣冻财产对企业财务和运营的负面影响，虽然引用了湖北一案的具体数据，但未提供其他案例或数据来支持这一普遍性结论。此外，关于执法过程中的随意性和利益驱动的具体表现和影响也未详细说明。",
+          "[B质疑视角] 未提供其他案例或数据来支持普遍性结论",
+          "[B质疑视角] 未详细说明执法过程中的随意性和利益驱动的具体表现和影响"
+        ],
+        "revised_text": "最高检通报称，2024年1—11月对涉企刑事案件监督撤案400余件，其中湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。这表明不当查扣冻财产对企业财务和运营造成了显著的负面影响。这些不当行为可能与缺乏明确的法律依据、执法过程中的随意性和利益驱动有关。未来需要更多案例或数据来支持这一普遍性结论，并详细说明执法过程中的随意性和利益驱动的具体表现和影响。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 治理趋利性执法司法的监督需求与重点\n\n#### 共同主题\n治理趋利性执法司法需要更强的监督机制，以确保执法行为的公正性和合法性，减少对企业和社会的负面影响。当前的监督机制存在局限性，需要从制度路径依赖、绩效考核体系、执法行为规范等方面进行改革。\n\n#### 主要论点\n\n1. **制度路径依赖影响监督效果**（[PP-OP-085-E01]）\n   尽管最高检2024年1—11月收集了1500余条趋利性执法司法线索并筛选出31件重点案件，但截至年底仅有21件办结，另有2件取得重要实质进展。这表明当前的监督机制存在一定的局限性，需要更长时间和更深层次的改革。具体而言，改革可能需要逐步完善法律法规、优化绩效考核体系和提高执法人员的职业素养。未来需要更多具体案例和数据分析来支持这一时间框架的合理性。\n\n2. **不当查扣冻财产对企业财务和运营影响重大**（[PP-OP-085-E01]）\n   最高检通报称，2024年1—11月对涉企刑事案件监督撤案400余件，其中湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。这表明不当查扣冻财产对企业财务和运营造成了显著的负面影响。这些不当行为可能与缺乏明确的法律依据、执法过程中的随意性和利益驱动有关。未来需要更多案例或数据来支持这一普遍性结论，并详细说明执法过程中的随意性和利益驱动的具体表现和影响。\n\n3. **优化企业营商环境需减少不当刑事插手**（[PP-OP-085-E04]）\n   最高检提出2025年整治重点包括以刑事手段插手民事纠纷，这表明不当刑事插手已成为企业营商环境中的一个严重问题。不当刑事插手的具体表现形式包括滥用刑事手段解决经济纠纷、不当查封企业财产等。这些行为不仅损害了企业的合法权益，还可能影响企业的正常运营和发展。未来需要更多具体数据和研究来验证这些行为对企业营商环境的具体影响。\n\n4. **重视制度路径依赖，逐步完善监督机制**（[PP-OP-085-E01]）\n   最高检2024年1—11月收集的1500余条趋利性执法司法线索和筛选的31件重点案件，反映出当前执法司法体系中存在路径依赖问题。具体改革方向包括完善绩效考核体系，减少经济利益对执法行为的影响，以及加强执法人员的培训和教育。未来需要更多具体案例和数据来进一步验证这些推论。\n\n#### 风险与限制\n\n- **制度路径依赖的具体表现和影响机制**：当前观点强调了制度路径依赖的问题，但未具体说明旧有制度的哪些方面导致了趋利性执法司法，也未提供改革的具体方向或措施。这可能导致理解上的模糊，难以针对性地提出解决方案。\n- **现有机制的局限性**：观点中提到的机制建设对于强化监督的重要性是合理的，但缺乏对现有机制为何未能有效遏制趋利性执法的具体分析。此外，机制建设的具体内容和实施步骤也未详细说明，可能影响政策的实际执行效果。\n- **数据和案例的普遍性**：虽然最高检2024年的数据提供了一定的证据支持，但这些数据未能全面展示趋利性执法司法问题的普遍性和长期性。未来需要更多具体案例和数据来进一步验证这些推论。\n- **跨部门协作的障碍**：健全跨部门协作机制确实有助于提升执法监督效率，但观点未考虑跨部门协作可能面临的障碍，如部门间利益冲突、信息不对称等，也未提出相应的解决策略。这可能使得观点的说服力不足。",
+        "tweets": [
+          {
+            "id": "PP-OP-085-E01",
+            "content_id": "PP-OP-085-E01",
+            "text": "（资料日期：2025-02-13）最高检2月13日访谈介绍：2024年1—11月，收集1500余条趋利性执法司法线索，筛选31件重点案件分批交办；截至2024年底，21件办结，另有2件取得重要实质进展。",
+            "article_id": "399df086a4c2dda5",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-085-E02",
+            "content_id": "PP-OP-085-E02",
+            "text": "（资料日期：2025-02-13）通报称同期对涉企刑事案件监督撤案400余件；湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。",
+            "article_id": "399df086a4c2dda5",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-085-E03",
+            "content_id": "PP-OP-085-E03",
+            "text": "（资料日期：2025-02-13）最高检提出2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产、违法异地执法、趋利性执法及涉企挂案。",
+            "article_id": "399df086a4c2dda5",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-085-E04",
+            "content_id": "PP-OP-085-E04",
+            "text": "（资料日期：2025-02-13）下一步拟健全线索管理、重点案件交办督办、跨部门协作等机制，并研究起草规范跨区域涉企刑事案件办理的工作意见。",
+            "article_id": "399df086a4c2dda5",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "强化监督机制，治理趋利性执法司法",
+      "global_thesis": "治理趋利性执法司法需要更强的监督机制，以确保执法行为的公正性和合法性，减少对企业和社会的负面影响。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：趋利性执法司法的现状",
+          "goal": "简要介绍趋利性执法司法的背景和当前问题，引出监督需求。",
+          "key_points": [
+            "最高检2024年1—11月收集了1500余条趋利性执法司法线索并筛选出31件重点案件，但截至年底仅有21件办结，另有2件取得重要实质进展。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-085-E01"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "事实铺陈：趋利性执法司法的具体表现",
+          "goal": "列举趋利性执法司法的具体案例和数据，展示其对企业和社会的影响。",
+          "key_points": [
+            "最高检通报称，2024年1—11月对涉企刑事案件监督撤案400余件，其中湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-085-E01"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "分析展开：制度路径依赖的影响",
+          "goal": "分析制度路径依赖如何影响监督效果，探讨其背后的机制。",
+          "key_points": [
+            "制度路径依赖导致现有监督机制存在局限性，需要逐步完善法律法规、优化绩效考核体系和提高执法人员的职业素养。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-085-E01"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "问题张力：企业营商环境的挑战",
+          "goal": "强调趋利性执法司法对企业营商环境的负面影响，提出问题的严重性。",
+          "key_points": [
+            "最高检提出2025年整治重点包括以刑事手段插手民事纠纷，不当刑事插手已成为企业营商环境中的一个严重问题。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-085-E04"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "路径回应：监督机制的改革方向",
+          "goal": "提出具体的改革方向和措施，以应对趋利性执法司法问题。",
+          "key_points": [
+            "改革方向包括完善绩效考核体系，减少经济利益对执法行为的影响，加强执法人员的培训和教育。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-085-E01",
+            "PP-OP-085-E04"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束展望：未来监督机制的完善",
+          "goal": "展望未来监督机制的完善路径，强调持续改进的重要性。",
+          "key_points": [
+            "未来需要更多具体案例和数据来进一步验证这些推论，逐步完善监督机制，确保执法行为的公正性和合法性。"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-085-E01",
+            "PP-OP-085-E04"
+          ]
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 1322.130345738493,
+  "cost": {
+    "calls": 23,
+    "prompt_tokens": 23343,
+    "completion_tokens": 8683,
+    "request_seconds": 1943.8944069705904,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "target": "generate_v2",
+  "question_workers": 8,
+  "internal_judge_workers": "unchanged",
+  "payload": "unchanged",
+  "global_token_limiter": "unchanged"
+}

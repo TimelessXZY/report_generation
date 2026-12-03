@@ -1,0 +1,17 @@
+{
+  "id": "PP-OP-060",
+  "method": "Ours_native",
+  "split": "test",
+  "status": "failed",
+  "opinions": [],
+  "error": "RuntimeError: Call failed after 3 attempts; trace=847b7e8a2ef8a7ff68810b0dc6abb4d99c63cba4ab746beaa41ed1a455b2298c",
+  "elapsed_seconds": 10.899774374440312,
+  "cost": {
+    "calls": 2,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "request_seconds": 0,
+    "transport_retries": 6,
+    "length_finishes": 0
+  }
+}

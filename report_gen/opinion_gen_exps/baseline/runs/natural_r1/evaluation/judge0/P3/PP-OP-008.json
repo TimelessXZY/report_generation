@@ -1,0 +1,264 @@
+{
+  "id": "PP-OP-008",
+  "method": "P3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "bb056109aea39fb3e7d4",
+  "permutation": [
+    4,
+    1,
+    0,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立粮食副产品交易平台，促进资源再利用",
+          "reason": "直接回应了粮食生产和消费中的资源再利用问题，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "建议建立一个专门的粮食副产品交易平台，连接生产者和潜在的买家，如食品加工企业、制药公司和生物能源企业",
+          "reason": "主张具体，明确了平台的功能和潜在用户，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "有效利用米糠、麸皮、胚芽等粮油加工副产物，可以生产更多有价值的食用产品和工业制品",
+          "reason": "理由充分，解释了为什么建立交易平台可以促进资源再利用。"
+        },
+        "grounding": {
+          "quote": "有效利用米糠、麸皮、胚芽等粮油加工副产物",
+          "reason": "依据材料中的内容，有明确的来源支持。"
+        },
+        "boundaries": {
+          "quote": "促进资源的再利用，减少浪费",
+          "reason": "指出了平台的主要目标，但未详细讨论实施中的潜在限制或挑战。"
+        },
+        "clarity": {
+          "quote": "建议建立一个专门的粮食副产品交易平台，连接生产者和潜在的买家",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "有效利用米糠、麸皮、胚芽等粮油加工副产物",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强粮食储存技术，减少农户和粮库的储粮损失",
+          "reason": "准确抓住题目核心需求，直接回应了粮食生产和消费中的储粮损失问题。"
+        },
+        "specificity": {
+          "quote": "建议进一步推广这些技术，特别是对小型农户提供技术支持和培训",
+          "reason": "主张具体，明确了技术推广的对象和具体措施。"
+        },
+        "reasoning": {
+          "quote": "通过使用科学储粮装具，农户的储粮损失从平均8%降至2%以内，而国有粮库采用新技术后，储藏周期综合损失率降至1%以内",
+          "reason": "理由充分，提供了具体数据支持，推理严密。"
+        },
+        "grounding": {
+          "quote": "发布会指出，通过使用科学储粮装具，农户的储粮损失从平均8%降至2%以内，而国有粮库采用新技术后，储藏周期综合损失率降至1%以内",
+          "reason": "依据材料中的内容，有明确的来源支持。"
+        },
+        "boundaries": {
+          "quote": "建议进一步推广这些技术，特别是对小型农户提供技术支持和培训",
+          "reason": "指出了技术推广的具体对象，但未详细讨论实施中的潜在限制或挑战。"
+        },
+        "clarity": {
+          "quote": "建议进一步推广这些技术，特别是对小型农户提供技术支持和培训",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "通过使用科学储粮装具，农户的储粮损失从平均8%降至2%以内，而国有粮库采用新技术后，储藏周期综合损失率降至1%以内",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "推广适度加工技术，减少粮食损失和营养流失",
+          "reason": "准确抓住题目核心需求，直接回应了粮食生产和消费中的加工损失问题。"
+        },
+        "specificity": {
+          "quote": "具体措施包括研发低温升碾米设备和柔性大米加工设备",
+          "reason": "主张具体，明确了技术推广的具体措施。"
+        },
+        "reasoning": {
+          "quote": "过度加工不仅导致粮食损失，还损失了大量营养",
+          "reason": "理由充分，解释了为什么推广适度加工技术可以减少损失和营养流失。"
+        },
+        "grounding": {
+          "quote": "根据发布会介绍，过度加工不仅导致粮食损失，还损失了大量营养",
+          "reason": "依据材料中的内容，有明确的来源支持。"
+        },
+        "boundaries": {
+          "quote": "推广适度加工技术、升级设备并制定科学加工标准",
+          "reason": "指出了技术推广的具体措施，但未详细讨论实施中的潜在限制或挑战。"
+        },
+        "clarity": {
+          "quote": "具体措施包括研发低温升碾米设备和柔性大米加工设备",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "过度加工不仅导致粮食损失，还损失了大量营养",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E03"
+        },
+        {
+          "claim": "研发低温升碾米设备和柔性大米加工设备",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化供应链管理，提高粮食配送效率",
+          "reason": "直接回应了粮食生产和消费中的配送效率问题，与题目核心需求相关。"
+        },
+        "specificity": {
+          "quote": "建议通过数字化管理提升粮食加工行业的整体水平，推进面粉加工设备的智能化改造，加快主食配送中心和冷链配套体系建设",
+          "reason": "主张具体，明确了优化供应链管理的具体措施。"
+        },
+        "reasoning": {
+          "quote": "供应链管理的优化可以显著提高粮食配送效率，减少运输和储存环节的损失",
+          "reason": "理由充分，解释了为什么优化供应链管理可以提高效率。"
+        },
+        "grounding": {
+          "quote": "建议通过数字化管理提升粮食加工行业的整体水平，推进面粉加工设备的智能化改造，加快主食配送中心和冷链配套体系建设",
+          "reason": "依据材料中的内容，有明确的来源支持。"
+        },
+        "boundaries": {
+          "quote": "优化供应链管理，提高粮食配送效率",
+          "reason": "指出了优化的主要目标，但未详细讨论实施中的潜在限制或挑战。"
+        },
+        "clarity": {
+          "quote": "建议通过数字化管理提升粮食加工行业的整体水平，推进面粉加工设备的智能化改造",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "推进面粉加工设备的智能化改造，加快主食配送中心和冷链配套体系建设",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 4,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "倡导科学饮食习惯，减少家庭和个人食品浪费",
+          "reason": "准确抓住题目核心需求，直接回应了粮食消费中的浪费问题。"
+        },
+        "specificity": {
+          "quote": "建议家庭科学制定膳食计划，按需采买食品，充分利用食材",
+          "reason": "主张具体，明确了倡导科学饮食习惯的具体措施。"
+        },
+        "reasoning": {
+          "quote": "加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯，可以减少家庭和个人的食品浪费",
+          "reason": "理由充分，解释了为什么倡导科学饮食习惯可以减少浪费。"
+        },
+        "grounding": {
+          "quote": "根据相关文件，加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯",
+          "reason": "依据材料中的内容，有明确的来源支持。"
+        },
+        "boundaries": {
+          "quote": "倡导科学饮食习惯，减少家庭和个人食品浪费",
+          "reason": "指出了倡导的主要目标，但未详细讨论实施中的潜在限制或挑战。"
+        },
+        "clarity": {
+          "quote": "建议家庭科学制定膳食计划，按需采买食品，充分利用食材",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立粮食副产品交易平台，促进资源再利用\",\n          \"reason\": \"直接回应了粮食生产和消费中的资源再利用问题，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议建立一个专门的粮食副产品交易平台，连接生产者和潜在的买家，如食品加工企业、制药公司和生物能源企业\",\n          \"reason\": \"主张具体，明确了平台的功能和潜在用户，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"有效利用米糠、麸皮、胚芽等粮油加工副产物，可以生产更多有价值的食用产品和工业制品\",\n          \"reason\": \"理由充分，解释了为什么建立交易平台可以促进资源再利用。\"\n        },\n        \"grounding\": {\n          \"quote\": \"有效利用米糠、麸皮、胚芽等粮油加工副产物\",\n          \"reason\": \"依据材料中的内容，有明确的来源支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"促进资源的再利用，减少浪费\",\n          \"reason\": \"指出了平台的主要目标，但未详细讨论实施中的潜在限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建议建立一个专门的粮食副产品交易平台，连接生产者和潜在的买家\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"有效利用米糠、麸皮、胚芽等粮油加工副产物\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强粮食储存技术，减少农户和粮库的储粮损失\",\n          \"reason\": \"准确抓住题目核心需求，直接回应了粮食生产和消费中的储粮损失问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议进一步推广这些技术，特别是对小型农户提供技术支持和培训\",\n          \"reason\": \"主张具体，明确了技术推广的对象和具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过使用科学储粮装具，农户的储粮损失从平均8%降至2%以内，而国有粮库采用新技术后，储藏周期综合损失率降至1%以内\",\n          \"reason\": \"理由充分，提供了具体数据支持，推理严密。\"\n        },\n        \"grounding\": {\n          \"quote\": \"发布会指出，通过使用科学储粮装具，农户的储粮损失从平均8%降至2%以内，而国有粮库采用新技术后，储藏周期综合损失率降至1%以内\",\n          \"reason\": \"依据材料中的内容，有明确的来源支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建议进一步推广这些技术，特别是对小型农户提供技术支持和培训\",\n          \"reason\": \"指出了技术推广的具体对象，但未详细讨论实施中的潜在限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建议进一步推广这些技术，特别是对小型农户提供技术支持和培训\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"通过使用科学储粮装具，农户的储粮损失从平均8%降至2%以内，而国有粮库采用新技术后，储藏周期综合损失率降至1%以内\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"推广适度加工技术，减少粮食损失和营养流失\",\n          \"reason\": \"准确抓住题目核心需求，直接回应了粮食生产和消费中的加工损失问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体措施包括研发低温升碾米设备和柔性大米加工设备\",\n          \"reason\": \"主张具体，明确了技术推广的具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"过度加工不仅导致粮食损失，还损失了大量营养\",\n          \"reason\": \"理由充分，解释了为什么推广适度加工技术可以减少损失和营养流失。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据发布会介绍，过度加工不仅导致粮食损失，还损失了大量营养\",\n          \"reason\": \"依据材料中的内容，有明确的来源支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"推广适度加工技术、升级设备并制定科学加工标准\",\n          \"reason\": \"指出了技术推广的具体措施，但未详细讨论实施中的潜在限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"具体措施包括研发低温升碾米设备和柔性大米加工设备\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"过度加工不仅导致粮食损失，还损失了大量营养\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E03\"\n        },\n        {\n          \"claim\": \"研发低温升碾米设备和柔性大米加工设备\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化供应链管理，提高粮食配送效率\",\n          \"reason\": \"直接回应了粮食生产和消费中的配送效率问题，与题目核心需求相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议通过数字化管理提升粮食加工行业的整体水平，推进面粉加工设备的智能化改造，加快主食配送中心和冷链配套体系建设\",\n          \"reason\": \"主张具体，明确了优化供应链管理的具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"供应链管理的优化可以显著提高粮食配送效率，减少运输和储存环节的损失\",\n          \"reason\": \"理由充分，解释了为什么优化供应链管理可以提高效率。\"\n        },\n        \"grounding\": {\n          \"quote\": \"建议通过数字化管理提升粮食加工行业的整体水平，推进面粉加工设备的智能化改造，加快主食配送中心和冷链配套体系建设\",\n          \"reason\": \"依据材料中的内容，有明确的来源支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化供应链管理，提高粮食配送效率\",\n          \"reason\": \"指出了优化的主要目标，但未详细讨论实施中的潜在限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建议通过数字化管理提升粮食加工行业的整体水平，推进面粉加工设备的智能化改造\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"推进面粉加工设备的智能化改造，加快主食配送中心和冷链配套体系建设\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 4,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"倡导科学饮食习惯，减少家庭和个人食品浪费\",\n          \"reason\": \"准确抓住题目核心需求，直接回应了粮食消费中的浪费问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议家庭科学制定膳食计划，按需采买食品，充分利用食材\",\n          \"reason\": \"主张具体，明确了倡导科学饮食习惯的具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯，可以减少家庭和个人的食品浪费\",\n          \"reason\": \"理由充分，解释了为什么倡导科学饮食习惯可以减少浪费。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据相关文件，加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯\",\n          \"reason\": \"依据材料中的内容，有明确的来源支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"倡导科学饮食习惯，减少家庭和个人食品浪费\",\n          \"reason\": \"指出了倡导的主要目标，但未详细讨论实施中的潜在限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建议家庭科学制定膳食计划，按需采买食品，充分利用食材\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"加强公众营养膳食科普知识宣传，倡导营养均衡、科学文明的饮食习惯\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3035,
+    "completion_tokens": 2296,
+    "request_seconds": 69.84407647978514,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

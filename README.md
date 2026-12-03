@@ -2,46 +2,32 @@
 
 基于多智能体协作与文风适配的社论辅助写作工具（毕业论文项目）。
 
-## 代码结构
+## 项目结构
 
 | 目录 | 内容 |
 | --- | --- |
-| `webapp/` | Web 界面及服务配置 |
-| `modules/` | 检索、观点生成、专家审阅、写作和评测模块 |
-| `models_inference/` | 模型调用接口 |
-| `prompts/` | 提示词和文风指导 |
-| `experiments/`、`tests/` | 实验脚本与测试 |
-| `docs/`、`调研报告/` | 项目文档和研究资料 |
+| `xzy_ReportGenerate/` | 应用系统：Web 界面、检索、观点生成、专家审阅和社论写作流程 |
+| `report_gen/` | 算法研究：文风训练、观点生成实验、专家反馈记忆、评测集与研究文档 |
 
-## 配置与运行
+两部分并列保存。应用配置与运行说明见 `xzy_ReportGenerate/README.md`。
 
-依赖见 `requirements.txt` 和 `requirements-controller.txt`；模型路径、Elasticsearch 服务和语料路径需按部署环境配置。入口脚本为 `run_clustering_report.sh`、`run_clustering_report_clean.sh` 和 `run_style_guide.sh`。
+## 算法与实验资料
 
-API 密钥通过环境变量配置，变量名见 `.env.example`（不会自动加载，需自行 export 或由进程管理器注入）。现有服务器也可从不纳入版本管理的 `.runtime/local_secrets.json` 读取配置；环境变量优先。
+- `report_gen/benchmark_opinion/`、`report_gen/benchmark_style/`：评测数据、评分标准、标注和结果。
+- `report_gen/opinion_gen_exps/`：观点生成方法、公开 baseline、实验配置与结果。
+- `report_gen/rsi_writing_agents/`、`report_gen/distill/`：历史算法探索及训练、蒸馏脚本。
+- `report_gen/research/docs/`：方法设计、记忆机制、文献调研及实验文档。
+- `report_gen/pengpai_shelun/`：研究使用的语料与相关数据。
 
-代码仓库不包含虚拟环境、模型权重、生成报告、专家交互记录和运行数据库。已有服务器上的这些文件保留在原位。
+## 发布说明
 
-## 原有流程说明
+这是服务器工程的发布副本；服务器原目录不作修改。依赖安装目录、缓存、运行日志、锁文件、模型权重和本地凭据不纳入 Git。运行前请按实际环境配置路径、模型服务和 API 密钥。
 
-# 报告生成整体流程
-## 实时数据处理
-1. 将爬取的数据从数据库里收集下来；
+发布副本中，Creative-MAD 的模型配置和 SuperWriter 的注释示例使用认证占位符；观点评测查看器的符号链接改为仓库内相对路径。实验原始哈希清单保留不变，记录的是服务器实验版本。
 
-2. 对数据进行清洗，将其他语言均翻译成中文；
-```
-    cd xzy_ReportGenerate
-    bash run_translate.sh
-```
+第三方源码保留原有许可文件，源码及数据的使用条件以各上游项目和原始来源为准：
 
-3. 对收集到并且处理完后的数据，增量式构建elasticsearh index；
-```
-    cd xzy_ReportGenerate
-    bash run_tweet_index.sh
-```
-
-## 报告生成实现
-1. 基于用户query进行检索，并且聚类；
-
-2. 基于聚类到的关键文本段落，提示不同角色定位的大模型，进行观点生成；
-
-3. 聚合多方观点，优化报告，汇集成最终报告
+- [ArgGenBench](https://github.com/bj-jin/ArgGenBench)
+- [Creative-MAD](https://github.com/DA2I2-SLM/Creative-MAD)
+- [SuperWriter](https://github.com/mozhu621/SuperWriter)
+- [HyperAgents](https://github.com/facebookresearch/HyperAgents)

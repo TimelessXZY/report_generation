@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-061",
+  "method": "P2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "1e639b3357489a3118f2",
+  "permutation": [
+    1,
+    2,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制定动态准入标准，提升活动教育价值",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的核心需求，主张和理由围绕题目。"
+        },
+        "specificity": {
+          "quote": "制定动态的准入标准，根据社会事务的性质和校园的实际需求进行调整",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "确保进入校园的活动既符合教育目标又具有实际意义。同时，对已批准的活动进行定期评估，及时调整或取消不符合标准的活动",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "制定动态准入标准，提升活动教育价值",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "确保进入校园的活动既符合教育目标又具有实际意义",
+          "reason": "指出了实质相关的适用条件，但未详细讨论权衡或代价。"
+        },
+        "clarity": {
+          "quote": "制定动态准入标准，提升活动教育价值",
+          "reason": "表达清楚、结构紧凑、指代明确。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "整合相似活动，优化教师时间管理",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的核心需求。"
+        },
+        "specificity": {
+          "quote": "对相似的社会事务活动进行整合，减少重复和不必要的活动",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "通过严控活动范围和时长，确保教师有更多时间专注于教学",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "整合相似活动，优化教师时间管理",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "确保教师有更多时间专注于教学",
+          "reason": "指出了实质相关的适用条件，但未详细讨论权衡或代价。"
+        },
+        "clarity": {
+          "quote": "整合相似活动，优化教师时间管理",
+          "reason": "表达清楚、结构紧凑、指代明确。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化政策执行监督，确保减负措施落实到位",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的核心需求。"
+        },
+        "specificity": {
+          "quote": "通过强化政策执行的监督，采用定期监测、核查和通报等方式",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "确保规范社会事务进校园的各项措施得到有效落实，及时发现和纠正问题",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "强化政策执行监督，确保减负措施落实到位",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "确保规范社会事务进校园的各项措施得到有效落实",
+          "reason": "指出了实质相关的适用条件，但未详细讨论权衡或代价。"
+        },
+        "clarity": {
+          "quote": "强化政策执行监督，确保减负措施落实到位",
+          "reason": "表达清楚、结构紧凑、指代明确。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "构建多级审批与反馈机制，确保活动必要性和实效性",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的核心需求。"
+        },
+        "specificity": {
+          "quote": "通过构建省、市、县三级审批机制，确保每项社会事务进校园都经过严格审查",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "建立教师和学生反馈机制，定期收集意见和建议，及时调整和优化活动内容",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "构建多级审批与反馈机制，确保活动必要性和实效性",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "确保活动真正有助于教育教学",
+          "reason": "指出了实质相关的适用条件，但未详细讨论权衡或代价。"
+        },
+        "clarity": {
+          "quote": "构建多级审批与反馈机制，确保活动必要性和实效性",
+          "reason": "表达清楚、结构紧凑、指代明确。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制定动态准入标准，提升活动教育价值\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的核心需求，主张和理由围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"制定动态的准入标准，根据社会事务的性质和校园的实际需求进行调整\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保进入校园的活动既符合教育目标又具有实际意义。同时，对已批准的活动进行定期评估，及时调整或取消不符合标准的活动\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"制定动态准入标准，提升活动教育价值\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保进入校园的活动既符合教育目标又具有实际意义\",\n          \"reason\": \"指出了实质相关的适用条件，但未详细讨论权衡或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"制定动态准入标准，提升活动教育价值\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"整合相似活动，优化教师时间管理\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"对相似的社会事务活动进行整合，减少重复和不必要的活动\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过严控活动范围和时长，确保教师有更多时间专注于教学\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"整合相似活动，优化教师时间管理\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保教师有更多时间专注于教学\",\n          \"reason\": \"指出了实质相关的适用条件，但未详细讨论权衡或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"整合相似活动，优化教师时间管理\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化政策执行监督，确保减负措施落实到位\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过强化政策执行的监督，采用定期监测、核查和通报等方式\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保规范社会事务进校园的各项措施得到有效落实，及时发现和纠正问题\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"强化政策执行监督，确保减负措施落实到位\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保规范社会事务进校园的各项措施得到有效落实\",\n          \"reason\": \"指出了实质相关的适用条件，但未详细讨论权衡或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化政策执行监督，确保减负措施落实到位\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"构建多级审批与反馈机制，确保活动必要性和实效性\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过构建省、市、县三级审批机制，确保每项社会事务进校园都经过严格审查\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"建立教师和学生反馈机制，定期收集意见和建议，及时调整和优化活动内容\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"构建多级审批与反馈机制，确保活动必要性和实效性\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保活动真正有助于教育教学\",\n          \"reason\": \"指出了实质相关的适用条件，但未详细讨论权衡或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"构建多级审批与反馈机制，确保活动必要性和实效性\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2475,
+    "completion_tokens": 1445,
+    "request_seconds": 47.130714814178646,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

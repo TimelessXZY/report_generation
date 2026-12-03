@@ -1,0 +1,12 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "executable": "/home/admin2024/anaconda3/bin/python",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "requests": "2.32.3",
+    "torch": "2.12.1",
+    "transformers": "5.13.0",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0"
+  }
+}

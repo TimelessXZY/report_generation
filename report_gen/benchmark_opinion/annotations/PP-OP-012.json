@@ -1,0 +1,105 @@
+{
+  "id": "PP-OP-012",
+  "question": "外部冲击引发股市波动时，如何评价国有资本增持股票和ETF？",
+  "background": "全球股市波动期间，中央汇金及多家国有资本平台宣布增持股票或ETF。",
+  "background_source_sids": [
+    1,
+    2,
+    3
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-012-C1",
+      "perspective": "市场信心",
+      "claim": "实际增持有助于缓解恐慌并传递稳定市场的信号。",
+      "evidence_spans": [
+        {
+          "sid": 4,
+          "text": "各大国有资本运营平台出手，体现精准施策，不仅有效缓解了市场的恐慌情绪，提振投资者信心，更向外界传递出明确而坚定的信号：中国资本市场有底气、有能力保持稳定运行。",
+          "start": 217,
+          "end": 296
+        },
+        {
+          "sid": 7,
+          "text": "“国家队”入市，显然让更多投资者看到了走势趋稳的积极信号，增强了市场信心，资金入场意愿随之提升，后续行情走势也引发了各方的密切关注与期待。",
+          "start": 342,
+          "end": 411
+        },
+        {
+          "sid": 10,
+          "text": "此次“国家队”的增持行动，通过真金白银投入，同样体现了央企对资本市场的坚定支持，展现了中国资本市场的韧性和潜力。",
+          "start": 537,
+          "end": 593
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-012-C2",
+      "perspective": "产业配置",
+      "claim": "增持科创ETF应着眼长期价值，以耐心资本支持硬科技和产业升级。",
+      "evidence_spans": [
+        {
+          "sid": 11,
+          "text": "应对短期冲击，更需着眼长期价值重塑。",
+          "start": 593,
+          "end": 611
+        },
+        {
+          "sid": 13,
+          "text": "央企增持科创类ETF，实质是引导资本流向“硬科技”领域，通过优化资源配置，提升股市内在价值。",
+          "start": 649,
+          "end": 695
+        },
+        {
+          "sid": 14,
+          "text": "中国诚通明确将做好上市公司的长期投资者，体现“耐心资本”对产业升级的战略支撑。",
+          "start": 695,
+          "end": 734
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-012-C3",
+      "perspective": "居民财富",
+      "claim": "维护市场稳定也关乎众多家庭的财富管理和财产性收入。",
+      "evidence_spans": [
+        {
+          "sid": 15,
+          "text": "维护资本市场稳定，具有多重外溢效应。",
+          "start": 734,
+          "end": 752
+        },
+        {
+          "sid": 16,
+          "text": "股市仍是众多投资者的重要投资渠道，2024年A股股票账户新开户总数达到2499.89万户，涉及数千万家庭财富管理需求。",
+          "start": 752,
+          "end": 811
+        },
+        {
+          "sid": 17,
+          "text": "央企增持带来的指数企稳，将切实保障居民财产性收入。",
+          "start": 811,
+          "end": 836
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-012-C4",
+      "perspective": "长期判断",
+      "claim": "短期波动不应改变对由经济基本面决定的中长期趋势的判断。",
+      "evidence_spans": [
+        {
+          "sid": 18,
+          "text": "历史经验表明，资本市场短期波动不改变经济基本面决定的中长期趋势。",
+          "start": 836,
+          "end": 868
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

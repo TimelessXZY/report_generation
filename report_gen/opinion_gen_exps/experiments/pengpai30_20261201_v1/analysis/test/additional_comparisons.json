@@ -1,0 +1,227 @@
+{
+  "status": "post_hoc_descriptive",
+  "seed": 20261218,
+  "bootstrap_replicates": 2000,
+  "comparisons": [
+    {
+      "a": "Ours_v2",
+      "b": "Ours_native",
+      "metric": "Q",
+      "n": 24,
+      "mean_difference": 0.31597222222222227,
+      "ci95": [
+        0.20138888888888903,
+        0.42968749999999994
+      ]
+    },
+    {
+      "a": "Ours_v2",
+      "b": "Ours_native",
+      "metric": "ASD",
+      "n": 24,
+      "mean_difference": 0.003525869209196583,
+      "ci95": [
+        -0.008204517567086242,
+        0.014877502940207954
+      ]
+    },
+    {
+      "a": "Ours_v2",
+      "b": "Ours_native",
+      "metric": "VYR",
+      "n": 24,
+      "mean_difference": 0.125,
+      "ci95": [
+        0.052083333333333336,
+        0.1981770833333319
+      ]
+    },
+    {
+      "a": "B1",
+      "b": "B0",
+      "metric": "Q",
+      "n": 24,
+      "mean_difference": 0.00868055555555547,
+      "ci95": [
+        -0.08680555555555557,
+        0.09290364583333319
+      ]
+    },
+    {
+      "a": "B1",
+      "b": "B0",
+      "metric": "ASD",
+      "n": 24,
+      "mean_difference": -0.012845193002234674,
+      "ci95": [
+        -0.020979149105970804,
+        -0.004515178562496919
+      ]
+    },
+    {
+      "a": "B1",
+      "b": "B0",
+      "metric": "VYR",
+      "n": 24,
+      "mean_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "identical_B0_B1_initial_requests": 30,
+  "identical_response_texts": 0,
+  "seed_observation": [
+    {
+      "id": "PP-OP-003",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-004",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-005",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-006",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-008",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-010",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-013",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-015",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-018",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-026",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-027",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-028",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-030",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-034",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-035",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-039",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-051",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-057",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-058",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-060",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-061",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-064",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-067",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-076",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-077",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-079",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-083",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-084",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-085",
+      "same_request": true,
+      "same_response_text": false
+    },
+    {
+      "id": "PP-OP-092",
+      "same_request": true,
+      "same_response_text": false
+    }
+  ]
+}

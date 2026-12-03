@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-035",
+  "method": "P2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "b72f24168ae221902953",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "保障低收入群体与失业人员基本生活，增强社会消费基础",
+          "reason": "直接回应了提振居民消费的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "提高居民基础养老金和医保财政补助，保障低收入群体与失业人员的基本生活",
+          "reason": "主张具体，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "可以增强社会整体的消费基础，减少经济不安全感",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "研究建立育儿补贴制度，提高部分学生资助补助标准，延续助学贷款免息及本金延期政策",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "保障低收入群体与失业人员基本生活",
+          "reason": "指出了实质相关的适用条件，但未提及可能的财政负担。"
+        },
+        "clarity": {
+          "quote": "保障低收入群体与失业人员基本生活，增强社会消费基础",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "研究建立育儿补贴制度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化消费环境，减少消费顾虑",
+          "reason": "直接回应了提振居民消费的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "实施优化消费环境三年行动，完善质量标准、信用约束、消费维权等制度",
+          "reason": "主张具体，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "可以有效减少消费者在购买商品和服务时的顾虑，提升消费信心",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "规范网络销售、直播带货领域的不合理经营行为，依法严厉打击售卖假冒伪劣产品行为，加强缺陷产品召回监管",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "优化消费环境",
+          "reason": "指出了实质相关的适用条件，但未提及可能的执行难度。"
+        },
+        "clarity": {
+          "quote": "优化消费环境，减少消费顾虑",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "实施优化消费环境三年行动",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "创新文体旅游消费场景，吸引多元消费群体",
+          "reason": "直接回应了提振居民消费的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "深化线上线下、商旅文体健多业态消费融合，创新多元化消费场景",
+          "reason": "主张具体，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "可以吸引不同年龄和兴趣的消费群体，丰富消费选择",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "推行‘一次审批、全国巡演’政策，简化审批流程，提高演出的可售票数量",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "创新文体旅游消费场景",
+          "reason": "指出了实质相关的适用条件，但未提及可能的资源限制。"
+        },
+        "clarity": {
+          "quote": "创新文体旅游消费场景，吸引多元消费群体",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "推行‘一次审批、全国巡演’政策",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "多渠道提升居民收入，增强消费动力",
+          "reason": "直接回应了提振居民消费的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "促进工资性收入合理增长、拓宽财产性收入渠道、促进农民增收等多方面措施",
+          "reason": "主张具体，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "可以全面提高居民的可支配收入，增强消费动力",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "健全最低工资标准调整机制，合理提高最低工资标准，同时支持中长期资金入市，盘活农户合法住房",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "多渠道提升居民收入",
+          "reason": "指出了实质相关的适用条件，但未提及可能的收入分配不均。"
+        },
+        "clarity": {
+          "quote": "多渠道提升居民收入，增强消费动力",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "健全最低工资标准调整机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-035-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"保障低收入群体与失业人员基本生活，增强社会消费基础\",\n          \"reason\": \"直接回应了提振居民消费的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"提高居民基础养老金和医保财政补助，保障低收入群体与失业人员的基本生活\",\n          \"reason\": \"主张具体，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以增强社会整体的消费基础，减少经济不安全感\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"研究建立育儿补贴制度，提高部分学生资助补助标准，延续助学贷款免息及本金延期政策\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"保障低收入群体与失业人员基本生活\",\n          \"reason\": \"指出了实质相关的适用条件，但未提及可能的财政负担。\"\n        },\n        \"clarity\": {\n          \"quote\": \"保障低收入群体与失业人员基本生活，增强社会消费基础\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"研究建立育儿补贴制度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化消费环境，减少消费顾虑\",\n          \"reason\": \"直接回应了提振居民消费的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"实施优化消费环境三年行动，完善质量标准、信用约束、消费维权等制度\",\n          \"reason\": \"主张具体，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以有效减少消费者在购买商品和服务时的顾虑，提升消费信心\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"规范网络销售、直播带货领域的不合理经营行为，依法严厉打击售卖假冒伪劣产品行为，加强缺陷产品召回监管\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化消费环境\",\n          \"reason\": \"指出了实质相关的适用条件，但未提及可能的执行难度。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化消费环境，减少消费顾虑\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"实施优化消费环境三年行动\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"创新文体旅游消费场景，吸引多元消费群体\",\n          \"reason\": \"直接回应了提振居民消费的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"深化线上线下、商旅文体健多业态消费融合，创新多元化消费场景\",\n          \"reason\": \"主张具体，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以吸引不同年龄和兴趣的消费群体，丰富消费选择\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"推行‘一次审批、全国巡演’政策，简化审批流程，提高演出的可售票数量\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"创新文体旅游消费场景\",\n          \"reason\": \"指出了实质相关的适用条件，但未提及可能的资源限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"创新文体旅游消费场景，吸引多元消费群体\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"推行‘一次审批、全国巡演’政策\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"多渠道提升居民收入，增强消费动力\",\n          \"reason\": \"直接回应了提振居民消费的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"促进工资性收入合理增长、拓宽财产性收入渠道、促进农民增收等多方面措施\",\n          \"reason\": \"主张具体，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以全面提高居民的可支配收入，增强消费动力\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"健全最低工资标准调整机制，合理提高最低工资标准，同时支持中长期资金入市，盘活农户合法住房\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"多渠道提升居民收入\",\n          \"reason\": \"指出了实质相关的适用条件，但未提及可能的收入分配不均。\"\n        },\n        \"clarity\": {\n          \"quote\": \"多渠道提升居民收入，增强消费动力\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"健全最低工资标准调整机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-035-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2992,
+    "completion_tokens": 1612,
+    "request_seconds": 50.69978915154934,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

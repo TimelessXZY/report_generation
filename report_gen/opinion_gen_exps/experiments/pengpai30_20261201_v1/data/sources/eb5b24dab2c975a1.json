@@ -1,0 +1,715 @@
+{
+  "source_id": "eb5b24dab2c975a1",
+  "requested_url": "https://www.suzhou.gov.cn/szsrmzf/bmwj/202404/6b8695429706479c9bb30bcd7ba615e6.shtml",
+  "fetched_at": "2026-11-30T21:01:19+0800",
+  "status": "fetched",
+  "final_url": "https://www.suzhou.gov.cn/szsrmzf/bmwj/202404/6b8695429706479c9bb30bcd7ba615e6.shtml",
+  "http_status": 200,
+  "sha256": "477dc0d2b31fefa7ba5e6b517280b188ab4c1553a014d3e0dfb6b06f955282e1",
+  "title": "关于印发苏州市二级以上公立医疗机构普通门诊“一次挂号管三天”实施方案的通知 - 苏州市人民政府",
+  "body_links": [
+    {
+      "label": "老年服务",
+      "url": "https://www.suzhou.gov.cn/2023nzt/oldztzl/lnrslhzt.shtml"
+    },
+    {
+      "label": "无障碍",
+      "url": "javascript:void(0)"
+    },
+    {
+      "label": "关怀版",
+      "url": "javascript:void(0);"
+    },
+    {
+      "label": "繁体",
+      "url": "javascript:void(0);"
+    },
+    {
+      "label": "English",
+      "url": "https://english.suzhou.gov.cn/"
+    },
+    {
+      "label": "日本語",
+      "url": "https://japanese.suzhou.gov.cn"
+    },
+    {
+      "label": "智能问答",
+      "url": "https://www.suzhou.gov.cn/ghwd/znwd/index.html"
+    },
+    {
+      "label": "政务邮箱",
+      "url": "http://webmail.smart.suzhou.gov.cn"
+    },
+    {
+      "label": "智能问答",
+      "url": "https://www.suzhou.gov.cn/ghwd/znwd/index.html"
+    },
+    {
+      "label": "政务邮箱登录",
+      "url": "http://webmail.smart.suzhou.gov.cn"
+    },
+    {
+      "label": "繁体",
+      "url": "javascript:void(0);"
+    },
+    {
+      "label": "English",
+      "url": "https://english.suzhou.gov.cn/"
+    },
+    {
+      "label": "日本語",
+      "url": "https://japanese.suzhou.gov.cn"
+    },
+    {
+      "label": "",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/index.shtml"
+    },
+    {
+      "label": "苏州概览",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/szgl/szgl.shtml"
+    },
+    {
+      "label": "新闻中心",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/xwzx/xwzx.shtml"
+    },
+    {
+      "label": "政务公开",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/szsxxgk/xxgk.shtml"
+    },
+    {
+      "label": "办事服务",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/zwfw/bsfw.shtml"
+    },
+    {
+      "label": "政民互动",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/zmhd/zmhd.shtml"
+    },
+    {
+      "label": "数据开放",
+      "url": "https://data.suzhou.gov.cn/"
+    },
+    {
+      "label": "中国政府网",
+      "url": "https://www.gov.cn/"
+    },
+    {
+      "label": "苏州辖市（区）网站",
+      "url": "javascript:void(0);"
+    },
+    {
+      "label": "苏州市政务网站",
+      "url": "javascript:void(0);"
+    },
+    {
+      "label": "省（区市）政府网站",
+      "url": "javascript:void(0);"
+    },
+    {
+      "label": "江苏省设区市网站",
+      "url": "javascript:void(0);"
+    },
+    {
+      "label": "张家港市人民政府",
+      "url": "http://www.zjg.gov.cn/"
+    },
+    {
+      "label": "常熟市人民政府",
+      "url": "http://www.changshu.gov.cn/"
+    },
+    {
+      "label": "太仓市人民政府",
+      "url": "http://www.taicang.gov.cn/"
+    },
+    {
+      "label": "昆山市人民政府",
+      "url": "http://www.ks.gov.cn/"
+    },
+    {
+      "label": "吴江区人民政府",
+      "url": "http://www.wujiang.gov.cn/"
+    },
+    {
+      "label": "吴中区人民政府",
+      "url": "http://www.szwz.gov.cn"
+    },
+    {
+      "label": "相城区人民政府",
+      "url": "http://www.szxc.gov.cn"
+    },
+    {
+      "label": "姑苏区人民政府",
+      "url": "http://www.gusu.gov.cn/"
+    },
+    {
+      "label": "苏州工业园区管委会",
+      "url": "http://www.sipac.gov.cn/"
+    },
+    {
+      "label": "苏州高新区管委会（虎丘区人民政府）",
+      "url": "http://www.snd.gov.cn"
+    },
+    {
+      "label": "苏州市发展和改革委员会",
+      "url": "http://fg.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市教育局",
+      "url": "http://jyj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市科学技术局",
+      "url": "http://kjj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市工业和信息化局",
+      "url": "http://gxj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市民族宗教事务局",
+      "url": "http://mzzjswj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市公安局",
+      "url": "http://gonganju.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市民政局",
+      "url": "http://minzhengju.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市司法局",
+      "url": "http://sfj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市财政局",
+      "url": "http://czju.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市人力资源和社会保障局",
+      "url": "http://hrss.suzhou.gov.cn"
+    },
+    {
+      "label": "苏州市自然资源和规划局",
+      "url": "http://zrzy.jiangsu.gov.cn/sz/"
+    },
+    {
+      "label": "苏州市生态环境局",
+      "url": "http://sthjj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市住房和城乡建设局",
+      "url": "http://zfcjj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市园林和绿化管理局",
+      "url": "http://ylj.suzhou.gov.cn"
+    },
+    {
+      "label": "苏州市城市管理局",
+      "url": "http://cgj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市交通运输局",
+      "url": "http://jtj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市水务局",
+      "url": "http://water.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市农业农村局",
+      "url": "http://nyncj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市商务局",
+      "url": "http://commerce.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市文化广电和旅游局",
+      "url": "http://wglj.suzhou.gov.cn"
+    },
+    {
+      "label": "苏州市卫生健康委员会",
+      "url": "http://wsjkw.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市退役军人事务局",
+      "url": "http://tyjrswj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市应急管理局",
+      "url": "http://yjglj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市审计局",
+      "url": "http://audit.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市人民政府外事办公室",
+      "url": "http://wsb.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市人民政府国有资产监督管理委员会",
+      "url": "http://guozw.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市数据局",
+      "url": "http://xzspj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市市场监督管理局",
+      "url": "http://scjgj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市体育局",
+      "url": "http://tiyuju.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市统计局",
+      "url": "http://tjj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市医疗保障局",
+      "url": "http://ybj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市信访局",
+      "url": "http://xinfj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市国防动员办公室",
+      "url": "http://rfb.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市地方金融管理局",
+      "url": "http://jrjgj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市机关事务管理局",
+      "url": "http://jgswj.suzhou.gov.cn"
+    },
+    {
+      "label": "苏州市人大常委会",
+      "url": "http://www.rd.suzhou.gov.cn/"
+    },
+    {
+      "label": "政协苏州市委员会",
+      "url": "http://www.zx.suzhou.gov.cn/"
+    },
+    {
+      "label": "中共苏州市纪委 苏州市监委",
+      "url": "http://www.lianshi.gov.cn/"
+    },
+    {
+      "label": "苏州市人民检察院",
+      "url": "http://sz.jsjc.gov.cn/"
+    },
+    {
+      "label": "中共苏州市委组织部",
+      "url": "http://www.szzzb.gov.cn/"
+    },
+    {
+      "label": "中共苏州市委宣传部",
+      "url": "http://www.xcb.suzhou.gov.cn/"
+    },
+    {
+      "label": "中共苏州市委政法委员会",
+      "url": "https://swzfw.suzhou.gov.cn/"
+    },
+    {
+      "label": "共青团苏州市委员会",
+      "url": "https://szyouth.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市妇女联合会",
+      "url": "http://szwomen.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市残疾人联合会",
+      "url": "http://www.cl.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市供销合作总社",
+      "url": "http://gxhzs.suzhou.gov.cn"
+    },
+    {
+      "label": "苏州市地方志工作办公室",
+      "url": "http://dfzb.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市住房公积金管理中心",
+      "url": "http://gjj.suzhou.gov.cn/"
+    },
+    {
+      "label": "苏州市税务局",
+      "url": "http://jiangsu.chinatax.gov.cn/col/col8648/"
+    },
+    {
+      "label": "苏州市邮政管理局",
+      "url": "http://js.spb.gov.cn/jssyzglj/c102236/indexshi.shtml"
+    },
+    {
+      "label": "苏州市气象局",
+      "url": "http://js.cma.gov.cn/dsjwz/szs/"
+    },
+    {
+      "label": "苏州市公共资源交易中心",
+      "url": "http://ggzy.suzhou.gov.cn/"
+    },
+    {
+      "label": "信用苏州",
+      "url": "https://credit.suzhou.gov.cn/"
+    },
+    {
+      "label": "12345苏州阳光便民",
+      "url": "http://www.12345.suzhou.com.cn/"
+    },
+    {
+      "label": "北京市",
+      "url": "http://www.beijing.gov.cn/"
+    },
+    {
+      "label": "天津市",
+      "url": "http://www.tj.gov.cn/"
+    },
+    {
+      "label": "河北省",
+      "url": "http://www.hebei.gov.cn/"
+    },
+    {
+      "label": "山西省",
+      "url": "http://www.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古自治区",
+      "url": "http://www.nmg.gov.cn/"
+    },
+    {
+      "label": "辽宁省",
+      "url": "http://www.ln.gov.cn/"
+    },
+    {
+      "label": "吉林省",
+      "url": "http://www.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江省",
+      "url": "http://www.hlj.gov.cn/"
+    },
+    {
+      "label": "上海市",
+      "url": "http://www.shanghai.gov.cn/"
+    },
+    {
+      "label": "江苏省",
+      "url": "http://www.jiangsu.gov.cn/"
+    },
+    {
+      "label": "浙江省",
+      "url": "http://www.zj.gov.cn/"
+    },
+    {
+      "label": "安徽省",
+      "url": "http://www.ah.gov.cn/"
+    },
+    {
+      "label": "福建省",
+      "url": "http://www.fujian.gov.cn/"
+    },
+    {
+      "label": "江西省",
+      "url": "http://www.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东省",
+      "url": "http://www.shandong.gov.cn/"
+    },
+    {
+      "label": "河南省",
+      "url": "http://www.henan.gov.cn/"
+    },
+    {
+      "label": "湖北省",
+      "url": "http://www.hubei.gov.cn/"
+    },
+    {
+      "label": "湖南省",
+      "url": "http://www.hunan.gov.cn/"
+    },
+    {
+      "label": "广东省",
+      "url": "http://www.gd.gov.cn/"
+    },
+    {
+      "label": "广西壮族自治区",
+      "url": "http://www.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南省",
+      "url": "http://www.hainan.gov.cn/"
+    },
+    {
+      "label": "重庆市",
+      "url": "http://www.cq.gov.cn/"
+    },
+    {
+      "label": "四川省",
+      "url": "http://www.sc.gov.cn/"
+    },
+    {
+      "label": "贵州省",
+      "url": "http://www.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南省",
+      "url": "http://www.yn.gov.cn/"
+    },
+    {
+      "label": "西藏自治区",
+      "url": "http://www.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西省",
+      "url": "http://www.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃省",
+      "url": "http://www.gansu.gov.cn/"
+    },
+    {
+      "label": "青海省",
+      "url": "http://www.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏回族自治区",
+      "url": "http://www.nx.gov.cn/"
+    },
+    {
+      "label": "新疆维吾尔自治区",
+      "url": "http://www.xinjiang.gov.cn/"
+    },
+    {
+      "label": "香港特别行政区",
+      "url": "http://www.gov.hk/"
+    },
+    {
+      "label": "澳门特别行政区",
+      "url": "http://www.gov.mo/"
+    },
+    {
+      "label": "台湾省",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/bmwj/202404/6b8695429706479c9bb30bcd7ba615e6.shtml"
+    },
+    {
+      "label": "新疆生产建设兵团",
+      "url": "https://www.xjbt.gov.cn/"
+    },
+    {
+      "label": "南京",
+      "url": "http://www.nanjing.gov.cn/"
+    },
+    {
+      "label": "无锡",
+      "url": "http://www.wuxi.gov.cn/"
+    },
+    {
+      "label": "徐州",
+      "url": "http://www.xz.gov.cn/"
+    },
+    {
+      "label": "常州",
+      "url": "http://www.changzhou.gov.cn/"
+    },
+    {
+      "label": "南通",
+      "url": "http://www.nantong.gov.cn/"
+    },
+    {
+      "label": "连云港",
+      "url": "http://www.lyg.gov.cn/"
+    },
+    {
+      "label": "淮安",
+      "url": "http://www.huaian.gov.cn/"
+    },
+    {
+      "label": "盐城",
+      "url": "http://www.yancheng.gov.cn/"
+    },
+    {
+      "label": "扬州",
+      "url": "http://www.yangzhou.gov.cn/"
+    },
+    {
+      "label": "镇江",
+      "url": "http://www.zhenjiang.gov.cn/"
+    },
+    {
+      "label": "泰州",
+      "url": "http://www.taizhou.gov.cn/"
+    },
+    {
+      "label": "宿迁",
+      "url": "http://www.suqian.gov.cn/"
+    },
+    {
+      "label": "网站地图",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/wzdt/map.shtml"
+    },
+    {
+      "label": "联系我们",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/lxwm/wztt.shtml"
+    },
+    {
+      "label": "苏ICP备10219514号-1",
+      "url": "http://beian.miit.gov.cn/"
+    },
+    {
+      "label": "苏公网安备32050802010561号",
+      "url": "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=32050802010561"
+    },
+    {
+      "label": "",
+      "url": "https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=3205000002&url=http%3A%2F%2Fwww.suzhou.gov.cn%2F"
+    }
+  ],
+  "text": "关于印发苏州市二级以上公立医疗机构普通门诊“一次挂号管三天”实施方案的通知 - 苏州市人民政府\n老年服务\n无障碍\n关怀版\n繁体\nEnglish\n日本語\n智能问答\n政务邮箱\n智能问答\n政务邮箱登录\n繁体\nEnglish\n日本語\n搜本站\n搜本站\n搜站群\n苏州概览\n新闻中心\n政务公开\n办事服务\n政民互动\n数据开放\n当前位置：\n首页 > 政务公开 > 市级部门（单位）信息公开 >\n部门文件\n索 引 号：\nMB1897972/2024-00046\n分　　类：\n卫生健康\n；\n卫生健康、体育\n；\n部门文件\n；\n通知\n发布机构：\n苏州市卫生健康委员会\n发文日期：\n2024-04-26\n时　　效：\n有效\n文　　号：\n苏卫健医政〔2024〕17号\n标　　题：\n关于印发苏州市二级以上公立医疗机构普通门诊“一次挂号管三天”实施方案的通知\n内容概述：\n关于印发苏州市二级以上公立医疗机构普通门诊“一次挂号管三天”实施方案的通知\n苏卫健医政〔2024〕17号\n时间：\n2024-04-28 09:26\n来源：\n苏州市卫生健康委员会\n访问量：\n各市、区卫生健康委员会（社会事业局），姑苏区民政和卫生健康局，各有关单位：\n为进一步优化就医流程，保障门诊患者就医的连续性，持续提升群众看病就医新体验\n，\n根据《关于印发全省二级以上公立医疗机构实施普通门诊\n“\n一次挂号管三天\n”\n惠民实事方案的通知》（苏卫医政\n〔\n2024\n〕\n8\n号）\n，\n结合我市实际，制定\n本实施\n方案，\n现印发给你们，\n请认真组织实施。\n苏州市卫生健康委员会\n2024\n年\n4\n月\n26\n日\n（信息公开形式：主动公开）\n苏州市\n二级以上公立医疗机构\n普通门诊\n“\n一次挂号管三天\n”实施\n方案\n为全面贯彻落实党的二十大精神，围绕人民群众看病就医的急难愁盼问题，牢固树立“以人民为中心”的发展思想，将“以患者为中心”的服务理念落到实处，《苏州市改善就医感受提升患者体验主题活动方案（2023-2025年）》（苏卫健医政〔2023〕51号）等文件精神，制定如下实施方案。\n一、工作目标\n全市二级以上公立医疗机构通过开展普通门诊\n“一次挂号管三天”惠民实事项目，再造门诊流程，压缩门诊环节，提高门诊服务效率，满足人民群众医疗服务新需求，进一步增强人民群众健康获得感。\n二、实施对象\n全市二级以上公立医疗机构（包括中医医院、妇幼保健院）。鼓励民营医疗机构参与。\n三、适用范围\n全市二级以上公立医疗机构普通门诊（不包括急诊、多学科诊疗门诊、特需门诊、跨科室跨专业就诊等）患者同一疾病在同一院区、同一科室，就诊当日因检验、检查不能完成或不能获取报告的，在三日内（含首次就诊当日），携检查、检验结果到相应院区、相应科室回（复）诊时，享受免缴普通门诊诊察费（挂号费）。患者可通过各医疗机构提供的诊间、\n“一站式”服务中心、互联网诊疗等多种预约方式，获取回（复）诊号，得到连续有效诊治。\n四、时间安排\n（一）部署阶段（\n4\n月\n17\n日\n-19\n日）。\n市\n卫生健康委制定方案、印发通知进行部署。各地卫生健康行政部门、各医疗机构按照相关要求，结合本辖区、本单位实际制定具体工作方案，及时动员部署。\n（二）准备阶段（\n4\n月\n20\n日\n-5\n月\n6\n日）。\n各\n医疗机构完善院内\n“一次挂号管三天”就医流程，完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行。\n（三）全面实施（\n5\n月\n7\n日以后）。\n各医疗机构安排人员开展导医指引、\n“一站式”服务，确保实事项目落实到位。各地卫生健康部门开展现场调研、督促指导，了解群众反响，不断完善政策措施。我委将加强对附属市属医院督促指导，定期调度全市工作开展情况，做好省级督导迎检工作，总结面上经验，组织效果评估，选树典型事例，推广群众反映好、社会影响好的经验做法。\n五、工作要求\n（一）加强组织领导。\n各地、各单位要提高政治站位，切实履行责任，督促医疗机构落实工作举措；各医疗机构要根据自身实际情况设计流程，在不影响医疗服务效率的基础上，充分预留足够的回（复）诊号；要重点关注门诊分时段预约诊疗率、回（复）诊预约率、回（复）诊患者预就诊占比、患者门诊满意度等监测指标，及时优化工作流程。\n（二）加强全员培训。\n各医疗机构要加强对医护人员、导医、助医、志愿者等的全员培训，讲清项目适用对象、内容、免费政策及就诊流程，做到\n“人人知晓”。要教育引导接诊医师根据患者实际就诊情况，积极主动为有回（复）诊需求的患者做好诊间预约服务。要严格落实首诊负责制，做好首诊、回（复）诊的环节衔接，引导患者分时分流分段有序就诊，保障诊疗质量。\n（三）强化信息支撑。\n充分利用\n“智慧医院”“互联网医院”等信息化平台，探索人工智能分诊，加强“预约挂号、在线分诊、择时复诊、门诊及住院缴费、查看检查检验报告”等就医环节的信息化支撑。对于诊断明确且因相同疾病就诊的复诊患者，探索通过互联网医院或预约诊疗平台，预约回（复）诊所需的检查检验，并根据检查检验报告时间，匹配回（复）诊号源，提供预约诊疗服务。\n（四）优化检验检查流程。\n各医疗机构要加强患者流量监测，统筹调配人力资源，实行弹性排班，合理安排各类检验检查项目，提高检验检查效率，尽可能缩短患者等候时间。首诊患者就诊尽量前置，便于首诊患者进行下一步检查。\n（五）加强宣传引导。\n各地各单位要及时做好实事项目政策解读，提高群众知晓度。各医疗机构要做好门诊流程、分诊人员、挂号系统的准备，充分利用电子显示屏、官方网站、官微等媒体开展大力宣传，告知群众挂号途径和回（复）诊流程，不断增强人民群众看病就医的获得感。\n相关解读\n扫一扫在手机打开当前页\n分享到：\n网站导航：\n中国政府网\n苏州辖市（区）网站\n苏州市政务网站\n省（区市）政府网站\n江苏省设区市网站\n张家港市人民政府\n常熟市人民政府\n太仓市人民政府\n昆山市人民政府\n吴江区人民政府\n吴中区人民政府\n相城区人民政府\n姑苏区人民政府\n苏州工业园区管委会\n苏州高新区管委会（虎丘区人民政府）\n苏州市发展和改革委员会\n苏州市教育局\n苏州市科学技术局\n苏州市工业和信息化局\n苏州市民族宗教事务局\n苏州市公安局\n苏州市民政局\n苏州市司法局\n苏州市财政局\n苏州市人力资源和社会保障局\n苏州市自然资源和规划局\n苏州市生态环境局\n苏州市住房和城乡建设局\n苏州市园林和绿化管理局\n苏州市城市管理局\n苏州市交通运输局\n苏州市水务局\n苏州市农业农村局\n苏州市商务局\n苏州市文化广电和旅游局\n苏州市卫生健康委员会\n苏州市退役军人事务局\n苏州市应急管理局\n苏州市审计局\n苏州市人民政府外事办公室\n苏州市人民政府国有资产监督管理委员会\n苏州市数据局\n苏州市市场监督管理局\n苏州市体育局\n苏州市统计局\n苏州市医疗保障局\n苏州市信访局\n苏州市国防动员办公室\n苏州市地方金融管理局\n苏州市机关事务管理局\n苏州市人大常委会\n政协苏州市委员会\n中共苏州市纪委 苏州市监委\n苏州市人民检察院\n中共苏州市委组织部\n中共苏州市委宣传部\n中共苏州市委政法委员会\n共青团苏州市委员会\n苏州市妇女联合会\n苏州市残疾人联合会\n苏州市供销合作总社\n苏州市地方志工作办公室\n苏州市住房公积金管理中心\n苏州市税务局\n苏州市邮政管理局\n苏州市气象局\n苏州市公共资源交易中心\n信用苏州\n12345苏州阳光便民\n北京市\n天津市\n河北省\n山西省\n内蒙古自治区\n辽宁省\n吉林省\n黑龙江省\n上海市\n江苏省\n浙江省\n安徽省\n福建省\n江西省\n山东省\n河南省\n湖北省\n湖南省\n广东省\n广西壮族自治区\n海南省\n重庆市\n四川省\n贵州省\n云南省\n西藏自治区\n陕西省\n甘肃省\n青海省\n宁夏回族自治区\n新疆维吾尔自治区\n香港特别行政区\n澳门特别行政区\n台湾省\n新疆生产建设兵团\n南京\n无锡\n徐州\n常州\n南通\n连云港\n淮安\n盐城\n扬州\n镇江\n泰州\n宿迁\n网站地图\n|\n联系我们\n版权所有：苏州市人民政府\n主办单位：苏州市人民政府办公室\n承办单位：苏州市政府门户网站管理中心\n苏ICP备10219514号-1\n网站标识码：3205000002\n苏公网安备32050802010561号\n推荐使用1024*768或以上分辨率，并使用IE9.0或以上版本浏览器\n网站支持\nIPV6",
+  "paragraphs": [
+    {
+      "pid": 0,
+      "text": "关于印发苏州市二级以上公立医疗机构普通门诊“一次挂号管三天”实施方案的通知 - 苏州市人民政府"
+    },
+    {
+      "pid": 24,
+      "text": "首页 > 政务公开 > 市级部门（单位）信息公开 >"
+    },
+    {
+      "pid": 27,
+      "text": "MB1897972/2024-00046"
+    },
+    {
+      "pid": 45,
+      "text": "关于印发苏州市二级以上公立医疗机构普通门诊“一次挂号管三天”实施方案的通知"
+    },
+    {
+      "pid": 47,
+      "text": "关于印发苏州市二级以上公立医疗机构普通门诊“一次挂号管三天”实施方案的通知"
+    },
+    {
+      "pid": 50,
+      "text": "2024-04-28 09:26"
+    },
+    {
+      "pid": 54,
+      "text": "各市、区卫生健康委员会（社会事业局），姑苏区民政和卫生健康局，各有关单位："
+    },
+    {
+      "pid": 55,
+      "text": "为进一步优化就医流程，保障门诊患者就医的连续性，持续提升群众看病就医新体验"
+    },
+    {
+      "pid": 57,
+      "text": "根据《关于印发全省二级以上公立医疗机构实施普通门诊"
+    },
+    {
+      "pid": 61,
+      "text": "惠民实事方案的通知》（苏卫医政"
+    },
+    {
+      "pid": 88,
+      "text": "为全面贯彻落实党的二十大精神，围绕人民群众看病就医的急难愁盼问题，牢固树立“以人民为中心”的发展思想，将“以患者为中心”的服务理念落到实处，《苏州市改善就医感受提升患者体验主题活动方案（2023-2025年）》（苏卫健医政〔2023〕51号）等文件精神，制定如下实施方案。"
+    },
+    {
+      "pid": 90,
+      "text": "全市二级以上公立医疗机构通过开展普通门诊"
+    },
+    {
+      "pid": 91,
+      "text": "“一次挂号管三天”惠民实事项目，再造门诊流程，压缩门诊环节，提高门诊服务效率，满足人民群众医疗服务新需求，进一步增强人民群众健康获得感。"
+    },
+    {
+      "pid": 93,
+      "text": "全市二级以上公立医疗机构（包括中医医院、妇幼保健院）。鼓励民营医疗机构参与。"
+    },
+    {
+      "pid": 95,
+      "text": "全市二级以上公立医疗机构普通门诊（不包括急诊、多学科诊疗门诊、特需门诊、跨科室跨专业就诊等）患者同一疾病在同一院区、同一科室，就诊当日因检验、检查不能完成或不能获取报告的，在三日内（含首次就诊当日），携检查、检验结果到相应院区、相应科室回（复）诊时，享受免缴普通门诊诊察费（挂号费）。患者可通过各医疗机构提供的诊间、"
+    },
+    {
+      "pid": 96,
+      "text": "“一站式”服务中心、互联网诊疗等多种预约方式，获取回（复）诊号，得到连续有效诊治。"
+    },
+    {
+      "pid": 106,
+      "text": "卫生健康委制定方案、印发通知进行部署。各地卫生健康行政部门、各医疗机构按照相关要求，结合本辖区、本单位实际制定具体工作方案，及时动员部署。"
+    },
+    {
+      "pid": 118,
+      "text": "“一次挂号管三天”就医流程，完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行。"
+    },
+    {
+      "pid": 124,
+      "text": "各医疗机构安排人员开展导医指引、"
+    },
+    {
+      "pid": 125,
+      "text": "“一站式”服务，确保实事项目落实到位。各地卫生健康部门开展现场调研、督促指导，了解群众反响，不断完善政策措施。我委将加强对附属市属医院督促指导，定期调度全市工作开展情况，做好省级督导迎检工作，总结面上经验，组织效果评估，选树典型事例，推广群众反映好、社会影响好的经验做法。"
+    },
+    {
+      "pid": 128,
+      "text": "各地、各单位要提高政治站位，切实履行责任，督促医疗机构落实工作举措；各医疗机构要根据自身实际情况设计流程，在不影响医疗服务效率的基础上，充分预留足够的回（复）诊号；要重点关注门诊分时段预约诊疗率、回（复）诊预约率、回（复）诊患者预就诊占比、患者门诊满意度等监测指标，及时优化工作流程。"
+    },
+    {
+      "pid": 130,
+      "text": "各医疗机构要加强对医护人员、导医、助医、志愿者等的全员培训，讲清项目适用对象、内容、免费政策及就诊流程，做到"
+    },
+    {
+      "pid": 131,
+      "text": "“人人知晓”。要教育引导接诊医师根据患者实际就诊情况，积极主动为有回（复）诊需求的患者做好诊间预约服务。要严格落实首诊负责制，做好首诊、回（复）诊的环节衔接，引导患者分时分流分段有序就诊，保障诊疗质量。"
+    },
+    {
+      "pid": 134,
+      "text": "“智慧医院”“互联网医院”等信息化平台，探索人工智能分诊，加强“预约挂号、在线分诊、择时复诊、门诊及住院缴费、查看检查检验报告”等就医环节的信息化支撑。对于诊断明确且因相同疾病就诊的复诊患者，探索通过互联网医院或预约诊疗平台，预约回（复）诊所需的检查检验，并根据检查检验报告时间，匹配回（复）诊号源，提供预约诊疗服务。"
+    },
+    {
+      "pid": 136,
+      "text": "各医疗机构要加强患者流量监测，统筹调配人力资源，实行弹性排班，合理安排各类检验检查项目，提高检验检查效率，尽可能缩短患者等候时间。首诊患者就诊尽量前置，便于首诊患者进行下一步检查。"
+    },
+    {
+      "pid": 138,
+      "text": "各地各单位要及时做好实事项目政策解读，提高群众知晓度。各医疗机构要做好门诊流程、分诊人员、挂号系统的准备，充分利用电子显示屏、官方网站、官微等媒体开展大力宣传，告知群众挂号途径和回（复）诊流程，不断增强人民群众看病就医的获得感。"
+    },
+    {
+      "pid": 157,
+      "text": "苏州高新区管委会（虎丘区人民政府）"
+    },
+    {
+      "pid": 183,
+      "text": "苏州市人民政府国有资产监督管理委员会"
+    },
+    {
+      "pid": 263,
+      "text": "主办单位：苏州市人民政府办公室"
+    },
+    {
+      "pid": 264,
+      "text": "承办单位：苏州市政府门户网站管理中心"
+    },
+    {
+      "pid": 265,
+      "text": "苏ICP备10219514号-1"
+    },
+    {
+      "pid": 266,
+      "text": "网站标识码：3205000002"
+    },
+    {
+      "pid": 267,
+      "text": "苏公网安备32050802010561号"
+    },
+    {
+      "pid": 268,
+      "text": "推荐使用1024*768或以上分辨率，并使用IE9.0或以上版本浏览器"
+    }
+  ]
+}

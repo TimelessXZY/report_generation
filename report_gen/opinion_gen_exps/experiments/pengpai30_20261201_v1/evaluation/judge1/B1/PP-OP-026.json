@@ -1,0 +1,247 @@
+{
+  "id": "PP-OP-026",
+  "method": "B1",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "3f17b1818fe9789eefc6",
+  "permutation": [
+    1,
+    2,
+    0,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "2022年药品集中采购扩围目标明确",
+          "reason": "直接回应题目中关于药品集中采购扩围的问题，明确指出2022年的具体目标。"
+        },
+        "specificity": {
+          "quote": "2022年药品集中采购扩围目标明确",
+          "reason": "提到了具体的扩围目标，即每省覆盖药品超过350种、高值耗材超过5种，但未进一步说明这些目标的具体影响或实施细节。"
+        },
+        "reasoning": {
+          "quote": "这一目标的实现有望进一步扩大患者受益范围，降低更多药品的价格。",
+          "reason": "理由与结论之间存在合理的联系，但未详细展开如何实现这一目标的具体机制或条件。"
+        },
+        "grounding": {
+          "quote": "医保局在2022年2月11日的政策吹风会上提出...",
+          "reason": "依据来自医保局的政策吹风会，材料ID明确，支持观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "这一目标的实现有望进一步扩大患者受益范围，降低更多药品的价格。",
+          "reason": "提到了目标实现后的积极影响，但未讨论可能存在的限制条件或潜在风险。"
+        },
+        "clarity": {
+          "quote": "2022年药品集中采购扩围目标明确",
+          "reason": "表达清晰，结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "2022年药品集中采购扩围目标明确",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "医保基金预付机制减轻企业财务压力",
+          "reason": "直接回应题目中关于药品集中采购对企业的影响，明确指出医保基金预付机制的作用。"
+        },
+        "specificity": {
+          "quote": "医保基金预付机制减轻企业财务压力",
+          "reason": "具体说明了医保基金预付30%的机制，并提到探索平台直接结算，解释了如何减轻企业财务压力。"
+        },
+        "reasoning": {
+          "quote": "这些措施有助于减轻药品生产企业的财务压力，减少其运营成本，提高企业的参与积极性。",
+          "reason": "理由与结论之间存在合理的联系，解释了预付机制如何具体减轻企业压力。"
+        },
+        "grounding": {
+          "quote": "医保局为保障药款回款，医保基金预付30%，并探索平台直接结算。",
+          "reason": "依据来自医保局的政策吹风会，材料ID明确，支持观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "这些措施有助于减轻药品生产企业的财务压力，减少其运营成本，提高企业的参与积极性。",
+          "reason": "提到了预付机制对企业财务压力的减轻作用，但未讨论可能存在的限制条件或潜在风险。"
+        },
+        "clarity": {
+          "quote": "医保基金预付机制减轻企业财务压力",
+          "reason": "表达清晰，结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "医保基金预付30%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E05"
+        },
+        {
+          "claim": "探索平台直接结算",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E05"
+        },
+        {
+          "claim": "省际联盟采购可以减少企业跨地区重复参与采购的行政与运营成本",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "药品集中采购显著降低患者用药成本",
+          "reason": "直接回应题目中关于药品集中采购对患者的影响，明确指出集中采购对降低患者用药成本的作用。"
+        },
+        "specificity": {
+          "quote": "药品集中采购显著降低患者用药成本",
+          "reason": "具体说明了已开展的六批药品集采覆盖234种药品，药品价格平均降幅达到53%，解释了如何降低患者用药成本。"
+        },
+        "reasoning": {
+          "quote": "这表明药品集中采购政策在降低患者用药成本方面取得了显著效果，有助于减轻患者的经济负担。",
+          "reason": "理由与结论之间存在合理的联系，解释了集中采购如何具体降低患者用药成本。"
+        },
+        "grounding": {
+          "quote": "根据医保局政策吹风会的介绍，已开展的六批药品集采覆盖234种药品，药品价格平均降幅达到53%。",
+          "reason": "依据来自医保局的政策吹风会，材料ID明确，支持观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "这表明药品集中采购政策在降低患者用药成本方面取得了显著效果，有助于减轻患者的经济负担。",
+          "reason": "提到了集中采购对降低患者用药成本的积极影响，但未讨论可能存在的限制条件或潜在风险。"
+        },
+        "clarity": {
+          "quote": "药品集中采购显著降低患者用药成本",
+          "reason": "表达清晰，结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "已开展的六批药品集采覆盖234种药品",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E01"
+        },
+        {
+          "claim": "药品价格平均降幅达到53%",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "集采规则保障临床用药合理性",
+          "reason": "直接回应题目中关于药品集中采购对医药行业的影响，明确指出集采规则如何保障临床用药的合理性。"
+        },
+        "specificity": {
+          "quote": "集采规则保障临床用药合理性",
+          "reason": "具体说明了集采规则按品种竞争格局设置带量比例和协议期，采购需求由医疗机构依据历史使用和实际需求申报，解释了如何保障临床用药的合理性。"
+        },
+        "reasoning": {
+          "quote": "这表明集采政策在降低药品价格的同时，也注重保障临床用药的合理性，避免对患者治疗产生负面影响。",
+          "reason": "理由与结论之间存在合理的联系，解释了集采规则如何具体保障临床用药的合理性。"
+        },
+        "grounding": {
+          "quote": "集采规则按品种竞争格局设置带量比例和协议期，采购需求由医疗机构依据历史使用和实际需求申报。",
+          "reason": "依据来自医保局的政策吹风会，材料ID明确，支持观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "药监部门通过建立药品品种档案信息化系统，对集采中选企业进行全覆盖监督检查和抽验，确保药品质量和供应的稳定性。",
+          "reason": "提到了集采规则如何保障临床用药的合理性，并讨论了药监部门的监督检查措施，但未详细讨论可能存在的限制条件或潜在风险。"
+        },
+        "clarity": {
+          "quote": "集采规则保障临床用药合理性",
+          "reason": "表达清晰，结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "集采规则按品种竞争格局设置带量比例和协议期",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E06"
+        },
+        {
+          "claim": "采购需求由医疗机构依据历史使用和实际需求申报",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E06"
+        },
+        {
+          "claim": "医保局不赞成要求先用完中选产品才能用其他产品的机械做法",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E06"
+        },
+        {
+          "claim": "药监部门通过建立药品品种档案信息化系统，对集采中选企业进行全覆盖监督检查和抽验",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-026-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"2022年药品集中采购扩围目标明确\",\n          \"reason\": \"直接回应题目中关于药品集中采购扩围的问题，明确指出2022年的具体目标。\"\n        },\n        \"specificity\": {\n          \"quote\": \"2022年药品集中采购扩围目标明确\",\n          \"reason\": \"提到了具体的扩围目标，即每省覆盖药品超过350种、高值耗材超过5种，但未进一步说明这些目标的具体影响或实施细节。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这一目标的实现有望进一步扩大患者受益范围，降低更多药品的价格。\",\n          \"reason\": \"理由与结论之间存在合理的联系，但未详细展开如何实现这一目标的具体机制或条件。\"\n        },\n        \"grounding\": {\n          \"quote\": \"医保局在2022年2月11日的政策吹风会上提出...\",\n          \"reason\": \"依据来自医保局的政策吹风会，材料ID明确，支持观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这一目标的实现有望进一步扩大患者受益范围，降低更多药品的价格。\",\n          \"reason\": \"提到了目标实现后的积极影响，但未讨论可能存在的限制条件或潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"2022年药品集中采购扩围目标明确\",\n          \"reason\": \"表达清晰，结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"2022年药品集中采购扩围目标明确\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"医保基金预付机制减轻企业财务压力\",\n          \"reason\": \"直接回应题目中关于药品集中采购对企业的影响，明确指出医保基金预付机制的作用。\"\n        },\n        \"specificity\": {\n          \"quote\": \"医保基金预付机制减轻企业财务压力\",\n          \"reason\": \"具体说明了医保基金预付30%的机制，并提到探索平台直接结算，解释了如何减轻企业财务压力。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有助于减轻药品生产企业的财务压力，减少其运营成本，提高企业的参与积极性。\",\n          \"reason\": \"理由与结论之间存在合理的联系，解释了预付机制如何具体减轻企业压力。\"\n        },\n        \"grounding\": {\n          \"quote\": \"医保局为保障药款回款，医保基金预付30%，并探索平台直接结算。\",\n          \"reason\": \"依据来自医保局的政策吹风会，材料ID明确，支持观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些措施有助于减轻药品生产企业的财务压力，减少其运营成本，提高企业的参与积极性。\",\n          \"reason\": \"提到了预付机制对企业财务压力的减轻作用，但未讨论可能存在的限制条件或潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"医保基金预付机制减轻企业财务压力\",\n          \"reason\": \"表达清晰，结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"医保基金预付30%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E05\"\n        },\n        {\n          \"claim\": \"探索平台直接结算\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E05\"\n        },\n        {\n          \"claim\": \"省际联盟采购可以减少企业跨地区重复参与采购的行政与运营成本\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"药品集中采购显著降低患者用药成本\",\n          \"reason\": \"直接回应题目中关于药品集中采购对患者的影响，明确指出集中采购对降低患者用药成本的作用。\"\n        },\n        \"specificity\": {\n          \"quote\": \"药品集中采购显著降低患者用药成本\",\n          \"reason\": \"具体说明了已开展的六批药品集采覆盖234种药品，药品价格平均降幅达到53%，解释了如何降低患者用药成本。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明药品集中采购政策在降低患者用药成本方面取得了显著效果，有助于减轻患者的经济负担。\",\n          \"reason\": \"理由与结论之间存在合理的联系，解释了集中采购如何具体降低患者用药成本。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据医保局政策吹风会的介绍，已开展的六批药品集采覆盖234种药品，药品价格平均降幅达到53%。\",\n          \"reason\": \"依据来自医保局的政策吹风会，材料ID明确，支持观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这表明药品集中采购政策在降低患者用药成本方面取得了显著效果，有助于减轻患者的经济负担。\",\n          \"reason\": \"提到了集中采购对降低患者用药成本的积极影响，但未讨论可能存在的限制条件或潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"药品集中采购显著降低患者用药成本\",\n          \"reason\": \"表达清晰，结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"已开展的六批药品集采覆盖234种药品\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E01\"\n        },\n        {\n          \"claim\": \"药品价格平均降幅达到53%\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"集采规则保障临床用药合理性\",\n          \"reason\": \"直接回应题目中关于药品集中采购对医药行业的影响，明确指出集采规则如何保障临床用药的合理性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"集采规则保障临床用药合理性\",\n          \"reason\": \"具体说明了集采规则按品种竞争格局设置带量比例和协议期，采购需求由医疗机构依据历史使用和实际需求申报，解释了如何保障临床用药的合理性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明集采政策在降低药品价格的同时，也注重保障临床用药的合理性，避免对患者治疗产生负面影响。\",\n          \"reason\": \"理由与结论之间存在合理的联系，解释了集采规则如何具体保障临床用药的合理性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"集采规则按品种竞争格局设置带量比例和协议期，采购需求由医疗机构依据历史使用和实际需求申报。\",\n          \"reason\": \"依据来自医保局的政策吹风会，材料ID明确，支持观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"药监部门通过建立药品品种档案信息化系统，对集采中选企业进行全覆盖监督检查和抽验，确保药品质量和供应的稳定性。\",\n          \"reason\": \"提到了集采规则如何保障临床用药的合理性，并讨论了药监部门的监督检查措施，但未详细讨论可能存在的限制条件或潜在风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"集采规则保障临床用药合理性\",\n          \"reason\": \"表达清晰，结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"集采规则按品种竞争格局设置带量比例和协议期\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E06\"\n        },\n        {\n          \"claim\": \"采购需求由医疗机构依据历史使用和实际需求申报\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E06\"\n        },\n        {\n          \"claim\": \"医保局不赞成要求先用完中选产品才能用其他产品的机械做法\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E06\"\n        },\n        {\n          \"claim\": \"药监部门通过建立药品品种档案信息化系统，对集采中选企业进行全覆盖监督检查和抽验\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-026-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2740,
+    "completion_tokens": 2206,
+    "request_seconds": 50.396540329791605,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

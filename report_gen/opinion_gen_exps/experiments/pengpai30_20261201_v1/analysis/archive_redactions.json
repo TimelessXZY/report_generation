@@ -1,0 +1,14 @@
+[
+  {
+    "file": "source/project/modules/agentic_report/llm_judge.py",
+    "before_sha256": "ce96cd20f549003af7e8c3e848bd2ba398053203650ae50109880b038e893de9",
+    "after_sha256": "7aff9cc05e156cb684a020e2993acc5d13ff03f76f754fd2daca020897f0dcd5",
+    "change": "Removed hardcoded default API credential after experiment; supply runtime credentials. No inference rerun."
+  },
+  {
+    "file": "source/improved/modules/agentic_report/llm_judge.py",
+    "before_sha256": "ce96cd20f549003af7e8c3e848bd2ba398053203650ae50109880b038e893de9",
+    "after_sha256": "7aff9cc05e156cb684a020e2993acc5d13ff03f76f754fd2daca020897f0dcd5",
+    "change": "Removed hardcoded default API credential after experiment; supply runtime credentials. No inference rerun."
+  }
+]

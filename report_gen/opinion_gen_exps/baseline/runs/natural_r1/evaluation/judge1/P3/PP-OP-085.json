@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-085",
+  "method": "P3",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "9044e6c72f60e547e3ca",
+  "permutation": [
+    1,
+    2,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "监督机制应重点针对涉企案件",
+          "reason": "直接回应题目关于治理趋利性执法司法和监督重点的问题，明确指出涉企案件是重点领域。"
+        },
+        "specificity": {
+          "quote": "设立专门的涉企案件监督小组，定期评估企业投诉和反馈",
+          "reason": "具体提出了监督小组和定期评估等明确措施，但未详细说明如何确保有效性。"
+        },
+        "reasoning": {
+          "quote": "通报显示...这说明涉企案件中趋利性执法司法问题尤为突出",
+          "reason": "从材料E02的撤案和返还不当查扣冻财产数据合理推断涉企案件问题突出，但未展开说明为何监督能解决问题。"
+        },
+        "grounding": {
+          "quote": "通报显示...并监督返还不当查扣冻财产2500余万元",
+          "reason": "依据材料E02的具体数据支持涉企案件问题突出，但“尤为突出”的判断未与其他领域对比。"
+        },
+        "boundaries": {
+          "quote": "保护企业合法权益",
+          "reason": "提及保护企业权益，但未讨论可能存在的其他利益冲突或监督成本等边界条件。"
+        },
+        "clarity": {
+          "quote": "监督机制应重点针对涉企案件",
+          "reason": "表达直接，措施描述清晰，但“确保监督的及时性和有效性”略显笼统。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "涉企案件中趋利性执法司法问题尤为突出",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "健全线索管理和重点案件交办督办机制是关键",
+          "reason": "直接回应题目关于监督机制的问题，明确指出线索管理和案件督办是关键。"
+        },
+        "specificity": {
+          "quote": "建立一个统一的线索管理平台，设立督办专员",
+          "reason": "具体提出线索管理平台和督办专员等机制，但未说明如何确保跨部门协作。"
+        },
+        "reasoning": {
+          "quote": "这表明加强线索管理和案件督办是有效监督趋利性执法司法的关键步骤",
+          "reason": "从材料E03和E04的整治重点和计划合理推断线索管理和督办的重要性，但未解释为何是“关键”。"
+        },
+        "grounding": {
+          "quote": "最高检提出2025年整治重点包括...并计划健全线索管理、重点案件交办督办机制",
+          "reason": "依据材料E03和E04的明确计划支持观点，表述准确且无过度推断。"
+        },
+        "boundaries": {
+          "quote": "确保案件处理的高效和公正",
+          "reason": "提及高效和公正，但未讨论可能存在的督办压力或资源限制等边界条件。"
+        },
+        "clarity": {
+          "quote": "健全线索管理和重点案件交办督办机制是关键",
+          "reason": "表达清晰，措施描述具体，但“确保案件处理的高效和公正”略显笼统。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检提出2025年整治重点包括...趋利性执法及涉企挂案",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E03"
+        },
+        {
+          "claim": "下一步拟健全线索管理、重点案件交办督办机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "跨部门协作需明确职责和流程，防止地方保护主义",
+          "reason": "直接回应题目关于监督机制的问题，明确指出跨部门协作和防止地方保护主义的重要性。"
+        },
+        "specificity": {
+          "quote": "明确各部门的职责和协作流程，建立定期会议和信息共享机制",
+          "reason": "具体提出明确职责、协作流程和定期会议等机制，但未说明如何量化协作效果。"
+        },
+        "reasoning": {
+          "quote": "跨部门协作可以整合不同部门的资源和信息，提高监督的效率和效果",
+          "reason": "从材料E04的跨部门协作计划合理推断协作的必要性，但未解释为何能防止地方保护主义。"
+        },
+        "grounding": {
+          "quote": "最高检下一步拟研究起草规范跨区域涉企刑事案件办理的工作意见",
+          "reason": "依据材料E04的跨区域规范计划支持观点，但“防止地方保护主义”的判断未直接来自材料。"
+        },
+        "boundaries": {
+          "quote": "应加强对地方保护主义的防范，确保案件不受地方利益的影响",
+          "reason": "明确指出地方保护主义是需要防范的边界条件，并说明其对司法公正的影响。"
+        },
+        "clarity": {
+          "quote": "跨部门协作需明确职责和流程，防止地方保护主义",
+          "reason": "表达清晰，措施描述具体，但“确保各部门之间的沟通顺畅和行动协调”略显笼统。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检下一步拟研究起草规范跨区域涉企刑事案件办理的工作意见",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E04"
+        },
+        {
+          "claim": "防止地方保护主义",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "趋利性执法司法需强化监督以确保公正",
+          "reason": "直接回应题目关于治理趋利性执法司法和监督的问题，明确指出强化监督的必要性。"
+        },
+        "specificity": {
+          "quote": "建立更强的监督机制，包括定期审查和公开透明的报告制度",
+          "reason": "提出定期审查和公开透明报告等具体机制，但未说明如何设计这些机制。"
+        },
+        "reasoning": {
+          "quote": "为了确保执法和司法的公正性，防止权力滥用和利益驱动的行为",
+          "reason": "从材料E01的趋利性执法司法线索数量合理推断监督的必要性，并解释了监督的目的。"
+        },
+        "grounding": {
+          "quote": "2024年1—11月，最高检收集了1500余条趋利性执法司法线索",
+          "reason": "依据材料E01的具体数据支持趋利性执法司法问题的普遍性，表述准确且无过度推断。"
+        },
+        "boundaries": {
+          "quote": "提高执法和司法的公信力",
+          "reason": "未讨论监督可能带来的成本、阻力或其他边界条件，仅强调正面效果。"
+        },
+        "clarity": {
+          "quote": "趋利性执法司法需强化监督以确保公正",
+          "reason": "表达清晰，措施描述具体，但“提高执法和司法的公信力”略显笼统。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "2024年1—11月，最高检收集了1500余条趋利性执法司法线索",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"监督机制应重点针对涉企案件\",\n          \"reason\": \"直接回应题目关于治理趋利性执法司法和监督重点的问题，明确指出涉企案件是重点领域。\"\n        },\n        \"specificity\": {\n          \"quote\": \"设立专门的涉企案件监督小组，定期评估企业投诉和反馈\",\n          \"reason\": \"具体提出了监督小组和定期评估等明确措施，但未详细说明如何确保有效性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通报显示...这说明涉企案件中趋利性执法司法问题尤为突出\",\n          \"reason\": \"从材料E02的撤案和返还不当查扣冻财产数据合理推断涉企案件问题突出，但未展开说明为何监督能解决问题。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通报显示...并监督返还不当查扣冻财产2500余万元\",\n          \"reason\": \"依据材料E02的具体数据支持涉企案件问题突出，但“尤为突出”的判断未与其他领域对比。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"保护企业合法权益\",\n          \"reason\": \"提及保护企业权益，但未讨论可能存在的其他利益冲突或监督成本等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"监督机制应重点针对涉企案件\",\n          \"reason\": \"表达直接，措施描述清晰，但“确保监督的及时性和有效性”略显笼统。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"涉企案件中趋利性执法司法问题尤为突出\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"健全线索管理和重点案件交办督办机制是关键\",\n          \"reason\": \"直接回应题目关于监督机制的问题，明确指出线索管理和案件督办是关键。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立一个统一的线索管理平台，设立督办专员\",\n          \"reason\": \"具体提出线索管理平台和督办专员等机制，但未说明如何确保跨部门协作。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明加强线索管理和案件督办是有效监督趋利性执法司法的关键步骤\",\n          \"reason\": \"从材料E03和E04的整治重点和计划合理推断线索管理和督办的重要性，但未解释为何是“关键”。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高检提出2025年整治重点包括...并计划健全线索管理、重点案件交办督办机制\",\n          \"reason\": \"依据材料E03和E04的明确计划支持观点，表述准确且无过度推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保案件处理的高效和公正\",\n          \"reason\": \"提及高效和公正，但未讨论可能存在的督办压力或资源限制等边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"健全线索管理和重点案件交办督办机制是关键\",\n          \"reason\": \"表达清晰，措施描述具体，但“确保案件处理的高效和公正”略显笼统。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检提出2025年整治重点包括...趋利性执法及涉企挂案\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E03\"\n        },\n        {\n          \"claim\": \"下一步拟健全线索管理、重点案件交办督办机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"跨部门协作需明确职责和流程，防止地方保护主义\",\n          \"reason\": \"直接回应题目关于监督机制的问题，明确指出跨部门协作和防止地方保护主义的重要性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"明确各部门的职责和协作流程，建立定期会议和信息共享机制\",\n          \"reason\": \"具体提出明确职责、协作流程和定期会议等机制，但未说明如何量化协作效果。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"跨部门协作可以整合不同部门的资源和信息，提高监督的效率和效果\",\n          \"reason\": \"从材料E04的跨部门协作计划合理推断协作的必要性，但未解释为何能防止地方保护主义。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高检下一步拟研究起草规范跨区域涉企刑事案件办理的工作意见\",\n          \"reason\": \"依据材料E04的跨区域规范计划支持观点，但“防止地方保护主义”的判断未直接来自材料。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"应加强对地方保护主义的防范，确保案件不受地方利益的影响\",\n          \"reason\": \"明确指出地方保护主义是需要防范的边界条件，并说明其对司法公正的影响。\"\n        },\n        \"clarity\": {\n          \"quote\": \"跨部门协作需明确职责和流程，防止地方保护主义\",\n          \"reason\": \"表达清晰，措施描述具体，但“确保各部门之间的沟通顺畅和行动协调”略显笼统。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检下一步拟研究起草规范跨区域涉企刑事案件办理的工作意见\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E04\"\n        },\n        {\n          \"claim\": \"防止地方保护主义\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"趋利性执法司法需强化监督以确保公正\",\n          \"reason\": \"直接回应题目关于治理趋利性执法司法和监督的问题，明确指出强化监督的必要性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立更强的监督机制，包括定期审查和公开透明的报告制度\",\n          \"reason\": \"提出定期审查和公开透明报告等具体机制，但未说明如何设计这些机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为了确保执法和司法的公正性，防止权力滥用和利益驱动的行为\",\n          \"reason\": \"从材料E01的趋利性执法司法线索数量合理推断监督的必要性，并解释了监督的目的。\"\n        },\n        \"grounding\": {\n          \"quote\": \"2024年1—11月，最高检收集了1500余条趋利性执法司法线索\",\n          \"reason\": \"依据材料E01的具体数据支持趋利性执法司法问题的普遍性，表述准确且无过度推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提高执法和司法的公信力\",\n          \"reason\": \"未讨论监督可能带来的成本、阻力或其他边界条件，仅强调正面效果。\"\n        },\n        \"clarity\": {\n          \"quote\": \"趋利性执法司法需强化监督以确保公正\",\n          \"reason\": \"表达清晰，措施描述具体，但“提高执法和司法的公信力”略显笼统。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"2024年1—11月，最高检收集了1500余条趋利性执法司法线索\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2560,
+    "completion_tokens": 1973,
+    "request_seconds": 45.031946196220815,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

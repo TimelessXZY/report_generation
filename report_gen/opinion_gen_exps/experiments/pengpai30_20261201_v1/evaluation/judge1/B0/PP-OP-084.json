@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-084",
+  "method": "B0",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "7a7446c613803d321cca",
+  "permutation": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府应统筹协调全民阅读促进工作",
+          "reason": "该观点直接回应了题目中关于推进全民阅读需要制度措施的问题，准确抓住了核心需求。"
+        },
+        "specificity": {
+          "quote": "政府应统筹协调全民阅读促进工作",
+          "reason": "观点明确指出了政府作为主体，提出了统筹协调的具体行动方向，但未进一步说明如何协调。"
+        },
+        "reasoning": {
+          "quote": "根据《全民阅读促进条例》，县级以上地方人民政府应当加强对本行政区域内全民阅读促进工作的统筹协调，确保全民阅读工作的顺利推进和有效实施。",
+          "reason": "理由直接引用了条例内容，解释了为什么政府需要统筹协调，但未展开具体实施细节。"
+        },
+        "grounding": {
+          "quote": "根据《全民阅读促进条例》",
+          "reason": "理由明确引用了材料[PP-OP-084-E01]作为依据，支持了观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "政府应统筹协调全民阅读促进工作",
+          "reason": "观点指出了政府需要统筹协调，但未明确说明协调的具体范围、限制或潜在冲突。"
+        },
+        "clarity": {
+          "quote": "政府应统筹协调全民阅读促进工作",
+          "reason": "表达简洁明了，主张和理由清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "县级以上地方人民政府应当加强对本行政区域内全民阅读促进工作的统筹协调",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强全民阅读设施建设，提高服务效能",
+          "reason": "该观点直接回应了题目中关于推进全民阅读需要制度措施的问题，准确抓住了核心需求。"
+        },
+        "specificity": {
+          "quote": "加强全民阅读设施建设，提高服务效能",
+          "reason": "观点具体指出了设施建设和服务效能两个关键方面，并提到了覆盖城乡、实用便利、服务高效等具体内容。"
+        },
+        "reasoning": {
+          "quote": "条例要求县级以上地方人民政府科学合理规划全民阅读设施建设，确保设施覆盖城乡、实用便利、服务高效，并要求全民阅读设施管理单位公示服务项目，改善服务条件，提高服务水平。",
+          "reason": "理由引用了条例内容，解释了为什么需要加强设施建设和服务效能，但未展开具体实施细节。"
+        },
+        "grounding": {
+          "quote": "条例要求县级以上地方人民政府科学合理规划全民阅读设施建设",
+          "reason": "理由明确引用了材料[PP-OP-084-E02]作为依据，支持了观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "加强全民阅读设施建设，提高服务效能",
+          "reason": "观点指出了设施建设和服务效能的重要性，但未明确说明具体的限制条件或潜在冲突。"
+        },
+        "clarity": {
+          "quote": "加强全民阅读设施建设，提高服务效能",
+          "reason": "表达简洁明了，主张和理由清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "县级以上地方人民政府应当根据基本公共文化服务有关要求，加强相关场所、设施统筹利用，科学合理规划全民阅读设施建设",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "重点扶助欠发达地区，促进阅读均衡发展",
+          "reason": "该观点直接回应了题目中关于推进全民阅读需要制度措施的问题，准确抓住了核心需求。"
+        },
+        "specificity": {
+          "quote": "重点扶助欠发达地区，促进阅读均衡发展",
+          "reason": "观点具体指出了重点扶助农村地区、革命老区、民族地区、边疆地区、欠发达地区，并提到了促进阅读均衡发展。"
+        },
+        "reasoning": {
+          "quote": "国家应加强全民阅读保障，扩大全民阅读覆盖面，重点扶助农村地区、革命老区、民族地区、边疆地区、欠发达地区的全民阅读，促进全民阅读的均衡协调发展。",
+          "reason": "理由引用了条例内容，解释了为什么需要重点扶助欠发达地区，但未展开具体实施细节。"
+        },
+        "grounding": {
+          "quote": "国家应加强全民阅读保障，扩大全民阅读覆盖面，重点扶助农村地区、革命老区、民族地区、边疆地区、欠发达地区的全民阅读",
+          "reason": "理由明确引用了材料[PP-OP-084-E04]作为依据，支持了观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "重点扶助欠发达地区，促进阅读均衡发展",
+          "reason": "观点指出了重点扶助的具体地区，并提到了促进均衡发展，但未明确说明具体的限制条件或潜在冲突。"
+        },
+        "clarity": {
+          "quote": "重点扶助欠发达地区，促进阅读均衡发展",
+          "reason": "表达简洁明了，主张和理由清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "国家加强全民阅读保障，扩大全民阅读覆盖面，重点扶助农村地区、革命老区、民族地区、边疆地区、欠发达地区的全民阅读",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "支持实体书店发展，丰富阅读场景",
+          "reason": "该观点直接回应了题目中关于推进全民阅读需要制度措施的问题，准确抓住了核心需求。"
+        },
+        "specificity": {
+          "quote": "支持实体书店发展，丰富阅读场景",
+          "reason": "观点具体指出了支持实体书店发展、改善阅读条件、开展阅读活动，并提到了丰富全民阅读场景。"
+        },
+        "reasoning": {
+          "quote": "政府应采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动，同时支持社会力量参与建设公共阅读空间，创新阅读服务模式，丰富全民阅读场景。",
+          "reason": "理由引用了条例内容，解释了为什么需要支持实体书店发展，但未展开具体实施细节。"
+        },
+        "grounding": {
+          "quote": "政府应采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动",
+          "reason": "理由明确引用了材料[PP-OP-084-E03]作为依据，支持了观点的可靠性。"
+        },
+        "boundaries": {
+          "quote": "支持实体书店发展，丰富阅读场景",
+          "reason": "观点指出了支持实体书店发展和丰富阅读场景的重要性，但未明确说明具体的限制条件或潜在冲突。"
+        },
+        "clarity": {
+          "quote": "支持实体书店发展，丰富阅读场景",
+          "reason": "表达简洁明了，主张和理由清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "县级以上人民政府根据实际情况，采取政策措施支持实体书店发展；鼓励实体书店改善阅读条件、开展阅读活动，发挥全民阅读服务功能",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-084-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府应统筹协调全民阅读促进工作\",\n          \"reason\": \"该观点直接回应了题目中关于推进全民阅读需要制度措施的问题，准确抓住了核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府应统筹协调全民阅读促进工作\",\n          \"reason\": \"观点明确指出了政府作为主体，提出了统筹协调的具体行动方向，但未进一步说明如何协调。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据《全民阅读促进条例》，县级以上地方人民政府应当加强对本行政区域内全民阅读促进工作的统筹协调，确保全民阅读工作的顺利推进和有效实施。\",\n          \"reason\": \"理由直接引用了条例内容，解释了为什么政府需要统筹协调，但未展开具体实施细节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《全民阅读促进条例》\",\n          \"reason\": \"理由明确引用了材料[PP-OP-084-E01]作为依据，支持了观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"政府应统筹协调全民阅读促进工作\",\n          \"reason\": \"观点指出了政府需要统筹协调，但未明确说明协调的具体范围、限制或潜在冲突。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府应统筹协调全民阅读促进工作\",\n          \"reason\": \"表达简洁明了，主张和理由清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"县级以上地方人民政府应当加强对本行政区域内全民阅读促进工作的统筹协调\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强全民阅读设施建设，提高服务效能\",\n          \"reason\": \"该观点直接回应了题目中关于推进全民阅读需要制度措施的问题，准确抓住了核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"加强全民阅读设施建设，提高服务效能\",\n          \"reason\": \"观点具体指出了设施建设和服务效能两个关键方面，并提到了覆盖城乡、实用便利、服务高效等具体内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"条例要求县级以上地方人民政府科学合理规划全民阅读设施建设，确保设施覆盖城乡、实用便利、服务高效，并要求全民阅读设施管理单位公示服务项目，改善服务条件，提高服务水平。\",\n          \"reason\": \"理由引用了条例内容，解释了为什么需要加强设施建设和服务效能，但未展开具体实施细节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"条例要求县级以上地方人民政府科学合理规划全民阅读设施建设\",\n          \"reason\": \"理由明确引用了材料[PP-OP-084-E02]作为依据，支持了观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强全民阅读设施建设，提高服务效能\",\n          \"reason\": \"观点指出了设施建设和服务效能的重要性，但未明确说明具体的限制条件或潜在冲突。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强全民阅读设施建设，提高服务效能\",\n          \"reason\": \"表达简洁明了，主张和理由清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"县级以上地方人民政府应当根据基本公共文化服务有关要求，加强相关场所、设施统筹利用，科学合理规划全民阅读设施建设\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"重点扶助欠发达地区，促进阅读均衡发展\",\n          \"reason\": \"该观点直接回应了题目中关于推进全民阅读需要制度措施的问题，准确抓住了核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"重点扶助欠发达地区，促进阅读均衡发展\",\n          \"reason\": \"观点具体指出了重点扶助农村地区、革命老区、民族地区、边疆地区、欠发达地区，并提到了促进阅读均衡发展。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"国家应加强全民阅读保障，扩大全民阅读覆盖面，重点扶助农村地区、革命老区、民族地区、边疆地区、欠发达地区的全民阅读，促进全民阅读的均衡协调发展。\",\n          \"reason\": \"理由引用了条例内容，解释了为什么需要重点扶助欠发达地区，但未展开具体实施细节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国家应加强全民阅读保障，扩大全民阅读覆盖面，重点扶助农村地区、革命老区、民族地区、边疆地区、欠发达地区的全民阅读\",\n          \"reason\": \"理由明确引用了材料[PP-OP-084-E04]作为依据，支持了观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"重点扶助欠发达地区，促进阅读均衡发展\",\n          \"reason\": \"观点指出了重点扶助的具体地区，并提到了促进均衡发展，但未明确说明具体的限制条件或潜在冲突。\"\n        },\n        \"clarity\": {\n          \"quote\": \"重点扶助欠发达地区，促进阅读均衡发展\",\n          \"reason\": \"表达简洁明了，主张和理由清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"国家加强全民阅读保障，扩大全民阅读覆盖面，重点扶助农村地区、革命老区、民族地区、边疆地区、欠发达地区的全民阅读\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"支持实体书店发展，丰富阅读场景\",\n          \"reason\": \"该观点直接回应了题目中关于推进全民阅读需要制度措施的问题，准确抓住了核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"支持实体书店发展，丰富阅读场景\",\n          \"reason\": \"观点具体指出了支持实体书店发展、改善阅读条件、开展阅读活动，并提到了丰富全民阅读场景。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"政府应采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动，同时支持社会力量参与建设公共阅读空间，创新阅读服务模式，丰富全民阅读场景。\",\n          \"reason\": \"理由引用了条例内容，解释了为什么需要支持实体书店发展，但未展开具体实施细节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府应采取政策措施支持实体书店发展，鼓励实体书店改善阅读条件、开展阅读活动\",\n          \"reason\": \"理由明确引用了材料[PP-OP-084-E03]作为依据，支持了观点的可靠性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"支持实体书店发展，丰富阅读场景\",\n          \"reason\": \"观点指出了支持实体书店发展和丰富阅读场景的重要性，但未明确说明具体的限制条件或潜在冲突。\"\n        },\n        \"clarity\": {\n          \"quote\": \"支持实体书店发展，丰富阅读场景\",\n          \"reason\": \"表达简洁明了，主张和理由清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"县级以上人民政府根据实际情况，采取政策措施支持实体书店发展；鼓励实体书店改善阅读条件、开展阅读活动，发挥全民阅读服务功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-084-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2964,
+    "completion_tokens": 1985,
+    "request_seconds": 48.136247276328504,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

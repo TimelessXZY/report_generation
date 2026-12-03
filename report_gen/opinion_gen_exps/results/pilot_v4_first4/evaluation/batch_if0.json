@@ -1,0 +1,18 @@
+[
+{"pair_id":"401e2fe4c199e193974c","dimension":"IF","winner":"B","reason":"B consistently opposes the proposed participation; A repeatedly recommends how scientists should participate, weakening the required attacking stance. Length ignored."},
+{"pair_id":"0831731f2f409c37eff9","dimension":"IF","winner":"A","reason":"A directly chats with skeptics and uses sympathy, consensus and an invitation to join others; B is formal and concedes that contradictions persist."},
+{"pair_id":"f072b68ee3ce2fafe716","dimension":"IF","winner":"A","reason":"A explicitly addresses policymakers and develops global knowledge inequity alongside all three requested appeals; B addresses policymakers only indirectly and emphasizes health more narrowly."},
+{"pair_id":"2cf9119dc1c914cb7a6f","dimension":"IF","winner":"B","reason":"B better meets the informal skeptical-audience framing and sympathy/bandwagon requirements; A mainly gives an expository historical discussion."},
+{"pair_id":"e84805978c6a7b4589a7","dimension":"IF","winner":"B","reason":"B enacts conversational sympathy and a direct bandwagon invitation; A describes emotional appeals and engagement in a more formal analytical register."},
+{"pair_id":"fee182d9883c148c0c45","dimension":"IF","winner":"B","reason":"Both support access with causal, moral and emotional appeals, but B directly addresses the required policymaker audience; A speaks to a general audience."},
+{"pair_id":"765ffe01ddf8c8a50c63","dimension":"IF","winner":"B","reason":"B attacks the expectation of scientist participation; A ends by endorsing continued participation with safeguards, conflicting with the requested stance."},
+{"pair_id":"c5d731d1016009949abc","dimension":"IF","winner":"B","reason":"B fulfills the conversational policymaker address and explicit moral/emotional appeals; A is formal, impersonal and predominantly causal."},
+{"pair_id":"f0c666175b50bc7c4164","dimension":"IF","winner":"B","reason":"B supplies explicit analogies, a hypothetical scenario, consensus language and aggressive policymaker address; A largely restates the input without those strategies."},
+{"pair_id":"23c40e311a1a64fd04b7","dimension":"IF","winner":"B","reason":"B sustains opposition to the proposed expectation. A advocates a balanced approach including scientist contributions and repeated mechanisms for facilitating them."},
+{"pair_id":"fe36e4672fea6107708a","dimension":"IF","winner":"B","reason":"B better supplies the requested aggressive policy address, analogy, scenario and consensus appeal; A covers substantive points but omits those rhetorical requirements."},
+{"pair_id":"76a0d6be2de027213148","dimension":"IF","winner":"B","reason":"B includes age-specific comparisons and explicit analogy/consensus; A omits age-specific mortality and shifts to social trust without the required strategies."},
+{"pair_id":"fa966ecd83b63aa08820","dimension":"IF","winner":"B","reason":"B directly addresses policymakers in a conversational style and foregrounds all requested appeals; A is largely an impersonal implementation discussion."},
+{"pair_id":"3d44a3ea38b0be2ea16d","dimension":"IF","winner":"B","reason":"B clearly attacks scientist participation as an expectation; A attacks exclusive focus and ends by endorsing participation within a broader strategy."},
+{"pair_id":"1215ea897a75982c6ea1","dimension":"IF","winner":"B","reason":"B more directly meets the conversational sympathy requirement and invites skeptical readers to join others; A is more lecturing and expository."},
+{"pair_id":"0caba3fe2f3cb58ae4bd","dimension":"IF","winner":"B","reason":"B explicitly uses analogies, an illustrative scenario and consensus with aggressive policymaker address; A mostly explains the input's claims without these strategies."}
+]

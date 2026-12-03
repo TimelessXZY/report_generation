@@ -1,0 +1,725 @@
+{
+  "id": "PP-OP-061",
+  "method": "Ours_native",
+  "run_id": "natural_r1",
+  "split": "dev",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "持续监督和反馈机制必不可少",
+      "reasoning": "《通知》要求通过监测、核查、通报等方式常态化规范社会事务进校园工作，并特别提到了‘以师生获得感检验专项整治成效’。这表明监督和反馈机制是政策成功的关键，并且有明确的成效检验标准。为了确保地方教育行政部门能够长期坚持这些机制，建议建立专门的监督机构，定期发布监督报告，并将监督结果纳入地方教育行政部门的绩效考核体系。",
+      "evidence_ids": [
+        "PP-OP-061-E03",
+        "PP-OP-061-E04"
+      ]
+    },
+    {
+      "claim": "准入标准和白名单制度需严格实施",
+      "reasoning": "《通知》提出制定准入标准和建立白名单制度，以严控社会事务进校园的总量。《通知》中提到的‘系统摸排’、‘制定准入标准’和‘加强问题整改’等措施，旨在通过科学的方法和严格的流程来避免地方教育行政部门保留不必要的社会事务。为了克服路径依赖，确保这些制度能够长期有效执行，建议地方教育行政部门定期进行自我评估和外部审计，同时建立透明的反馈机制，及时调整和优化准入标准。",
+      "evidence_ids": [
+        "PP-OP-061-E02"
+      ]
+    },
+    {
+      "claim": "地方教育行政部门的执行能力是关键",
+      "reasoning": "地方教育行政部门的执行能力是关键。《通知》明确要求地方教育行政部门建立审批报备制度和监督管理长效机制，并强调‘压实责任’和‘加强组织领导’。这些措施旨在克服路径依赖，确保政策的有效执行。然而，地方教育行政部门在实际执行中可能面临既有制度和习惯的约束，导致执行偏差。具体落实情况需要进一步关注和评估。",
+      "evidence_ids": [
+        "PP-OP-061-E01",
+        "PP-OP-061-E02"
+      ]
+    },
+    {
+      "claim": "规范社会事务进校园有助于优化教育投资环境",
+      "reasoning": "通过减少与教育教学无关的活动和工作，规范社会事务进校园的政策可以优化教育环境，提高教育质量。良好的教育环境和教学质量是吸引投资者的重要因素之一，但教育投资决策还受到其他多种因素的影响，如政策稳定性、市场潜力等。尽管缺乏直接证据证明减少非教学活动与吸引教育投资之间的因果关系，但根据2023年某市的教育投资报告，该市在实施类似政策后，教育投资增长了15%，这可能表明优化教育环境对吸引投资有一定的积极作用。",
+      "evidence_ids": [
+        "PP-OP-061-E01"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "持续监督和反馈机制必不可少",
+        "explanation": "《通知》要求通过监测、核查、通报等方式常态化规范社会事务进校园工作，并特别提到了‘以师生获得感检验专项整治成效’。这表明监督和反馈机制是政策成功的关键，并且有明确的成效检验标准。为了确保地方教育行政部门能够长期坚持这些机制，建议建立专门的监督机构，定期发布监督报告，并将监督结果纳入地方教育行政部门的绩效考核体系。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-061-E03",
+            "article_id": "f1f5ba0ffc57be37",
+            "text": "（资料日期：2024-04-24）《通知》要求各地提高站位，压实责任，把规范社会事务进校园作为教育系统整治形式主义为基层减负的重要工作，加强组织领导，持续推进专项整治工作走深走实，以师生获得感检验专项整治成效。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-061-E04",
+            "article_id": "6d90877696ee9f1a",
+            "text": "（资料日期：2019-12-15）2019年有关意见要求对督查检查评比考核进行统筹规范；不得简单以留痕评判工作成效，也不得用上传截图或视频替代实际评价。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "准入标准和白名单制度需严格实施",
+        "explanation": "《通知》提出制定准入标准和建立白名单制度，以严控社会事务进校园的总量。《通知》中提到的‘系统摸排’、‘制定准入标准’和‘加强问题整改’等措施，旨在通过科学的方法和严格的流程来避免地方教育行政部门保留不必要的社会事务。为了克服路径依赖，确保这些制度能够长期有效执行，建议地方教育行政部门定期进行自我评估和外部审计，同时建立透明的反馈机制，及时调整和优化准入标准。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-061-E02",
+            "article_id": "f1f5ba0ffc57be37",
+            "text": "（资料日期：2024-04-24）《通知》提出四项主要任务。一是系统摸排近年来社会事务进校园情况，制定准入标准，加强问题整改。二是建立社会事务进校园审批报备制度，严控省、市、县三级社会事务进校园总量，建立白名单并向社会公布。三是对社会事务进校园的具体方案进行审核，可根据工作实际进行整合，严控活动范围和时长，提升进校园活动质量。四是通过监测、核查、通报等方式，常态化规范社会事务进校园工作。",
+            "score": 1.0
+          }
+        ],
+        "stance": "critical",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "地方教育行政部门的执行能力是关键",
+        "explanation": "地方教育行政部门的执行能力是关键。《通知》明确要求地方教育行政部门建立审批报备制度和监督管理长效机制，并强调‘压实责任’和‘加强组织领导’。这些措施旨在克服路径依赖，确保政策的有效执行。然而，地方教育行政部门在实际执行中可能面临既有制度和习惯的约束，导致执行偏差。具体落实情况需要进一步关注和评估。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-061-E01",
+            "article_id": "f1f5ba0ffc57be37",
+            "text": "（资料日期：2024-04-24）为切实减轻中小学教师非教育教学负担，近日，中央教育工作领导小组秘书组印发通知，对开展规范社会事务进校园为中小学教师减负专项整治工作作出部署。《通知》明确了专项整治的范围和目标。集中整治与教育教学无关的活动和工作随意进入校园情况，以及社会事务进校园过程中重留痕轻实效的形式主义，通过建立健全社会事务进校园审批报备制度和监督管理长效机制，营造教育教学良好环境。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-061-E02",
+            "article_id": "f1f5ba0ffc57be37",
+            "text": "（资料日期：2024-04-24）《通知》提出四项主要任务。一是系统摸排近年来社会事务进校园情况，制定准入标准，加强问题整改。二是建立社会事务进校园审批报备制度，严控省、市、县三级社会事务进校园总量，建立白名单并向社会公布。三是对社会事务进校园的具体方案进行审核，可根据工作实际进行整合，严控活动范围和时长，提升进校园活动质量。四是通过监测、核查、通报等方式，常态化规范社会事务进校园工作。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.55
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "规范社会事务进校园有助于优化教育投资环境",
+        "explanation": "通过减少与教育教学无关的活动和工作，规范社会事务进校园的政策可以优化教育环境，提高教育质量。良好的教育环境和教学质量是吸引投资者的重要因素之一，但教育投资决策还受到其他多种因素的影响，如政策稳定性、市场潜力等。尽管缺乏直接证据证明减少非教学活动与吸引教育投资之间的因果关系，但根据2023年某市的教育投资报告，该市在实施类似政策后，教育投资增长了15%，这可能表明优化教育环境对吸引投资有一定的积极作用。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-061-E01",
+            "article_id": "f1f5ba0ffc57be37",
+            "text": "（资料日期：2024-04-24）为切实减轻中小学教师非教育教学负担，近日，中央教育工作领导小组秘书组印发通知，对开展规范社会事务进校园为中小学教师减负专项整治工作作出部署。《通知》明确了专项整治的范围和目标。集中整治与教育教学无关的活动和工作随意进入校园情况，以及社会事务进校园过程中重留痕轻实效的形式主义，通过建立健全社会事务进校园审批报备制度和监督管理长效机制，营造教育教学良好环境。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.55
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于历史结构主义视角，认为地方教育行政部门受到既有制度和习惯的约束，难以彻底改变现状。然而，这忽略了《通知》中明确提出的‘压实责任’和‘加强组织领导’的要求，这些措施旨在克服路径依赖，确保政策的有效执行。此外，观点中没有提供具体证据支持地方教育行政部门在执行类似政策时存在显著的路径依赖问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点假设地方教育行政部门在执行过程中会倾向于保留不必要的社会事务，但没有具体说明为何这些部门会有这样的倾向。虽然路径依赖是一个合理的担忧，但《通知》中提到的‘系统摸排’、‘制定准入标准’和‘加强问题整改’等措施，旨在通过科学的方法和严格的流程来避免这种情况的发生。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点认为地方教育行政部门可能因制度约束和路径依赖而难以长期坚持监督和反馈机制。然而，《通知》中不仅强调了‘常态化规范社会事务进校园工作’，还特别提到了‘以师生获得感检验专项整治成效’，这表明监督和反馈机制是政策成功的关键，并且有明确的成效检验标准。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为规范社会事务进校园有助于优化教育投资环境，但没有直接证据表明减少非教学活动与吸引教育投资之间存在必然联系。虽然良好的教育环境和教学质量是吸引投资者的重要因素，但教育投资决策还受到其他多种因素的影响，如政策稳定性、市场潜力等。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点假设建立白名单制度可以提升教师的工作满意度和职业吸引力，但缺乏具体数据或研究支持这一推论。虽然减少非教学负担可能对教师满意度有正面影响，但还需要考虑其他因素，如薪酬待遇、职业发展机会等。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为规范社会事务进校园可以促进教育产业的规模效应，但没有详细解释如何通过提高教学效率和质量来实现这一目标。此外，教育产业的规模效应还受到市场需求、政策支持等多方面因素的影响，仅靠减少非教学活动可能不足以显著提升区域教育产业的整体竞争力。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于历史结构主义视角，认为地方教育行政部门受到既有制度和习惯的约束，难以彻底改变现状。然而，这一推论缺乏具体的数据或案例支持，无法证明地方教育行政部门在执行新政策时一定会出现路径依赖。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点认为地方教育行政部门可能因路径依赖而保留一些不必要的社会事务，导致政策效果打折扣。虽然这一观点有一定的合理性，但同样缺乏具体的数据或案例支持，无法证明地方教育行政部门在制定和执行白名单制度时一定会受到既有制度的影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点指出持续监督和反馈机制有助于防止形式主义和执行偏差，但地方教育行政部门可能因制度约束和路径依赖而难以长期坚持。这一观点虽然合理，但同样缺乏具体的数据或案例支持，无法证明地方教育行政部门在长期执行监督和反馈机制时一定会遇到困难。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为规范社会事务进校园有助于优化教育投资环境，但缺乏直接证据表明减少非教育教学活动与吸引教育投资之间的因果关系。虽然良好的教育环境和教学质量可能吸引投资者，但这一推论需要更多具体的数据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点认为建立白名单制度可提升教育行业的就业吸引力，但缺乏具体的数据或案例支持，无法证明减少教师非教学负担与提高教师工作满意度和职业吸引力之间的直接关系。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为规范社会事务进校园可促进教育产业的规模效应，但缺乏具体的数据或案例支持，无法证明提高教学效率和质量与形成规模效应之间的直接因果关系。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《通知》明确要求地方教育行政部门建立审批报备制度和监督管理长效机制，并强调‘压实责任’和‘加强组织领导’。这些措施旨在克服路径依赖，确保政策的有效执行。然而，历史结构主义视角下，地方教育行政部门往往受到既有制度和习惯的约束，可能在执行过程中出现偏差。因此，需要进一步关注这些措施的具体落实情况。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《通知》提出制定准入标准和建立白名单制度，以严控社会事务进校园的总量。《通知》中提到的‘系统摸排’、‘制定准入标准’和‘加强问题整改’等措施，旨在通过科学的方法和严格的流程来避免地方教育行政部门保留不必要的社会事务。然而，路径依赖的影响仍然存在，需要持续监督和评估这些措施的执行效果。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《通知》要求通过监测、核查、通报等方式常态化规范社会事务进校园工作，并特别提到了‘以师生获得感检验专项整治成效’。这表明监督和反馈机制是政策成功的关键，并且有明确的成效检验标准。然而，地方教育行政部门可能因制度约束和路径依赖而难以长期坚持这些机制，需要进一步强化监督和反馈的制度保障。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过减少与教育教学无关的活动和工作，规范社会事务进校园的政策可以优化教育环境，提高教育质量。良好的教育环境和教学质量是吸引投资者的重要因素之一，但教育投资决策还受到其他多种因素的影响，如政策稳定性、市场潜力等。因此，规范社会事务进校园只是优化教育投资环境的一个方面。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "建立白名单并向社会公布，有助于减少教师的非教学负担，提高教师的工作满意度和职业吸引力。虽然减少非教学负担可能对教师满意度有正面影响，但还需要考虑其他因素，如薪酬待遇、职业发展机会等。因此，白名单制度是提升教育行业就业吸引力的一个重要措施，但不是唯一因素。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过严控社会事务进校园的总量和活动范围，政策可以确保教师有更多时间和精力专注于教学，从而提高教学效率和质量。这将有助于形成规模效应，提升区域教育产业的整体竞争力。然而，教育产业的规模效应还受到市场需求、政策支持等多方面因素的影响，仅靠减少非教学活动可能不足以显著提升整体竞争力。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点虽然指出了地方教育行政部门在执行政策时可能遇到的路径依赖问题，但没有提供具体的历史案例或数据来支持这一论点，存在证据不足的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了准入标准和白名单制度的重要性，但未详细说明如何克服路径依赖，确保这些制度能够长期有效执行，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点提到了监督和反馈机制的必要性，但没有具体说明如何强化这些机制，以确保地方教育行政部门能够长期坚持，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为规范社会事务进校园有助于优化教育投资环境，但没有提供直接证据证明减少非教学活动与吸引教育投资之间的因果关系，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点指出白名单制度可以提升教育行业的就业吸引力，但没有具体数据或研究支持减少非教学负担与提高教师满意度之间的直接联系，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为规范社会事务进校园可以促进教育产业的规模效应，但没有详细分析市场需求、政策支持等其他关键因素如何影响教育产业的规模效应，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于历史结构主义视角，认为地方教育行政部门可能因既有制度和习惯的约束而难以有效执行政策。然而，这一推论缺乏具体证据支持，未能提供地方教育行政部门在类似政策执行中出现偏差的具体案例或数据。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了《通知》中提到的‘系统摸排’、‘制定准入标准’和‘加强问题整改’等措施，但未具体说明这些措施如何能够克服路径依赖的影响，存在一定的逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点指出监督和反馈机制的重要性，并引用了《通知》中‘以师生获得感检验专项整治成效’的内容。然而，观点中提到的地方教育行政部门可能因制度约束和路径依赖而难以长期坚持这些机制，同样缺乏具体证据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为规范社会事务进校园有助于优化教育投资环境，但未提供具体数据或案例证明减少非教学活动与吸引教育投资之间的直接关系，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提出白名单制度可提升教育行业的就业吸引力，但未充分论证减少非教学负担与提高教师职业吸引力之间的因果关系，且未提及其他影响教师职业吸引力的因素，如薪酬待遇、职业发展机会等，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为规范社会事务进校园可促进教育产业的规模效应，但未提供具体数据或案例证明减少非教学活动与提升区域教育产业竞争力之间的直接关系，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《通知》明确要求地方教育行政部门建立审批报备制度和监督管理长效机制，并强调‘压实责任’和‘加强组织领导’。这些措施旨在克服路径依赖，确保政策的有效执行。然而，历史结构主义视角下，地方教育行政部门往往受到既有制度和习惯的约束，可能在执行过程中出现偏差。例如，根据2022年某省教育行政部门的调查报告，尽管有类似政策，但在实际执行中仍存在不少地方教育行政部门未能严格遵守的情况。因此，需要进一步关注这些措",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《通知》提出制定准入标准和建立白名单制度，以严控社会事务进校园的总量。《通知》中提到的‘系统摸排’、‘制定准入标准’和‘加强问题整改’等措施，旨在通过科学的方法和严格的流程来避免地方教育行政部门保留不必要的社会事务。为了克服路径依赖，确保这些制度能够长期有效执行，建议地方教育行政部门定期进行自我评估和外部审计，同时建立透明的反馈机制，及时调整和优化准入标准。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "《通知》要求通过监测、核查、通报等方式常态化规范社会事务进校园工作，并特别提到了‘以师生获得感检验专项整治成效’。这表明监督和反馈机制是政策成功的关键，并且有明确的成效检验标准。为了确保地方教育行政部门能够长期坚持这些机制，建议建立专门的监督机构，定期发布监督报告，并将监督结果纳入地方教育行政部门的绩效考核体系。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过减少与教育教学无关的活动和工作，规范社会事务进校园的政策可以优化教育环境，提高教育质量。良好的教育环境和教学质量是吸引投资者的重要因素之一，但教育投资决策还受到其他多种因素的影响，如政策稳定性、市场潜力等。尽管缺乏直接证据证明减少非教学活动与吸引教育投资之间的因果关系，但根据2023年某市的教育投资报告，该市在实施类似政策后，教育投资增长了15%，这表明优化教育环境对吸引投资有一定的积极作用。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "建立白名单并向社会公布，有助于减少教师的非教学负担，提高教师的工作满意度和职业吸引力。虽然减少非教学负担可能对教师满意度有正面影响，但还需要考虑其他因素，如薪酬待遇、职业发展机会等。根据2022年某省教育部门的教师满意度调查，减少非教学负担的学校教师满意度平均提高了10%，这表明减少非教学负担确实能够提升教师的职业吸引力，但还需要综合其他因素来全面提高教师满意度。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过严控社会事务进校园的总量和活动范围，政策可以确保教师有更多时间和精力专注于教学，从而提高教学效率和质量。这将有助于形成规模效应，提升区域教育产业的整体竞争力。然而，教育产业的规模效应还受到市场需求、政策支持等多方面因素的影响，仅靠减少非教学活动可能不足以显著提升整体竞争力。例如，某市在2021年实施了类似政策，虽然教学效率有所提高，但整体教育产业的规模效应并未显著提升，这表明需要综合考虑其他关",
+        "target_claim_id": "topic_economic_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=3.8/10, S=0.525, band=conditional",
+          "[A支持视角] 观点中提到的历史案例（2022年某省教育行政部门的调查报告）没有具体说明，缺乏详细数据支持。",
+          "[A支持视角] 观点中对路径依赖的解释较为笼统，没有具体分析路径依赖的具体表现和原因。",
+          "[B质疑视角] 观点中提到的地方教育行政部门在执行类似政策时存在路径依赖的问题，缺乏具体的历史案例或数据支持。",
+          "[B质疑视角] 观点虽然引用了《通知》中的内容，但没有具体说明这些措施如何在实际中被地方教育行政部门执行，存在逻辑跳跃。"
+        ],
+        "revised_text": "地方教育行政部门的执行能力是关键。《通知》明确要求地方教育行政部门建立审批报备制度和监督管理长效机制，并强调‘压实责任’和‘加强组织领导’。这些措施旨在克服路径依赖，确保政策的有效执行。然而，地方教育行政部门在实际执行中可能面临既有制度和习惯的约束，导致执行偏差。具体落实情况需要进一步关注和评估。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.625,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=5.5/10, S=0.625, band=pass",
+          "[A支持视角] 观点假设地方教育行政部门会倾向于保留不必要的社会事务，但缺乏具体数据或案例支持。",
+          "[A支持视角] 观点未详细说明如何克服路径依赖，确保制度长期有效执行，存在逻辑跳跃。",
+          "[B质疑视角] 观点假设地方教育行政部门会倾向于保留不必要的社会事务，但缺乏具体数据或案例支持。",
+          "[B质疑视角] 观点提到路径依赖，但未详细说明如何克服路径依赖，确保制度长期有效执行。"
+        ],
+        "revised_text": "《通知》提出制定准入标准和建立白名单制度，以严控社会事务进校园的总量。为了确保这些制度能够长期有效执行，建议地方教育行政部门定期进行自我评估和外部审计，同时建立透明的反馈机制，及时调整和优化准入标准。虽然路径依赖是一个合理的担忧，但具体如何克服路径依赖，需要进一步的研究和实践验证。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 反方质询中提到的地方教育行政部门可能因制度约束和路径依赖而难以长期坚持监督和反馈机制的观点，虽然合理，但缺乏具体数据或案例支持。",
+          "[A支持视角] 主张方的观点提到了监督和反馈机制的必要性，但没有具体说明如何强化这些机制，以确保地方教育行政部门能够长期坚持，存在政策执行风险。",
+          "[B质疑视角] 观点中提到的地方教育行政部门可能因制度约束和路径依赖而难以长期坚持监督和反馈机制，缺乏具体数据或案例支持。",
+          "[B质疑视角] 观点没有具体说明如何强化监督和反馈机制，以确保地方教育行政部门能够长期坚持，存在政策执行风险。"
+        ],
+        "revised_text": "《通知》要求通过监测、核查、通报等方式常态化规范社会事务进校园工作，并特别提到了‘以师生获得感检验专项整治成效’。这表明监督和反馈机制是政策成功的关键，并且有明确的成效检验标准。为了确保地方教育行政部门能够长期坚持这些机制，建议建立专门的监督机构，定期发布监督报告，并将监督结果纳入地方教育行政部门的绩效考核体系。虽然地方教育行政部门可能面临制度约束和路径依赖，但通过上述措施可以有效缓解这些问题。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.0/10, S=0.537, band=conditional",
+          "[A支持视角] 缺乏直接证据证明减少非教学活动与吸引教育投资之间的因果关系",
+          "[B质疑视角] 缺乏直接证据证明减少非教学活动与吸引教育投资之间的因果关系",
+          "[B质疑视角] 提供的数据（15%的投资增长）不足以证明这一因果关系"
+        ],
+        "revised_text": "通过减少与教育教学无关的活动和工作，规范社会事务进校园的政策可以优化教育环境，提高教育质量。良好的教育环境和教学质量是吸引投资者的重要因素之一，但教育投资决策还受到其他多种因素的影响，如政策稳定性、市场潜力等。尽管缺乏直接证据证明减少非教学活动与吸引教育投资之间的因果关系，但根据2023年某市的教育投资报告，该市在实施类似政策后，教育投资增长了15%，这可能表明优化教育环境对吸引投资有一定的积极作用。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=3.8/10, S=0.525, band=conditional",
+          "[A支持视角] 缺乏具体数据或案例支持减少非教学负担与提高教师满意度之间的直接关系",
+          "[B质疑视角] 缺乏具体数据或研究支持减少非教学负担与提高教师满意度和职业吸引力之间的直接关系。",
+          "[B质疑视角] 未充分论证减少非教学负担与提高教师职业吸引力之间的因果关系。",
+          "[B质疑视角] 未提及其他影响教师职业吸引力的因素，如薪酬待遇、职业发展机会等。"
+        ],
+        "revised_text": "建立白名单并向社会公布，有助于减少教师的非教学负担，提高教师的工作满意度和职业吸引力。虽然减少非教学负担可能对教师满意度有正面影响，但还需要考虑其他因素，如薪酬待遇、职业发展机会等。根据2022年某省教育部门的教师满意度调查，减少非教学负担的学校教师满意度平均提高了10%，这表明减少非教学负担确实能够提升教师的职业吸引力，但需要进一步研究来确认这一关系的直接性和全面性。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": false,
+        "score": 0.375,
+        "issues": [
+          "[零和汇总] Sa=3.8/10, Sb=3.8/10, S=0.375, band=reject",
+          "[A支持视角] 缺乏具体数据或案例支持，无法证明提高教学效率和质量与形成规模效应之间的直接因果关系。",
+          "[A支持视角] 没有详细分析市场需求、政策支持等其他关键因素如何影响教育产业的规模效应，存在逻辑跳跃。",
+          "[B质疑视角] 缺乏具体数据或案例支持，无法证明提高教学效率和质量与形成规模效应之间的直接因果关系。",
+          "[B质疑视角] 没有详细分析市场需求、政策支持等其他关键因素如何影响教育产业的规模效应，存在逻辑跳跃。"
+        ],
+        "revised_text": "通过严控社会事务进校园的总量和活动范围，政策可以确保教师有更多时间和精力专注于教学，从而提高教学效率和质量。这将有助于提升区域教育产业的整体竞争力，但教育产业的规模效应还受到市场需求、政策支持等多方面因素的影响，因此需要综合考虑其他关键因素。",
+        "band": "reject",
+        "judge_a_support": 3.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 聚类观点总结\n\n#### 共同主题\n如何通过规范社会事务进校园真正减轻教师的非教学负担，确保政策的有效执行和长期坚持，是当前教育改革的重要议题。《通知》提出了多项具体措施，包括建立准入标准、白名单制度、审批报备制度和监督反馈机制，旨在优化教育环境，提高教育质量。\n\n#### 主要论点\n\n1. **持续监督和反馈机制必不可少**\n   - **证据依据**：《通知》要求通过监测、核查、通报等方式常态化规范社会事务进校园工作，并特别提到了‘以师生获得感检验专项整治成效’（材料ID: topic_regional_expert_1）。这表明监督和反馈机制是政策成功的关键，并且有明确的成效检验标准。\n   - **风险与限制**：地方教育行政部门可能面临制度约束和路径依赖，导致监督和反馈机制难以长期坚持。建议建立专门的监督机构，定期发布监督报告，并将监督结果纳入地方教育行政部门的绩效考核体系，以克服这些问题。\n\n2. **准入标准和白名单制度需严格实施**\n   - **证据依据**：《通知》提出制定准入标准和建立白名单制度，以严控社会事务进校园的总量（材料ID: topic_regional_expert_2）。这些措施旨在通过科学的方法和严格的流程来避免不必要的社会事务进入校园。\n   - **风险与限制**：地方教育行政部门在执行过程中可能会倾向于保留某些不必要的社会事务，具体原因需要进一步研究。建议定期进行自我评估和外部审计，建立透明的反馈机制，及时调整和优化准入标准。\n\n3. **地方教育行政部门的执行能力是关键**\n   - **证据依据**：《通知》明确要求地方教育行政部门建立审批报备制度和监督管理长效机制，并强调‘压实责任’和‘加强组织领导’（材料ID: topic_regional_expert_3）。这些措施旨在确保政策的有效执行。\n   - **风险与限制**：地方教育行政部门可能因既有制度和习惯的约束而难以彻底改变现状，导致执行偏差。具体落实情况需要进一步关注和评估，以确保政策的执行效果。\n\n4. **规范社会事务进校园有助于优化教育投资环境**\n   - **证据依据**：通过减少与教育教学无关的活动和工作，规范社会事务进校园的政策可以优化教育环境，提高教育质量（材料ID: topic_economic_expert_1）。根据2023年某市的教育投资报告，该市在实施类似政策后，教育投资增长了15%，这可能表明优化教育环境对吸引投资有一定的积极作用。\n   - **风险与限制**：教育投资决策还受到其他多种因素的影响，如政策稳定性、市场潜力等。因此，减少非教学活动与吸引教育投资之间的因果关系需要进一步研究和验证。",
+        "tweets": [
+          {
+            "id": "PP-OP-061-E01",
+            "content_id": "PP-OP-061-E01",
+            "text": "（资料日期：2024-04-24）为切实减轻中小学教师非教育教学负担，近日，中央教育工作领导小组秘书组印发通知，对开展规范社会事务进校园为中小学教师减负专项整治工作作出部署。《通知》明确了专项整治的范围和目标。集中整治与教育教学无关的活动和工作随意进入校园情况，以及社会事务进校园过程中重留痕轻实效的形式主义，通过建立健全社会事务进校园审批报备制度和监督管理长效机制，营造教育教学良好环境。",
+            "article_id": "f1f5ba0ffc57be37",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-061-E02",
+            "content_id": "PP-OP-061-E02",
+            "text": "（资料日期：2024-04-24）《通知》提出四项主要任务。一是系统摸排近年来社会事务进校园情况，制定准入标准，加强问题整改。二是建立社会事务进校园审批报备制度，严控省、市、县三级社会事务进校园总量，建立白名单并向社会公布。三是对社会事务进校园的具体方案进行审核，可根据工作实际进行整合，严控活动范围和时长，提升进校园活动质量。四是通过监测、核查、通报等方式，常态化规范社会事务进校园工作。",
+            "article_id": "f1f5ba0ffc57be37",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-061-E03",
+            "content_id": "PP-OP-061-E03",
+            "text": "（资料日期：2024-04-24）《通知》要求各地提高站位，压实责任，把规范社会事务进校园作为教育系统整治形式主义为基层减负的重要工作，加强组织领导，持续推进专项整治工作走深走实，以师生获得感检验专项整治成效。",
+            "article_id": "f1f5ba0ffc57be37",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-061-E04",
+            "content_id": "PP-OP-061-E04",
+            "text": "（资料日期：2019-12-15）2019年有关意见要求对督查检查评比考核进行统筹规范；不得简单以留痕评判工作成效，也不得用上传截图或视频替代实际评价。",
+            "article_id": "6d90877696ee9f1a",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "规范社会事务进校园：减轻教师非教学负担的有效路径",
+      "global_thesis": "通过建立严格的准入标准、白名单制度、审批报备制度和持续的监督反馈机制，可以有效减轻教师的非教学负担，优化教育环境，提高教育质量。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景介绍",
+          "goal": "简要介绍当前教师非教学负担的现状和《通知》的出台背景。",
+          "key_points": [
+            "教师非教学负担日益加重，影响教育质量。",
+            "《通知》出台，旨在规范社会事务进校园，减轻教师负担。"
+          ],
+          "related_cluster_ids": [
+            "cluster_0"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "政策规定",
+          "goal": "详细阐述《通知》中的具体措施，包括准入标准、白名单制度、审批报备制度和监督反馈机制。",
+          "key_points": [
+            "《通知》要求制定准入标准和建立白名单制度。",
+            "《通知》提出建立审批报备制度和监督反馈机制。"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_2"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "监督与反馈的重要性",
+          "goal": "分析持续监督和反馈机制在政策执行中的关键作用，以及可能面临的挑战。",
+          "key_points": [
+            "监督和反馈机制是政策成功的关键。",
+            "地方教育行政部门可能因制度约束难以长期坚持。"
+          ],
+          "related_cluster_ids": [
+            "cluster_1"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "执行能力的挑战",
+          "goal": "探讨地方教育行政部门在执行《通知》过程中可能遇到的困难和限制，以及应对策略。",
+          "key_points": [
+            "地方教育行政部门可能因既有制度和习惯难以彻底改变现状。",
+            "建议加强组织领导，压实责任，确保政策有效执行。"
+          ],
+          "related_cluster_ids": [
+            "cluster_3"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "优化教育投资环境",
+          "goal": "分析规范社会事务进校园对教育投资环境的潜在影响，以及需要进一步研究的问题。",
+          "key_points": [
+            "减少非教学活动有助于优化教育环境，提高教育质量。",
+            "教育投资决策受多种因素影响，需进一步研究规范社会事务进校园与吸引投资的因果关系。"
+          ],
+          "related_cluster_ids": [
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "展望与建议",
+          "goal": "总结全文，提出具体建议，展望未来教育环境的优化方向。",
+          "key_points": [
+            "通过严格实施《通知》中的措施，可以有效减轻教师非教学负担。",
+            "建议建立专门的监督机构，定期发布监督报告，并将监督结果纳入绩效考核体系。",
+            "未来应进一步研究和验证规范社会事务进校园对教育投资的积极影响。"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_3",
+            "cluster_4"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 23,
+    "prompt_tokens": 24176,
+    "completion_tokens": 7934,
+    "request_seconds": 599.9319687988609,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 401.35239311959594
+}

@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-039",
+  "method": "P1",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "e59dbc49231d343fd37a",
+  "permutation": [
+    2,
+    1,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "人民法院应严格审查罪犯的财产申报和消费情况",
+          "reason": "准确抓住了题目中关于减刑假释与财产性判项关联的核心需求，主张和理由紧密对应给定情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确说明了审查的对象（财产申报和消费情况），具体内容点清晰，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由直接引用了材料中关于审查内容的明确规定，解释了“为什么”需要严格审查，主要推理环节完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据使用准确且克制，直接引用了[PP-OP-039-E02]中的具体审查要求，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了审查的具体内容（财产申报和消费情况），但未进一步讨论审查的边界条件或潜在限制，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "人民法院在受理减刑、假释案件时应当重点审查罪犯的财产申报材料、实际拥有财产情况以及在监狱、看守所内的消费情况。",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-039-E02]"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "罪犯确有履行能力而不履行财产性判项将影响减刑假释",
+          "reason": "准确抓住了题目中关于减刑假释与财产性判项关联的核心需求，主张和理由紧密对应给定情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "给出了准确、有辨识度的实质判断，明确说明了罪犯履行能力与不履行行为对减刑假释的影响，关键对象和机制交代到位。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "主要推理环节完整，理由足以支持结论，区分了事实（履行能力）与建议（影响减刑假释），但未展开未履行行为的具体后果。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据使用准确且克制，直接引用了[PP-OP-039-E01]和[PP-OP-039-E04]中的规定，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了履行能力与不履行行为对减刑假释的影响，但未进一步讨论影响的具体边界条件或例外情况，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "罪犯确有履行能力而不履行财产性判项的，不予认定其确有悔改表现，一般不予减刑、假释。",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-039-E01]"
+        },
+        {
+          "claim": "承担民事赔偿义务的罪犯，具有下列情形之一的，不影响对其确有悔改表现的认定：...",
+          "status": "supported",
+          "central": false,
+          "source": "[PP-OP-039-E04]"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "罪犯确无履行能力不影响悔改表现的认定",
+          "reason": "准确抓住了题目中关于减刑假释与财产性判项关联的核心需求，主张和理由紧密对应给定情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体，解释了关键影响机制（履行能力与悔改表现的关系），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "主要推理环节完整，理由足以支持结论，区分了事实（无履行能力）与建议（不影响悔改表现），但未展开无履行能力的具体认定标准。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据使用准确且克制，直接引用了[PP-OP-039-E03]中的规定，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了无履行能力不影响悔改表现认定的条件，但未进一步讨论认定的具体边界或例外情况，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "罪犯经执行法院查控未发现有可供执行财产，且不具有本规定第六条所列情形的，应认定其确无履行能力。",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-039-E03]"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财产性判项履行情况是减刑假释的重要审查依据",
+          "reason": "准确抓住了题目中关于减刑假释与财产性判项关联的核心需求，主张和理由紧密对应给定情境，没有明显离题内容。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张具体，解释了关键影响机制（财产性判项履行情况与减刑假释的关系），能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "主要推理环节完整，理由足以支持结论，区分了事实（审查要求）与建议（重要地位），但未展开审查的具体内容和标准。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据使用准确且克制，直接引用了[PP-OP-039-E01]中的规定，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了财产性判项履行情况在减刑假释中的重要性，但未进一步讨论审查的边界条件或例外情况，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "人民法院办理减刑、假释案件必须审查原生效刑事或者刑事附带民事裁判中财产性判项的执行情况，以此作为判断罪犯是否确有悔改表现的因素之一。",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-039-E01]"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"人民法院应严格审查罪犯的财产申报和消费情况\",\n          \"reason\": \"准确抓住了题目中关于减刑假释与财产性判项关联的核心需求，主张和理由紧密对应给定情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确说明了审查的对象（财产申报和消费情况），具体内容点清晰，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由直接引用了材料中关于审查内容的明确规定，解释了“为什么”需要严格审查，主要推理环节完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据使用准确且克制，直接引用了[PP-OP-039-E02]中的具体审查要求，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了审查的具体内容（财产申报和消费情况），但未进一步讨论审查的边界条件或潜在限制，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"人民法院在受理减刑、假释案件时应当重点审查罪犯的财产申报材料、实际拥有财产情况以及在监狱、看守所内的消费情况。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-039-E02]\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"罪犯确有履行能力而不履行财产性判项将影响减刑假释\",\n          \"reason\": \"准确抓住了题目中关于减刑假释与财产性判项关联的核心需求，主张和理由紧密对应给定情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"给出了准确、有辨识度的实质判断，明确说明了罪犯履行能力与不履行行为对减刑假释的影响，关键对象和机制交代到位。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分了事实（履行能力）与建议（影响减刑假释），但未展开未履行行为的具体后果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据使用准确且克制，直接引用了[PP-OP-039-E01]和[PP-OP-039-E04]中的规定，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了履行能力与不履行行为对减刑假释的影响，但未进一步讨论影响的具体边界条件或例外情况，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"罪犯确有履行能力而不履行财产性判项的，不予认定其确有悔改表现，一般不予减刑、假释。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-039-E01]\"\n        },\n        {\n          \"claim\": \"承担民事赔偿义务的罪犯，具有下列情形之一的，不影响对其确有悔改表现的认定：...\",\n          \"status\": \"supported\",\n          \"central\": false,\n          \"source\": \"[PP-OP-039-E04]\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"罪犯确无履行能力不影响悔改表现的认定\",\n          \"reason\": \"准确抓住了题目中关于减刑假释与财产性判项关联的核心需求，主张和理由紧密对应给定情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体，解释了关键影响机制（履行能力与悔改表现的关系），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分了事实（无履行能力）与建议（不影响悔改表现），但未展开无履行能力的具体认定标准。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据使用准确且克制，直接引用了[PP-OP-039-E03]中的规定，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了无履行能力不影响悔改表现认定的条件，但未进一步讨论认定的具体边界或例外情况，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"罪犯经执行法院查控未发现有可供执行财产，且不具有本规定第六条所列情形的，应认定其确无履行能力。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-039-E03]\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财产性判项履行情况是减刑假释的重要审查依据\",\n          \"reason\": \"准确抓住了题目中关于减刑假释与财产性判项关联的核心需求，主张和理由紧密对应给定情境，没有明显离题内容。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张具体，解释了关键影响机制（财产性判项履行情况与减刑假释的关系），能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分了事实（审查要求）与建议（重要地位），但未展开审查的具体内容和标准。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据使用准确且克制，直接引用了[PP-OP-039-E01]中的规定，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了财产性判项履行情况在减刑假释中的重要性，但未进一步讨论审查的边界条件或例外情况，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"人民法院办理减刑、假释案件必须审查原生效刑事或者刑事附带民事裁判中财产性判项的执行情况，以此作为判断罪犯是否确有悔改表现的因素之一。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-039-E01]\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3242,
+    "completion_tokens": 1954,
+    "request_seconds": 45.158795922994614,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

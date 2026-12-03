@@ -1,0 +1,18 @@
+{
+  "same_questions_dates_and_evidence": true,
+  "questions": 30,
+  "production_files_unchanged": {
+    "modules/agentic_report/llm_judge.py": true,
+    "modules/agentic_report/fact_judge.py": true,
+    "modules/agentic_report/payoff.py": true,
+    "modules/agentic_report/metrics.py": true,
+    "modules/agentic_report/roles.py": true,
+    "modules/agentic_report/__init__.py": true,
+    "modules/agentic_report/debate.py": true,
+    "modules/agentic_report/persona.py": true,
+    "modules/agentic_report/workflow.py": true,
+    "modules/agentic_report/models.py": true,
+    "modules/agentic_report/rag_context.py": true,
+    "modules/agentic_report/rhetoric.py": true
+  }
+}

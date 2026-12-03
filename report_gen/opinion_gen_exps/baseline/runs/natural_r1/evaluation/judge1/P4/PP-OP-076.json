@@ -1,0 +1,229 @@
+{
+  "id": "PP-OP-076",
+  "method": "P4",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "1aa5fec44f7a795a2349",
+  "permutation": [
+    0,
+    2,
+    3,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "明确奖励条件和标准，提高举报透明度和信心",
+          "reason": "直接回应了如何让员工愿意举报的问题，聚焦于奖励机制的具体化和透明化，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "明确具体的奖励条件和标准，如哪些行为可以获得奖励、奖励金额的具体范围等",
+          "reason": "具体说明了奖励条件的明确化，包括行为和金额范围，但未详细说明如何提高透明度。"
+        },
+        "reasoning": {
+          "quote": "根据市场监督管理部门的规定...可以提高内部举报人的信心和透明度",
+          "reason": "理由基于材料中的规定，解释了明确奖励条件如何增强信心和透明度，但未展开具体机制。"
+        },
+        "grounding": {
+          "quote": "根据市场监督管理部门的规定...奖励条件和标准应按照《市场监管领域重大违法行为举报奖励暂行办法》执行",
+          "reason": "依据材料[PP-OP-076-E01]和[PP-OP-076-E03]，引用了具体法规和材料内容，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "市场监督管理部门在特定情况下还可以适当提高奖励标准",
+          "reason": "提到了奖励标准可提高的条件，但未详细说明这些条件的具体限制或权衡。"
+        },
+        "clarity": {
+          "quote": "明确奖励条件和标准，提高举报透明度和信心",
+          "reason": "表达清晰，主张和理由易于理解，结构紧凑。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "内部举报人包括企业内部人员及相关知情人",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E01"
+        },
+        {
+          "claim": "奖励条件和标准应按照《市场监管领域重大违法行为举报奖励暂行办法》执行",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E03"
+        },
+        {
+          "claim": "市场监督管理部门在特定情况下还可以适当提高奖励标准",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 2,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化奖励发放流程，提高便捷性和及时性",
+          "reason": "直接回应了如何让员工愿意举报的问题，聚焦于奖励发放流程的优化，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "优化和简化奖励资金的审核发放流程，减少不必要的手续和审批环节",
+          "reason": "具体说明了优化流程的方式，包括减少手续和审批环节，但未详细说明如何提高便捷性和及时性。"
+        },
+        "reasoning": {
+          "quote": "市场监督管理部门应优化和简化奖励资金的审核发放流程...提高奖励的及时性和便捷性",
+          "reason": "理由基于材料中的建议，解释了优化流程如何提高及时性和便捷性，但未展开具体机制。"
+        },
+        "grounding": {
+          "quote": "市场监督管理部门应优化和简化奖励资金审核发放流程",
+          "reason": "依据材料[PP-OP-076-E07]，但该材料ID在统一事实材料中未提供，因此依据不足。"
+        },
+        "boundaries": {
+          "quote": "对于举报人对奖励发放方式有特殊要求的情况，市场监督管理部门可以酌情考虑",
+          "reason": "提到了酌情考虑特殊要求，但未详细说明这些要求的范围或限制。"
+        },
+        "clarity": {
+          "quote": "优化奖励发放流程，提高便捷性和及时性",
+          "reason": "表达清晰，主张和理由易于理解，结构紧凑。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门应优化和简化奖励资金审核发放流程",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": true
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立企业内部奖励机制，鼓励主动发现隐患",
+          "reason": "直接回应了如何让员工愿意举报的问题，聚焦于企业内部奖励机制的建立，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "企业应结合‘日管控、周排查、月调度’工作机制，建立食品质量安全风险内部化解制度",
+          "reason": "具体说明了企业内部奖励机制的具体内容，包括工作机制和制度，但未详细说明如何鼓励主动发现隐患。"
+        },
+        "reasoning": {
+          "quote": "企业主要负责人、食品安全总监和食品安全员应落实管理责任，及时处理内部人员反映的问题，并可视情给予一定的物质或精神奖励",
+          "reason": "理由基于材料中的建议，解释了内部奖励机制如何激励员工，但未展开具体机制。"
+        },
+        "grounding": {
+          "quote": "企业应结合‘日管控、周排查、月调度’工作机制，建立食品质量安全风险内部化解制度",
+          "reason": "依据材料[PP-OP-076-E06]，引用了具体材料内容，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "企业内部奖励机制可以及时发现和处理食品安全隐患，避免问题扩大化",
+          "reason": "提到了内部奖励机制的作用，并考虑了避免问题扩大化的边界条件。"
+        },
+        "clarity": {
+          "quote": "建立企业内部奖励机制，鼓励主动发现隐患",
+          "reason": "表达清晰，主张和理由易于理解，结构紧凑。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "企业应结合‘日管控、周排查、月调度’工作机制，建立食品质量安全风险内部化解制度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "严格保护举报人隐私，消除后顾之忧",
+          "reason": "直接回应了如何让员工愿意举报的问题，聚焦于举报人隐私保护，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "市场监督管理部门应加强对内部举报人个人信息的保护，未经举报人同意不得泄露其身份信息、举报内容和奖励情况",
+          "reason": "具体说明了保护举报人隐私的具体措施，但未详细说明如何消除后顾之忧。"
+        },
+        "reasoning": {
+          "quote": "这有助于消除内部举报人的后顾之忧，使其更愿意举报违法行为",
+          "reason": "理由基于材料中的保护措施，解释了保护隐私如何消除后顾之忧，但未展开具体机制。"
+        },
+        "grounding": {
+          "quote": "市场监督管理部门应加强对内部举报人个人信息的保护",
+          "reason": "依据材料[PP-OP-076-E05]，引用了具体材料内容，支持了主张。"
+        },
+        "boundaries": {
+          "quote": "市场监督管理部门有明确的保护措施，同时，材料 [PP-OP-076-E09] 进一步强调企业不得对内部举报人进行打击报复",
+          "reason": "提到了保护措施和打击报复的禁止，但未详细说明这些措施的边界或权衡。"
+        },
+        "clarity": {
+          "quote": "严格保护举报人隐私，消除后顾之忧",
+          "reason": "表达清晰，主张和理由易于理解，结构紧凑。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门应加强对内部举报人个人信息的保护",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E05"
+        },
+        {
+          "claim": "企业不得对内部举报人进行打击报复",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": true
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"明确奖励条件和标准，提高举报透明度和信心\",\n          \"reason\": \"直接回应了如何让员工愿意举报的问题，聚焦于奖励机制的具体化和透明化，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"明确具体的奖励条件和标准，如哪些行为可以获得奖励、奖励金额的具体范围等\",\n          \"reason\": \"具体说明了奖励条件的明确化，包括行为和金额范围，但未详细说明如何提高透明度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据市场监督管理部门的规定...可以提高内部举报人的信心和透明度\",\n          \"reason\": \"理由基于材料中的规定，解释了明确奖励条件如何增强信心和透明度，但未展开具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据市场监督管理部门的规定...奖励条件和标准应按照《市场监管领域重大违法行为举报奖励暂行办法》执行\",\n          \"reason\": \"依据材料[PP-OP-076-E01]和[PP-OP-076-E03]，引用了具体法规和材料内容，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"市场监督管理部门在特定情况下还可以适当提高奖励标准\",\n          \"reason\": \"提到了奖励标准可提高的条件，但未详细说明这些条件的具体限制或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"明确奖励条件和标准，提高举报透明度和信心\",\n          \"reason\": \"表达清晰，主张和理由易于理解，结构紧凑。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"内部举报人包括企业内部人员及相关知情人\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E01\"\n        },\n        {\n          \"claim\": \"奖励条件和标准应按照《市场监管领域重大违法行为举报奖励暂行办法》执行\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E03\"\n        },\n        {\n          \"claim\": \"市场监督管理部门在特定情况下还可以适当提高奖励标准\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 2,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化奖励发放流程，提高便捷性和及时性\",\n          \"reason\": \"直接回应了如何让员工愿意举报的问题，聚焦于奖励发放流程的优化，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化和简化奖励资金的审核发放流程，减少不必要的手续和审批环节\",\n          \"reason\": \"具体说明了优化流程的方式，包括减少手续和审批环节，但未详细说明如何提高便捷性和及时性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"市场监督管理部门应优化和简化奖励资金的审核发放流程...提高奖励的及时性和便捷性\",\n          \"reason\": \"理由基于材料中的建议，解释了优化流程如何提高及时性和便捷性，但未展开具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"市场监督管理部门应优化和简化奖励资金审核发放流程\",\n          \"reason\": \"依据材料[PP-OP-076-E07]，但该材料ID在统一事实材料中未提供，因此依据不足。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"对于举报人对奖励发放方式有特殊要求的情况，市场监督管理部门可以酌情考虑\",\n          \"reason\": \"提到了酌情考虑特殊要求，但未详细说明这些要求的范围或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化奖励发放流程，提高便捷性和及时性\",\n          \"reason\": \"表达清晰，主张和理由易于理解，结构紧凑。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门应优化和简化奖励资金审核发放流程\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": true\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立企业内部奖励机制，鼓励主动发现隐患\",\n          \"reason\": \"直接回应了如何让员工愿意举报的问题，聚焦于企业内部奖励机制的建立，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"企业应结合‘日管控、周排查、月调度’工作机制，建立食品质量安全风险内部化解制度\",\n          \"reason\": \"具体说明了企业内部奖励机制的具体内容，包括工作机制和制度，但未详细说明如何鼓励主动发现隐患。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"企业主要负责人、食品安全总监和食品安全员应落实管理责任，及时处理内部人员反映的问题，并可视情给予一定的物质或精神奖励\",\n          \"reason\": \"理由基于材料中的建议，解释了内部奖励机制如何激励员工，但未展开具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"企业应结合‘日管控、周排查、月调度’工作机制，建立食品质量安全风险内部化解制度\",\n          \"reason\": \"依据材料[PP-OP-076-E06]，引用了具体材料内容，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"企业内部奖励机制可以及时发现和处理食品安全隐患，避免问题扩大化\",\n          \"reason\": \"提到了内部奖励机制的作用，并考虑了避免问题扩大化的边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立企业内部奖励机制，鼓励主动发现隐患\",\n          \"reason\": \"表达清晰，主张和理由易于理解，结构紧凑。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"企业应结合‘日管控、周排查、月调度’工作机制，建立食品质量安全风险内部化解制度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"严格保护举报人隐私，消除后顾之忧\",\n          \"reason\": \"直接回应了如何让员工愿意举报的问题，聚焦于举报人隐私保护，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"市场监督管理部门应加强对内部举报人个人信息的保护，未经举报人同意不得泄露其身份信息、举报内容和奖励情况\",\n          \"reason\": \"具体说明了保护举报人隐私的具体措施，但未详细说明如何消除后顾之忧。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这有助于消除内部举报人的后顾之忧，使其更愿意举报违法行为\",\n          \"reason\": \"理由基于材料中的保护措施，解释了保护隐私如何消除后顾之忧，但未展开具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"市场监督管理部门应加强对内部举报人个人信息的保护\",\n          \"reason\": \"依据材料[PP-OP-076-E05]，引用了具体材料内容，支持了主张。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"市场监督管理部门有明确的保护措施，同时，材料 [PP-OP-076-E09] 进一步强调企业不得对内部举报人进行打击报复\",\n          \"reason\": \"提到了保护措施和打击报复的禁止，但未详细说明这些措施的边界或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"严格保护举报人隐私，消除后顾之忧\",\n          \"reason\": \"表达清晰，主张和理由易于理解，结构紧凑。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门应加强对内部举报人个人信息的保护\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E05\"\n        },\n        {\n          \"claim\": \"企业不得对内部举报人进行打击报复\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": true\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3194,
+    "completion_tokens": 2078,
+    "request_seconds": 46.509552764706314,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

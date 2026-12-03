@@ -1,0 +1,54 @@
+import argparse,json,sys,time,hashlib,platform,traceback,subprocess
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
+from runners.core import LocalLLM,Pipeline,digest,words,limits
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--config',default='configs/base.json');p.add_argument('--split',choices=['dev','pilot','full','repeat'],default='pilot');p.add_argument('--limit',type=int);p.add_argument('--run',required=True);p.add_argument('--methods',nargs='+');p.add_argument('--ids',nargs='+');a=p.parse_args()
+    cfg=json.loads((ROOT/a.config).read_text());methods=a.methods or cfg['methods']
+    allowed={'B0','B1','B2','Ours','no_debate','no_judge','no_selection'}
+    if not set(methods)<=allowed:raise ValueError('Unknown methods')
+    rows=json.loads((ROOT/('configs/dev.json' if a.split=='dev' else 'ArgGenBench/data/test.json')).read_text())
+    if a.split in ('pilot','repeat'):
+        ids=json.loads((ROOT/f'configs/{a.split}_ids.json').read_text());byid={r['id']:r for r in rows};rows=[byid[i] for i in ids]
+    if a.ids:rows=[r for r in rows if r['id'] in a.ids]
+    if a.limit:rows=rows[:a.limit]
+    dest=ROOT/'results'/a.run;dest.mkdir(parents=True,exist_ok=True);(dest/'traces').mkdir(exist_ok=True)
+    hashes={str(f.relative_to(ROOT)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted((ROOT/'runners').glob('*.py'))}
+    manifest={'config':cfg,'split':a.split,'ids':[r['id'] for r in rows],'methods':methods,'code_sha256':hashes,'data_sha256':hashlib.sha256((ROOT/('configs/dev.json' if a.split=='dev' else 'ArgGenBench/data/test.json')).read_bytes()).hexdigest()}
+    lock=dest/'manifest.json'
+    if lock.exists() and json.loads(lock.read_text())!=manifest:raise ValueError('Frozen manifest mismatch; use a new run name')
+    lock.write_text(json.dumps(manifest,indent=2,ensure_ascii=False))
+    # Save exact source for reproducibility; resumes require matching hashes.
+    src=dest/'source';src.mkdir(exist_ok=True)
+    for name in hashes:(src/Path(name).name).write_bytes((ROOT/name).read_bytes())
+    done={}
+    output=dest/'outputs.jsonl'
+    if output.exists():done={(r['id'],r['method']):r for r in map(json.loads,output.read_text().splitlines())}
+    llm=None;started=time.time()
+    for row in rows:
+        for method in methods:
+            key=(row['id'],method)
+            if key in done:continue
+            if llm is None:
+                llm=LocalLLM(cfg)
+                import torch,transformers
+                (dest/'environment.json').write_text(json.dumps({'python':sys.version,'torch':torch.__version__,'transformers':transformers.__version__,'platform':platform.platform(),'device':torch.cuda.get_device_name(),'start_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())},indent=2))
+            t=time.time();pipe=Pipeline(llm,cfg,dest/'traces'/f'{row["id"]}_{method}.jsonl',key)
+            try:
+                # Reference stripped before crossing the generation boundary.
+                public={k:v for k,v in row.items() if k!='reference_argument'}
+                answer,details=pipe.run(public,method)
+                if not answer.strip():raise ValueError('Empty answer')
+                status='ok';error=None
+            except Exception as e:
+                answer='';details={};status='failed';error=f'{type(e).__name__}: {e}';traceback.print_exc()
+            calls=[r for step in pipe.trace for r in step['responses']]
+            low,high=limits(row['instruction']);wc=words(answer)
+            result={'id':row['id'],'topic':row['topic'],'method':method,'status':status,'error':error,'answer':answer,'words':wc,'length_range':[low,high],'LF':int(low<=wc<=high),'details':details,'cost':{'calls':len(calls),'prompt_tokens':sum(c['prompt_tokens'] for c in calls),'completion_tokens':sum(c['completion_tokens'] for c in calls),'inference_seconds':sum(c['seconds_allocated'] for c in calls),'elapsed_seconds':time.time()-t,'token_limit_hits':sum(c['hit_token_limit'] for c in calls)}}
+            with output.open('a') as f:f.write(json.dumps(result,ensure_ascii=False)+'\n');f.flush()
+            done[key]=result
+            (dest/'progress.json').write_text(json.dumps({'completed':len(done),'planned':len(rows)*len(methods),'failures':sum(x['status']!='ok' for x in done.values()),'elapsed_seconds':time.time()-started,'last':key},indent=2))
+            print('DONE',key,status,'words',wc,'LF',result['LF'],flush=True)
+    print('GENERATION COMPLETE',a.run,flush=True)
+if __name__=='__main__':main()

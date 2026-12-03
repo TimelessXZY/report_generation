@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-034",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "93f07d052b5ea5c39adf",
+  "permutation": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化复工达产政策需考虑执行障碍和反馈机制",
+          "reason": "直接回应了问题中关于稳经济措施如何帮助市场主体的具体方面，特别是复工达产政策的优化。"
+        },
+        "specificity": {
+          "quote": "优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费",
+          "reason": "主张具体，解释了关键影响机制和实施安排，如建立评估机制和反馈渠道。"
+        },
+        "reasoning": {
+          "quote": "政策执行中需考虑地方政府的执行力和企业的实际需求，确保措施有效落地",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "优化复工达产政策，保障货运通畅，取消不合理通行限制和收费",
+          "reason": "与材料一致，具体断言有可追溯支持，如PP-OP-034-E03和PP-OP-034-E05。"
+        },
+        "boundaries": {
+          "quote": "政策执行中需考虑地方政府的执行力和企业的实际需求",
+          "reason": "指出了实质相关的适用条件和限制，如地方政府的执行力和企业需求。"
+        },
+        "clarity": {
+          "quote": "优化复工达产政策需考虑执行障碍和反馈机制",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "专项债使用需透明化以防止资金滥用",
+          "reason": "直接回应了问题中关于稳经济措施如何帮助市场主体的具体方面，特别是专项债的使用。"
+        },
+        "specificity": {
+          "quote": "地方政府应提高专项债使用的透明度，公开资金流向和使用效果，接受社会监督",
+          "reason": "主张具体，解释了关键影响机制和实施安排，如公开资金流向和使用效果。"
+        },
+        "reasoning": {
+          "quote": "为确保这些资金不被滥用，地方政府应提高专项债使用的透明度",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等",
+          "reason": "与材料一致，具体断言有可追溯支持，如PP-OP-034-E01。"
+        },
+        "boundaries": {
+          "quote": "资金可能被用于低效项目，增加地方债务风险",
+          "reason": "指出了可能的代价和限制，但未详细说明如何缓解这些风险。"
+        },
+        "clarity": {
+          "quote": "专项债使用需透明化以防止资金滥用",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "明确责任归属确保政策落实并建立责任追究机制",
+          "reason": "直接回应了问题中关于稳经济措施如何帮助市场主体的具体方面，特别是政策落实的责任归属。"
+        },
+        "specificity": {
+          "quote": "建立责任追究机制，明确责任追究的标准、程序和后果，以及定期评估政策执行效果",
+          "reason": "主张具体，解释了关键影响机制和实施安排，如建立责任追究机制和定期评估。"
+        },
+        "reasoning": {
+          "quote": "这些措施的有效实施需要明确地方政府和相关部门的责任归属，确保政策不被地方利益干扰",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费",
+          "reason": "与材料一致，具体断言有可追溯支持，如PP-OP-034-E03和PP-OP-034-E05。"
+        },
+        "boundaries": {
+          "quote": "确保政策不被地方利益干扰，真正惠及企业",
+          "reason": "指出了实质相关的适用条件和限制，如地方利益干扰。"
+        },
+        "clarity": {
+          "quote": "明确责任归属确保政策落实并建立责任追究机制",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "阶段性减征购置税需评估全面经济影响",
+          "reason": "直接回应了问题中关于稳经济措施如何帮助市场主体的具体方面，特别是减征购置税的影响。"
+        },
+        "specificity": {
+          "quote": "阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者",
+          "reason": "主张具体，解释了关键影响机制和实施安排，如刺激汽车消费需求。"
+        },
+        "reasoning": {
+          "quote": "这一措施可能刺激汽车消费需求，但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "阶段性减征部分乘用车购置税600亿元",
+          "reason": "与材料一致，具体断言有可追溯支持，如PP-OP-034-E04。"
+        },
+        "boundaries": {
+          "quote": "其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估",
+          "reason": "指出了实质相关的适用条件和限制，如对其他行业的影响。"
+        },
+        "clarity": {
+          "quote": "阶段性减征购置税需评估全面经济影响",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化复工达产政策需考虑执行障碍和反馈机制\",\n          \"reason\": \"直接回应了问题中关于稳经济措施如何帮助市场主体的具体方面，特别是复工达产政策的优化。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排，如建立评估机制和反馈渠道。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"政策执行中需考虑地方政府的执行力和企业的实际需求，确保措施有效落地\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优化复工达产政策，保障货运通畅，取消不合理通行限制和收费\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持，如PP-OP-034-E03和PP-OP-034-E05。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"政策执行中需考虑地方政府的执行力和企业的实际需求\",\n          \"reason\": \"指出了实质相关的适用条件和限制，如地方政府的执行力和企业需求。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化复工达产政策需考虑执行障碍和反馈机制\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"专项债使用需透明化以防止资金滥用\",\n          \"reason\": \"直接回应了问题中关于稳经济措施如何帮助市场主体的具体方面，特别是专项债的使用。\"\n        },\n        \"specificity\": {\n          \"quote\": \"地方政府应提高专项债使用的透明度，公开资金流向和使用效果，接受社会监督\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排，如公开资金流向和使用效果。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为确保这些资金不被滥用，地方政府应提高专项债使用的透明度\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持，如PP-OP-034-E01。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"资金可能被用于低效项目，增加地方债务风险\",\n          \"reason\": \"指出了可能的代价和限制，但未详细说明如何缓解这些风险。\"\n        },\n        \"clarity\": {\n          \"quote\": \"专项债使用需透明化以防止资金滥用\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"明确责任归属确保政策落实并建立责任追究机制\",\n          \"reason\": \"直接回应了问题中关于稳经济措施如何帮助市场主体的具体方面，特别是政策落实的责任归属。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立责任追究机制，明确责任追究的标准、程序和后果，以及定期评估政策执行效果\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排，如建立责任追究机制和定期评估。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施的有效实施需要明确地方政府和相关部门的责任归属，确保政策不被地方利益干扰\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持，如PP-OP-034-E03和PP-OP-034-E05。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保政策不被地方利益干扰，真正惠及企业\",\n          \"reason\": \"指出了实质相关的适用条件和限制，如地方利益干扰。\"\n        },\n        \"clarity\": {\n          \"quote\": \"明确责任归属确保政策落实并建立责任追究机制\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"阶段性减征购置税需评估全面经济影响\",\n          \"reason\": \"直接回应了问题中关于稳经济措施如何帮助市场主体的具体方面，特别是减征购置税的影响。\"\n        },\n        \"specificity\": {\n          \"quote\": \"阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排，如刺激汽车消费需求。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这一措施可能刺激汽车消费需求，但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"阶段性减征部分乘用车购置税600亿元\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持，如PP-OP-034-E04。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估\",\n          \"reason\": \"指出了实质相关的适用条件和限制，如对其他行业的影响。\"\n        },\n        \"clarity\": {\n          \"quote\": \"阶段性减征购置税需评估全面经济影响\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2882,
+    "completion_tokens": 1673,
+    "request_seconds": 84.25149283092469,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

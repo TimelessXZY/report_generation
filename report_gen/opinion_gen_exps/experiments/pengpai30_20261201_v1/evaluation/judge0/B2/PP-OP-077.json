@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-077",
+  "method": "B2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "4fcf14477a799e2e53e9",
+  "permutation": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强法律法规更新与执行力度",
+          "reason": "直接回应了新型成瘾物质的法律监管问题，与题目核心需求相关。"
+        },
+        "specificity": {
+          "quote": "新型成瘾物质如笑气的非法经营和滥用问题依然严重，特别是在未成年人中。",
+          "reason": "明确了对象和问题，但措施的具体实施细节不够详细。"
+        },
+        "reasoning": {
+          "quote": "这说明现有法律法规的执行力度和更新速度需要加强，以有效遏制其传播和滥用。",
+          "reason": "提供了合理的支持链，但未展开如何加强的具体环节。"
+        },
+        "grounding": {
+          "quote": "新型成瘾物质如笑气的非法经营和滥用问题依然严重，特别是在未成年人中。",
+          "reason": "依据材料中的案例支持，事实使用准确。"
+        },
+        "boundaries": {
+          "quote": "加强法律法规更新与执行力度",
+          "reason": "指出了需要加强的方向，但未具体说明可能面临的限制或代价。"
+        },
+        "clarity": {
+          "quote": "加强法律法规更新与执行力度",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "新型成瘾物质如笑气的非法经营和滥用问题依然严重，特别是在未成年人中。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04, PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立灵活高效的列管机制",
+          "reason": "直接回应了新型成瘾物质的监管漏洞问题，与题目核心需求相关。"
+        },
+        "specificity": {
+          "quote": "政府需要建立更加灵活和高效的列管机制，及时将新型成瘾物质纳入管控范围，防止其被伪装成日常产品流通。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "尽管笑气在2015年已被列入危险化学品目录，但其作为成瘾性物质的监管仍存在漏洞。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "尽管笑气在2015年已被列入危险化学品目录，但其作为成瘾性物质的监管仍存在漏洞。",
+          "reason": "依据材料中的案例支持，事实使用准确。"
+        },
+        "boundaries": {
+          "quote": "建立灵活高效的列管机制",
+          "reason": "指出了需要改进的方向，但未具体说明可能面临的限制或代价。"
+        },
+        "clarity": {
+          "quote": "建立灵活高效的列管机制",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气在2015年已被列入危险化学品目录，但其作为成瘾性物质的监管仍存在漏洞。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强对未成年人的教育，提高风险识别能力",
+          "reason": "直接回应了未成年人受新型成瘾物质侵害的问题，与题目核心需求相关。"
+        },
+        "specificity": {
+          "quote": "通过教育增强未成年人的风险意识，帮助他们辨别潜在的危险，是预防此类问题的关键措施。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "典型案例中提到，笑气被包装成吸气球、奶油气弹等日常产品，部分未成年人因猎奇心理受到侵害。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "典型案例中提到，笑气被包装成吸气球、奶油气弹等日常产品，部分未成年人因猎奇心理受到侵害。",
+          "reason": "依据材料中的案例支持，事实使用准确。"
+        },
+        "boundaries": {
+          "quote": "加强对未成年人的教育，提高风险识别能力",
+          "reason": "指出了需要改进的方向，但未具体说明可能面临的限制或代价。"
+        },
+        "clarity": {
+          "quote": "加强对未成年人的教育，提高风险识别能力",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气被包装成吸气球、奶油气弹等日常产品，部分未成年人因猎奇心理受到侵害。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强国际社会合作，统一监管标准",
+          "reason": "直接回应了新型成瘾物质的跨境传播问题，与题目核心需求相关。"
+        },
+        "specificity": {
+          "quote": "国际社会需要合作，共享情报，统一监管标准，防止这些物质的跨境流动和滥用。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "新型成瘾物质如笑气和含依托咪酯成分的电子烟不仅在国内引发公共安全问题，还可能通过跨境贸易传播。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "新型成瘾物质如笑气和含依托咪酯成分的电子烟不仅在国内引发公共安全问题，还可能通过跨境贸易传播。",
+          "reason": "依据材料中的案例支持，事实使用准确。"
+        },
+        "boundaries": {
+          "quote": "加强国际社会合作，统一监管标准",
+          "reason": "指出了需要改进的方向，但未具体说明可能面临的限制或代价。"
+        },
+        "clarity": {
+          "quote": "加强国际社会合作，统一监管标准",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "新型成瘾物质如笑气和含依托咪酯成分的电子烟不仅在国内引发公共安全问题，还可能通过跨境贸易传播。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E01, PP-OP-077-E02, PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强法律法规更新与执行力度\",\n          \"reason\": \"直接回应了新型成瘾物质的法律监管问题，与题目核心需求相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"新型成瘾物质如笑气的非法经营和滥用问题依然严重，特别是在未成年人中。\",\n          \"reason\": \"明确了对象和问题，但措施的具体实施细节不够详细。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这说明现有法律法规的执行力度和更新速度需要加强，以有效遏制其传播和滥用。\",\n          \"reason\": \"提供了合理的支持链，但未展开如何加强的具体环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"新型成瘾物质如笑气的非法经营和滥用问题依然严重，特别是在未成年人中。\",\n          \"reason\": \"依据材料中的案例支持，事实使用准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强法律法规更新与执行力度\",\n          \"reason\": \"指出了需要加强的方向，但未具体说明可能面临的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强法律法规更新与执行力度\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"新型成瘾物质如笑气的非法经营和滥用问题依然严重，特别是在未成年人中。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04, PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立灵活高效的列管机制\",\n          \"reason\": \"直接回应了新型成瘾物质的监管漏洞问题，与题目核心需求相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府需要建立更加灵活和高效的列管机制，及时将新型成瘾物质纳入管控范围，防止其被伪装成日常产品流通。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"尽管笑气在2015年已被列入危险化学品目录，但其作为成瘾性物质的监管仍存在漏洞。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"尽管笑气在2015年已被列入危险化学品目录，但其作为成瘾性物质的监管仍存在漏洞。\",\n          \"reason\": \"依据材料中的案例支持，事实使用准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建立灵活高效的列管机制\",\n          \"reason\": \"指出了需要改进的方向，但未具体说明可能面临的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立灵活高效的列管机制\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气在2015年已被列入危险化学品目录，但其作为成瘾性物质的监管仍存在漏洞。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强对未成年人的教育，提高风险识别能力\",\n          \"reason\": \"直接回应了未成年人受新型成瘾物质侵害的问题，与题目核心需求相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过教育增强未成年人的风险意识，帮助他们辨别潜在的危险，是预防此类问题的关键措施。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例中提到，笑气被包装成吸气球、奶油气弹等日常产品，部分未成年人因猎奇心理受到侵害。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中提到，笑气被包装成吸气球、奶油气弹等日常产品，部分未成年人因猎奇心理受到侵害。\",\n          \"reason\": \"依据材料中的案例支持，事实使用准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强对未成年人的教育，提高风险识别能力\",\n          \"reason\": \"指出了需要改进的方向，但未具体说明可能面临的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强对未成年人的教育，提高风险识别能力\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气被包装成吸气球、奶油气弹等日常产品，部分未成年人因猎奇心理受到侵害。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强国际社会合作，统一监管标准\",\n          \"reason\": \"直接回应了新型成瘾物质的跨境传播问题，与题目核心需求相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国际社会需要合作，共享情报，统一监管标准，防止这些物质的跨境流动和滥用。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"新型成瘾物质如笑气和含依托咪酯成分的电子烟不仅在国内引发公共安全问题，还可能通过跨境贸易传播。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"新型成瘾物质如笑气和含依托咪酯成分的电子烟不仅在国内引发公共安全问题，还可能通过跨境贸易传播。\",\n          \"reason\": \"依据材料中的案例支持，事实使用准确。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强国际社会合作，统一监管标准\",\n          \"reason\": \"指出了需要改进的方向，但未具体说明可能面临的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强国际社会合作，统一监管标准\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"新型成瘾物质如笑气和含依托咪酯成分的电子烟不仅在国内引发公共安全问题，还可能通过跨境贸易传播。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E01, PP-OP-077-E02, PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2619,
+    "completion_tokens": 1793,
+    "request_seconds": 58.786110744811594,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-028",
+  "method": "P3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "8c31086891f87a8bc727",
+  "permutation": [
+    1,
+    2,
+    0,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "定向培养计划应注重实践教学与理论教学的结合",
+          "reason": "直接回应了问题中关于定向培养教师长期成效的依赖因素，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "通过‘双导师制’和实践教学体系，确保师范生在理论和实践教学中得到全面指导",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这种结合不仅能够提升师范生的教学能力，还能帮助他们更好地适应实际教学环境，从而提高长期教学效果",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "优师计划强调构建地方政府、中小学校与高校三方协同育人机制",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了实践与理论结合的重要性，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优师计划强调构建地方政府、中小学校与高校三方协同育人机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政策和经费支持需具体化和透明化",
+          "reason": "直接回应了问题中关于定向培养教师长期成效的依赖因素，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "明确各项经费的使用标准和监管机制，确保资金用在刀刃上，提高教师的生活和工作条件",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "为了确保这些支持措施能够有效实施，政策和经费支持需具体化和透明化",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "优师计划师范生在校期间享受免除学费、住宿费和生活费补助，中央和地方财政提供相应的经费支持",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了政策和经费支持的重要性，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优师计划师范生在校期间享受免除学费、住宿费和生活费补助，中央和地方财政提供相应的经费支持",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "定向培养计划需建立有效的教师留任机制",
+          "reason": "直接回应了问题中关于定向培养教师长期成效的依赖因素，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "地方政府和学校应建立有效的留任机制，包括提供良好的工作环境、职业发展机会和心理支持",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这些措施能够减少教师流失，提高教育质量",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "优师计划为欠发达地区培养了大量教师，但其长期成效依赖于教师的留任率",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了教师留任的重要性，并提出了具体措施，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优师计划为欠发达地区培养了大量教师，但其长期成效依赖于教师的留任率",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立教师反馈和改进机制以优化培养方案",
+          "reason": "直接回应了问题中关于定向培养教师长期成效的依赖因素，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "通过定期收集教师在实际教学中的反馈，高校和地方教育部门可以及时调整和优化培养方案",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "确保教师培养更加符合实际需求，提高教学质量和教师满意度",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "优师计划的长期成效不仅依赖于教师的个人素质和政策支持，还需要建立教师反馈和改进机制",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了反馈机制的重要性，并提出了具体措施，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优师计划的长期成效不仅依赖于教师的个人素质和政策支持，还需要建立教师反馈和改进机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"定向培养计划应注重实践教学与理论教学的结合\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效的依赖因素，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过‘双导师制’和实践教学体系，确保师范生在理论和实践教学中得到全面指导\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种结合不仅能够提升师范生的教学能力，还能帮助他们更好地适应实际教学环境，从而提高长期教学效果\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划强调构建地方政府、中小学校与高校三方协同育人机制\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了实践与理论结合的重要性，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优师计划强调构建地方政府、中小学校与高校三方协同育人机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政策和经费支持需具体化和透明化\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效的依赖因素，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"明确各项经费的使用标准和监管机制，确保资金用在刀刃上，提高教师的生活和工作条件\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为了确保这些支持措施能够有效实施，政策和经费支持需具体化和透明化\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划师范生在校期间享受免除学费、住宿费和生活费补助，中央和地方财政提供相应的经费支持\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了政策和经费支持的重要性，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优师计划师范生在校期间享受免除学费、住宿费和生活费补助，中央和地方财政提供相应的经费支持\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"定向培养计划需建立有效的教师留任机制\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效的依赖因素，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"地方政府和学校应建立有效的留任机制，包括提供良好的工作环境、职业发展机会和心理支持\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施能够减少教师流失，提高教育质量\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划为欠发达地区培养了大量教师，但其长期成效依赖于教师的留任率\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了教师留任的重要性，并提出了具体措施，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优师计划为欠发达地区培养了大量教师，但其长期成效依赖于教师的留任率\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立教师反馈和改进机制以优化培养方案\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效的依赖因素，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过定期收集教师在实际教学中的反馈，高校和地方教育部门可以及时调整和优化培养方案\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保教师培养更加符合实际需求，提高教学质量和教师满意度\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划的长期成效不仅依赖于教师的个人素质和政策支持，还需要建立教师反馈和改进机制\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了反馈机制的重要性，并提出了具体措施，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优师计划的长期成效不仅依赖于教师的个人素质和政策支持，还需要建立教师反馈和改进机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3183,
+    "completion_tokens": 1673,
+    "request_seconds": 63.311746284365654,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

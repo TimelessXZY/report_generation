@@ -1,0 +1,86 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [
+          "全文覆盖了草稿中所有section的核心事实、关系与方向"
+        ],
+        "reason": "各章节核心事实、问题与行动方向均得到保留，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [
+          "所有具体事实如沙尘次数、影响人口、治理面积等均与草稿一致"
+        ],
+        "reason": "所有具体事实均受结构化草稿支持，未发现未授权细节或幻觉。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以具体数据起笔，首段末点明核心问题与治理方向"
+        ],
+        "reason": "事件型开篇具体，前20%清楚建立议题，自然有吸引力。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "引入、问题、分析、深化、建议层层推进，个案自然上升至系统治理"
+        ],
+        "reason": "篇章结构完整，事实与判断交替，推进自然，符合澎湃社论典型结构。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "分析沙尘成因、季节性规律、植被作用，证据支持推导治理方向"
+        ],
+        "reason": "论证有深度，能解释机制、分析边界，证据有效支持观点推导。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、立场克制，句式有节奏，无公文或口号腔"
+        ],
+        "reason": "新闻评论语体鲜明，具体清晰，有立场且克制，符合澎湃风格。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [
+          "全文语体、视角、力度、节奏协调，无跳跃或拼接感"
+        ],
+        "reason": "风格与立场高度一致，从开头到结尾协调统一。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "结尾以‘持久战’收束，提出明确方向与条件，推进半步"
+        ],
+        "reason": "在论证上推进半步，以明确主体和方向克制收束，有公共价值。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [
+          "标题正文完整，用词准确，句法自然，衔接顺畅"
+        ],
+        "reason": "中文表达流畅，用词准确，句法自然，成文质量高。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，论证清晰结构完整，语言克制且高度符合澎湃社论语体，是一篇优秀的生成结果。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_027"
+}

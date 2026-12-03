@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-085",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "958de9472b11e6345eb4",
+  "permutation": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "健全监督机制有助于优化营商环境",
+          "reason": "直接回应了问题中关于趋利性执法司法治理的需求，主张和理由围绕题目。"
+        },
+        "specificity": {
+          "quote": "健全监督机制的具体措施包括加强跨部门信息共享、建立定期评估机制和提高监督透明度等。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这些措施有助于减少企业运营中的不确定性和法律风险，从而吸引更多投资，促进区域经济发展。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "最高检提出的2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产、违法异地执法、趋利性执法及涉企挂案",
+          "reason": "依据使用准确，与背景一致。"
+        },
+        "boundaries": {
+          "quote": "健全监督机制有助于优化营商环境",
+          "reason": "指出了监督机制的适用条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "健全监督机制有助于优化营商环境",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检提出的2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产、违法异地执法、趋利性执法及涉企挂案",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "趋利性执法司法影响企业投资信心",
+          "reason": "直接回应了问题中关于趋利性执法司法的影响。"
+        },
+        "specificity": {
+          "quote": "某企业因不当执法行为导致财产被冻结，影响了其资金周转和项目推进，最终决定减少在该地区的投资。",
+          "reason": "有具体内容点，但部分主张含糊。"
+        },
+        "reasoning": {
+          "quote": "趋利性执法司法对企业投资信心的具体负面影响仍需进一步论证。",
+          "reason": "推理合理，但关键环节未充分展开。"
+        },
+        "grounding": {
+          "quote": "最高检2024年1—11月收集的1500余条趋利性执法司法线索表明，此类问题对企业合法权益的侵害显著",
+          "reason": "依据使用准确，与背景一致。"
+        },
+        "boundaries": {
+          "quote": "趋利性执法司法影响企业投资信心",
+          "reason": "指出了问题的影响，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "趋利性执法司法影响企业投资信心",
+          "reason": "表达清楚，主张和理由可辨认。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检2024年1—11月收集的1500余条趋利性执法司法线索",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E01"
+        },
+        {
+          "claim": "监督撤案400余件涉企刑事案件和湖北一案的具体数据",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "趋利性执法司法问题需制度性改革",
+          "reason": "直接回应了问题中关于趋利性执法司法治理的需求。"
+        },
+        "specificity": {
+          "quote": "制度层面的改革与完善，如明确执法标准、加强执法培训、建立独立的监督机构等",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "现有制度的缺陷主要体现在执法标准不明确、执法培训不足和监督机制不独立等方面。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "最高检2024年收集的1500余条趋利性执法司法线索和筛选出的31件重点案件表明，此类问题广泛存在且难以通过个案解决。",
+          "reason": "依据使用准确，与背景一致。"
+        },
+        "boundaries": {
+          "quote": "制度层面的改革与完善",
+          "reason": "指出了改革的关键条件和权衡。"
+        },
+        "clarity": {
+          "quote": "趋利性执法司法问题需制度性改革",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检2024年收集的1500余条趋利性执法司法线索和筛选出的31件重点案件",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "历史路径依赖影响趋利性执法司法的治理",
+          "reason": "直接回应了问题中关于趋利性执法司法治理的需求。"
+        },
+        "specificity": {
+          "quote": "具体表现形式包括旧有执法习惯难以改变、执法资源分配不均等。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "历史路径依赖使得问题难以在短期内彻底解决。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "最高检在2024年对涉企刑事案件的监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。",
+          "reason": "依据使用准确，与背景一致。"
+        },
+        "boundaries": {
+          "quote": "持续的制度性改革应重点放在改变这些旧有习惯、优化执法资源配置和加强监督力度上",
+          "reason": "指出了改革的关键条件和权衡。"
+        },
+        "clarity": {
+          "quote": "历史路径依赖影响趋利性执法司法的治理",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高检在2024年对涉企刑事案件的监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-085-E02"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"健全监督机制有助于优化营商环境\",\n          \"reason\": \"直接回应了问题中关于趋利性执法司法治理的需求，主张和理由围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"健全监督机制的具体措施包括加强跨部门信息共享、建立定期评估机制和提高监督透明度等。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有助于减少企业运营中的不确定性和法律风险，从而吸引更多投资，促进区域经济发展。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高检提出的2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产、违法异地执法、趋利性执法及涉企挂案\",\n          \"reason\": \"依据使用准确，与背景一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"健全监督机制有助于优化营商环境\",\n          \"reason\": \"指出了监督机制的适用条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"健全监督机制有助于优化营商环境\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检提出的2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产、违法异地执法、趋利性执法及涉企挂案\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"趋利性执法司法影响企业投资信心\",\n          \"reason\": \"直接回应了问题中关于趋利性执法司法的影响。\"\n        },\n        \"specificity\": {\n          \"quote\": \"某企业因不当执法行为导致财产被冻结，影响了其资金周转和项目推进，最终决定减少在该地区的投资。\",\n          \"reason\": \"有具体内容点，但部分主张含糊。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"趋利性执法司法对企业投资信心的具体负面影响仍需进一步论证。\",\n          \"reason\": \"推理合理，但关键环节未充分展开。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高检2024年1—11月收集的1500余条趋利性执法司法线索表明，此类问题对企业合法权益的侵害显著\",\n          \"reason\": \"依据使用准确，与背景一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"趋利性执法司法影响企业投资信心\",\n          \"reason\": \"指出了问题的影响，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"趋利性执法司法影响企业投资信心\",\n          \"reason\": \"表达清楚，主张和理由可辨认。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检2024年1—11月收集的1500余条趋利性执法司法线索\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E01\"\n        },\n        {\n          \"claim\": \"监督撤案400余件涉企刑事案件和湖北一案的具体数据\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"趋利性执法司法问题需制度性改革\",\n          \"reason\": \"直接回应了问题中关于趋利性执法司法治理的需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"制度层面的改革与完善，如明确执法标准、加强执法培训、建立独立的监督机构等\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"现有制度的缺陷主要体现在执法标准不明确、执法培训不足和监督机制不独立等方面。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高检2024年收集的1500余条趋利性执法司法线索和筛选出的31件重点案件表明，此类问题广泛存在且难以通过个案解决。\",\n          \"reason\": \"依据使用准确，与背景一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"制度层面的改革与完善\",\n          \"reason\": \"指出了改革的关键条件和权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"趋利性执法司法问题需制度性改革\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检2024年收集的1500余条趋利性执法司法线索和筛选出的31件重点案件\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"历史路径依赖影响趋利性执法司法的治理\",\n          \"reason\": \"直接回应了问题中关于趋利性执法司法治理的需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体表现形式包括旧有执法习惯难以改变、执法资源分配不均等。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"历史路径依赖使得问题难以在短期内彻底解决。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"最高检在2024年对涉企刑事案件的监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。\",\n          \"reason\": \"依据使用准确，与背景一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"持续的制度性改革应重点放在改变这些旧有习惯、优化执法资源配置和加强监督力度上\",\n          \"reason\": \"指出了改革的关键条件和权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"历史路径依赖影响趋利性执法司法的治理\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高检在2024年对涉企刑事案件的监督撤案400余件，湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-085-E02\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2659,
+    "completion_tokens": 1841,
+    "request_seconds": 54.951484175398946,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

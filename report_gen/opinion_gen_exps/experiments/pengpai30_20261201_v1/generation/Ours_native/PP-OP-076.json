@@ -1,0 +1,641 @@
+{
+  "id": "PP-OP-076",
+  "method": "Ours_native",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "制度约束影响举报积极性",
+      "reasoning": "食品安全内部举报奖励制度的效果在不同地区会因资源分配的差异而有所不同。例如，经济欠发达地区的市场监督管理部门可能因资金和技术支持不足，导致对内部举报人的保护措施（如个人信息保护）和奖励标准的执行力度较弱。具体而言，这些地区可能缺乏足够的资源来实施有效的保护措施，从而影响举报人的信任度和举报积极性。",
+      "evidence_ids": [
+        "PP-OP-076-E05"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.55,
+      "stance": "supportive"
+    },
+    {
+      "claim": "企业内部化解制度促进自我监管，提升行业标准",
+      "reasoning": "企业建立食品质量安全风险内部化解制度，鼓励内部人员主动发现和反映风险隐患，并对查证属实的问题及时整改。这将促进企业的自我监管，提升行业整体标准，增强投资者对食品产业的信心。然而，企业内部化解制度可能存在的执行不力、流于形式等问题也需要关注，以确保制度的有效性。例如，可以通过定期的第三方审计和员工培训来确保制度的落实。但需要注意的是，这些措施的有效性需要进一步验证，具体案例和数据支持将有助于增强这一观点的可信度。",
+      "evidence_ids": [],
+      "role": "economic_expert",
+      "confidence": 0.55,
+      "stance": "supportive"
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "制度约束影响举报积极性",
+        "explanation": "食品安全内部举报奖励制度的效果在不同地区会因资源分配的差异而有所不同。例如，经济欠发达地区的市场监督管理部门可能因资金和技术支持不足，导致对内部举报人的保护措施（如个人信息保护）和奖励标准的执行力度较弱。具体而言，这些地区可能缺乏足够的资源来实施有效的保护措施，从而影响举报人的信任度和举报积极性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-076-E05",
+            "article_id": "0262d1f795c2c60f",
+            "text": "（资料日期：2024-09-19）八、市场监督管理部门应当按照《办法》有关规定加强对内部举报人个人信息的保护。未经内部举报人同意，不得以任何方式泄露其身份信息、举报内容和举报奖励等相关情况。九、企业不得以解除、变更劳动合同或者其他方式对内部举报人进行打击报复。出现以上行为的，应依法承担相应责任；涉嫌犯罪的，应依法追究刑事责任。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.55
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "企业内部化解制度促进自我监管，提升行业标准",
+        "explanation": "企业建立食品质量安全风险内部化解制度，鼓励内部人员主动发现和反映风险隐患，并对查证属实的问题及时整改。这将促进企业的自我监管，提升行业整体标准，增强投资者对食品产业的信心。然而，企业内部化解制度可能存在的执行不力、流于形式等问题也需要关注，以确保制度的有效性。例如，可以通过定期的第三方审计和员工培训来确保制度的落实。但需要注意的是，这些措施的有效性需要进一步验证，具体案例和数据支持将有助于增强这一观点的可信度。",
+        "evidence_refs": [],
+        "stance": "supportive",
+        "confidence": 0.55
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到经济欠发达地区对内部举报人的保护措施和奖励标准的执行力度可能较弱，但未提供具体数据或案例支持这一结论，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点假设传统制造业的层级结构和忠诚文化会抑制员工的举报意愿，但未明确说明这种文化如何具体影响员工的行为，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点认为对外依赖度高的地区企业更可能受到国际标准和跨国公司的影响，从而更积极地配合政府的监管措施。然而，这忽略了企业可能存在的本土化管理策略，以及国际标准在实际操作中的执行力度，存在概念偷换。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为奖励制度能够提高食品产业透明度并增强消费者信心，但未具体说明奖励制度如何直接导致这些结果，存在推论上的逻辑不严密。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提出优化奖励流程可以减少举报障碍，提升举报积极性。然而，这忽略了举报人可能面临的其他障碍，如企业内部的报复行为，存在立场偏差。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为企业内部化解制度能够促进自我监管，提升行业标准。但是，这没有考虑到企业内部化解制度可能存在的执行不力、流于形式等问题，存在政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到经济欠发达地区市场监督管理部门对内部举报人的保护措施和奖励标准执行力度可能较弱，但未提供具体证据支持这一推论。此外，观点中的‘制度约束’概念较为模糊，未明确指出具体哪些制度约束影响了举报人的信任度。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点中提到的‘路径依赖’对不同地区企业内部文化的影响是一个合理的假设，但缺乏直接证据来证明这种影响确实存在，以及这种影响如何具体地阻碍或促进员工的举报行为。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：此观点认为对外依赖度高的地区企业更可能受到国际标准和跨国公司的影响，从而更积极地配合政府的监管措施。然而，这一观点同样缺乏具体的数据或案例支持，且未考虑即使在对外依赖度高的地区，企业也可能因为保护自身利益而不愿意配合举报制度。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：观点认为食品安全内部举报奖励制度能够提高行业透明度，增强消费者信心，促进食品产业整体增长。虽然逻辑上合理，但此观点未提供具体证据证明奖励制度确实能够达到这些效果，也未评估可能存在的负面影响，如奖励制度可能导致企业内部的不信任增加等。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "食品安全内部举报奖励制度的效果在不同地区会因制度约束的差异而显著不同。例如，市场监督管理部门在经济欠发达地区可能因资源有限而对内部举报人的保护措施（如个人信息保护）和奖励标准的执行力度较弱，导致举报人对制度的信任度不高，从而影响其举报积极性。尽管缺乏具体数据支持，但这一假设基于资源分配不均的现实情况。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "不同地区的经济结构和历史路径会影响企业的内部文化和对举报的态度。在传统制造业占主导的地区，企业内部的层级结构和忠诚文化可能导致员工不愿举报，即使有奖励制度。这种文化可能通过严格的上下级关系和对内部问题的隐匿态度来具体影响员工的行为。然而，这一假设需要进一步的实证研究来验证。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "食品安全内部举报奖励制度的执行效果在对外依赖度高的地区可能更好。这些地区的企业更可能受到国际标准和跨国公司的影响，从而更积极地配合政府的监管措施，提高举报制度的可信度和有效性。然而，企业也可能因本土化管理策略而对国际标准的执行力度不足，这一观点需要更多具体数据和案例来支持。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "食品安全内部举报奖励制度通过物质和精神奖励，鼓励知情员工举报违法行为，提高行业透明度。这将增强消费者的信任，促进食品消费市场的健康发展，从而带动食品产业的整体增长。尽管逻辑上合理，但具体效果需要通过实际案例和数据来验证，同时评估可能的负面影响，如奖励制度可能导致企业内部的不信任增加等。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "市场监督管理部门优化和简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息，这将降低举报的门槛，提高知情员工的举报积极性，从而促进食品安全问题的及时发现和解决。然而，举报人可能面临的其他障碍，如企业内部的报复行为，也需要得到重视和解决。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "企业建立食品质量安全风险内部化解制度，鼓励内部人员主动发现和反映风险隐患，并对查证属实的问题及时整改。这将促进企业的自我监管，提升行业整体标准，增强投资者对食品产业的信心。然而，企业内部化解制度可能存在的执行不力、流于形式等问题也需要关注，以确保制度的有效性。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点假设经济欠发达地区的市场监督管理部门因资源有限而对内部举报人的保护措施和奖励标准的执行力度较弱，但缺乏具体数据或案例支持这一假设。此外，观点未明确指出资源有限如何具体影响保护措施和奖励标准的执行。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点认为传统制造业占主导的地区，企业内部的层级结构和忠诚文化可能导致员工不愿举报，但未提供实证研究或具体案例来支持这一假设。同时，观点未详细说明这些文化因素如何具体影响员工的举报行为。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点假设对外依赖度高的地区企业更可能受到国际标准和跨国公司的影响，从而更积极地配合政府的监管措施。然而，观点未提供具体数据或案例来支持这一假设，且未考虑企业本土化管理策略可能带来的负面影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为奖励制度可以提高食品产业透明度，增强消费者信心，但未提供实际案例或数据来验证这一推论。此外，观点未评估奖励制度可能导致企业内部不信任增加等潜在负面影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点认为优化奖励流程可以减少举报障碍，提升举报积极性，但未具体说明优化流程的具体措施及其如何有效减少障碍。同时，观点未充分考虑企业内部报复行为等其他可能的障碍。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为企业内部化解制度可以促进自我监管，提升行业标准，但未提供具体案例或数据支持这一推论。此外，观点未详细说明如何确保企业内部化解制度的有效执行，避免流于形式。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于资源分配不均的现实情况，但缺乏具体数据支持不同地区市场监督管理部门在保护措施和奖励标准执行力度上的差异，以及这些差异如何具体影响举报人的信任度和举报积极性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点假设传统制造业占主导的地区企业内部层级结构和忠诚文化会影响员工的举报意愿，但需要进一步的实证研究来验证这种文化的具体影响机制和程度。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点认为对外依赖度高的地区企业更可能受到国际标准和跨国公司的影响，从而提高举报制度的可信度和有效性，但未提供具体数据和案例支持这一假设，同时未充分讨论本土化管理策略可能带来的负面影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点逻辑上合理，但缺乏实际案例和数据来验证奖励制度如何具体提高食品产业透明度和消费者信心，同时未评估奖励制度可能导致企业内部不信任增加等潜在负面影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "食品安全内部举报奖励制度的效果在不同地区会因制度约束的差异而显著不同。例如，经济欠发达地区的市场监督管理部门可能因资源有限而对内部举报人的保护措施（如个人信息保护）和奖励标准的执行力度较弱。具体而言，这些地区可能缺乏足够的资金和技术支持来实施有效的保护措施，导致举报人对制度的信任度不高，从而影响其举报积极性。尽管缺乏具体数据支持，但这一假设基于资源分配不均的现实情况。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "不同地区的经济结构和历史路径会影响企业的内部文化和对举报的态度。在传统制造业占主导的地区，企业内部的层级结构和忠诚文化可能导致员工不愿举报，即使有奖励制度。这种文化可能通过严格的上下级关系和对内部问题的隐匿态度来具体影响员工的行为。然而，这一假设需要进一步的实证研究来验证，例如通过调查问卷或案例分析来探讨这些文化因素的具体影响机制和程度。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "食品安全内部举报奖励制度的执行效果在对外依赖度高的地区可能更好。这些地区的企业更可能受到国际标准和跨国公司的影响，从而更积极地配合政府的监管措施，提高举报制度的可信度和有效性。然而，企业也可能因本土化管理策略而对国际标准的执行力度不足，这一观点需要更多具体数据和案例来支持，例如分析跨国公司在这些地区的实际执行情况和本地企业的响应。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "食品安全内部举报奖励制度通过物质和精神奖励，鼓励知情员工举报违法行为，提高行业透明度。这将增强消费者的信任，促进食品消费市场的健康发展，从而带动食品产业的整体增长。尽管逻辑上合理，但具体效果需要通过实际案例和数据来验证，同时评估可能的负面影响，如奖励制度可能导致企业内部的不信任增加等。例如，可以通过分析实施奖励制度前后的企业内部举报数量和消费者信心指数来评估其实际效果。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "市场监督管理部门优化和简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息，这将降低举报的门槛，提高知情员工的举报积极性，从而促进食品安全问题的及时发现和解决。具体措施包括简化申请表格、缩短审核时间、提供匿名举报渠道等。然而，举报人可能面临的其他障碍，如企业内部的报复行为，也需要得到重视和解决。例如，可以通过设立独立的举报保护机构来应对这些障碍。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "企业建立食品质量安全风险内部化解制度，鼓励内部人员主动发现和反映风险隐患，并对查证属实的问题及时整改。这将促进企业的自我监管，提升行业整体标准，增强投资者对食品产业的信心。然而，企业内部化解制度可能存在的执行不力、流于形式等问题也需要关注，以确保制度的有效性。例如，可以通过定期的第三方审计和员工培训来确保制度的落实。",
+        "target_claim_id": "topic_economic_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.4375,
+        "issues": [
+          "[零和汇总] Sa=4.8/10, Sb=4.0/10, S=0.438, band=conditional",
+          "[A支持视角] 观点未提供具体数据或案例支持其结论，存在证据不足的问题。",
+          "[A支持视角] 观点中的‘制度约束’概念较为模糊，未明确指出具体哪些制度约束影响了举报人的信任度。",
+          "[B质疑视角] 观点提到经济欠发达地区对内部举报人的保护措施和奖励标准的执行力度可能较弱，但未提供具体数据或案例支持。",
+          "[B质疑视角] 观点中的‘制度约束’概念较为模糊，未明确指出具体哪些制度约束影响了举报人的信任度。",
+          "[B质疑视角] 观点未明确指出资源有限如何具体影响保护措施和奖励标准的执行。"
+        ],
+        "revised_text": "食品安全内部举报奖励制度的效果在不同地区会因资源分配的差异而有所不同。例如，经济欠发达地区的市场监督管理部门可能因资金和技术支持不足，导致对内部举报人的保护措施（如个人信息保护）和奖励标准的执行力度较弱。具体而言，这些地区可能缺乏足够的资源来实施有效的保护措施，从而影响举报人的信任度和举报积极性。",
+        "band": "conditional",
+        "judge_a_support": 4.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 4.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": false,
+        "score": 0.3625,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=3.2/10, S=0.362, band=reject",
+          "[A支持视角] 观点假设了传统制造业的层级结构和忠诚文化会抑制员工的举报意愿，但未提供具体实证研究或案例来支持这一假设。",
+          "[A支持视角] 观点未详细说明这些文化因素如何具体影响员工的举报行为，存在逻辑跳跃。",
+          "[B质疑视角] 观点假设传统制造业的层级结构和忠诚文化会抑制员工的举报意愿，但未提供具体实证研究或案例来支持这一假设。",
+          "[B质疑视角] 观点未详细说明这些文化因素如何具体影响员工的举报行为，存在逻辑跳跃。"
+        ],
+        "revised_text": "不同地区的经济结构和历史路径可能会影响企业的内部文化和对举报的态度。在传统制造业占主导的地区，企业内部的层级结构和忠诚文化可能对员工的举报意愿产生影响。这种文化可能通过严格的上下级关系和对内部问题的隐匿态度来具体影响员工的行为，但具体影响机制和程度需要进一步的实证研究来验证，例如通过调查问卷或案例分析来探讨这些文化因素的具体影响。",
+        "band": "reject",
+        "judge_a_support": 4.0,
+        "judge_b_support": 3.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 2.5,
+            "evidence_challenge": 7.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": false,
+        "score": 0.375,
+        "issues": [
+          "[零和汇总] Sa=3.8/10, Sb=3.8/10, S=0.375, band=reject",
+          "[A支持视角] 观点缺乏具体数据和案例支持",
+          "[A支持视角] 未充分讨论本土化管理策略可能带来的负面影响",
+          "[B质疑视角] 观点缺乏具体数据和案例支持，无法充分证明对外依赖度高的地区企业更积极地配合政府的监管措施。",
+          "[B质疑视角] 观点未充分讨论企业本土化管理策略可能带来的负面影响，存在逻辑上的不足。"
+        ],
+        "revised_text": "食品安全内部举报奖励制度的执行效果在对外依赖度高的地区可能更好。这些地区的企业更可能受到国际标准和跨国公司的影响，从而在一定程度上更积极地配合政府的监管措施。然而，企业也可能因本土化管理策略而对国际标准的执行力度不足，这一观点需要更多具体数据和案例来支持，例如分析跨国公司在这些地区的实际执行情况和本地企业的响应。",
+        "band": "reject",
+        "judge_a_support": 3.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.4625,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=4.0/10, S=0.463, band=conditional",
+          "[A支持视角] 观点未提供具体案例或数据来验证奖励制度的实际效果。",
+          "[A支持视角] 观点未评估奖励制度可能导致企业内部不信任增加等潜在负面影响。",
+          "[B质疑视角] 观点未提供具体案例或数据来验证奖励制度的实际效果。",
+          "[B质疑视角] 观点未评估奖励制度可能导致企业内部不信任增加等潜在负面影响。"
+        ],
+        "revised_text": "食品安全内部举报奖励制度通过物质和精神奖励，鼓励知情员工举报违法行为，提高行业透明度。这可能增强消费者的信任，促进食品消费市场的健康发展，从而带动食品产业的整体增长。然而，具体效果需要通过实际案例和数据来验证，同时评估可能的负面影响，如奖励制度可能导致企业内部的不信任增加等。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": false,
+        "score": 0.4625,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=4.0/10, S=0.463, band=conditional",
+          "[A支持视角] 未提供具体证据支持观点",
+          "[A支持视角] 未充分考虑企业内部报复行为等其他可能的障碍",
+          "[B质疑视角] 未提供具体证据支持观点",
+          "[B质疑视角] 未充分考虑企业内部报复行为等其他障碍"
+        ],
+        "revised_text": "市场监督管理部门优化和简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息，这将降低举报的门槛，提高知情员工的举报积极性，从而促进食品安全问题的及时发现和解决。具体措施包括简化申请表格、缩短审核时间、提供匿名举报渠道等。然而，举报人可能面临的其他障碍，如企业内部的报复行为，也需要得到重视和解决。例如，可以通过设立独立的举报保护机构来应对这些障碍。尽管优化奖励流程是一个重要的步骤，但还需要综合考虑其他措施，如法律保护和企业内部的举报机制，以全面减少举报障碍。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": false,
+        "score": 0.475,
+        "issues": [
+          "[零和汇总] Sa=5.5/10, Sb=4.0/10, S=0.475, band=conditional",
+          "[A支持视角] 未提供具体案例或数据支持",
+          "[A支持视角] 未详细说明如何确保制度的有效执行",
+          "[B质疑视角] 未提供具体案例或数据支持",
+          "[B质疑视角] 未详细说明如何确保制度的有效执行"
+        ],
+        "revised_text": "企业建立食品质量安全风险内部化解制度，鼓励内部人员主动发现和反映风险隐患，并对查证属实的问题及时整改。这将促进企业的自我监管，提升行业整体标准，增强投资者对食品产业的信心。然而，企业内部化解制度可能存在的执行不力、流于形式等问题也需要关注，以确保制度的有效性。例如，可以通过定期的第三方审计和员工培训来确保制度的落实。但需要注意的是，这些措施的有效性需要进一步验证，具体案例和数据支持将有助于增强这一观点的可信度。",
+        "band": "conditional",
+        "judge_a_support": 5.5,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 5.5
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 食品安全内部举报奖励制度的优化路径\n\n#### 1. 加强经济欠发达地区的资源投入\n**主要论点**：食品安全内部举报奖励制度在不同地区的执行效果存在显著差异，经济欠发达地区的市场监督管理部门因资金和技术支持不足，难以有效保护举报人的个人信息和提供足够的奖励。这导致举报人的信任度和举报积极性受到较大影响。\n**证据依据**：[regional_expert] 提到经济欠发达地区的市场监督管理部门可能因资源有限，无法实施有效的保护措施和奖励标准。\n**风险与限制**：尽管这一观点指出资源不足的问题，但缺乏具体的数据或案例支持，因此需要进一步验证。此外，资源投入的增加需要政府的长期规划和财政支持，短期内可能难以实现。\n\n#### 2. 企业内部化解制度的建立与完善\n**主要论点**：企业建立食品质量安全风险内部化解制度，鼓励内部人员主动发现和反映风险隐患，并对查证属实的问题及时整改。这将促进企业的自我监管，提升行业整体标准，增强投资者对食品产业的信心。\n**证据依据**：[economic_expert] 提出企业内部化解制度可以促进自我监管，提升行业标准。\n**风险与限制**：企业内部化解制度可能存在的执行不力、流于形式等问题需要关注。确保制度的有效性，可以通过定期的第三方审计和员工培训来实现，但这些措施的有效性需要进一步验证，具体案例和数据支持将有助于增强这一观点的可信度。\n\n#### 3. 优化奖励流程，减少举报障碍\n**主要论点**：优化食品安全内部举报奖励制度的流程，可以减少举报人的障碍，提升举报积极性。例如，简化举报程序、提高奖励金额、确保举报人的匿名性和安全性等措施。\n**证据依据**：[economic_expert] 提出优化奖励流程可以减少举报障碍，提升举报积极性。\n**风险与限制**：虽然优化流程是必要的，但举报人可能面临的其他障碍，如企业内部的报复行为，也需要得到充分的考虑和应对。此外，流程优化的具体措施和效果需要通过实际操作和反馈来不断调整和完善。\n\n#### 4. 强化法律保护，打击报复行为\n**主要论点**：强化对内部举报人的法律保护，严厉打击企业对举报人的报复行为，可以增强举报人的安全感和信任度，从而提高举报积极性。\n**证据依据**：[regional_expert] 和 [economic_expert] 均提到举报人可能面临企业内部的报复行为，这会严重影响其举报意愿。\n**风险与限制**：法律保护的强化需要立法和执法部门的共同努力，且在实际操作中可能存在执行难度。此外，法律保护的具体措施和效果也需要通过实际案例来验证和调整。",
+        "tweets": [
+          {
+            "id": "PP-OP-076-E01",
+            "content_id": "PP-OP-076-E01",
+            "text": "（资料日期：2024-09-19）一、市场监督管理部门对内部举报人实名举报企业食品质量安全违法行为实施奖励，适用本公告。二、本公告所称“内部举报人”包括食品生产经营企业及网络食品交易第三方平台提供者（以下统称企业）的内部人员及相关知情人。内部人员，是指与企业订立劳动合同的人员；相关知情人，是指在一年内与企业解除劳动合同、与企业存在业务联系以及企业临时聘用的人员等。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-076-E02",
+            "content_id": "PP-OP-076-E02",
+            "text": "（资料日期：2024-09-19）三、市场监督管理部门应向社会公开举报奖励有关规定，畅通举报渠道，并指导企业在其生产经营场所显著位置进行公示。内部举报人可以通过市场监督管理部门公布的接收举报的互联网、电话、传真、邮寄地址、窗口等渠道，向各级市场监督管理部门举报企业食品质量安全违法行为。四、市场监督管理部门收到内部举报人举报后，应按照《市场监督管理投诉举报处理暂行办法》有关规定，及时开展调查核实，并告知内部举报人是否立案。市场监督管理部门可根据案件调查工作需要，征得内部举报人同意后，邀请其协助调查。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-076-E03",
+            "content_id": "PP-OP-076-E03",
+            "text": "（资料日期：2024-09-19）五、经查证属实，负责调查处理的市场监督管理部门作出最终处理决定后，对符合奖励条件的内部举报人应当予以奖励。奖励资金来源、奖励条件、奖励标准和奖励程序等按照《市场监管领域重大违法行为举报奖励暂行办法》（国市监稽规〔2021〕4号，以下简称《办法》）有关规定执行。除物质奖励外，在征得内部举报人同意的前提下，可实施通报表扬、发放荣誉证书、授予荣誉称号等精神奖励。同一内部举报人举报同一违法行为的，不予重复奖励。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-076-E04",
+            "content_id": "PP-OP-076-E04",
+            "text": "（资料日期：2024-09-19）六、内部举报人向市场监督管理部门提供的食品质量安全违法行为线索，属于违法行为隐蔽性强、危害程度大、社会影响广的，或避免重大食品质量安全违法行为发生、消除重大食品质量安全隐患、协助查处重大食品质量安全违法犯罪案件的，负责调查处理的市场监督管理部门在征得本级人民政府财政部门同意的情况下，可适当提高奖励标准。每起案件的举报奖励金额上限按《办法》有关规定执行。七、市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息。内部举报人应当配合提供真实身份证件、有效联系方式、与企业存在雇佣关系证明材料等必要的个人信息。内部举报人对奖励发放方式有特殊要求的，可以酌情考虑。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-076-E05",
+            "content_id": "PP-OP-076-E05",
+            "text": "（资料日期：2024-09-19）八、市场监督管理部门应当按照《办法》有关规定加强对内部举报人个人信息的保护。未经内部举报人同意，不得以任何方式泄露其身份信息、举报内容和举报奖励等相关情况。九、企业不得以解除、变更劳动合同或者其他方式对内部举报人进行打击报复。出现以上行为的，应依法承担相应责任；涉嫌犯罪的，应依法追究刑事责任。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "优化食品安全内部举报奖励制度，提升员工举报积极性",
+      "global_thesis": "通过加强资源投入、完善企业内部化解制度、优化奖励流程和强化法律保护，可以有效提升食品安全内部举报制度的执行效果，增强员工的举报意愿。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：食品安全内部举报的重要性",
+          "goal": "简要介绍食品安全内部举报的背景和重要性，引出本文主题。",
+          "key_points": [
+            "食品安全问题的严重性",
+            "内部举报在食品安全监管中的关键作用"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "现状分析：不同地区的执行差异",
+          "goal": "阐述食品安全内部举报奖励制度在不同地区的执行效果差异，特别是经济欠发达地区的资源不足问题。",
+          "key_points": [
+            "经济欠发达地区的资源投入不足",
+            "市场监督管理部门的保护措施和奖励标准有限"
+          ],
+          "related_cluster_ids": [
+            "1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "企业内部化解制度的必要性",
+          "goal": "分析企业建立食品质量安全风险内部化解制度的必要性和潜在效果，强调自我监管的重要性。",
+          "key_points": [
+            "企业内部化解制度促进自我监管",
+            "提升行业整体标准和投资者信心"
+          ],
+          "related_cluster_ids": [
+            "2"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "举报障碍与信任缺失",
+          "goal": "探讨举报人在举报过程中可能面临的障碍，特别是企业内部的报复行为，分析其对举报积极性的影响。",
+          "key_points": [
+            "举报程序复杂",
+            "企业内部报复行为的普遍存在",
+            "举报人信任度和安全感的缺失"
+          ],
+          "related_cluster_ids": [
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "优化路径与具体措施",
+          "goal": "提出优化食品安全内部举报奖励制度的具体路径和措施，包括资源投入、企业内部化解制度、奖励流程和法律保护。",
+          "key_points": [
+            "增加经济欠发达地区的资源投入",
+            "完善企业内部化解制度",
+            "优化奖励流程",
+            "强化法律保护"
+          ],
+          "related_cluster_ids": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "展望与呼吁",
+          "goal": "总结全文，展望未来食品安全内部举报制度的改进方向，呼吁政府、企业和社会各界共同努力。",
+          "key_points": [
+            "政府应加大财政支持和立法力度",
+            "企业应主动建立和执行内部化解制度",
+            "社会各界应关注和支持举报人"
+          ],
+          "related_cluster_ids": []
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 1479.5995408808812,
+  "cost": {
+    "calls": 23,
+    "prompt_tokens": 25255,
+    "completion_tokens": 7302,
+    "request_seconds": 2103.921840210445,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

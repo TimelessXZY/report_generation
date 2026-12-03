@@ -1,0 +1,235 @@
+{
+  "id": "PP-OP-061",
+  "method": "B1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "921cf3a3fa83a8260c06",
+  "permutation": [
+    3,
+    0,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "常态化监测和核查，确保措施持续有效",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的核心需求，紧密围绕题目情境。"
+        },
+        "specificity": {
+          "quote": "建立由教育部门和学校共同参与的监测机制，定期进行核查，及时通报违规情况，并对相关责任人进行问责。",
+          "reason": "提供了具体的实施安排和责任主体，明确了监测机制和问责程序。"
+        },
+        "reasoning": {
+          "quote": "通过监测、核查和通报等方式，常态化规范社会事务进校园工作，可以确保整治措施得到有效执行，避免形式主义的反弹。",
+          "reason": "推理环节完整，理由足以支持结论，但未展开如何确保问责的公正性和透明性的具体措施。"
+        },
+        "grounding": {
+          "quote": "监测机制应包括定期的问卷调查和教师反馈，核查应由独立的第三方机构进行，问责标准和程序应明确，确保问责的公正性和透明性。",
+          "reason": "与材料一致，具体措施有合理依据，但部分细节如第三方机构的具体安排未在材料中提及。"
+        },
+        "boundaries": {
+          "quote": "这有助于确保措施的长期有效性，真正减轻教师的非教学负担。",
+          "reason": "指出了措施的长期效果，但未具体讨论可能遇到的实施障碍或限制条件。"
+        },
+        "clarity": {
+          "quote": "常态化监测和核查，确保措施持续有效",
+          "reason": "表达清楚，结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "监测机制应包括定期的问卷调查和教师反馈",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "核查应由独立的第三方机构进行",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "全面摸排社会事务，制定科学准入标准",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的核心需求，紧密围绕题目情境。"
+        },
+        "specificity": {
+          "quote": "成立由教育部门、学校代表和教师组成的摸排小组，定期更新准入标准，确保标准的科学性和合理性。",
+          "reason": "提供了具体的实施安排和责任主体，明确了摸排小组的组成和准入标准的更新机制。"
+        },
+        "reasoning": {
+          "quote": "系统摸排近年来社会事务进校园的情况，全面了解各类社会事务的性质和影响。在此基础上，制定科学的准入标准，确保进入校园的社会事务与教育教学相关，减少形式主义的活动。",
+          "reason": "推理环节完整，理由足以支持结论，但未展开如何确保准入标准的科学性和合理性的具体措施。"
+        },
+        "grounding": {
+          "quote": "成立由教育部门、学校代表和教师组成的摸排小组，定期更新准入标准，确保标准的科学性和合理性。",
+          "reason": "与材料一致，具体措施有合理依据，但部分细节如准入标准的具体内容未在材料中提及。"
+        },
+        "boundaries": {
+          "quote": "这有助于从源头上减少与教育教学无关的活动，减轻教师的非教学负担。",
+          "reason": "指出了措施的源头效果，但未具体讨论可能遇到的实施障碍或限制条件。"
+        },
+        "clarity": {
+          "quote": "全面摸排社会事务，制定科学准入标准",
+          "reason": "表达清楚，结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "成立由教育部门、学校代表和教师组成的摸排小组",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "定期更新准入标准",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "审核活动方案，提升进校园活动质量",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的核心需求，紧密围绕题目情境。"
+        },
+        "specificity": {
+          "quote": "成立审核小组，对活动方案进行详细评估，确保活动内容充实、形式多样，且不占用过多的教学时间。",
+          "reason": "提供了具体的实施安排和责任主体，明确了审核小组的职责和评估标准。"
+        },
+        "reasoning": {
+          "quote": "对进入校园的社会事务具体方案进行审核，整合相关活动，严格控制活动的范围和时长，可以确保这些活动真正为教育教学服务，而不是增加教师的额外负担。",
+          "reason": "推理环节完整，理由足以支持结论，但未展开如何确保活动内容充实和形式多样的具体措施。"
+        },
+        "grounding": {
+          "quote": "审核小组应定期召开会议，对活动方案进行集体讨论和评估，确保活动的质量和实效。",
+          "reason": "与材料一致，具体措施有合理依据，但部分细节如评估标准的具体内容未在材料中提及。"
+        },
+        "boundaries": {
+          "quote": "这有助于提升活动的质量，减少无效活动对教师的干扰。",
+          "reason": "指出了措施的质量提升效果，但未具体讨论可能遇到的实施障碍或限制条件。"
+        },
+        "clarity": {
+          "quote": "审核活动方案，提升进校园活动质量",
+          "reason": "表达清楚，结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "成立审核小组，对活动方案进行详细评估",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "审核小组应定期召开会议，对活动方案进行集体讨论和评估",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立审批报备制度，严控社会事务总量",
+          "reason": "直接回应了问题中关于减轻教师非教学负担的核心需求，紧密围绕题目情境。"
+        },
+        "specificity": {
+          "quote": "审批机构应由教育部门、学校管理层和教师代表组成，审批流程应透明公开，审批标准应明确具体。",
+          "reason": "提供了具体的实施安排和责任主体，明确了审批机构的组成和审批流程的标准。"
+        },
+        "reasoning": {
+          "quote": "通过建立社会事务进校园的审批报备制度，可以有效控制省、市、县三级社会事务进入校园的总量。",
+          "reason": "推理环节完整，理由足以支持结论，但未展开如何确保审批流程透明公开的具体措施。"
+        },
+        "grounding": {
+          "quote": "设立专门的审批机构，明确审批流程和标准，确保只有与教育教学直接相关的社会事务才能进入校园。",
+          "reason": "与材料一致，具体措施有合理依据，但部分细节如审批标准的具体内容未在材料中提及。"
+        },
+        "boundaries": {
+          "quote": "这有助于避免过多与教育教学无关的活动干扰教师的正常教学工作，从而减轻教师的非教学负担。",
+          "reason": "指出了措施的总量控制效果，但未具体讨论可能遇到的实施障碍或限制条件。"
+        },
+        "clarity": {
+          "quote": "建立审批报备制度，严控社会事务总量",
+          "reason": "表达清楚，结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "审批机构应由教育部门、学校管理层和教师代表组成",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "审批流程应透明公开，审批标准应明确具体",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"常态化监测和核查，确保措施持续有效\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的核心需求，紧密围绕题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立由教育部门和学校共同参与的监测机制，定期进行核查，及时通报违规情况，并对相关责任人进行问责。\",\n          \"reason\": \"提供了具体的实施安排和责任主体，明确了监测机制和问责程序。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过监测、核查和通报等方式，常态化规范社会事务进校园工作，可以确保整治措施得到有效执行，避免形式主义的反弹。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开如何确保问责的公正性和透明性的具体措施。\"\n        },\n        \"grounding\": {\n          \"quote\": \"监测机制应包括定期的问卷调查和教师反馈，核查应由独立的第三方机构进行，问责标准和程序应明确，确保问责的公正性和透明性。\",\n          \"reason\": \"与材料一致，具体措施有合理依据，但部分细节如第三方机构的具体安排未在材料中提及。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于确保措施的长期有效性，真正减轻教师的非教学负担。\",\n          \"reason\": \"指出了措施的长期效果，但未具体讨论可能遇到的实施障碍或限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"常态化监测和核查，确保措施持续有效\",\n          \"reason\": \"表达清楚，结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"监测机制应包括定期的问卷调查和教师反馈\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        },\n        {\n          \"claim\": \"核查应由独立的第三方机构进行\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"全面摸排社会事务，制定科学准入标准\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的核心需求，紧密围绕题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"成立由教育部门、学校代表和教师组成的摸排小组，定期更新准入标准，确保标准的科学性和合理性。\",\n          \"reason\": \"提供了具体的实施安排和责任主体，明确了摸排小组的组成和准入标准的更新机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"系统摸排近年来社会事务进校园的情况，全面了解各类社会事务的性质和影响。在此基础上，制定科学的准入标准，确保进入校园的社会事务与教育教学相关，减少形式主义的活动。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开如何确保准入标准的科学性和合理性的具体措施。\"\n        },\n        \"grounding\": {\n          \"quote\": \"成立由教育部门、学校代表和教师组成的摸排小组，定期更新准入标准，确保标准的科学性和合理性。\",\n          \"reason\": \"与材料一致，具体措施有合理依据，但部分细节如准入标准的具体内容未在材料中提及。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于从源头上减少与教育教学无关的活动，减轻教师的非教学负担。\",\n          \"reason\": \"指出了措施的源头效果，但未具体讨论可能遇到的实施障碍或限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"全面摸排社会事务，制定科学准入标准\",\n          \"reason\": \"表达清楚，结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"成立由教育部门、学校代表和教师组成的摸排小组\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        },\n        {\n          \"claim\": \"定期更新准入标准\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"审核活动方案，提升进校园活动质量\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的核心需求，紧密围绕题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"成立审核小组，对活动方案进行详细评估，确保活动内容充实、形式多样，且不占用过多的教学时间。\",\n          \"reason\": \"提供了具体的实施安排和责任主体，明确了审核小组的职责和评估标准。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"对进入校园的社会事务具体方案进行审核，整合相关活动，严格控制活动的范围和时长，可以确保这些活动真正为教育教学服务，而不是增加教师的额外负担。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开如何确保活动内容充实和形式多样的具体措施。\"\n        },\n        \"grounding\": {\n          \"quote\": \"审核小组应定期召开会议，对活动方案进行集体讨论和评估，确保活动的质量和实效。\",\n          \"reason\": \"与材料一致，具体措施有合理依据，但部分细节如评估标准的具体内容未在材料中提及。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于提升活动的质量，减少无效活动对教师的干扰。\",\n          \"reason\": \"指出了措施的质量提升效果，但未具体讨论可能遇到的实施障碍或限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"审核活动方案，提升进校园活动质量\",\n          \"reason\": \"表达清楚，结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"成立审核小组，对活动方案进行详细评估\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        },\n        {\n          \"claim\": \"审核小组应定期召开会议，对活动方案进行集体讨论和评估\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立审批报备制度，严控社会事务总量\",\n          \"reason\": \"直接回应了问题中关于减轻教师非教学负担的核心需求，紧密围绕题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"审批机构应由教育部门、学校管理层和教师代表组成，审批流程应透明公开，审批标准应明确具体。\",\n          \"reason\": \"提供了具体的实施安排和责任主体，明确了审批机构的组成和审批流程的标准。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过建立社会事务进校园的审批报备制度，可以有效控制省、市、县三级社会事务进入校园的总量。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，但未展开如何确保审批流程透明公开的具体措施。\"\n        },\n        \"grounding\": {\n          \"quote\": \"设立专门的审批机构，明确审批流程和标准，确保只有与教育教学直接相关的社会事务才能进入校园。\",\n          \"reason\": \"与材料一致，具体措施有合理依据，但部分细节如审批标准的具体内容未在材料中提及。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于避免过多与教育教学无关的活动干扰教师的正常教学工作，从而减轻教师的非教学负担。\",\n          \"reason\": \"指出了措施的总量控制效果，但未具体讨论可能遇到的实施障碍或限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立审批报备制度，严控社会事务总量\",\n          \"reason\": \"表达清楚，结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"审批机构应由教育部门、学校管理层和教师代表组成\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        },\n        {\n          \"claim\": \"审批流程应透明公开，审批标准应明确具体\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2651,
+    "completion_tokens": 2110,
+    "request_seconds": 67.45817546360195,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

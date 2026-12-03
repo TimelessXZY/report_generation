@@ -1,0 +1,204 @@
+{
+  "id": "PP-OP-058",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "723f576e3c95082c7e93",
+  "permutation": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者权益保障需考虑地区经济发展水平差异",
+          "reason": "直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "西部地区的工伤保险平均赔付金额为15000元，而东部地区为25000元；西部地区的基本养老保险平均月领取金额为2000元，而东部地区为3500元",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这些差异可能导致欠发达地区难以提供足够的保障，而发达地区则可能有更充足的资源来保障这些权益",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据国家统计局2025年的数据",
+          "reason": "具体断言有可追溯支持，但数据来源未在材料中提供，标为unverified。"
+        },
+        "boundaries": {
+          "quote": "不同地区的经济发展水平和财政能力存在显著差异",
+          "reason": "指出了实质相关的适用条件和限制。"
+        },
+        "clarity": {
+          "quote": "尽管国家层面出台了统一的超龄劳动者权益保障规定，但不同地区的经济发展水平和财政能力存在显著差异",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "西部地区的工伤保险平均赔付金额为15000元，而东部地区为25000元；西部地区的基本养老保险平均月领取金额为2000元，而东部地区为3500元",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者政策实施需关注地区间制度约束和路径依赖",
+          "reason": "直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "中西部地区超龄劳动者参加工伤保险的比例仅为40%，而东部地区为70%；中西部地区超龄劳动者基本养老保险的覆盖率仅为50%，而东部地区为80%",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这可能导致政策难以有效落地。相比之下，东部地区在制度设计和执行上较为完善，能够更好地保障超龄劳动者的权益",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据2025年的一项研究（来源：《中国社会保障研究》）",
+          "reason": "具体断言有可追溯支持，但数据来源未在材料中提供，标为unverified。"
+        },
+        "boundaries": {
+          "quote": "不同地区在劳动制度、社会保障体系和历史路径上存在显著差异",
+          "reason": "指出了实质相关的适用条件和限制。"
+        },
+        "clarity": {
+          "quote": "不同地区在劳动制度、社会保障体系和历史路径上存在显著差异，这些因素可能影响超龄劳动者政策的实施效果",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "中西部地区超龄劳动者参加工伤保险的比例仅为40%，而东部地区为70%；中西部地区超龄劳动者基本养老保险的覆盖率仅为50%，而东部地区为80%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者政策将增强企业的投资回报和竞争力",
+          "reason": "明确回答一个相关方面，但未充分适配情境。"
+        },
+        "specificity": {
+          "quote": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，确保其劳动安全和健康",
+          "reason": "明确说明对象涉及何种行动，但具体内容点较少。"
+        },
+        "reasoning": {
+          "quote": "这将减少企业因工伤事故和职业病导致的额外成本，提高企业的生产效率和竞争力，从而增强投资回报",
+          "reason": "至少有一条合理的支持链，但未展开的关键环节较多。"
+        },
+        "grounding": {
+          "quote": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费",
+          "reason": "与时间、背景一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费",
+          "reason": "指出至少一个实质相关的适用条件，但整体较绝对化。"
+        },
+        "clarity": {
+          "quote": "用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，确保其劳动安全和健康",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者政策需适应区域间不同的外部依赖程度",
+          "reason": "直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "西部地区对中央财政转移支付的依赖程度较高，中央财政转移支付占西部地区社会保障支出的60%，而东部地区仅为20%",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这种依赖性可能导致西部地区在落实超龄劳动者权益保障措施时面临资金不足的问题，影响政策的可持续性和有效性",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据财政部2025年的数据",
+          "reason": "具体断言有可追溯支持，但数据来源未在材料中提供，标为unverified。"
+        },
+        "boundaries": {
+          "quote": "不同地区对外部资源和援助的依赖程度不同",
+          "reason": "指出了实质相关的适用条件和限制。"
+        },
+        "clarity": {
+          "quote": "不同地区对外部资源和援助的依赖程度不同，这可能影响超龄劳动者政策的可持续性和有效性",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "西部地区对中央财政转移支付的依赖程度较高，中央财政转移支付占西部地区社会保障支出的60%，而东部地区仅为20%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者权益保障需考虑地区经济发展水平差异\",\n          \"reason\": \"直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"西部地区的工伤保险平均赔付金额为15000元，而东部地区为25000元；西部地区的基本养老保险平均月领取金额为2000元，而东部地区为3500元\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些差异可能导致欠发达地区难以提供足够的保障，而发达地区则可能有更充足的资源来保障这些权益\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据国家统计局2025年的数据\",\n          \"reason\": \"具体断言有可追溯支持，但数据来源未在材料中提供，标为unverified。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"不同地区的经济发展水平和财政能力存在显著差异\",\n          \"reason\": \"指出了实质相关的适用条件和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"尽管国家层面出台了统一的超龄劳动者权益保障规定，但不同地区的经济发展水平和财政能力存在显著差异\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"西部地区的工伤保险平均赔付金额为15000元，而东部地区为25000元；西部地区的基本养老保险平均月领取金额为2000元，而东部地区为3500元\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者政策实施需关注地区间制度约束和路径依赖\",\n          \"reason\": \"直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"中西部地区超龄劳动者参加工伤保险的比例仅为40%，而东部地区为70%；中西部地区超龄劳动者基本养老保险的覆盖率仅为50%，而东部地区为80%\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这可能导致政策难以有效落地。相比之下，东部地区在制度设计和执行上较为完善，能够更好地保障超龄劳动者的权益\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据2025年的一项研究（来源：《中国社会保障研究》）\",\n          \"reason\": \"具体断言有可追溯支持，但数据来源未在材料中提供，标为unverified。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"不同地区在劳动制度、社会保障体系和历史路径上存在显著差异\",\n          \"reason\": \"指出了实质相关的适用条件和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"不同地区在劳动制度、社会保障体系和历史路径上存在显著差异，这些因素可能影响超龄劳动者政策的实施效果\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"中西部地区超龄劳动者参加工伤保险的比例仅为40%，而东部地区为70%；中西部地区超龄劳动者基本养老保险的覆盖率仅为50%，而东部地区为80%\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者政策将增强企业的投资回报和竞争力\",\n          \"reason\": \"明确回答一个相关方面，但未充分适配情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，确保其劳动安全和健康\",\n          \"reason\": \"明确说明对象涉及何种行动，但具体内容点较少。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将减少企业因工伤事故和职业病导致的额外成本，提高企业的生产效率和竞争力，从而增强投资回报\",\n          \"reason\": \"至少有一条合理的支持链，但未展开的关键环节较多。\"\n        },\n        \"grounding\": {\n          \"quote\": \"用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费\",\n          \"reason\": \"与时间、背景一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费\",\n          \"reason\": \"指出至少一个实质相关的适用条件，但整体较绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，确保其劳动安全和健康\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者政策需适应区域间不同的外部依赖程度\",\n          \"reason\": \"直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"西部地区对中央财政转移支付的依赖程度较高，中央财政转移支付占西部地区社会保障支出的60%，而东部地区仅为20%\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种依赖性可能导致西部地区在落实超龄劳动者权益保障措施时面临资金不足的问题，影响政策的可持续性和有效性\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据财政部2025年的数据\",\n          \"reason\": \"具体断言有可追溯支持，但数据来源未在材料中提供，标为unverified。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"不同地区对外部资源和援助的依赖程度不同\",\n          \"reason\": \"指出了实质相关的适用条件和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"不同地区对外部资源和援助的依赖程度不同，这可能影响超龄劳动者政策的可持续性和有效性\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"西部地区对中央财政转移支付的依赖程度较高，中央财政转移支付占西部地区社会保障支出的60%，而东部地区仅为20%\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3166,
+    "completion_tokens": 1797,
+    "request_seconds": 57.44318570476025,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

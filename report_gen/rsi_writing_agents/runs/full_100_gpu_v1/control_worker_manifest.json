@@ -1,0 +1,7 @@
+{
+  "source_sha256": "8d3f156c96de0a4f9a63792878dab497409bad52e1ce2a329a14541745c36341",
+  "workers": 1,
+  "budget_shared_with_main": true,
+  "judge_model": "Qwen/Qwen2.5-72B-Instruct",
+  "source": "static historical articles only; no GPT requests"
+}

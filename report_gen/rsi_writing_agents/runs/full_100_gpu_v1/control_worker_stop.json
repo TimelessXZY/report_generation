@@ -1,0 +1,8 @@
+{
+  "time": 1792231151.629626,
+  "reason": "Repeated HTTP429 observed with three total concurrent requests. Stop the additional control worker; main two-thread scheduler will finish all remaining controls without skipping any item.",
+  "cancelled_inflight_call_ids": [
+    114
+  ],
+  "completed_controls_preserved": 12
+}

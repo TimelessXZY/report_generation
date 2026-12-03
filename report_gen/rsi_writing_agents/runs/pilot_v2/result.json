@@ -1,0 +1,137 @@
+{
+  "selected": "fixed_repair",
+  "validation": {
+    "fixed_repair": 91.33333333333333
+  },
+  "holdout": {
+    "fixed_repair": {
+      "count": 10,
+      "mean": 91.6,
+      "min": 85,
+      "max": 100,
+      "dimensions": {
+        "D1_content_coverage": 4.2,
+        "D2_factual_grounding": 4.8,
+        "D3_opening_and_focus": 5,
+        "D4_editorial_structure": 4.3,
+        "D5_reasoning_and_evidence": 4.3,
+        "D6_pengpai_register": 4.6,
+        "D7_intra_article_consistency": 5,
+        "D8_ending": 4.3,
+        "D9_language_quality": 5
+      },
+      "diagnostics": {
+        "unsupported_claims": {
+          "flagged": 1,
+          "mentions": 1
+        },
+        "omitted_points": {
+          "flagged": 8,
+          "mentions": 11
+        },
+        "style_breaks": {
+          "flagged": 0,
+          "mentions": 0
+        },
+        "hard_cliches": {
+          "flagged": 3,
+          "mentions": 3
+        }
+      }
+    },
+    "lora": {
+      "count": 10,
+      "mean": 91.3,
+      "min": 85,
+      "max": 100,
+      "dimensions": {
+        "D1_content_coverage": 4.2,
+        "D2_factual_grounding": 4.9,
+        "D3_opening_and_focus": 5,
+        "D4_editorial_structure": 4.3,
+        "D5_reasoning_and_evidence": 4.2,
+        "D6_pengpai_register": 4.5,
+        "D7_intra_article_consistency": 5,
+        "D8_ending": 4.2,
+        "D9_language_quality": 5
+      },
+      "diagnostics": {
+        "unsupported_claims": {
+          "flagged": 0,
+          "mentions": 0
+        },
+        "omitted_points": {
+          "flagged": 8,
+          "mentions": 10
+        },
+        "style_breaks": {
+          "flagged": 0,
+          "mentions": 0
+        },
+        "hard_cliches": {
+          "flagged": 4,
+          "mentions": 4
+        }
+      }
+    },
+    "gpt_output": {
+      "count": 10,
+      "mean": 94.3,
+      "min": 88,
+      "max": 100,
+      "dimensions": {
+        "D1_content_coverage": 4.4,
+        "D2_factual_grounding": 5,
+        "D3_opening_and_focus": 5,
+        "D4_editorial_structure": 4.6,
+        "D5_reasoning_and_evidence": 4.4,
+        "D6_pengpai_register": 4.7,
+        "D7_intra_article_consistency": 5,
+        "D8_ending": 4.4,
+        "D9_language_quality": 5
+      },
+      "diagnostics": {
+        "unsupported_claims": {
+          "flagged": 0,
+          "mentions": 0
+        },
+        "omitted_points": {
+          "flagged": 6,
+          "mentions": 6
+        },
+        "style_breaks": {
+          "flagged": 0,
+          "mentions": 0
+        },
+        "hard_cliches": {
+          "flagged": 2,
+          "mentions": 2
+        }
+      }
+    }
+  },
+  "paired_vs_lora": {
+    "n": 10,
+    "delta": 0.3,
+    "bootstrap_95": [
+      0,
+      0.9
+    ],
+    "wins": 1,
+    "ties": 9,
+    "losses": 0,
+    "scope": "item resampling only; excludes judge/generation variability"
+  },
+  "paired_vs_gpt_output": {
+    "n": 10,
+    "delta": -2.7,
+    "bootstrap_95": [
+      -6,
+      0.3
+    ],
+    "wins": 1,
+    "ties": 4,
+    "losses": 5,
+    "scope": "item resampling only; excludes judge/generation variability"
+  }
+}

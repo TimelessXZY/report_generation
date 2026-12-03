@@ -1,0 +1,44 @@
+{
+    "Meta-Llama-3.1-8B-Instruct": {
+        "model_list": [
+            {"model_name": "meta-llama/Meta-Llama-3.1-8B-Instruct", "model_url": "http://10.164.18.31:8008/v1", "api_key": "<YOUR_API_KEY>"}
+        ],
+        "max_workers_per_model": 20
+    },
+    "Qwen3-1.7B": {
+        "model_list": [
+            {"model_name": "Qwen/Qwen3-1.7B", "model_url": "http://localhost:8006/v1", "api_key": "<YOUR_API_KEY>"}
+        ],
+        "max_workers_per_model": 20
+    },
+    "Qwen3-4B": {
+        "model_list": [
+            {"model_name": "Qwen/Qwen3-4B", "model_url": "http://10.164.18.33:8006/v1", "api_key": "<YOUR_API_KEY>"}
+        ],
+        "max_workers_per_model": 20
+    },
+    "Qwen3-8B": {
+        "model_list": [
+            {"model_name": "Qwen/Qwen3-8B", "model_url": "http://10.164.18.64:8006/v1", "api_key": "<YOUR_API_KEY>"}
+        ],
+        "max_workers_per_model": 20
+    },
+    "Mistral-7B-Instruct-v0.3": {
+        "model_list": [
+            {"model_name": "mistralai/Mistral-7B-Instruct-v0.3", "model_url": "http://10.164.18.33:8008/v1", "api_key": "<YOUR_API_KEY>"}
+        ],
+        "max_workers_per_model": 20
+    },
+    "Gemma-3-12B-It": {
+        "model_list": [
+            {"model_name": "google/gemma-3-12b-it", "model_url": "http://10.164.18.32:8008/v1", "api_key": "<YOUR_API_KEY>"}
+        ],
+        "max_workers_per_model": 20
+    },
+    "Llama-3.2-3B-Instruct": {
+        "model_list": [
+            {"model_name": "meta-llama/Llama-3.2-3B-Instruct", "model_url": "http://10.164.18.61:8008/v1", "api_key": "<YOUR_API_KEY>"}
+        ],
+        "max_workers_per_model": 20
+    }
+}

@@ -1,0 +1,119 @@
+{
+  "methods": {
+    "B0": {
+      "n": 10,
+      "planned": 50,
+      "failures": 0,
+      "LF": 0.2,
+      "LF_n": 10,
+      "LF_not_applicable": 0,
+      "ROUGE_L": 0.16223112724715627,
+      "mean_completion_tokens": 298.4,
+      "mean_prompt_tokens": 437.5,
+      "mean_calls": 1.0,
+      "mean_inference_seconds": 2.227345098252408,
+      "IF": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Quality": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Overall": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      }
+    },
+    "B1": {
+      "n": 10,
+      "planned": 50,
+      "failures": 0,
+      "LF": 0.3,
+      "LF_n": 10,
+      "LF_not_applicable": 0,
+      "ROUGE_L": 0.1457160009855177,
+      "mean_completion_tokens": 3337.8,
+      "mean_prompt_tokens": 9004.5,
+      "mean_calls": 11.0,
+      "mean_inference_seconds": 36.63891974041083,
+      "IF": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Quality": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Overall": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      }
+    },
+    "B2": {
+      "n": 10,
+      "planned": 50,
+      "failures": 0,
+      "LF": 0.4,
+      "LF_n": 10,
+      "LF_not_applicable": 0,
+      "ROUGE_L": 0.13355018265820523,
+      "mean_completion_tokens": 725.4,
+      "mean_prompt_tokens": 2502.5,
+      "mean_calls": 6.0,
+      "mean_inference_seconds": 6.024579041893594,
+      "IF": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Quality": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Overall": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      }
+    },
+    "Ours": {
+      "n": 10,
+      "planned": 50,
+      "failures": 0,
+      "LF": 0.2,
+      "LF_n": 10,
+      "LF_not_applicable": 0,
+      "ROUGE_L": 0.14618047741719062,
+      "mean_completion_tokens": 3258.5,
+      "mean_prompt_tokens": 22858.7,
+      "mean_calls": 30.0,
+      "mean_inference_seconds": 19.499156033146814,
+      "IF": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Quality": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Overall": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      }
+    }
+  },
+  "external_judgments_received": 0,
+  "external_judgments_expected": 0,
+  "external_complete": false
+}

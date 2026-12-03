@@ -1,0 +1,241 @@
+{
+  "id": "PP-OP-030",
+  "method": "B1",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "52886bf22a12289266f6",
+  "permutation": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "三区划分基于疫情风险，动态调整",
+          "reason": "准确抓住了题目核心，直接回应了分区调整的依据和动态性。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体说明了划分标准（近7天或14天阳性感染者报告）和动态调整机制（如封控区调整条件），有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由通过引用材料中的具体规则（如封控区调整条件）支持结论，解释了“为什么”分区是动态的，但未展开调整的复杂条件。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据直接来自材料ID（E01, E04, E05），准确引用了官方通报内容，无事实错误。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了分区调整的动态性，但未明确讨论调整的边界条件或潜在代价，如调整频率对居民的影响。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达简洁清晰，逻辑连贯，普通读者能迅速理解分区调整的依据和机制。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "三区划分基于近7天或14天内是否有阳性感染者报告",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E01, PP-OP-030-E04"
+        },
+        {
+          "claim": "分区会根据筛查结果和风险研判动态调整",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E01, PP-OP-030-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "防范区居民活动范围受限，需减少流动",
+          "reason": "直接回应了题目中“居民行动”的部分，聚焦防范区的具体要求。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体说明了防范区居民的活动限制（所在街镇范围内活动、不得流动到其他区），有明确内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了材料中的规定（E04）解释了限制的原因（避免疫情传播），但未深入论证“为什么”需要减少流动。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据直接来自材料ID（E04），准确引用了防范区的规定，无事实错误。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "仅提到“需减少流动”，未讨论限制的具体条件或例外（如紧急情况），也未提及对居民生活的影响。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，但“例如”部分略显冗余。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "防范区人员原则上在所在街镇范围内适当活动",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E04"
+        },
+        {
+          "claim": "防范区需减少流动，避免聚集",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "封控区与管控区管理措施差异显著",
+          "reason": "直接回应了题目中“分区调整”和“居民行动”的关系，聚焦两个区的差异。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体对比了封控区（封闭管理+居家健康监测）和管控区（居家健康监测）的管理措施，有明确内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由通过引用材料中的具体措施（E02, E03）解释了差异的原因（疫情风险等级），但未深入论证“为什么”差异显著。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据直接来自材料ID（E02, E03），准确引用了两个区的管理措施，无事实错误。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了差异化的管理措施，但未明确讨论差异的边界条件或潜在问题（如管控区居民领取物资的限制）。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，逻辑连贯，普通读者能迅速理解两个区的管理差异。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "封控区实行7天封闭管理+7天居家健康监测",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E02"
+        },
+        {
+          "claim": "管控区实行7天居家健康监测",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "居民应严格遵守‘三区’防疫规定，减少疫情传播风险",
+          "reason": "准确抓住了题目核心，直接回应了居民行动与分区调整的关系，强调遵守规定的重要性。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体说明了不同区域（封控区、管控区、防范区）的防疫规定，有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由通过引用材料中的规定（E01, E02, E03, E04）解释了遵守规定的原因（减少疫情传播风险），但未深入论证“为什么”遵守规定能减少风险。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据直接来自材料ID（E01, E02, E03, E04），准确引用了官方规定，无事实错误。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "强调了遵守规定的重要性，但未明确讨论遵守规定的边界条件或潜在问题（如居民遵守规定的困难）。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达简洁清晰，逻辑连贯，普通读者能迅速理解遵守规定的原因和具体要求。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "封控区居民需遵守‘区域封闭、足不出户、服务上门’",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E02"
+        },
+        {
+          "claim": "管控区居民需遵守‘人不出小区、严禁聚集’",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E03"
+        },
+        {
+          "claim": "防范区居民需遵守‘减少流动、避免聚集’",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"三区划分基于疫情风险，动态调整\",\n          \"reason\": \"准确抓住了题目核心，直接回应了分区调整的依据和动态性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体说明了划分标准（近7天或14天阳性感染者报告）和动态调整机制（如封控区调整条件），有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由通过引用材料中的具体规则（如封控区调整条件）支持结论，解释了“为什么”分区是动态的，但未展开调整的复杂条件。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据直接来自材料ID（E01, E04, E05），准确引用了官方通报内容，无事实错误。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了分区调整的动态性，但未明确讨论调整的边界条件或潜在代价，如调整频率对居民的影响。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达简洁清晰，逻辑连贯，普通读者能迅速理解分区调整的依据和机制。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"三区划分基于近7天或14天内是否有阳性感染者报告\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E01, PP-OP-030-E04\"\n        },\n        {\n          \"claim\": \"分区会根据筛查结果和风险研判动态调整\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E01, PP-OP-030-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"防范区居民活动范围受限，需减少流动\",\n          \"reason\": \"直接回应了题目中“居民行动”的部分，聚焦防范区的具体要求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体说明了防范区居民的活动限制（所在街镇范围内活动、不得流动到其他区），有明确内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了材料中的规定（E04）解释了限制的原因（避免疫情传播），但未深入论证“为什么”需要减少流动。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据直接来自材料ID（E04），准确引用了防范区的规定，无事实错误。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"仅提到“需减少流动”，未讨论限制的具体条件或例外（如紧急情况），也未提及对居民生活的影响。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清楚，结构紧凑，但“例如”部分略显冗余。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"防范区人员原则上在所在街镇范围内适当活动\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E04\"\n        },\n        {\n          \"claim\": \"防范区需减少流动，避免聚集\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"封控区与管控区管理措施差异显著\",\n          \"reason\": \"直接回应了题目中“分区调整”和“居民行动”的关系，聚焦两个区的差异。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体对比了封控区（封闭管理+居家健康监测）和管控区（居家健康监测）的管理措施，有明确内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由通过引用材料中的具体措施（E02, E03）解释了差异的原因（疫情风险等级），但未深入论证“为什么”差异显著。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据直接来自材料ID（E02, E03），准确引用了两个区的管理措施，无事实错误。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了差异化的管理措施，但未明确讨论差异的边界条件或潜在问题（如管控区居民领取物资的限制）。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，逻辑连贯，普通读者能迅速理解两个区的管理差异。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"封控区实行7天封闭管理+7天居家健康监测\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E02\"\n        },\n        {\n          \"claim\": \"管控区实行7天居家健康监测\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"居民应严格遵守‘三区’防疫规定，减少疫情传播风险\",\n          \"reason\": \"准确抓住了题目核心，直接回应了居民行动与分区调整的关系，强调遵守规定的重要性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体说明了不同区域（封控区、管控区、防范区）的防疫规定，有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由通过引用材料中的规定（E01, E02, E03, E04）解释了遵守规定的原因（减少疫情传播风险），但未深入论证“为什么”遵守规定能减少风险。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据直接来自材料ID（E01, E02, E03, E04），准确引用了官方规定，无事实错误。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"强调了遵守规定的重要性，但未明确讨论遵守规定的边界条件或潜在问题（如居民遵守规定的困难）。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达简洁清晰，逻辑连贯，普通读者能迅速理解遵守规定的原因和具体要求。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"封控区居民需遵守‘区域封闭、足不出户、服务上门’\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E02\"\n        },\n        {\n          \"claim\": \"管控区居民需遵守‘人不出小区、严禁聚集’\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E03\"\n        },\n        {\n          \"claim\": \"防范区居民需遵守‘减少流动、避免聚集’\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3185,
+    "completion_tokens": 1929,
+    "request_seconds": 49.3869547219947,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

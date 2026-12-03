@@ -1,0 +1,148 @@
+{
+  "generator_model": "Meta-Llama-3-8B-Instruct",
+  "judge_model": "gpt-5.5",
+  "judge_passes_per_item": 1,
+  "count": 100,
+  "final_total": {
+    "mean": 68.4,
+    "median": 68.0,
+    "min": 53,
+    "p25": 65.0,
+    "p75": 72.0,
+    "max": 82
+  },
+  "dimension_scores_0_to_5": {
+    "D1_content_coverage": {
+      "mean": 4.69,
+      "median": 5.0,
+      "distribution": {
+        "3": 4,
+        "4": 23,
+        "5": 73
+      }
+    },
+    "D2_factual_grounding": {
+      "mean": 3.8,
+      "median": 4.0,
+      "distribution": {
+        "2": 6,
+        "3": 28,
+        "4": 46,
+        "5": 20
+      }
+    },
+    "D3_opening_and_focus": {
+      "mean": 4.16,
+      "median": 4.0,
+      "distribution": {
+        "2": 1,
+        "3": 5,
+        "4": 71,
+        "5": 23
+      }
+    },
+    "D4_editorial_structure": {
+      "mean": 2.97,
+      "median": 3.0,
+      "distribution": {
+        "2": 3,
+        "3": 97
+      }
+    },
+    "D5_reasoning_and_evidence": {
+      "mean": 2.45,
+      "median": 2.0,
+      "distribution": {
+        "2": 55,
+        "3": 45
+      }
+    },
+    "D6_pengpai_register": {
+      "mean": 2.27,
+      "median": 2.0,
+      "distribution": {
+        "2": 73,
+        "3": 27
+      }
+    },
+    "D7_intra_article_consistency": {
+      "mean": 3.95,
+      "median": 4.0,
+      "distribution": {
+        "3": 17,
+        "4": 71,
+        "5": 12
+      }
+    },
+    "D8_ending": {
+      "mean": 2.64,
+      "median": 3.0,
+      "distribution": {
+        "2": 38,
+        "3": 60,
+        "4": 2
+      }
+    },
+    "D9_language_quality": {
+      "mean": 3.45,
+      "median": 3.0,
+      "distribution": {
+        "3": 55,
+        "4": 45
+      }
+    }
+  },
+  "verdict_counts": {
+    "MARGINAL": 63,
+    "PASS": 36,
+    "FAIL": 1
+  },
+  "pass_rate": 0.36,
+  "cap_trigger_count": 0,
+  "diagnostics": {
+    "omitted_points": {
+      "items_flagged": 27,
+      "total_mentions": 48
+    },
+    "unsupported_claims": {
+      "items_flagged": 80,
+      "total_mentions": 166
+    },
+    "style_breaks": {
+      "items_flagged": 92,
+      "total_mentions": 151
+    },
+    "hard_cliches": {
+      "items_flagged": 36,
+      "total_mentions": 65
+    }
+  },
+  "generation": {
+    "success_count": 100,
+    "article_chars_mean": 545.13,
+    "article_chars_min": 391,
+    "article_chars_max": 823,
+    "latency_seconds_mean": 10.636,
+    "finish_reason_counts": {
+      "stop": 100
+    },
+    "prompt_tokens_total": 60369,
+    "completion_tokens_total": 43981
+  },
+  "judge": {
+    "latency_seconds_mean": 30.418,
+    "attempt_counts": {
+      "1": 100
+    },
+    "finish_reason_counts": {
+      "stop": 100
+    },
+    "prompt_tokens_total": 415649,
+    "completion_tokens_total": 208729,
+    "reported_raw_total_mismatch_count": 3
+  },
+  "limitations": [
+    "single judge pass per item",
+    "GPT-5.5 is both generator and judge; use cross-model or human review for thesis-grade reporting"
+  ]
+}

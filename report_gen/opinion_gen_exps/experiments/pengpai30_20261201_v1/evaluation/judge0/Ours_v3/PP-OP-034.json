@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-034",
+  "method": "Ours_v3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "a0eac26c397db8bea163",
+  "permutation": [
+    2,
+    3,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "专项债使用需加强透明化防止资金滥用",
+          "reason": "直接回应了问题中关于稳经济措施的具体实施问题，特别是专项债的使用。"
+        },
+        "specificity": {
+          "quote": "地方政府应加强专项债使用的透明度，加强资金流向和使用效果的公开，接受社会监督。",
+          "reason": "提出了具体的实施措施，明确了责任主体和行动方向。"
+        },
+        "reasoning": {
+          "quote": "透明化措施有助于防止资金滥用，但需考虑地方政府的实际情况和操作难度，避免增加不必要的行政负担。",
+          "reason": "提供了合理的支持链，解释了透明化措施的必要性和潜在挑战。"
+        },
+        "grounding": {
+          "quote": "国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等。",
+          "reason": "依据材料中的具体政策要求，支持了主张的合理性。"
+        },
+        "boundaries": {
+          "quote": "但需考虑地方政府的实际情况和操作难度，避免增加不必要的行政负担。",
+          "reason": "指出了实施透明化措施的具体条件和限制。"
+        },
+        "clarity": {
+          "quote": "专项债使用需加强透明化防止资金滥用",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-034-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "阶段性减征购置税需评估全面经济影响",
+          "reason": "直接回应了问题中关于稳经济措施的具体实施问题，特别是减征购置税的影响。"
+        },
+        "specificity": {
+          "quote": "阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者。",
+          "reason": "提出了具体的政策效果和受益群体，明确了行动方向。"
+        },
+        "reasoning": {
+          "quote": "这一措施将刺激汽车消费需求，但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估。",
+          "reason": "提供了合理的支持链，解释了减税措施的潜在影响和需要进一步评估的方面。"
+        },
+        "grounding": {
+          "quote": "阶段性减征部分乘用车购置税600亿元",
+          "reason": "依据材料中的具体政策要求，支持了主张的合理性。"
+        },
+        "boundaries": {
+          "quote": "但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估。",
+          "reason": "指出了减税措施的具体条件和潜在限制。"
+        },
+        "clarity": {
+          "quote": "阶段性减征购置税需评估全面经济影响",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "阶段性减征部分乘用车购置税600亿元",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-034-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "明确责任归属减少政策被地方利益干扰的风险",
+          "reason": "直接回应了问题中关于稳经济措施的具体实施问题，特别是复工达产政策的执行。"
+        },
+        "specificity": {
+          "quote": "建立责任追究机制，明确责任追究的标准、程序和后果，以及定期评估政策执行效果，确保政策目标的实现。",
+          "reason": "提出了具体的实施措施，明确了责任主体和行动方向。"
+        },
+        "reasoning": {
+          "quote": "这些措施的有效实施需要明确地方政府和相关部门的责任归属，减少政策被地方利益干扰的风险，更好地惠及企业。",
+          "reason": "提供了合理的支持链，解释了责任追究机制的必要性和潜在效果。"
+        },
+        "grounding": {
+          "quote": "优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。",
+          "reason": "依据材料中的具体政策要求，支持了主张的合理性。"
+        },
+        "boundaries": {
+          "quote": "但需注意责任追究机制的合理性和可操作性，避免过度行政干预。",
+          "reason": "指出了责任追究机制的具体条件和潜在限制。"
+        },
+        "clarity": {
+          "quote": "明确责任归属减少政策被地方利益干扰的风险",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-034-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化复工达产政策需促进措施有效落地",
+          "reason": "直接回应了问题中关于稳经济措施的具体实施问题，特别是复工达产政策的执行。"
+        },
+        "specificity": {
+          "quote": "政策执行中需考虑地方政府的执行力和企业的实际需求，促进措施能够适应不同地区和行业的具体情况。",
+          "reason": "提出了具体的实施措施，明确了责任主体和行动方向。"
+        },
+        "reasoning": {
+          "quote": "优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费，从而降低企业的物流成本，提高运营效率。",
+          "reason": "提供了合理的支持链，解释了复工达产政策的必要性和潜在效果。"
+        },
+        "grounding": {
+          "quote": "优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费。",
+          "reason": "依据材料中的具体政策要求，支持了主张的合理性。"
+        },
+        "boundaries": {
+          "quote": "政策执行中需考虑地方政府的执行力和企业的实际需求，促进措施能够适应不同地区和行业的具体情况。",
+          "reason": "指出了复工达产政策的具体条件和潜在限制。"
+        },
+        "clarity": {
+          "quote": "优化复工达产政策需促进措施有效落地",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-034-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"专项债使用需加强透明化防止资金滥用\",\n          \"reason\": \"直接回应了问题中关于稳经济措施的具体实施问题，特别是专项债的使用。\"\n        },\n        \"specificity\": {\n          \"quote\": \"地方政府应加强专项债使用的透明度，加强资金流向和使用效果的公开，接受社会监督。\",\n          \"reason\": \"提出了具体的实施措施，明确了责任主体和行动方向。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"透明化措施有助于防止资金滥用，但需考虑地方政府的实际情况和操作难度，避免增加不必要的行政负担。\",\n          \"reason\": \"提供了合理的支持链，解释了透明化措施的必要性和潜在挑战。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等。\",\n          \"reason\": \"依据材料中的具体政策要求，支持了主张的合理性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"但需考虑地方政府的实际情况和操作难度，避免增加不必要的行政负担。\",\n          \"reason\": \"指出了实施透明化措施的具体条件和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"专项债使用需加强透明化防止资金滥用\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"国务院要求今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-034-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"阶段性减征购置税需评估全面经济影响\",\n          \"reason\": \"直接回应了问题中关于稳经济措施的具体实施问题，特别是减征购置税的影响。\"\n        },\n        \"specificity\": {\n          \"quote\": \"阶段性减征部分乘用车购置税600亿元，可以显著降低购车者的成本，特别是对首次购车和改善性购车的消费者。\",\n          \"reason\": \"提出了具体的政策效果和受益群体，明确了行动方向。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这一措施将刺激汽车消费需求，但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估。\",\n          \"reason\": \"提供了合理的支持链，解释了减税措施的潜在影响和需要进一步评估的方面。\"\n        },\n        \"grounding\": {\n          \"quote\": \"阶段性减征部分乘用车购置税600亿元\",\n          \"reason\": \"依据材料中的具体政策要求，支持了主张的合理性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"但其对非购车消费者的影响和是否会导致其他行业资源的挤占仍需进一步评估。\",\n          \"reason\": \"指出了减税措施的具体条件和潜在限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"阶段性减征购置税需评估全面经济影响\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"阶段性减征部分乘用车购置税600亿元\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-034-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"明确责任归属减少政策被地方利益干扰的风险\",\n          \"reason\": \"直接回应了问题中关于稳经济措施的具体实施问题，特别是复工达产政策的执行。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立责任追究机制，明确责任追究的标准、程序和后果，以及定期评估政策执行效果，确保政策目标的实现。\",\n          \"reason\": \"提出了具体的实施措施，明确了责任主体和行动方向。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施的有效实施需要明确地方政府和相关部门的责任归属，减少政策被地方利益干扰的风险，更好地惠及企业。\",\n          \"reason\": \"提供了合理的支持链，解释了责任追究机制的必要性和潜在效果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。\",\n          \"reason\": \"依据材料中的具体政策要求，支持了主张的合理性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"但需注意责任追究机制的合理性和可操作性，避免过度行政干预。\",\n          \"reason\": \"指出了责任追究机制的具体条件和潜在限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"明确责任归属减少政策被地方利益干扰的风险\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优化复工达产政策要求保障货运通畅，取消不合理的通行限制和收费。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-034-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化复工达产政策需促进措施有效落地\",\n          \"reason\": \"直接回应了问题中关于稳经济措施的具体实施问题，特别是复工达产政策的执行。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政策执行中需考虑地方政府的执行力和企业的实际需求，促进措施能够适应不同地区和行业的具体情况。\",\n          \"reason\": \"提出了具体的实施措施，明确了责任主体和行动方向。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费，从而降低企业的物流成本，提高运营效率。\",\n          \"reason\": \"提供了合理的支持链，解释了复工达产政策的必要性和潜在效果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费。\",\n          \"reason\": \"依据材料中的具体政策要求，支持了主张的合理性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"政策执行中需考虑地方政府的执行力和企业的实际需求，促进措施能够适应不同地区和行业的具体情况。\",\n          \"reason\": \"指出了复工达产政策的具体条件和潜在限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化复工达产政策需促进措施有效落地\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优化复工达产政策，特别是对‘白名单’企业的服务，能够保障货运通畅，取消来自疫情低风险地区的不合理通行限制和收费。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-034-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2889,
+    "completion_tokens": 1875,
+    "request_seconds": 60.808205836452544,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

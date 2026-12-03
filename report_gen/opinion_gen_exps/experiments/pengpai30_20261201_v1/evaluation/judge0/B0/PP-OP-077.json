@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-077",
+  "method": "B0",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "30efbfd6e3888a52c8a3",
+  "permutation": [
+    3,
+    0,
+    1,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善成瘾性物质的列管机制",
+          "reason": "直接回应了问题中关于新型成瘾物质的风险，主张围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "建立更加灵活和高效的列管机制，及时将新型成瘾物质纳入管控范围",
+          "reason": "提出了具体的行动方向，但未详细说明如何实现灵活和高效。"
+        },
+        "reasoning": {
+          "quote": "典型案例中提到，笑气虽然在2015年被列入危险化学品目录，但其作为成瘾性物质的列管机制仍有待完善",
+          "reason": "提供了合理的支持链，解释了为什么需要完善列管机制。"
+        },
+        "grounding": {
+          "quote": "典型案例中提到，笑气虽然在2015年被列入危险化学品目录",
+          "reason": "依据材料中的事实，使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "减少其对社会的危害",
+          "reason": "指出了列管机制的目标，但未具体说明可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "禁毒工作应建立更加灵活和高效的列管机制，及时将新型成瘾物质纳入管控范围，减少其对社会的危害",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气在2015年被列入危险化学品目录",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强新型成瘾物质的法律监管",
+          "reason": "直接回应了问题中关于新型成瘾物质的风险，主张围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "进一步完善相关法律法规，加强对新型成瘾物质的监管",
+          "reason": "提出了具体的行动方向，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "典型案例显示，一氧化二氮（笑气）虽然在2015年被列入危险化学品目录，但其作为成瘾性物质的监管仍存在漏洞",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "典型案例显示，一氧化二氮（笑气）虽然在2015年被列入危险化学品目录",
+          "reason": "依据材料中的事实，使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "防止其被非法销售和滥用",
+          "reason": "指出了监管的目标，但未具体说明可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "禁毒工作应进一步完善相关法律法规，加强对新型成瘾物质的监管，防止其被非法销售和滥用",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一氧化二氮（笑气）在2015年被列入危险化学品目录",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高公众对伪装成日常产品的成瘾物质的警惕性",
+          "reason": "直接回应了问题中关于新型成瘾物质的风险，主张围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "禁毒工作应通过宣传教育，提高公众特别是未成年人的警惕性和辨别能力",
+          "reason": "提出了具体的行动方向，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "典型案例中提到，笑气被包装成吸气球、奶油气弹，部分未成年人因猎奇心理受到侵害",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "典型案例中提到，笑气被包装成吸气球、奶油气弹，部分未成年人因猎奇心理受到侵害",
+          "reason": "依据材料中的事实，使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "提高公众特别是未成年人的警惕性和辨别能力",
+          "reason": "指出了宣传教育的目标，但未具体说明可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "禁毒工作应通过宣传教育，提高公众特别是未成年人的警惕性和辨别能力",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气被包装成吸气球、奶油气弹，部分未成年人因猎奇心理受到侵害",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加大对涉及未成年人毒品犯罪的打击力度",
+          "reason": "直接回应了问题中关于新型成瘾物质的风险，主张围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "禁毒工作应继续强化对这类犯罪的打击力度，保护未成年人的身心健康",
+          "reason": "提出了具体的行动方向，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "典型案例中，利用、教唆未成年人实施毒品犯罪，以及向未成年人出售笑气等情形，有关被告人依法从重处罚",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "典型案例中，利用、教唆未成年人实施毒品犯罪，以及向未成年人出售笑气等情形，有关被告人依法从重处罚",
+          "reason": "依据材料中的事实，使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "保护未成年人的身心健康",
+          "reason": "指出了打击犯罪的目标，但未具体说明可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "禁毒工作应继续强化对这类犯罪的打击力度，保护未成年人的身心健康",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "利用、教唆未成年人实施毒品犯罪，以及向未成年人出售笑气等情形，有关被告人依法从重处罚",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善成瘾性物质的列管机制\",\n          \"reason\": \"直接回应了问题中关于新型成瘾物质的风险，主张围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立更加灵活和高效的列管机制，及时将新型成瘾物质纳入管控范围\",\n          \"reason\": \"提出了具体的行动方向，但未详细说明如何实现灵活和高效。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例中提到，笑气虽然在2015年被列入危险化学品目录，但其作为成瘾性物质的列管机制仍有待完善\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要完善列管机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中提到，笑气虽然在2015年被列入危险化学品目录\",\n          \"reason\": \"依据材料中的事实，使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减少其对社会的危害\",\n          \"reason\": \"指出了列管机制的目标，但未具体说明可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"禁毒工作应建立更加灵活和高效的列管机制，及时将新型成瘾物质纳入管控范围，减少其对社会的危害\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气在2015年被列入危险化学品目录\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强新型成瘾物质的法律监管\",\n          \"reason\": \"直接回应了问题中关于新型成瘾物质的风险，主张围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"进一步完善相关法律法规，加强对新型成瘾物质的监管\",\n          \"reason\": \"提出了具体的行动方向，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例显示，一氧化二氮（笑气）虽然在2015年被列入危险化学品目录，但其作为成瘾性物质的监管仍存在漏洞\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例显示，一氧化二氮（笑气）虽然在2015年被列入危险化学品目录\",\n          \"reason\": \"依据材料中的事实，使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"防止其被非法销售和滥用\",\n          \"reason\": \"指出了监管的目标，但未具体说明可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"禁毒工作应进一步完善相关法律法规，加强对新型成瘾物质的监管，防止其被非法销售和滥用\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一氧化二氮（笑气）在2015年被列入危险化学品目录\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高公众对伪装成日常产品的成瘾物质的警惕性\",\n          \"reason\": \"直接回应了问题中关于新型成瘾物质的风险，主张围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"禁毒工作应通过宣传教育，提高公众特别是未成年人的警惕性和辨别能力\",\n          \"reason\": \"提出了具体的行动方向，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例中提到，笑气被包装成吸气球、奶油气弹，部分未成年人因猎奇心理受到侵害\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中提到，笑气被包装成吸气球、奶油气弹，部分未成年人因猎奇心理受到侵害\",\n          \"reason\": \"依据材料中的事实，使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提高公众特别是未成年人的警惕性和辨别能力\",\n          \"reason\": \"指出了宣传教育的目标，但未具体说明可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"禁毒工作应通过宣传教育，提高公众特别是未成年人的警惕性和辨别能力\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气被包装成吸气球、奶油气弹，部分未成年人因猎奇心理受到侵害\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加大对涉及未成年人毒品犯罪的打击力度\",\n          \"reason\": \"直接回应了问题中关于新型成瘾物质的风险，主张围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"禁毒工作应继续强化对这类犯罪的打击力度，保护未成年人的身心健康\",\n          \"reason\": \"提出了具体的行动方向，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例中，利用、教唆未成年人实施毒品犯罪，以及向未成年人出售笑气等情形，有关被告人依法从重处罚\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中，利用、教唆未成年人实施毒品犯罪，以及向未成年人出售笑气等情形，有关被告人依法从重处罚\",\n          \"reason\": \"依据材料中的事实，使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"保护未成年人的身心健康\",\n          \"reason\": \"指出了打击犯罪的目标，但未具体说明可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"禁毒工作应继续强化对这类犯罪的打击力度，保护未成年人的身心健康\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"利用、教唆未成年人实施毒品犯罪，以及向未成年人出售笑气等情形，有关被告人依法从重处罚\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2643,
+    "completion_tokens": 1760,
+    "request_seconds": 57.068229435011744,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

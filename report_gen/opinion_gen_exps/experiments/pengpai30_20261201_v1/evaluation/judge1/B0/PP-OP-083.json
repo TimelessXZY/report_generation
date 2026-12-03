@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-083",
+  "method": "B0",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "d1ca76711e9761023838",
+  "permutation": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "简化录用手续，提高企业招聘效率",
+          "reason": "直接回应题目关于员工录用手续整合对就业市场的作用，聚焦企业招聘效率这一具体方面。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确指出通过整合手续、并行办理等具体措施提高企业招聘效率，但未详细说明效率提升的具体机制或程度。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了整合手续如何通过并行办理和避免连锁问题提高效率，但未展开说明效率提升的具体程度或与其他因素的关系。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E01中关于整合事项、并行办理的描述，支持了简化手续提高效率的结论，但未涉及具体数据或案例。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到“显著提高”效率，但未说明在何种条件下（如系统稳定性、企业规模）效率提升可能受限。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，逻辑连贯，易于理解整合手续如何提高企业招聘效率。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "将多个单项事整合为一件事办理，企业可以自由选择办理事项，各部门并行处理，避免了业务捆绑和一环出错导致的连锁问题",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "线上线下结合，提供多元办理渠道",
+          "reason": "直接回应题目关于员工录用手续整合对就业市场的作用，聚焦办理渠道的多样性。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体描述了线上、线下结合的多元渠道，包括网上咨询、预约、申请等服务以及综合窗口和帮办代办，但未说明这些渠道如何具体影响就业市场。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了实施意见中关于线上线下结合的要求，但未深入分析这些渠道如何具体提升就业市场效率或便利性。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E03中关于线上线下结合、提供多元办理渠道的描述，支持了该观点。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到提供多元渠道，但未说明这些渠道在何种条件下可能无法满足所有用户需求（如技术障碍、服务能力）。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，逻辑连贯，易于理解线上线下结合的多元办理渠道。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "提供线上、线下一次办或分步办等选择，依托政务平台开展网上咨询、预约、申请等服务，并在服务大厅提供综合窗口和帮办代办",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "减少材料提交，提升办事便利性",
+          "reason": "直接回应题目关于员工录用手续整合对就业市场的作用，聚焦减少材料提交和提升办事便利性。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体描述了通过共享政务数据减少材料提交，提升办事便利性和效率，但未详细说明便利性提升的具体表现。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了精简材料、共享数据如何提升办事便利性，但未展开说明便利性提升的具体程度或与其他因素的关系。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E02中关于精简材料、共享数据的描述，支持了减少材料提交、提升便利性的结论。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "提到“大大提升”便利性，但未说明在何种条件下（如数据共享的完整性、系统稳定性）便利性可能受限。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，逻辑连贯，易于理解减少材料提交如何提升办事便利性。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "精简不必要的证明材料，通过共享政务数据满足办理需求，不再要求企业和群众重复提供材料",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 3,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强数据安全防护，保护个人信息",
+          "reason": "回应题目关于员工录用手续整合对就业市场的作用，但更侧重于数据安全和个人信息保护，与就业市场的作用关联较弱。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体描述了建立跨部门数据共享交换机制、加强数据安全防护、落实个人信息保护规定等措施，但未详细说明这些措施如何具体影响就业市场。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了实施意见中关于数据安全防护的要求，但未深入分析这些措施如何具体保护个人信息或影响就业市场。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E04中关于数据共享、安全防护、个人信息保护的描述，支持了加强数据安全防护的结论。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "明确指出数据共享和信息安全之间的权衡，并提到采用脱敏加密等技术，说明了对关键条件和权衡的处理。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，逻辑连贯，易于理解加强数据安全防护和保护个人信息的重要性。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "建立跨部门数据共享交换机制，实现一次采集、多方共用，同时加强系统和数据安全防护，落实商业秘密、个人信息保护规定，采用脱敏加密等技术",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"简化录用手续，提高企业招聘效率\",\n          \"reason\": \"直接回应题目关于员工录用手续整合对就业市场的作用，聚焦企业招聘效率这一具体方面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出通过整合手续、并行办理等具体措施提高企业招聘效率，但未详细说明效率提升的具体机制或程度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了整合手续如何通过并行办理和避免连锁问题提高效率，但未展开说明效率提升的具体程度或与其他因素的关系。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E01中关于整合事项、并行办理的描述，支持了简化手续提高效率的结论，但未涉及具体数据或案例。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到“显著提高”效率，但未说明在何种条件下（如系统稳定性、企业规模）效率提升可能受限。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，逻辑连贯，易于理解整合手续如何提高企业招聘效率。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"将多个单项事整合为一件事办理，企业可以自由选择办理事项，各部门并行处理，避免了业务捆绑和一环出错导致的连锁问题\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"线上线下结合，提供多元办理渠道\",\n          \"reason\": \"直接回应题目关于员工录用手续整合对就业市场的作用，聚焦办理渠道的多样性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体描述了线上、线下结合的多元渠道，包括网上咨询、预约、申请等服务以及综合窗口和帮办代办，但未说明这些渠道如何具体影响就业市场。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了实施意见中关于线上线下结合的要求，但未深入分析这些渠道如何具体提升就业市场效率或便利性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E03中关于线上线下结合、提供多元办理渠道的描述，支持了该观点。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到提供多元渠道，但未说明这些渠道在何种条件下可能无法满足所有用户需求（如技术障碍、服务能力）。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，逻辑连贯，易于理解线上线下结合的多元办理渠道。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"提供线上、线下一次办或分步办等选择，依托政务平台开展网上咨询、预约、申请等服务，并在服务大厅提供综合窗口和帮办代办\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"减少材料提交，提升办事便利性\",\n          \"reason\": \"直接回应题目关于员工录用手续整合对就业市场的作用，聚焦减少材料提交和提升办事便利性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体描述了通过共享政务数据减少材料提交，提升办事便利性和效率，但未详细说明便利性提升的具体表现。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了精简材料、共享数据如何提升办事便利性，但未展开说明便利性提升的具体程度或与其他因素的关系。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E02中关于精简材料、共享数据的描述，支持了减少材料提交、提升便利性的结论。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"提到“大大提升”便利性，但未说明在何种条件下（如数据共享的完整性、系统稳定性）便利性可能受限。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，逻辑连贯，易于理解减少材料提交如何提升办事便利性。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"精简不必要的证明材料，通过共享政务数据满足办理需求，不再要求企业和群众重复提供材料\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强数据安全防护，保护个人信息\",\n          \"reason\": \"回应题目关于员工录用手续整合对就业市场的作用，但更侧重于数据安全和个人信息保护，与就业市场的作用关联较弱。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体描述了建立跨部门数据共享交换机制、加强数据安全防护、落实个人信息保护规定等措施，但未详细说明这些措施如何具体影响就业市场。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了实施意见中关于数据安全防护的要求，但未深入分析这些措施如何具体保护个人信息或影响就业市场。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E04中关于数据共享、安全防护、个人信息保护的描述，支持了加强数据安全防护的结论。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出数据共享和信息安全之间的权衡，并提到采用脱敏加密等技术，说明了对关键条件和权衡的处理。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，逻辑连贯，易于理解加强数据安全防护和保护个人信息的重要性。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"建立跨部门数据共享交换机制，实现一次采集、多方共用，同时加强系统和数据安全防护，落实商业秘密、个人信息保护规定，采用脱敏加密等技术\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2727,
+    "completion_tokens": 1733,
+    "request_seconds": 176.22720424178988,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

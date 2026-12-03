@@ -1,0 +1,78 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "草稿各section核心事实、关系、问题与行动方向全部保留，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实均受草稿支持，仅增加连接语与合理判断，无未授权细节或编造。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "“据‘新华视点’记者调查……部分车主在维修、保养和维权方面遇到不便”"
+        ],
+        "reason": "首句具体起笔，前段即点明消费权益保障新问题，焦点清晰自然。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "事件引入→背景分析→问题深化→政策解读→原因分析→建议倡议→收束展望"
+        ],
+        "reason": "引入、问题、分析、深化、建议层层推进，事实判断交替，个案自然上升至公共议题。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "结合经销商亏损数据与三包规定，分析制度规定与现实履行的差距及承接机制必要性"
+        ],
+        "reason": "能解释问题成因、影响及解决方向，证据有效支持推导，分析机制与边界。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、立场克制，如“不能因某一家4S店退出而被削弱”“市场出清不能以消费者权益‘断档’为代价”"
+        ],
+        "reason": "新闻评论语体鲜明，句式有节奏，无公文腔或口号，符合澎湃社论语体要求。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、力度、立场协调一致，无跳跃或拼接感。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "“4S店可以退网……但依法应当履行的售后责任和服务承诺，不能随门店招牌一起消失”"
+        ],
+        "reason": "在论证上推进半步，以明确责任主体和公共价值克制收束，有力且自然。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确，句法自然，衔接顺畅，节奏良好，无格式噪声。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，论证结构清晰完整，语言精准克制，完全符合澎湃社论风格与质量标准。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_064"
+}

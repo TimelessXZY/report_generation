@@ -1,0 +1,73 @@
+{
+  "id": "PP-OP-004",
+  "question": "小微经营者使用个人收款码还是商户码，应怎样安排监管与选择？",
+  "background": "支付协会和平台公告允许用户自由选择个人码和商户码收款，此前相关监管通知曾引发小微经营者担忧。",
+  "background_source_sids": [
+    1,
+    2,
+    3
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-004-C1",
+      "perspective": "经营负担",
+      "claim": "小微经营者生活与经营资金混同，强制升级可能增加操作和税费负担。",
+      "evidence_spans": [
+        {
+          "sid": 4,
+          "text": "如果一律由个人收款码升级成商户码，会给本小利微的经营者带来不小的麻烦。",
+          "start": 234,
+          "end": 269
+        },
+        {
+          "sid": 5,
+          "text": "一者，中国的天量级别的小微经营者，“经营收入”和日常生活消费是混同在一起的，很难分清什么才是“经营活动”。",
+          "start": 269,
+          "end": 322
+        },
+        {
+          "sid": 8,
+          "text": "老板埋头摊煎饼，消费者自觉刷二维码付账，两不耽误，如果全部升级成商用收款码操作，很多小微经营者可能折腾不起。",
+          "start": 412,
+          "end": 466
+        },
+        {
+          "sid": 9,
+          "text": "此外，如果一刀切地使用商户码收款，对于只是出售自种农产品等的经营者来说，可能会增加不必要的税费负担。",
+          "start": 466,
+          "end": 516
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-004-C2",
+      "perspective": "市场选择",
+      "claim": "在守住支付安全底线的前提下，应让经营者自行选择收款码。",
+      "evidence_spans": [
+        {
+          "sid": 14,
+          "text": "所以，在筑牢支付安全底线的同时，不妨把商户码和个人收款码的选择权留给市场主体。",
+          "start": 741,
+          "end": 780
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-004-C3",
+      "perspective": "平台责任",
+      "claim": "监管应压实第三方支付机构安全责任，不能以便捷换取安全退让。",
+      "evidence_spans": [
+        {
+          "sid": 16,
+          "text": "同时，监管部门还要进一步压实支付宝和微信支付等第三方支付机构的安全责任，避免其为了提高支付快捷性而降低支付安全性。",
+          "start": 835,
+          "end": 892
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

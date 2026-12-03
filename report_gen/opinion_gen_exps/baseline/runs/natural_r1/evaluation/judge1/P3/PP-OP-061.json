@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-061",
+  "method": "P3",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "ae4172855b4bcf7ac0ec",
+  "permutation": [
+    2,
+    3,
+    0,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "避免形式主义需建立实效评价机制",
+          "reason": "观点直接回应《通知》中关于避免形式主义的要求，并提出了建立实效评价机制的具体措施，紧密对应题目情境。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "观点具体说明了需要建立实效评价机制，并通过实际效果而非表面痕迹来评估社会事务的成效，还提到设立监督小组，内容具体且有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了《通知》和2019年意见，解释了为何需要实效评价机制，并说明了该机制如何提高活动质量和教师积极性，推理链条完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "理由直接引用了《通知》和2019年意见作为依据，支持了观点的可靠性，没有编造事实或误用情境。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "观点指出了建立实效评价机制的目标是避免形式主义，但未明确说明该机制的具体实施条件和可能遇到的挑战，边界意识一般。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "在社会事务进校园过程中要避免重留痕轻实效的形式主义",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E01"
+        },
+        {
+          "claim": "不得简单以留痕评判工作成效，也不得用上传截图或视频替代实际评价",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "师生获得感需定期评估和反馈",
+          "reason": "观点直接回应《通知》中关于以师生获得感检验专项整治成效的要求，紧密对应题目情境。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "观点具体说明了需要定期评估和反馈师生的获得感，并提出了建立公开平台让师生匿名提交意见和建议的措施，内容具体且有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了《通知》的要求，解释了为何需要定期评估和反馈师生的获得感，并说明了这如何确保减负工作落到实处，推理链条完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "理由直接引用了《通知》作为依据，支持了观点的可靠性，没有编造事实或误用情境。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "观点指出了定期评估和反馈师生的获得感的目标，但未明确说明如何处理评估结果和反馈意见，边界意识一般。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "以师生获得感检验专项整治成效",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "审批报备制度需克服地方阻力",
+          "reason": "观点直接回应《通知》中关于建立社会事务进校园审批报备制度的要求，并指出了实施过程中可能遇到的阻力，紧密对应题目情境。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "观点具体说明了建立审批报备制度是减轻教师非教学负担的关键，并指出了地方教育部门可能因为利益关系而放松审批标准，内容具体且有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了《通知》的要求，解释了为何建立审批报备制度可能会遇到地方阻力，并提出了中央加强监督和引入第三方评估机构的措施，推理链条完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "理由直接引用了《通知》作为依据，支持了观点的可靠性，没有编造事实或误用情境。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "观点指出了建立审批报备制度可能遇到的阻力，并提出了中央加强监督和引入第三方评估机构的措施，对关键条件和权衡处理充分。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "建立社会事务进校园审批报备制度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E02"
+        },
+        {
+          "claim": "压实责任，把规范社会事务进校园作为教育系统整治形式主义为基层减负的重要工作",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "整合活动需兼顾多样性和针对性",
+          "reason": "观点直接回应《通知》中关于对社会事务进校园的具体方案进行审核和整合的要求，紧密对应题目情境。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "观点具体说明了整合活动需要兼顾多样性和针对性，并提出了由教育专家和一线教师共同参与制定整合方案的建议，内容具体且有实质内容。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了《通知》的要求，解释了为何整合活动需要兼顾多样性和针对性，并说明了如何避免一刀切的整合导致某些必要的社会事务被忽视，推理链条完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "理由直接引用了《通知》作为依据，支持了观点的可靠性，没有编造事实或误用情境。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "观点指出了整合活动需要兼顾多样性和针对性，并提出了由教育专家和一线教师共同参与制定整合方案的建议，对关键条件和权衡处理充分。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "对社会事务进校园的具体方案进行审核，可根据工作实际进行整合，严控活动范围和时长，提升进校园活动质量",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-061-E02"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"避免形式主义需建立实效评价机制\",\n          \"reason\": \"观点直接回应《通知》中关于避免形式主义的要求，并提出了建立实效评价机制的具体措施，紧密对应题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"观点具体说明了需要建立实效评价机制，并通过实际效果而非表面痕迹来评估社会事务的成效，还提到设立监督小组，内容具体且有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了《通知》和2019年意见，解释了为何需要实效评价机制，并说明了该机制如何提高活动质量和教师积极性，推理链条完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"理由直接引用了《通知》和2019年意见作为依据，支持了观点的可靠性，没有编造事实或误用情境。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"观点指出了建立实效评价机制的目标是避免形式主义，但未明确说明该机制的具体实施条件和可能遇到的挑战，边界意识一般。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"在社会事务进校园过程中要避免重留痕轻实效的形式主义\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E01\"\n        },\n        {\n          \"claim\": \"不得简单以留痕评判工作成效，也不得用上传截图或视频替代实际评价\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"师生获得感需定期评估和反馈\",\n          \"reason\": \"观点直接回应《通知》中关于以师生获得感检验专项整治成效的要求，紧密对应题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"观点具体说明了需要定期评估和反馈师生的获得感，并提出了建立公开平台让师生匿名提交意见和建议的措施，内容具体且有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了《通知》的要求，解释了为何需要定期评估和反馈师生的获得感，并说明了这如何确保减负工作落到实处，推理链条完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"理由直接引用了《通知》作为依据，支持了观点的可靠性，没有编造事实或误用情境。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"观点指出了定期评估和反馈师生的获得感的目标，但未明确说明如何处理评估结果和反馈意见，边界意识一般。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"以师生获得感检验专项整治成效\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"审批报备制度需克服地方阻力\",\n          \"reason\": \"观点直接回应《通知》中关于建立社会事务进校园审批报备制度的要求，并指出了实施过程中可能遇到的阻力，紧密对应题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"观点具体说明了建立审批报备制度是减轻教师非教学负担的关键，并指出了地方教育部门可能因为利益关系而放松审批标准，内容具体且有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了《通知》的要求，解释了为何建立审批报备制度可能会遇到地方阻力，并提出了中央加强监督和引入第三方评估机构的措施，推理链条完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"理由直接引用了《通知》作为依据，支持了观点的可靠性，没有编造事实或误用情境。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"观点指出了建立审批报备制度可能遇到的阻力，并提出了中央加强监督和引入第三方评估机构的措施，对关键条件和权衡处理充分。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"建立社会事务进校园审批报备制度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E02\"\n        },\n        {\n          \"claim\": \"压实责任，把规范社会事务进校园作为教育系统整治形式主义为基层减负的重要工作\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"整合活动需兼顾多样性和针对性\",\n          \"reason\": \"观点直接回应《通知》中关于对社会事务进校园的具体方案进行审核和整合的要求，紧密对应题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"观点具体说明了整合活动需要兼顾多样性和针对性，并提出了由教育专家和一线教师共同参与制定整合方案的建议，内容具体且有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了《通知》的要求，解释了为何整合活动需要兼顾多样性和针对性，并说明了如何避免一刀切的整合导致某些必要的社会事务被忽视，推理链条完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"理由直接引用了《通知》作为依据，支持了观点的可靠性，没有编造事实或误用情境。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"观点指出了整合活动需要兼顾多样性和针对性，并提出了由教育专家和一线教师共同参与制定整合方案的建议，对关键条件和权衡处理充分。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"对社会事务进校园的具体方案进行审核，可根据工作实际进行整合，严控活动范围和时长，提升进校园活动质量\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-061-E02\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2657,
+    "completion_tokens": 1869,
+    "request_seconds": 42.99598690215498,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

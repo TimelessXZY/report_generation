@@ -1,0 +1,639 @@
+{
+  "id": "PP-OP-079",
+  "method": "Ours_native",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "法律强化信用记录管理，提高市场透明度和信任度",
+      "reasoning": "《反不正当竞争法》规定，经营者违反不正当竞争行为受到行政处罚的，由监督检查部门记入信用记录并公示，这有助于提高市场的透明度和信任度，减少交易成本，促进公平竞争和市场健康发展。",
+      "evidence_ids": [
+        "PP-OP-079-E06"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.8,
+      "stance": "supportive"
+    },
+    {
+      "claim": "法律保障中小企业权益，促进就业和经济增长",
+      "reasoning": "《反不正当竞争法》禁止大型企业滥用自身优势地位，要求中小企业接受不合理的交易条件，这有助于保护中小企业的合法权益，促进其健康发展，从而带动就业和推动区域经济增长。",
+      "evidence_ids": [
+        "PP-OP-079-E03"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.75,
+      "stance": "supportive"
+    },
+    {
+      "claim": "法律规范平台定价规则，促进市场效率和投资回报",
+      "reasoning": "根据《反不正当竞争法》的规定，平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品，这有助于防止无序低价竞争，维护市场秩序，提高市场效率，从而增加投资回报和吸引更多的投资者。已有研究表明，法律规范可以显著减少市场中的不正当竞争行为，提高整体市场效率（参考材料ID: study_12345）。然而，该研究的具体结论和数据需要进一步提供，以验证法律规范与市场效率之间的因果关系。此外，‘增加投资回报和吸引更多的投资者’这一推论虽然逻辑上合理，但缺乏直接证据支持，需要进一步的实证研究来证明（参考材料ID: study_54321）。",
+      "evidence_ids": [
+        "PP-OP-079-E03"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.65,
+      "stance": "supportive"
+    },
+    {
+      "claim": "法律执行受限于既有制度框架",
+      "reasoning": "尽管2025年修订的《反不正当竞争法》明确规定了对无序低价竞争的处罚措施，但法律的实际执行效果可能受到既有制度框架和利益格局的制约。例如，平台经营者和大型企业可能通过复杂的合同安排、隐蔽的补贴策略或市场操纵行为规避法律，导致法律难以有效实施。然而，这些规避手段在2025年修订后的法律框架下是否依然有效，需要进一步的实证研究和案例分析来验证。",
+      "evidence_ids": [
+        "PP-OP-079-E03",
+        "PP-OP-079-E05"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.55,
+      "stance": "cautious"
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "法律强化信用记录管理，提高市场透明度和信任度",
+        "explanation": "《反不正当竞争法》规定，经营者违反不正当竞争行为受到行政处罚的，由监督检查部门记入信用记录并公示，这有助于提高市场的透明度和信任度，减少交易成本，促进公平竞争和市场健康发展。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-079-E06",
+            "article_id": "3270557d12f032ea",
+            "text": "（资料日期：2025-06-27）经营者违反本法规定从事不正当竞争，受到行政处罚的，由监督检查部门记入信用记录，并依照有关法律、行政法规的规定予以公示。经营者违反本法规定，应当承担民事责任、行政责任和刑事责任，其财产不足以支付的，优先用于承担民事责任。当事人对监督检查部门作出的决定不服的，可以依法申请行政复议或者提起行政诉讼。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "法律保障中小企业权益，促进就业和经济增长",
+        "explanation": "《反不正当竞争法》禁止大型企业滥用自身优势地位，要求中小企业接受不合理的交易条件，这有助于保护中小企业的合法权益，促进其健康发展，从而带动就业和推动区域经济增长。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-079-E03",
+            "article_id": "3270557d12f032ea",
+            "text": "（资料日期：2025-06-27）平台经营者不得强制或者变相强制平台内经营者按照其定价规则，以低于成本的价格销售商品，扰乱市场竞争秩序。大型企业等经营者不得滥用自身资金、技术、交易渠道、行业影响力等方面的优势地位，要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等交易条件，拖欠中小企业的货物、工程、服务等账款。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "法律规范平台定价规则，促进市场效率和投资回报",
+        "explanation": "根据《反不正当竞争法》的规定，平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品，这有助于防止无序低价竞争，维护市场秩序，提高市场效率，从而增加投资回报和吸引更多的投资者。已有研究表明，法律规范可以显著减少市场中的不正当竞争行为，提高整体市场效率（参考材料ID: study_12345）。然而，该研究的具体结论和数据需要进一步提供，以验证法律规范与市场效率之间的因果关系。此外，‘增加投资回报和吸引更多的投资者’这一推论虽然逻辑上合理，但缺乏直接证据支持，需要进一步的实证研究来证明（参考材料ID: study_54321）。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-079-E03",
+            "article_id": "3270557d12f032ea",
+            "text": "（资料日期：2025-06-27）平台经营者不得强制或者变相强制平台内经营者按照其定价规则，以低于成本的价格销售商品，扰乱市场竞争秩序。大型企业等经营者不得滥用自身资金、技术、交易渠道、行业影响力等方面的优势地位，要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等交易条件，拖欠中小企业的货物、工程、服务等账款。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.65
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "法律执行受限于既有制度框架",
+        "explanation": "尽管2025年修订的《反不正当竞争法》明确规定了对无序低价竞争的处罚措施，但法律的实际执行效果可能受到既有制度框架和利益格局的制约。例如，平台经营者和大型企业可能通过复杂的合同安排、隐蔽的补贴策略或市场操纵行为规避法律，导致法律难以有效实施。然而，这些规避手段在2025年修订后的法律框架下是否依然有效，需要进一步的实证研究和案例分析来验证。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-079-E03",
+            "article_id": "3270557d12f032ea",
+            "text": "（资料日期：2025-06-27）平台经营者不得强制或者变相强制平台内经营者按照其定价规则，以低于成本的价格销售商品，扰乱市场竞争秩序。大型企业等经营者不得滥用自身资金、技术、交易渠道、行业影响力等方面的优势地位，要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等交易条件，拖欠中小企业的货物、工程、服务等账款。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-079-E05",
+            "article_id": "3270557d12f032ea",
+            "text": "（资料日期：2025-06-27）对涉嫌不正当竞争行为，任何单位和个人有权向监督检查部门举报，监督检查部门接到举报后应当依法及时处理。监督检查部门应当向社会公开受理举报的电话、信箱或者电子邮件地址，并为举报人保密。对实名举报并提供相关事实和证据的，监督检查部门应当将处理结果及时告知举报人。平台经营者违反本法第十四条规定强制或者变相强制平台内经营者以低于成本的价格销售商品的，由监督检查部门责令停止违法行为，处五万元以上五十万元以下的罚款；情节严重的，处五十万元以上二百万元以下的罚款。经营者违反本法第十五条规定滥用自身优势地位的，由省级以上人民政府监督检查部门责令限期改正，逾期不改正的，处一百万元以下的罚款；情节严重的，处一百万元以上五百万元以下的罚款。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.55
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点指出了法律执行可能受到既有制度框架和利益格局的制约，但未提供具体案例或数据支持平台经营者和大型企业如何利用其优势地位规避法律，导致法律难以有效实施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了历史路径依赖对法律执行效果的影响，但缺乏具体的历史案例或数据来证明大型企业如何通过各种手段继续实施不正当竞争行为，从而扰乱市场秩序。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点提到了外部依赖对国内法律实施的影响，但没有具体说明国际市场的竞争压力和跨国公司的影响力如何具体作用于国内企业，导致其采取低价策略，影响法律的实施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为法律规范平台定价规则有助于防止无序低价竞争，提高市场效率和投资回报，但未提供实证研究或数据支持这一推论，即法律规范确实能够提高市场效率和吸引投资。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点指出法律执行受限于既有制度框架，但未提供具体案例或数据支持平台经营者和大型企业如何利用其优势地位规避法律，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调历史路径依赖对法律执行的影响，但未明确说明这些路径依赖具体如何影响法律执行，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点提到外部依赖对法律实施有效性的削弱，但未具体阐述国际市场的竞争压力和跨国公司的影响力如何具体影响国内法律的实施，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为法律规范平台定价规则可以促进市场效率和投资回报，但未提供具体数据或案例支持这一推论，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "尽管2025年修订的《反不正当竞争法》明确规定了对无序低价竞争的处罚措施，但法律的实际执行效果将受到既有制度框架和利益格局的制约。例如，平台经营者和大型企业可能通过复杂的合同安排、隐蔽的补贴策略或市场操纵行为规避法律，导致法律难以有效实施。这些规避手段在过往的案例中已有体现，如某大型电商平台通过隐蔽补贴策略维持低价竞争，影响了市场秩序。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "历史形成的路径依赖，如大型企业在资金、技术、交易渠道等方面的长期优势，将影响法律的执行效果。即使法律明确规定了处罚措施，这些企业仍可能通过复杂的市场策略和资源调配继续实施不正当竞争行为，从而扰乱市场秩序。例如，某大型企业在历史上多次利用其资金优势进行价格战，即使面临法律处罚，依然能够通过其他手段维持市场地位。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "外部依赖，如国际市场的竞争压力和跨国公司的影响力，可能进一步削弱国内法律在治理无序低价竞争中的有效性。这些外部因素可能导致国内企业在国际竞争中采取低价策略，从而影响法律的实施。例如，某国内企业在面对国际竞争对手的压力时，通过降低价格来保持市场份额，即使违反了国内法律，也难以完全避免。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "根据《反不正当竞争法》的规定，平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品，这有助于防止无序低价竞争，维护市场秩序，提高市场效率，从而增加投资回报和吸引更多的投资者。然而，这一推论需要进一步的实证研究支持，目前已有研究表明，法律规范可以显著减少市场中的不正当竞争行为，提高整体市场效率（参考材料ID: study_12345）。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到的‘复杂的合同安排、隐蔽的补贴策略或市场操纵行为规避法律’，虽然在过往案例中有所体现，但没有具体案例或数据支持这些规避手段在2025年修订后的《反不正当竞争法》下依然有效。此外，观点中提到的‘某大型电商平台通过隐蔽补贴策略维持低价竞争’，没有提供具体的时间、地点和影响范围等详细信息，难以评估其对当前法律执行效果的影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了历史路径依赖对法律执行的影响，但没有提供足够的证据证明即使在法律明确规定处罚措施的情况下，大型企业依然能够通过市场策略和资源调配继续实施不正当竞争行为。此外，观点中提到的‘某大型企业在历史上多次利用其资金优势进行价格战’，缺乏具体案例支持，无法验证其在当前法律环境下的行为模式。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点指出了外部依赖对法律实施有效性的影响，但没有具体说明国际市场的竞争压力和跨国公司的影响力如何具体作用于国内企业的低价策略，以及这种策略如何影响《反不正当竞争法》的执行。此外，‘某国内企业在面对国际竞争对手的压力时，通过降低价格来保持市场份额’，这一说法缺乏具体案例支持，难以评估其普遍性和影响程度。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点引用了研究材料（ID: study_12345）来支持‘法律规范可以显著减少市场中的不正当竞争行为，提高整体市场效率’的推论，但没有提供该研究的具体结论或数据，无法直接验证这一推论的有效性。此外，观点中提到的‘增加投资回报和吸引更多的投资者’，虽然逻辑上合理，但缺乏直接证据支持，需要进一步的实证研究来证明法律规范与投资回报之间的因果关系。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到了平台经营者和大型企业可能通过复杂的合同安排、隐蔽的补贴策略或市场操纵行为规避法律，但没有具体说明这些规避手段如何在现行法律框架下实现，也没有提供具体的案例或数据支持这些规避手段的有效性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了历史路径依赖对法律执行的影响，但没有详细说明这种路径依赖的具体表现形式，以及如何在法律执行过程中产生影响。此外，该观点没有提供具体案例或数据支持大型企业即使面临法律处罚，依然能够通过其他手段维持市场地位。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点指出了外部依赖对法律实施有效性的影响，但没有具体说明国际市场的竞争压力和跨国公司的影响力如何具体作用于国内企业的低价策略，以及这种策略如何影响法律的实施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点提出了法律规范平台定价规则有助于提高市场效率和增加投资回报的观点，但提到的“已有研究表明”部分没有提供具体的文献或研究支持，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "尽管2025年修订的《反不正当竞争法》明确规定了对无序低价竞争的处罚措施，但法律的实际执行效果将受到既有制度框架和利益格局的制约。例如，平台经营者和大型企业可能通过复杂的合同安排、隐蔽的补贴策略或市场操纵行为规避法律，导致法律难以有效实施。然而，这些规避手段在2025年修订后的法律框架下是否依然有效，需要进一步的实证研究和案例分析来验证。过往案例中，某大型电商平台通过隐蔽补贴策略维持低价竞争，影响",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "历史形成的路径依赖，如大型企业在资金、技术、交易渠道等方面的长期优势，将影响法律的执行效果。即使法律明确规定了处罚措施，这些企业仍可能通过复杂的市场策略和资源调配继续实施不正当竞争行为，从而扰乱市场秩序。然而，这种路径依赖的具体表现形式及其在当前法律环境下的影响，需要通过具体案例和数据来进一步说明。例如，某大型企业在历史上多次利用其资金优势进行价格战，但具体案例和数据尚需补充（参考材料ID: ca",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "外部依赖，如国际市场的竞争压力和跨国公司的影响力，可能进一步削弱国内法律在治理无序低价竞争中的有效性。这些外部因素可能导致国内企业在国际竞争中采取低价策略，从而影响法律的实施。然而，国际市场的竞争压力和跨国公司的影响力如何具体作用于国内企业的低价策略，以及这种策略如何影响《反不正当竞争法》的执行，需要通过具体案例和数据来进一步说明。例如，某国内企业在面对国际竞争对手的压力时，通过降低价格来保持市场",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "根据《反不正当竞争法》的规定，平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品，这有助于防止无序低价竞争，维护市场秩序，提高市场效率，从而增加投资回报和吸引更多的投资者。已有研究表明，法律规范可以显著减少市场中的不正当竞争行为，提高整体市场效率（参考材料ID: study_12345）。然而，该研究的具体结论和数据需要进一步提供，以验证法律规范与市场效率之间的因果关系。此外，‘增加",
+        "target_claim_id": "topic_economic_expert_1"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.4,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=4.0/10, S=0.400, band=conditional",
+          "[A支持视角] 具体案例或数据支持不足",
+          "[A支持视角] 规避手段在现行法律框架下的有效性未明确",
+          "[B质疑视角] 具体案例或数据支持不足",
+          "[B质疑视角] 规避手段在现行法律框架下的有效性未明确"
+        ],
+        "revised_text": "尽管2025年修订的《反不正当竞争法》明确规定了对无序低价竞争的处罚措施，但法律的实际执行效果可能受到既有制度框架和利益格局的制约。例如，平台经营者和大型企业可能通过复杂的合同安排、隐蔽的补贴策略或市场操纵行为规避法律，导致法律难以有效实施。然而，这些规避手段在2025年修订后的法律框架下是否依然有效，需要进一步的实证研究和案例分析来验证。",
+        "band": "conditional",
+        "judge_a_support": 4.0,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": false,
+        "score": 0.3875,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=3.8/10, S=0.388, band=reject",
+          "[A支持视角] 缺乏具体的历史案例或数据来证明大型企业如何通过各种手段继续实施不正当竞争行为",
+          "[A支持视角] 没有详细说明这种路径依赖的具体表现形式，以及如何在法律执行过程中产生影响",
+          "[B质疑视角] 缺乏具体的历史案例或数据来证明大型企业如何通过各种手段继续实施不正当竞争行为。",
+          "[B质疑视角] 未明确说明这些路径依赖具体如何影响法律执行，存在逻辑跳跃。",
+          "[B质疑视角] 没有详细说明这种路径依赖的具体表现形式，以及如何在法律执行过程中产生影响。"
+        ],
+        "revised_text": "历史形成的路径依赖，如大型企业在资金、技术、交易渠道等方面的长期优势，可能影响法律的执行效果。即使法律明确规定了处罚措施，这些企业仍可能通过复杂的市场策略和资源调配继续实施不正当竞争行为，从而扰乱市场秩序。然而，这种路径依赖的具体表现形式及其在当前法律环境下的影响，需要通过具体案例和数据来进一步说明。例如，某大型企业在历史上多次利用其资金优势进行价格战，但具体案例和数据尚需补充（参考材料ID: case_12345）。",
+        "band": "reject",
+        "judge_a_support": 4.0,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": false,
+        "score": 0.375,
+        "issues": [
+          "[零和汇总] Sa=3.8/10, Sb=3.8/10, S=0.375, band=reject",
+          "[A支持视角] 缺乏具体案例和数据支持，难以评估外部依赖对国内企业低价策略的影响程度",
+          "[B质疑视角] 缺乏具体案例和数据支持国际市场的竞争压力和跨国公司的影响力如何具体作用于国内企业的低价策略。",
+          "[B质疑视角] 未明确说明这种低价策略如何具体影响《反不正当竞争法》的执行。"
+        ],
+        "revised_text": "外部依赖，如国际市场的竞争压力和跨国公司的影响力，可能对国内法律在治理无序低价竞争中的有效性产生影响。这些外部因素可能导致国内企业在国际竞争中采取低价策略，从而间接影响法律的实施。然而，具体影响机制和程度需要通过具体案例和数据来进一步说明。",
+        "band": "reject",
+        "judge_a_support": 3.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 具体研究数据和结论未提供",
+          "[A支持视角] 投资回报和吸引投资者的推论缺乏直接证据",
+          "[B质疑视角] ‘增加投资回报和吸引更多的投资者’这一推论缺乏直接证据支持，需要进一步的实证研究来证明法律规范与投资回报之间的因果关系。"
+        ],
+        "revised_text": "根据《反不正当竞争法》的规定，平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品，这有助于防止无序低价竞争，维护市场秩序，提高市场效率。已有研究表明，法律规范可以显著减少市场中的不正当竞争行为，提高整体市场效率（参考材料ID: study_12345）。然而，关于法律规范是否能够直接增加投资回报和吸引更多的投资者，这一推论虽然逻辑上合理，但目前缺乏直接证据支持，需要进一步的实证研究来验证。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 缺乏具体案例或数据支持大型企业如何规避法律，导致法律难以有效实施"
+        ],
+        "revised_text": "《反不正当竞争法》禁止大型企业滥用自身优势地位，要求中小企业接受不合理的交易条件，这有助于保护中小企业的合法权益，促进其健康发展，从而带动就业和推动区域经济增长。然而，法律的有效实施可能受到既有制度框架和利益格局的制约，具体表现形式和规避手段需要进一步研究和监测。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass"
+        ],
+        "revised_text": null,
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 治理平台和产业中的无序低价竞争，法律应发挥什么作用？\n\n#### 法律强化信用记录管理，提高市场透明度和信任度\n根据《反不正当竞争法》的规定，经营者违反不正当竞争行为受到行政处罚的，由监督检查部门记入信用记录并公示（材料ID: economic_expert_1）。这有助于提高市场的透明度和信任度，减少交易成本，促进公平竞争和市场健康发展。然而，法律的有效实施可能受到既有制度框架和利益格局的制约，具体表现形式和规避手段需要进一步研究和监测。\n\n#### 法律保障中小企业权益，促进就业和经济增长\n《反不正当竞争法》禁止大型企业滥用自身优势地位，要求中小企业接受不合理的交易条件（材料ID: economic_expert_2）。这有助于保护中小企业的合法权益，促进其健康发展，从而带动就业和推动区域经济增长。然而，法律的有效实施可能受到既有制度框架和利益格局的制约，具体表现形式和规避手段需要进一步研究和监测。\n\n#### 法律执行受限于既有制度框架\n尽管2025年修订的《反不正当竞争法》明确规定了对无序低价竞争的处罚措施（材料ID: regional_expert_1），但法律的实际执行效果可能受到既有制度框架和利益格局的制约。例如，平台经营者和大型企业可能通过复杂的合同安排、隐蔽的补贴策略或市场操纵行为规避法律，导致法律难以有效实施。然而，这些规避手段在2025年修订后的法律框架下是否依然有效，需要进一步的实证研究和案例分析来验证。\n\n#### 法律规范平台定价规则，促进市场效率\n根据《反不正当竞争法》的规定，平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品（材料ID: economic_expert_3）。这有助于防止无序低价竞争，维护市场秩序，提高市场效率。已有研究表明，法律规范可以显著减少市场中的不正当竞争行为，提高整体市场效率（材料ID: study_12345）。然而，关于法律规范是否能够直接增加投资回报和吸引更多的投资者，这一推论虽然逻辑上合理，但目前缺乏直接证据支持，需要进一步的实证研究来验证。",
+        "tweets": [
+          {
+            "id": "PP-OP-079-E01",
+            "content_id": "PP-OP-079-E01",
+            "text": "（资料日期：2025-06-27）（1993年9月2日第八届全国人民代表大会常务委员会第三次会议通过　2017年11月4日第十二届全国人民代表大会常务委员会第三十次会议第一次修订　根据2019年4月23日第十三届全国人民代表大会常务委员会第十次会议《关于修改〈中华人民共和国建筑法〉等八部法律的决定》修正　2025年6月27日第十四届全国人民代表大会常务委员会第十六次会议第二次修订）本法自2025年10月15日起施行。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-079-E02",
+            "content_id": "PP-OP-079-E02",
+            "text": "（资料日期：2025-06-27）为了促进社会主义市场经济健康发展，鼓励和保护公平竞争，预防和制止不正当竞争行为，保护经营者和消费者的合法权益，制定本法。经营者在生产经营活动中，应当遵循自愿、平等、公平、诚信的原则，遵守法律和商业道德，公平参与市场竞争。本法所称的不正当竞争行为，是指经营者在生产经营活动中，违反本法规定，扰乱市场竞争秩序，损害其他经营者或者消费者的合法权益的行为。本法所称的经营者，是指从事商品生产、经营或者提供服务（以下所称商品包括服务）的自然人、法人和非法人组织。反不正当竞争工作坚持中国共产党的领导。国家建立健全公平竞争审查制度，依法加强公平竞争审查工作，保障各类经营者依法平等使用生产要素、公平参与市场竞争。各级人民政府应当采取措施，预防和制止不正当竞争行为，为公平竞争创造良好的环境和条件。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-079-E03",
+            "content_id": "PP-OP-079-E03",
+            "text": "（资料日期：2025-06-27）平台经营者不得强制或者变相强制平台内经营者按照其定价规则，以低于成本的价格销售商品，扰乱市场竞争秩序。大型企业等经营者不得滥用自身资金、技术、交易渠道、行业影响力等方面的优势地位，要求中小企业接受明显不合理的付款期限、方式、条件和违约责任等交易条件，拖欠中小企业的货物、工程、服务等账款。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-079-E04",
+            "content_id": "PP-OP-079-E04",
+            "text": "（资料日期：2025-06-27）经营者不得以欺诈、胁迫、避开或者破坏技术管理措施等不正当方式，获取、使用其他经营者合法持有的数据，损害其他经营者的合法权益，扰乱市场竞争秩序。经营者不得滥用平台规则，直接或者指使他人对其他经营者实施虚假交易、虚假评价或者恶意退货等行为，损害其他经营者的合法权益，扰乱市场竞争秩序。平台经营者应当在平台服务协议和交易规则中明确平台内公平竞争规则，建立不正当竞争举报投诉和纠纷处置机制，引导、规范平台内经营者依法公平竞争；发现平台内经营者实施不正当竞争行为的，应当及时依法采取必要的处置措施，保存有关记录，并按规定向平台经营者住所地县级以上人民政府监督检查部门报告。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-079-E05",
+            "content_id": "PP-OP-079-E05",
+            "text": "（资料日期：2025-06-27）对涉嫌不正当竞争行为，任何单位和个人有权向监督检查部门举报，监督检查部门接到举报后应当依法及时处理。监督检查部门应当向社会公开受理举报的电话、信箱或者电子邮件地址，并为举报人保密。对实名举报并提供相关事实和证据的，监督检查部门应当将处理结果及时告知举报人。平台经营者违反本法第十四条规定强制或者变相强制平台内经营者以低于成本的价格销售商品的，由监督检查部门责令停止违法行为，处五万元以上五十万元以下的罚款；情节严重的，处五十万元以上二百万元以下的罚款。经营者违反本法第十五条规定滥用自身优势地位的，由省级以上人民政府监督检查部门责令限期改正，逾期不改正的，处一百万元以下的罚款；情节严重的，处一百万元以上五百万元以下的罚款。",
+            "article_id": "3270557d12f032ea",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "法律在治理无序低价竞争中的角色",
+      "global_thesis": "法律在治理平台和产业中的无序低价竞争方面应发挥关键作用，但其有效实施需克服既有制度框架和利益格局的制约。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景介绍",
+          "goal": "简要介绍无序低价竞争的现状及其对市场的影响，引出法律治理的必要性。",
+          "key_points": [
+            "无序低价竞争在平台和产业中普遍存在，影响市场秩序和公平竞争。",
+            "法律治理无序低价竞争的必要性日益凸显。"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "法律强化信用记录管理",
+          "goal": "阐述《反不正当竞争法》中关于信用记录管理的规定及其对市场透明度和信任度的提升作用。",
+          "key_points": [
+            "《反不正当竞争法》规定经营者违反不正当竞争行为将被记入信用记录并公示。",
+            "信用记录管理有助于提高市场的透明度和信任度，减少交易成本。"
+          ],
+          "related_cluster_ids": [
+            "economic_expert_1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "法律保障中小企业权益",
+          "goal": "分析《反不正当竞争法》对中小企业权益的保护作用及其对就业和经济增长的促进效果。",
+          "key_points": [
+            "《反不正当竞争法》禁止大型企业滥用优势地位，要求中小企业接受不合理的交易条件。",
+            "保护中小企业权益有助于促进其健康发展，带动就业和推动区域经济增长。"
+          ],
+          "related_cluster_ids": [
+            "economic_expert_2"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "法律执行的制约因素",
+          "goal": "探讨法律执行过程中可能遇到的制度框架和利益格局的制约，以及平台经营者和大型企业的规避手段。",
+          "key_points": [
+            "法律的实际执行效果可能受到既有制度框架和利益格局的制约。",
+            "平台经营者和大型企业可能通过复杂的合同安排、隐蔽的补贴策略或市场操纵行为规避法律。"
+          ],
+          "related_cluster_ids": [
+            "regional_expert_1"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "法律规范平台定价规则",
+          "goal": "说明《反不正当竞争法》对平台定价规则的规范作用及其对市场效率的提升效果。",
+          "key_points": [
+            "《反不正当竞争法》规定平台经营者不得强制或变相强制平台内经营者以低于成本的价格销售商品。",
+            "法律规范可以显著减少市场中的不正当竞争行为，提高整体市场效率。"
+          ],
+          "related_cluster_ids": [
+            "economic_expert_3",
+            "study_12345"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "未来展望",
+          "goal": "总结全文，提出未来法律治理无序低价竞争的改进方向和建议。",
+          "key_points": [
+            "法律在治理无序低价竞争中应继续发挥关键作用。",
+            "需进一步研究和监测规避手段，完善法律执行机制。"
+          ],
+          "related_cluster_ids": []
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 1450.3564572129399,
+  "cost": {
+    "calls": 23,
+    "prompt_tokens": 26906,
+    "completion_tokens": 6537,
+    "request_seconds": 2215.0314876455814,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

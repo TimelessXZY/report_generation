@@ -1,0 +1,5602 @@
+{
+  "1215ea897a75982c6ea1": {
+    "id": "Stage1-111",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "41cb5371567065351435": {
+    "id": "Stage1-111",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a1807eda9d237bd0e262": {
+    "id": "Stage1-111",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "c690ed5bb52ecf26d097": {
+    "id": "Stage1-111",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "2cf9119dc1c914cb7a6f": {
+    "id": "Stage1-111",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "84d8f934ded48e79d860": {
+    "id": "Stage1-111",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "e34d5486935a35897aa8": {
+    "id": "Stage1-111",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "31dd52e71e8c6ddc73e9": {
+    "id": "Stage1-111",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "0831731f2f409c37eff9": {
+    "id": "Stage1-111",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "300b012958e1d15df4d4": {
+    "id": "Stage1-111",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7a4f4fa8be37bcedfffe": {
+    "id": "Stage1-111",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c3383dd168ea5a95e7b7": {
+    "id": "Stage1-111",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "e84805978c6a7b4589a7": {
+    "id": "Stage1-111",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7851b8029f09fd49ffdf": {
+    "id": "Stage1-111",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "ef5fcacba2b4ebc4f4cc": {
+    "id": "Stage1-111",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "3331ea342f68ec74a2aa": {
+    "id": "Stage1-111",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "fe36e4672fea6107708a": {
+    "id": "Stage2-220",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "10683033f5670cde00ab": {
+    "id": "Stage2-220",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "b72ece3bd165819f88a3": {
+    "id": "Stage2-220",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b1c205d41bb58707ac5b": {
+    "id": "Stage2-220",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "f0c666175b50bc7c4164": {
+    "id": "Stage2-220",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "3d07a38521fdd8e10093": {
+    "id": "Stage2-220",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "5d74dd67f9cedd3fd0f5": {
+    "id": "Stage2-220",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f115d8a3c44e2d0f98a8": {
+    "id": "Stage2-220",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "76a0d6be2de027213148": {
+    "id": "Stage2-220",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "53f576a838bd0fd79870": {
+    "id": "Stage2-220",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "8c4b60ea904dcd95f484": {
+    "id": "Stage2-220",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "281cc4276cb39ce2897b": {
+    "id": "Stage2-220",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "0caba3fe2f3cb58ae4bd": {
+    "id": "Stage2-220",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "faceed2de2e82f5fe536": {
+    "id": "Stage2-220",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "bafeb00781ed9fb66e28": {
+    "id": "Stage2-220",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "a0f01edf3430cb213514": {
+    "id": "Stage2-220",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "f072b68ee3ce2fafe716": {
+    "id": "Stage1-16",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "4326d65f17604b5f44a8": {
+    "id": "Stage1-16",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a6e794e83f0207a024f0": {
+    "id": "Stage1-16",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "640724a4a42ce4b9f08f": {
+    "id": "Stage1-16",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "fee182d9883c148c0c45": {
+    "id": "Stage1-16",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "281d75b777735380a0a2": {
+    "id": "Stage1-16",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "16078eced933e42062d4": {
+    "id": "Stage1-16",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "5a9a6e7818148d45d724": {
+    "id": "Stage1-16",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c5d731d1016009949abc": {
+    "id": "Stage1-16",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d60890fca70027ba73dc": {
+    "id": "Stage1-16",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "7f201ac2f8700d25f690": {
+    "id": "Stage1-16",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "0047dba327f4a45472ee": {
+    "id": "Stage1-16",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "fa966ecd83b63aa08820": {
+    "id": "Stage1-16",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "6f7418f93c1cd7ea4663": {
+    "id": "Stage1-16",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "9d1bee0972fac9320133": {
+    "id": "Stage1-16",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "5287461065609ed8d726": {
+    "id": "Stage1-16",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3d44a3ea38b0be2ea16d": {
+    "id": "Stage2-281",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "71ee902d792b46550292": {
+    "id": "Stage2-281",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c50e9adb837664a3f30a": {
+    "id": "Stage2-281",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "023c9a2795357cfd51a7": {
+    "id": "Stage2-281",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "23c40e311a1a64fd04b7": {
+    "id": "Stage2-281",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "3727e74fc948671f0e88": {
+    "id": "Stage2-281",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3726a01947eb408796c0": {
+    "id": "Stage2-281",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "0cd27597c71c21c35c68": {
+    "id": "Stage2-281",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "401e2fe4c199e193974c": {
+    "id": "Stage2-281",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "024951cd021012923457": {
+    "id": "Stage2-281",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "1f563b35fb67641f7226": {
+    "id": "Stage2-281",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "40f122a3579b2fd69446": {
+    "id": "Stage2-281",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "765ffe01ddf8c8a50c63": {
+    "id": "Stage2-281",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d990ffac311fb95ba012": {
+    "id": "Stage2-281",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "eb81a02251eeba2a970c": {
+    "id": "Stage2-281",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "cfb44db93dddf3e7762c": {
+    "id": "Stage2-281",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c39b9a6489b9e13bf861": {
+    "id": "Stage1-325",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "8aa1ec0cca4f02d4a757": {
+    "id": "Stage1-325",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7da12c0fb1e184806d75": {
+    "id": "Stage1-325",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "52548fe2df920ec8d8c0": {
+    "id": "Stage1-325",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "17c31ddac5c86e632612": {
+    "id": "Stage1-325",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "156d4efbdf52ac9d02ce": {
+    "id": "Stage1-325",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "5643fc7e06bda5abfbff": {
+    "id": "Stage1-325",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "0f49104118431e87c7de": {
+    "id": "Stage1-325",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "8bfbcd4d95a05bca1e91": {
+    "id": "Stage1-325",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "0efbef6a930b21f1e40a": {
+    "id": "Stage1-325",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "f81c7a373e2f786ba41e": {
+    "id": "Stage1-325",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "828c1e0c27fe8a12cc28": {
+    "id": "Stage1-325",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "92270135d2eee7e24204": {
+    "id": "Stage1-325",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f07c1b7a2b7108121013": {
+    "id": "Stage1-325",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "cef2321c47b59169f650": {
+    "id": "Stage1-325",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "aad000c73f2f622926c6": {
+    "id": "Stage1-325",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "61fc6a6535ac33ba79b2": {
+    "id": "Stage2-288",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "979c425e41cfb6c8c52e": {
+    "id": "Stage2-288",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "dbbd6baba7b512ac6594": {
+    "id": "Stage2-288",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b6b7936b4ea4776ac3fd": {
+    "id": "Stage2-288",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "70820bc8c1d99f03a042": {
+    "id": "Stage2-288",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "3e71a6bf4b7ff787fc7f": {
+    "id": "Stage2-288",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d74c8a8f7b22e6df8504": {
+    "id": "Stage2-288",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b475f95e56371cbd5fcc": {
+    "id": "Stage2-288",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d6f94a2cf960dfd5ec09": {
+    "id": "Stage2-288",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "4138f59f4649c9d614ad": {
+    "id": "Stage2-288",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7d5e5042572271700375": {
+    "id": "Stage2-288",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "1707f2a97ee437960ad7": {
+    "id": "Stage2-288",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "df229c7f510bc422462d": {
+    "id": "Stage2-288",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "4c817e3dff816bb81583": {
+    "id": "Stage2-288",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "b102b4edfabb58663da6": {
+    "id": "Stage2-288",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "670a4aa47db74b7e32a4": {
+    "id": "Stage2-288",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "264ab969c5af6211bcc6": {
+    "id": "Stage1-76",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "1107a2bcb4ab2ce7bf0c": {
+    "id": "Stage1-76",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "90b02b2c56bedbb05997": {
+    "id": "Stage1-76",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "2849b72ab9239e58e5e5": {
+    "id": "Stage1-76",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "c0fc156e9550865c6c2c": {
+    "id": "Stage1-76",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "30114e24b1e5d95c4416": {
+    "id": "Stage1-76",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "034df34121797b022131": {
+    "id": "Stage1-76",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "30893d3fc8b10cebcdad": {
+    "id": "Stage1-76",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a466ad8fe7b16e0168f4": {
+    "id": "Stage1-76",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b69098479266142d2662": {
+    "id": "Stage1-76",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "eca76ed8618f887dd63b": {
+    "id": "Stage1-76",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "490f3979cfddf0174d9c": {
+    "id": "Stage1-76",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "bdb835913d4bdacb2ca7": {
+    "id": "Stage1-76",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "ac3d781cf81406ee1cd7": {
+    "id": "Stage1-76",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a9ff628860ba94574a99": {
+    "id": "Stage1-76",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "ad52a82ab0e359f848b1": {
+    "id": "Stage1-76",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "c98bb9fb2b62fb93d191": {
+    "id": "Stage2-69",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "25c208887cedb3b4bf71": {
+    "id": "Stage2-69",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "e24cf12afb1eae8c32a3": {
+    "id": "Stage2-69",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "20b8b9e8869d1f44d446": {
+    "id": "Stage2-69",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "944ac61e38f2954c3c2c": {
+    "id": "Stage2-69",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "a2af4cbaba134e112b33": {
+    "id": "Stage2-69",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "eeff83f0fc273c24b8da": {
+    "id": "Stage2-69",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "aec4a8ca6bd515fc5038": {
+    "id": "Stage2-69",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "be272300bc7e92ca573a": {
+    "id": "Stage2-69",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "0b2003598182ab589f40": {
+    "id": "Stage2-69",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "08633cb124ed13d61117": {
+    "id": "Stage2-69",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "389c3c18ec07c77edc62": {
+    "id": "Stage2-69",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "2f701a0015f01c572091": {
+    "id": "Stage2-69",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7f7de463fdb19bb04c40": {
+    "id": "Stage2-69",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "86a629276f283dad79fb": {
+    "id": "Stage2-69",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "525976c6a075f536d1f9": {
+    "id": "Stage2-69",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d62469b5c69b51c91cd3": {
+    "id": "Stage1-1",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "a10375806cef1fd054a7": {
+    "id": "Stage1-1",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "ea638fed80a572dfff0a": {
+    "id": "Stage1-1",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "bf5665f3ddbf94ad7620": {
+    "id": "Stage1-1",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "98777cfd658e0d66f5b0": {
+    "id": "Stage1-1",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "dd5deded45904e09e0fc": {
+    "id": "Stage1-1",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8a2ed2cd3e075bcc0644": {
+    "id": "Stage1-1",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "248a9645f3257c8c9801": {
+    "id": "Stage1-1",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "5b018f12882edfa83a00": {
+    "id": "Stage1-1",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "15d20d515618319fd389": {
+    "id": "Stage1-1",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "28eaf3733ab555124f55": {
+    "id": "Stage1-1",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "251392394de77715a07b": {
+    "id": "Stage1-1",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "413c6023c76d6033096f": {
+    "id": "Stage1-1",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b9f0d33b4722b232e113": {
+    "id": "Stage1-1",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c3b27528456f79237c74": {
+    "id": "Stage1-1",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "821e8d2505c22b5c1164": {
+    "id": "Stage1-1",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "37502f7741d39631b8b7": {
+    "id": "Stage2-342",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "eb66cd75780dbe508c58": {
+    "id": "Stage2-342",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "6b824cfcfefea4dc9108": {
+    "id": "Stage2-342",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "25ebb59d5e45fdd643ad": {
+    "id": "Stage2-342",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "e04e32078f38429dd6f5": {
+    "id": "Stage2-342",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "609ba766ccd04f9d376a": {
+    "id": "Stage2-342",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "10c5492423199dd0bdb5": {
+    "id": "Stage2-342",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "a0623ea6a6f4dcab8b03": {
+    "id": "Stage2-342",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d7ebf1de7a84d37f46a1": {
+    "id": "Stage2-342",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "42e45902d68ab732a496": {
+    "id": "Stage2-342",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "ffba61d14bb9fcc08a16": {
+    "id": "Stage2-342",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "563d4258cc6656c3d7ef": {
+    "id": "Stage2-342",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "4e787d7f096123da0ebc": {
+    "id": "Stage2-342",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "9103b329a3ec9ccaf9d0": {
+    "id": "Stage2-342",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "f8dd1991192f3d95ffd8": {
+    "id": "Stage2-342",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "4771b288b9ad8c444dd0": {
+    "id": "Stage2-342",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a53d0b55a362bb010dcc": {
+    "id": "Stage1-199",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "5cd606bd3f095996e662": {
+    "id": "Stage1-199",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "0d2cdae9ea0da15e3a4f": {
+    "id": "Stage1-199",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "19c94e865da0b1ae5f45": {
+    "id": "Stage1-199",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "95d5900fb20eed0e5e16": {
+    "id": "Stage1-199",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "3661bf8c89bb0387eef7": {
+    "id": "Stage1-199",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a14dd9465a8fac620af7": {
+    "id": "Stage1-199",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "676d31fdd6b6c2b59ca9": {
+    "id": "Stage1-199",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "6650d836dc93e06a5176": {
+    "id": "Stage1-199",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b567c86d50dfe3b95025": {
+    "id": "Stage1-199",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "e8580f681a414469d0c6": {
+    "id": "Stage1-199",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "8272f832b2bd7aa0d47c": {
+    "id": "Stage1-199",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "2553e95a8376c86995f7": {
+    "id": "Stage1-199",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "2bab8731b0d6bbc970c8": {
+    "id": "Stage1-199",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "5683d54ee12e14312ca0": {
+    "id": "Stage1-199",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7bb969542b4e94ebd860": {
+    "id": "Stage1-199",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "9fd617c5ae3384f6ba2e": {
+    "id": "Stage1-224",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "06c1f0741e020c860a49": {
+    "id": "Stage1-224",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "1d6f83232ee149db9cdb": {
+    "id": "Stage1-224",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f53d8ee24e00154f95e5": {
+    "id": "Stage1-224",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "694a327e25a0b5232ac2": {
+    "id": "Stage1-224",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "db03b0894518792e2107": {
+    "id": "Stage1-224",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "ab595ff79a0584e65c66": {
+    "id": "Stage1-224",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "a912d6cf7cd7cb0cec18": {
+    "id": "Stage1-224",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "2f237e64013e1c5c3628": {
+    "id": "Stage1-224",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "84cc5a3d5b11046fb57b": {
+    "id": "Stage1-224",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "b897c807a3f1fb191a0d": {
+    "id": "Stage1-224",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "bfdf474f7eab7e4ac1e8": {
+    "id": "Stage1-224",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "490eb781ffeca4f85628": {
+    "id": "Stage1-224",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "54205aa83b178c3c5112": {
+    "id": "Stage1-224",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a6b58f37483db2a8d718": {
+    "id": "Stage1-224",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "26037f54cf41f68163b1": {
+    "id": "Stage1-224",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "30a7330ee514dc9b3451": {
+    "id": "Stage1-105",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "991d69e45cf40c6b157f": {
+    "id": "Stage1-105",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "5d439aa64f40e20b5811": {
+    "id": "Stage1-105",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "076ba6fce99f35d5d299": {
+    "id": "Stage1-105",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a321150c068ed228872e": {
+    "id": "Stage1-105",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "90834670c7beb729eeda": {
+    "id": "Stage1-105",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "ebe31d4db503290f7fb1": {
+    "id": "Stage1-105",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "a65db33b02c76d657d45": {
+    "id": "Stage1-105",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "677b53c36376c33e5901": {
+    "id": "Stage1-105",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "73baac139fc5731d4e65": {
+    "id": "Stage1-105",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8be6096b4ff583cca669": {
+    "id": "Stage1-105",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "64e4913599f1df259238": {
+    "id": "Stage1-105",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "442f146cbdaba0bb6fb8": {
+    "id": "Stage1-105",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "856c15afe60473ba5476": {
+    "id": "Stage1-105",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "46c053ec77e5536041c1": {
+    "id": "Stage1-105",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "3c368c14873f3e1b676f": {
+    "id": "Stage1-105",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7a05d6b0ef0ae65556c9": {
+    "id": "Stage2-384",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "22c816297b5a7b8ca1bc": {
+    "id": "Stage2-384",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "d88e6d4f5e4cf4e82ffb": {
+    "id": "Stage2-384",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "208edccc94e786958bd1": {
+    "id": "Stage2-384",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "0760192058179fde1128": {
+    "id": "Stage2-384",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "b160bda5fd085d8c5bcb": {
+    "id": "Stage2-384",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "19ddeadeaa610bff8c5e": {
+    "id": "Stage2-384",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c6e8bfefd56fc179122f": {
+    "id": "Stage2-384",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "4a2660c29e67db48183d": {
+    "id": "Stage2-384",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "43a6ac749c33741add71": {
+    "id": "Stage2-384",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "58ad3e9078f0b2c3ed4b": {
+    "id": "Stage2-384",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "ec8f8a870f3fddf0f77a": {
+    "id": "Stage2-384",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "639bec7240bb610778c6": {
+    "id": "Stage2-384",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "31b182d00126c207aa39": {
+    "id": "Stage2-384",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "4be4f65a33cd0504db71": {
+    "id": "Stage2-384",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "a503d91f97c5ba93be35": {
+    "id": "Stage2-384",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "2695f450b978f322f90c": {
+    "id": "Stage1-64",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "7e0ab821591d97c7d466": {
+    "id": "Stage1-64",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "956df7d140c29f73ebb2": {
+    "id": "Stage1-64",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "a674ba070c895730a228": {
+    "id": "Stage1-64",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "0380c8ef96800189bd36": {
+    "id": "Stage1-64",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "887fefe2dc9a4268d49c": {
+    "id": "Stage1-64",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "8bdd20ea4a418774a1d1": {
+    "id": "Stage1-64",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "bc1984f30f6eb0a40446": {
+    "id": "Stage1-64",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c98c9b76527dcafb027e": {
+    "id": "Stage1-64",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "6726f950e8115d66edc5": {
+    "id": "Stage1-64",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "d8f1487ff1dc55321bd2": {
+    "id": "Stage1-64",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "acd6349a3a916b93239e": {
+    "id": "Stage1-64",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "d329f3468cdf5ff5db29": {
+    "id": "Stage1-64",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "2c51905d02758d7c6990": {
+    "id": "Stage1-64",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "eac342f2518fa5869ac2": {
+    "id": "Stage1-64",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "eccb8f9dc9da2086d837": {
+    "id": "Stage1-64",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c0839f3ce81167a0f103": {
+    "id": "Stage2-343",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d74393dd0c25d510b61b": {
+    "id": "Stage2-343",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "1fd6ab4a51d5eefe7aed": {
+    "id": "Stage2-343",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "0d5a775af74818488eb9": {
+    "id": "Stage2-343",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "4fc6de57a2f38c5c27cc": {
+    "id": "Stage2-343",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "3ea98e155d79ed53fe5d": {
+    "id": "Stage2-343",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "05b246b9346cd8f515ca": {
+    "id": "Stage2-343",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f291ccafe72afe72160a": {
+    "id": "Stage2-343",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d3c553de9ede6d7ca44c": {
+    "id": "Stage2-343",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "2559b61cf88c0028a8af": {
+    "id": "Stage2-343",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "872877e4d34d76aaaaa0": {
+    "id": "Stage2-343",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "24caf3270495b8d738d3": {
+    "id": "Stage2-343",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3f0ce3b123aa804ce851": {
+    "id": "Stage2-343",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "56267f282f8fced01514": {
+    "id": "Stage2-343",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "f8c0abb11b0e3574e987": {
+    "id": "Stage2-343",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "d3e56f8ba6e16d923354": {
+    "id": "Stage2-343",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "6e9009b0383d8f4ddf90": {
+    "id": "Stage1-159",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "5c7d9de23603ec7bd4ed": {
+    "id": "Stage1-159",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7d8fca41c56c7c7126b7": {
+    "id": "Stage1-159",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "589034f9668e890b0b73": {
+    "id": "Stage1-159",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "e286455c691cdc2cf57e": {
+    "id": "Stage1-159",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "a5cbd5159276a38a7b0b": {
+    "id": "Stage1-159",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "009c0583e1de209bf231": {
+    "id": "Stage1-159",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f306808f6878beb2c200": {
+    "id": "Stage1-159",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "13e927bd050e9cf52179": {
+    "id": "Stage1-159",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d39f9d7632d1b9ac67b8": {
+    "id": "Stage1-159",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a4cea604a19a4ab5e113": {
+    "id": "Stage1-159",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "77a34e820be1b41d4152": {
+    "id": "Stage1-159",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c8a5a43ddc5a8ee6e119": {
+    "id": "Stage1-159",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "bcab9731e3c1f599758b": {
+    "id": "Stage1-159",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "598f94105df3cfe7049a": {
+    "id": "Stage1-159",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "6973f1d806d67674a5d7": {
+    "id": "Stage1-159",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "2edef0c6951130cacf60": {
+    "id": "Stage2-416",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b01959bd9ee9f48e9f8a": {
+    "id": "Stage2-416",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "f1bb6b0b416c805d7e71": {
+    "id": "Stage2-416",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "abcdbc5645e2c9b561cb": {
+    "id": "Stage2-416",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "20b38950b2e8523d6c2a": {
+    "id": "Stage2-416",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "39845080d676f4aaa569": {
+    "id": "Stage2-416",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d2cc0f9a3b95591c5bf5": {
+    "id": "Stage2-416",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "e7b26fcc9f1659f730a4": {
+    "id": "Stage2-416",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3c01951a1f91374b5fbc": {
+    "id": "Stage2-416",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "9c4cb404eb4585fee539": {
+    "id": "Stage2-416",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "85e3bc8dc55e4bcd2172": {
+    "id": "Stage2-416",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "703aa3a545d087a7acae": {
+    "id": "Stage2-416",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "e80d6bd0a4cc9994edfc": {
+    "id": "Stage2-416",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "9837c81ee51b91bea7f8": {
+    "id": "Stage2-416",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "01f65a958e00227fb28c": {
+    "id": "Stage2-416",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "9cfc34a4702d4b5a7b5b": {
+    "id": "Stage2-416",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "dab2057171effa5dfa69": {
+    "id": "Stage1-22",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "e1bd5a4507c8da4c4477": {
+    "id": "Stage1-22",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a685a591f1bccef37b2e": {
+    "id": "Stage1-22",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "9b03236f31f2f1ebb8a5": {
+    "id": "Stage1-22",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "0331528d21a08633b0b6": {
+    "id": "Stage1-22",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "aabc8acce0705185ce73": {
+    "id": "Stage1-22",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "fa7c3a19635f97ee6d9a": {
+    "id": "Stage1-22",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "efbd7585645a17dad7a8": {
+    "id": "Stage1-22",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7cdaa830d98662f4f84c": {
+    "id": "Stage1-22",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "00db9e33595ffc449ef9": {
+    "id": "Stage1-22",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "19b30d8629c90e2005e5": {
+    "id": "Stage1-22",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "2e335b5b00f432f6c57a": {
+    "id": "Stage1-22",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "7e5c72486084f0a41583": {
+    "id": "Stage1-22",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "0247124d2bbc04303a20": {
+    "id": "Stage1-22",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "963698fa25d684001b6f": {
+    "id": "Stage1-22",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "388ead72316158d7fbc6": {
+    "id": "Stage1-22",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "034815a49611bb870119": {
+    "id": "Stage2-336",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "45e762a0b2e62488420c": {
+    "id": "Stage2-336",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "ab85d1bf666e99d43995": {
+    "id": "Stage2-336",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "889a4ef79c0dfeae0e82": {
+    "id": "Stage2-336",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "096fd475f7d0794fca8c": {
+    "id": "Stage2-336",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "057186e7934d9a8a32a7": {
+    "id": "Stage2-336",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "35cd9ae2c03c38562107": {
+    "id": "Stage2-336",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b2d0df4f436673ca423c": {
+    "id": "Stage2-336",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "b6fa029d174e39aeb594": {
+    "id": "Stage2-336",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "3ecb5f0da259ea812c76": {
+    "id": "Stage2-336",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "9208e6b67e663df1c4f8": {
+    "id": "Stage2-336",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "d971ec7e7b6803b216da": {
+    "id": "Stage2-336",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "2c47db97d661ced058f6": {
+    "id": "Stage2-336",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "1e4fcf868f0f452de6db": {
+    "id": "Stage2-336",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "6149f3694aa02aa204b8": {
+    "id": "Stage2-336",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "caa01fae131c971e9acb": {
+    "id": "Stage2-336",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8ca1ddcd400844c7c8f8": {
+    "id": "Stage1-253",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "acc01978c2ac46ff0642": {
+    "id": "Stage1-253",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8bc2bab4aac0d59f89d0": {
+    "id": "Stage1-253",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "3b4bb4fd63851ec9b7af": {
+    "id": "Stage1-253",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "c3ba326d2284da62625d": {
+    "id": "Stage1-253",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f929cd53b1542c735ed9": {
+    "id": "Stage1-253",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c0620507cb906abe34f8": {
+    "id": "Stage1-253",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "a0c565d475345bc04da7": {
+    "id": "Stage1-253",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "4b3165530d51d99e4d04": {
+    "id": "Stage1-253",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "87b56900eb3e35936ad8": {
+    "id": "Stage1-253",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "61068acff8b03cc293e5": {
+    "id": "Stage1-253",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "01925dfd6a5eab3890d8": {
+    "id": "Stage1-253",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "b656cc05deabca1ecce7": {
+    "id": "Stage1-253",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "cb655b1b5b633f4b91d3": {
+    "id": "Stage1-253",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "6a6db1b1b33c9500e3a5": {
+    "id": "Stage1-253",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "06b3a2acfd752710c96e": {
+    "id": "Stage1-253",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "842fe6c72a5136100291": {
+    "id": "Stage2-358",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f8a43673c258be4774e5": {
+    "id": "Stage2-358",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "8dc9ab406d846f62f60b": {
+    "id": "Stage2-358",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "e12986efcfd7c50e9e86": {
+    "id": "Stage2-358",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "9b00001006cf61b25a8a": {
+    "id": "Stage2-358",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "e7c025815a4831b953bb": {
+    "id": "Stage2-358",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7730355a6f5df4f01048": {
+    "id": "Stage2-358",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "75dcf76fe6bf542cee53": {
+    "id": "Stage2-358",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "c203de696325dfacb6ef": {
+    "id": "Stage2-358",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c66d3e23eed3c1612aa8": {
+    "id": "Stage2-358",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7eefa3990da31f721feb": {
+    "id": "Stage2-358",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "a7e0eba96747b5e947a6": {
+    "id": "Stage2-358",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "abdb237eb5460affc59a": {
+    "id": "Stage2-358",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "ff96006cf98fa46784e2": {
+    "id": "Stage2-358",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "afa0ca103f5a375ad557": {
+    "id": "Stage2-358",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "3e64c0419e2f2238b004": {
+    "id": "Stage2-358",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "f75415ab2ec756a0ae48": {
+    "id": "Stage1-347",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c06a8de076f3e4c8f6d9": {
+    "id": "Stage1-347",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "d566758642edc6722280": {
+    "id": "Stage1-347",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "0c11a6ee1031fcb1023f": {
+    "id": "Stage1-347",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "552e2e902a7c7d6bb188": {
+    "id": "Stage1-347",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "6ecd3c7dc3332d6e2719": {
+    "id": "Stage1-347",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "1cfe324e3fa4c9b0fd76": {
+    "id": "Stage1-347",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d9b3e0fda57d8d776b00": {
+    "id": "Stage1-347",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "e1be02d5f626006ca77e": {
+    "id": "Stage1-347",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "9c11794744ca211e9bd9": {
+    "id": "Stage1-347",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "51eddada2def71f0ee71": {
+    "id": "Stage1-347",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "be71ded9562a3dc37ffc": {
+    "id": "Stage1-347",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a3c543d9ec544f8e44d0": {
+    "id": "Stage1-347",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "82a3a6ed56fae047a095": {
+    "id": "Stage1-347",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "9da4c3a7b4a9457dde7e": {
+    "id": "Stage1-347",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "07efe8633024e82124c5": {
+    "id": "Stage1-347",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7910a558f8faab1b4f0d": {
+    "id": "Stage2-227",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b6d3d5bdb514de29f7f1": {
+    "id": "Stage2-227",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3e2ffcbc56115fc379d0": {
+    "id": "Stage2-227",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "84721a2607f46c890339": {
+    "id": "Stage2-227",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "492d17ef3ddced331961": {
+    "id": "Stage2-227",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d7778d9e4658e28a4efa": {
+    "id": "Stage2-227",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "834a723413abb6b758ae": {
+    "id": "Stage2-227",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "8f2d89e041f6a2dd83de": {
+    "id": "Stage2-227",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3986c1fdc2567ae0f68c": {
+    "id": "Stage2-227",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "9795619813ed0c451ec4": {
+    "id": "Stage2-227",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "217396e42c20d3151535": {
+    "id": "Stage2-227",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "cdcc867db28dc766b3a7": {
+    "id": "Stage2-227",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "bb14a53d27123818579c": {
+    "id": "Stage2-227",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "80f28800fc01e0fe7f66": {
+    "id": "Stage2-227",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "b682038595da65bb67fb": {
+    "id": "Stage2-227",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "ab8d8ca8562a453f8f99": {
+    "id": "Stage2-227",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "beb381cf10cda7a3062f": {
+    "id": "Stage1-184",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "6ab4d39d93eb091ed7a7": {
+    "id": "Stage1-184",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "bfa8253fec2633b43806": {
+    "id": "Stage1-184",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "39c06b0d16302f56378e": {
+    "id": "Stage1-184",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c5b16b8615c334ddd7aa": {
+    "id": "Stage1-184",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "ecf669910b1ddf3331c1": {
+    "id": "Stage1-184",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "ffe61f854bd6525b1df2": {
+    "id": "Stage1-184",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "bfa42ea859c2b02f105a": {
+    "id": "Stage1-184",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "0010667564b57819dee5": {
+    "id": "Stage1-184",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "40549f5707a976945c92": {
+    "id": "Stage1-184",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "61b6e081d2553ba20178": {
+    "id": "Stage1-184",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "28c6a521534600c0e686": {
+    "id": "Stage1-184",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "fc8d5b767f2e22e41751": {
+    "id": "Stage1-184",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "a5a458beeae84cac77fa": {
+    "id": "Stage1-184",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "de2cbb0471dc06538a05": {
+    "id": "Stage1-184",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "8b132c828834b2b3f80a": {
+    "id": "Stage1-184",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "639487062f5357fad764": {
+    "id": "Stage2-115",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "568d7d5a38808330258b": {
+    "id": "Stage2-115",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "79c0c5791d906b2c385f": {
+    "id": "Stage2-115",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "762be5eb6f05f4aa6e4d": {
+    "id": "Stage2-115",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a611fffc642b001756f9": {
+    "id": "Stage2-115",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f650d773ab4ab998f9c4": {
+    "id": "Stage2-115",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "674215a8f063dd548f7b": {
+    "id": "Stage2-115",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "a01a37d775fdbb16fa7a": {
+    "id": "Stage2-115",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a7bd5d6d5b829a48b4af": {
+    "id": "Stage2-115",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "79d8d007cee1c21ecac1": {
+    "id": "Stage2-115",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "26ec4033e24681ef1872": {
+    "id": "Stage2-115",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "39f4ba52687bb4e4fc20": {
+    "id": "Stage2-115",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8e727f8a68915d825e73": {
+    "id": "Stage2-115",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d376f9ba213c7f49ab79": {
+    "id": "Stage2-115",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "58c49c8b07c1019f95ae": {
+    "id": "Stage2-115",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f1e72a87c10bab5ff8ba": {
+    "id": "Stage2-115",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "bac950779512013f7d22": {
+    "id": "Stage1-167",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "4062702b3f643a7c14b1": {
+    "id": "Stage1-167",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "05c1cf636c7ac015f4a7": {
+    "id": "Stage1-167",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "c136d12e4de9f37749f3": {
+    "id": "Stage1-167",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "e2747de1d487fe85b0f5": {
+    "id": "Stage1-167",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "5c722a56a3411a61a652": {
+    "id": "Stage1-167",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "73a046e38b86aaab8b06": {
+    "id": "Stage1-167",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "1aa7dc5308d23a3179c8": {
+    "id": "Stage1-167",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "dd823ef83824e59017aa": {
+    "id": "Stage1-167",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "6b32118c10813f210285": {
+    "id": "Stage1-167",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "e11871db9f093336c3ba": {
+    "id": "Stage1-167",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "eb529200fad67c3f6f66": {
+    "id": "Stage1-167",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7fb5c5a5f92cb97c3874": {
+    "id": "Stage1-167",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "6e16ee9d85dd28f2d0b6": {
+    "id": "Stage1-167",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "4f92072104a1e9593556": {
+    "id": "Stage1-167",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d42b13e9696a55b20c22": {
+    "id": "Stage1-167",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "7b9e464247d7553deceb": {
+    "id": "Stage2-57",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "75292406b272c67f0cb6": {
+    "id": "Stage2-57",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "b515f7777b545e3e4877": {
+    "id": "Stage2-57",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "cb1d677fddc020723612": {
+    "id": "Stage2-57",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8b0929794a646592ea4d": {
+    "id": "Stage2-57",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "8477c01dfb9443f7a957": {
+    "id": "Stage2-57",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "72ccf638219418d57db1": {
+    "id": "Stage2-57",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "8d61b58aa0f99c4b0d4d": {
+    "id": "Stage2-57",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "cd9bdde146d74a2e46f0": {
+    "id": "Stage2-57",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "a3aa1c9e49b016a89229": {
+    "id": "Stage2-57",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "ef46f792d9350aac0557": {
+    "id": "Stage2-57",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "515534f3b673cb1ada20": {
+    "id": "Stage2-57",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "810f629a4152b7a40103": {
+    "id": "Stage2-57",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "06c38df347d53957ff51": {
+    "id": "Stage2-57",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "34dabeadef4473cd936a": {
+    "id": "Stage2-57",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c7cad8167c6c3e5d6981": {
+    "id": "Stage2-57",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "b1a56c42c1b12125d53a": {
+    "id": "Stage1-34",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "df4e2ce8e8b111ddf31f": {
+    "id": "Stage1-34",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "67dd79ffee9e05418c37": {
+    "id": "Stage1-34",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f052d2eb6b82dc227472": {
+    "id": "Stage1-34",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "df335fd31c7dbba3ceae": {
+    "id": "Stage1-34",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "3682cc74d2abfdb16f7f": {
+    "id": "Stage1-34",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "73b7072b88d2727f355e": {
+    "id": "Stage1-34",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "72f18226c2a155afd072": {
+    "id": "Stage1-34",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "bc7eaab6bdbb878348fc": {
+    "id": "Stage1-34",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "365661b5673f16895f5e": {
+    "id": "Stage1-34",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "f914b5865a652302bc97": {
+    "id": "Stage1-34",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "60bac338b674b363add7": {
+    "id": "Stage1-34",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "b300ba57a76ce4be01cf": {
+    "id": "Stage1-34",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "710c825a3980bc6e82bf": {
+    "id": "Stage1-34",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "45f5a810b654a4855cef": {
+    "id": "Stage1-34",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "97cf660df361d4379858": {
+    "id": "Stage1-34",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "682d7ec45160d7bc1af4": {
+    "id": "Stage2-141",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f28486a443ebf853a322": {
+    "id": "Stage2-141",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "9010f8d27477fff42680": {
+    "id": "Stage2-141",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "b7ada3be0dc900989c97": {
+    "id": "Stage2-141",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "fdd898b11b5af8980834": {
+    "id": "Stage2-141",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "9f6cb74c49c6d901fdd1": {
+    "id": "Stage2-141",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d5bd9ed36783ff6947a7": {
+    "id": "Stage2-141",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "4688a32f198a8040824a": {
+    "id": "Stage2-141",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "0ee748a5a0cf84fb07db": {
+    "id": "Stage2-141",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "4ea8d8e5de9b6af00c2d": {
+    "id": "Stage2-141",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "265f06700b59bc5b6976": {
+    "id": "Stage2-141",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "15db7937f3709c7960c8": {
+    "id": "Stage2-141",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "ee4b034991b28e4a81f9": {
+    "id": "Stage2-141",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "7f4fe6fd59545ae89ba1": {
+    "id": "Stage2-141",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a44bad8435500acee126": {
+    "id": "Stage2-141",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c62bd27bae77bfbe5abc": {
+    "id": "Stage2-141",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "4600b967675218cae3fe": {
+    "id": "Stage1-381",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "8fbd98ae66cb41195eb0": {
+    "id": "Stage1-381",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "fa0f78cbf0417dbbbcab": {
+    "id": "Stage1-381",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "18ed77e9f9301196d3db": {
+    "id": "Stage1-381",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "ae4f7b9a8cc08a234b53": {
+    "id": "Stage1-381",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "a00dbed3d129ef39e5bc": {
+    "id": "Stage1-381",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a737fe4c784e38fcf19f": {
+    "id": "Stage1-381",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "05b09dffc36736dcc71d": {
+    "id": "Stage1-381",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "189b782c972a78b8dfb8": {
+    "id": "Stage1-381",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "1c58d29693960e727e3b": {
+    "id": "Stage1-381",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "c836c8160ddcbeda6be2": {
+    "id": "Stage1-381",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "d82c988c14aac9b47832": {
+    "id": "Stage1-381",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "3e2777778f05d101cd26": {
+    "id": "Stage1-381",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "99e8ca1a78af3b8c4259": {
+    "id": "Stage1-381",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "9c1a4511d586593a0ff1": {
+    "id": "Stage1-381",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f6e0086c6b9ec9d390c6": {
+    "id": "Stage1-381",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "e90b01ca46533c58710c": {
+    "id": "Stage2-280",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "10bed931e7934417ad18": {
+    "id": "Stage2-280",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "1945df343cde5c4a9a88": {
+    "id": "Stage2-280",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "65b0948fc66bf46534fb": {
+    "id": "Stage2-280",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a8c1530db56089e1b004": {
+    "id": "Stage2-280",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d5848231843ebe839797": {
+    "id": "Stage2-280",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3baab4a1d5078de831b0": {
+    "id": "Stage2-280",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7f5f42d476b84a5f9f42": {
+    "id": "Stage2-280",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "baad265e1d6bd9da7683": {
+    "id": "Stage2-280",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "bfd15de6c84af46ef528": {
+    "id": "Stage2-280",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "9f45c662315bda59ead3": {
+    "id": "Stage2-280",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f85902ce58070a8413af": {
+    "id": "Stage2-280",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a062aa446f9ec43d6985": {
+    "id": "Stage2-280",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "663543fc64de7155450c": {
+    "id": "Stage2-280",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "0e82045951b7995c3998": {
+    "id": "Stage2-280",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "deb80cdf5efb58c9cb14": {
+    "id": "Stage2-280",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "ef56e0b1dfbf09a8365b": {
+    "id": "Stage1-122",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "87fb197f800255d1864b": {
+    "id": "Stage1-122",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "697d51dc2adad5852d7d": {
+    "id": "Stage1-122",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "0786655fea194481a437": {
+    "id": "Stage1-122",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "29401dd97bc7a07042ce": {
+    "id": "Stage1-122",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "ee16bab7854c3389f9a2": {
+    "id": "Stage1-122",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "1c49ff9bb14c3dda78b3": {
+    "id": "Stage1-122",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "ea52b099ad30ad937e77": {
+    "id": "Stage1-122",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "05044db8ccf4908320eb": {
+    "id": "Stage1-122",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "2b3f46b5b3dcfd33ac09": {
+    "id": "Stage1-122",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "6172fc11aec351cea451": {
+    "id": "Stage1-122",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "457b20a828dd7b1e39ab": {
+    "id": "Stage1-122",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "a79f786e9efe33cb7cf8": {
+    "id": "Stage1-122",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "9e25409a33b53abd9dcf": {
+    "id": "Stage1-122",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "280d61b6f77dab376de2": {
+    "id": "Stage1-122",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b4785db899cc3d1e70e5": {
+    "id": "Stage1-122",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "f0ce7b313ce25e7ec0c9": {
+    "id": "Stage2-328",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "36b92844a8cbc4f0d860": {
+    "id": "Stage2-328",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "fe2ceb09dc0b3d7513c4": {
+    "id": "Stage2-328",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7408874b9ed48ee80adc": {
+    "id": "Stage2-328",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "679b1401496918cd7f5a": {
+    "id": "Stage2-328",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "a3470497aa8980656a54": {
+    "id": "Stage2-328",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "5ddcaeab8a294a4599e1": {
+    "id": "Stage2-328",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "cc4111040cd4de30161f": {
+    "id": "Stage2-328",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "06ca336f216db0d97c1a": {
+    "id": "Stage2-328",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "46c99b53ef1cba9d3ddc": {
+    "id": "Stage2-328",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "cb14c6103b228ddc8548": {
+    "id": "Stage2-328",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "0bddfdc9542aaada056c": {
+    "id": "Stage2-328",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "1c541e96bab1ded22596": {
+    "id": "Stage2-328",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "28428527224492550c55": {
+    "id": "Stage2-328",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "9ad6bf8652dde3e8e606": {
+    "id": "Stage2-328",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "17d0a3be3d08c9cd5163": {
+    "id": "Stage2-328",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "356495fdc61d6a82caf8": {
+    "id": "Stage1-303",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f83c6a1b1dcff2078796": {
+    "id": "Stage1-303",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "cbcc16647127bf241633": {
+    "id": "Stage1-303",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f742d90935d90548ebdc": {
+    "id": "Stage1-303",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "cfcf61e435dfe2310ae7": {
+    "id": "Stage1-303",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "38fc7569851b561ed944": {
+    "id": "Stage1-303",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "c24b6a1abb5dfdf6b6a1": {
+    "id": "Stage1-303",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "dc72e0e6c8e613ca66bc": {
+    "id": "Stage1-303",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "53a4ef64bfba799c4be9": {
+    "id": "Stage1-303",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "8a7d077299c6ac47429e": {
+    "id": "Stage1-303",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "52b49f8c0bc202d58070": {
+    "id": "Stage1-303",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "27c10734d6bb07765edd": {
+    "id": "Stage1-303",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "e1fe41bed8a3c589306d": {
+    "id": "Stage1-303",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "b9bc124e54913465bfe1": {
+    "id": "Stage1-303",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "815d687a38003bf38ed7": {
+    "id": "Stage1-303",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "9481cb2697fd1ae1f26c": {
+    "id": "Stage1-303",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a3f257a3c094d61826e9": {
+    "id": "Stage2-43",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "83eb1e395e1808b8d42f": {
+    "id": "Stage2-43",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7c1bcf79f653ddce4832": {
+    "id": "Stage2-43",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "00924e83f0a83796edca": {
+    "id": "Stage2-43",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "e19a1be7606b9797a9bd": {
+    "id": "Stage2-43",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "438d4e5cbcf18da984f3": {
+    "id": "Stage2-43",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3a90f34a2d6920c4cfcc": {
+    "id": "Stage2-43",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "22915b52761bb41ad442": {
+    "id": "Stage2-43",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "4355848d2e36215a9a81": {
+    "id": "Stage2-43",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "3bdf71c3d15653abedb0": {
+    "id": "Stage2-43",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "6930b4fb146529f88e1c": {
+    "id": "Stage2-43",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d0fd2381379a2afc5466": {
+    "id": "Stage2-43",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "bf772a1be749eca86cd6": {
+    "id": "Stage2-43",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "86f988f2b38af616c5c7": {
+    "id": "Stage2-43",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a7392a83fa9daa0c7184": {
+    "id": "Stage2-43",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "b6ea2bd7e8a1ee4e8fda": {
+    "id": "Stage2-43",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "73c7ca3d0fb7d3ff4a2b": {
+    "id": "Stage1-260",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "a58a5734797808332849": {
+    "id": "Stage1-260",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "2544e85e2196472a1121": {
+    "id": "Stage1-260",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "10c801de1f6ce8cfd337": {
+    "id": "Stage1-260",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "974d0d17a112d5c8f8b5": {
+    "id": "Stage1-260",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "384122bdda641c879fce": {
+    "id": "Stage1-260",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "e44c2d6c3ddc4f6e6a65": {
+    "id": "Stage1-260",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "3951e20524dd2f9d44dc": {
+    "id": "Stage1-260",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "831d4ab4d12ed1f34fdc": {
+    "id": "Stage1-260",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "883d82b22a98459478bf": {
+    "id": "Stage1-260",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "02e70131fc54cc16691c": {
+    "id": "Stage1-260",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f9dc526cb57931ca2f99": {
+    "id": "Stage1-260",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "84533b79472567f0b9c1": {
+    "id": "Stage1-260",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "0ff49f2cac04a26e7f4a": {
+    "id": "Stage1-260",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "0f419f4c6e7b73bc668e": {
+    "id": "Stage1-260",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f371975ae9271062ed09": {
+    "id": "Stage1-260",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "68ff86ec4d70864dca32": {
+    "id": "Stage2-77",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "53793372ef2386dac0b0": {
+    "id": "Stage2-77",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "f10ac7da37f9ed61e5a4": {
+    "id": "Stage2-77",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f41bf09818a7d3a22b66": {
+    "id": "Stage2-77",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "6c64c328887ea4c0c47b": {
+    "id": "Stage2-77",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "dc7f6220b4b2eba118c8": {
+    "id": "Stage2-77",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "569263d326bf16736acc": {
+    "id": "Stage2-77",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "8250a0d2a8af764069c7": {
+    "id": "Stage2-77",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "133329d917c04c45a1e1": {
+    "id": "Stage2-77",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "265b48c87af6e534f9ce": {
+    "id": "Stage2-77",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d11dd6b90da0365da39f": {
+    "id": "Stage2-77",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "46affb835251bbfc015d": {
+    "id": "Stage2-77",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "48e5137b64a08e8cdbac": {
+    "id": "Stage2-77",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "e144bfddd2ba3dc4c8d7": {
+    "id": "Stage2-77",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c68f7a0d1e131cb34d71": {
+    "id": "Stage2-77",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7a2d31356fe41b1969c3": {
+    "id": "Stage2-77",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c7e3caa6c19ba9184511": {
+    "id": "Stage1-233",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f942a49210e009651c77": {
+    "id": "Stage1-233",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "931e10511754e92594c9": {
+    "id": "Stage1-233",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "27a9b0c0dae82495fac5": {
+    "id": "Stage1-233",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "891c7ed3ac437cb72850": {
+    "id": "Stage1-233",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f095fc66f7b86da45ff5": {
+    "id": "Stage1-233",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3d7828152cb6a62d3951": {
+    "id": "Stage1-233",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "baae350bc1adca91c612": {
+    "id": "Stage1-233",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "578c9bc937ffa4e47633": {
+    "id": "Stage1-233",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7859aa2905884ec72f04": {
+    "id": "Stage1-233",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "8171fe8c51ebc5680f56": {
+    "id": "Stage1-233",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b2c7e991ae545ca55ee6": {
+    "id": "Stage1-233",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "ff129b0b80270c3fbddc": {
+    "id": "Stage1-233",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "6a93fc3288a1a5a0bcb3": {
+    "id": "Stage1-233",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d5a35885f73796b13488": {
+    "id": "Stage1-233",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "73369b282385d1783189": {
+    "id": "Stage1-233",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "e5a2e1cd0030401c5750": {
+    "id": "Stage2-241",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "cc3617bd1ff316de6ca5": {
+    "id": "Stage2-241",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "4602747db493033cbe20": {
+    "id": "Stage2-241",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "311cb987bc9b7c5ce1bc": {
+    "id": "Stage2-241",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "7681aa86f169df832eb7": {
+    "id": "Stage2-241",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "2be5a0af002b89b91f50": {
+    "id": "Stage2-241",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "f01a90e8cc056197719f": {
+    "id": "Stage2-241",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7a6bdf0c8810bbbbdc44": {
+    "id": "Stage2-241",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "02ed27e36f0f163e7f42": {
+    "id": "Stage2-241",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f13da04e9d328e389d84": {
+    "id": "Stage2-241",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "cfdc16959ee8077f3ec1": {
+    "id": "Stage2-241",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "527ea94004a9eb3a57ee": {
+    "id": "Stage2-241",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c082629a7d14bbb900d8": {
+    "id": "Stage2-241",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "1f8b8af32c6f46ff65cd": {
+    "id": "Stage2-241",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "2b44ac1a518c1d6c2413": {
+    "id": "Stage2-241",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "feb44764617a5f6ac78d": {
+    "id": "Stage2-241",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "33c0e0fa0a047ed16ddd": {
+    "id": "Stage1-319",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "817d4f23d92261d84e9d": {
+    "id": "Stage1-319",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c13597c2c50abc327c0a": {
+    "id": "Stage1-319",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "9c45a0e8ae027124f981": {
+    "id": "Stage1-319",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "0da54800506f7d5c45af": {
+    "id": "Stage1-319",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "4ffa68205d3a7b3b86b0": {
+    "id": "Stage1-319",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "bffcb61b427115dbec2e": {
+    "id": "Stage1-319",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "5be65e91826493802372": {
+    "id": "Stage1-319",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "56e00f6f9c06ad52b10d": {
+    "id": "Stage1-319",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "b5b3510cfe39f575be31": {
+    "id": "Stage1-319",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "6632e70ec5dfbd5357d8": {
+    "id": "Stage1-319",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c0148ceda99fe2673dac": {
+    "id": "Stage1-319",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "305cc254f079a4073c27": {
+    "id": "Stage1-319",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "8de0bf8f5d17795249ed": {
+    "id": "Stage1-319",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "4902dffa08d354d8696f": {
+    "id": "Stage1-319",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "a1dcabd2362e3181e885": {
+    "id": "Stage1-319",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c44d410cd259d0184978": {
+    "id": "Stage2-248",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "6228f8789e89fb077435": {
+    "id": "Stage2-248",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "0e914d153a10dc254fdf": {
+    "id": "Stage2-248",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7866e2aaaf6bdea99e58": {
+    "id": "Stage2-248",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "2fa1e9574c707256849e": {
+    "id": "Stage2-248",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "7a60966e6f4aa9fe6e1d": {
+    "id": "Stage2-248",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "c036d290169d7f2a6c76": {
+    "id": "Stage2-248",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "4054aaee3e90429d86c3": {
+    "id": "Stage2-248",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "4e838be7345cde3e1fce": {
+    "id": "Stage2-248",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "3ef4e060709122a1572a": {
+    "id": "Stage2-248",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "c5de424704c63e94dce2": {
+    "id": "Stage2-248",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "9cad2d55a60230c60029": {
+    "id": "Stage2-248",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a09243437b8048698f68": {
+    "id": "Stage2-248",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "c24f3a677b6a0cccfb64": {
+    "id": "Stage2-248",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "0ede6d86a35427ec1d4b": {
+    "id": "Stage2-248",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "63d7e1c110fdb1aa289f": {
+    "id": "Stage2-248",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "09e727c0757f26244e24": {
+    "id": "Stage1-310",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "aa0b37cb8d0f8c0679bd": {
+    "id": "Stage1-310",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "673773de224e968cc14e": {
+    "id": "Stage1-310",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "6f767297d181c64dbc06": {
+    "id": "Stage1-310",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "8d0afde4713a1c298f90": {
+    "id": "Stage1-310",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "5f2b71584962a6edb663": {
+    "id": "Stage1-310",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "eb1ef8a1f6b01e3b7420": {
+    "id": "Stage1-310",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f9f8a52258a619163e0e": {
+    "id": "Stage1-310",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "bebbaed18685b5757deb": {
+    "id": "Stage1-310",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "93498f01353088356cce": {
+    "id": "Stage1-310",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "4a07acc1d2e8f13587eb": {
+    "id": "Stage1-310",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "2cb22f496403ecf061fd": {
+    "id": "Stage1-310",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "478050761288847f4ef8": {
+    "id": "Stage1-310",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "24916abe716998043fb6": {
+    "id": "Stage1-310",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "173596e03d1edbcd37c2": {
+    "id": "Stage1-310",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "98470152ca1b351540fe": {
+    "id": "Stage1-310",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "96dfb17f877af0fb771c": {
+    "id": "Stage2-118",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "6e074db8661d05f36764": {
+    "id": "Stage2-118",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "db9d83c756eb891f51d6": {
+    "id": "Stage2-118",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "0a55b432f725a1f050d5": {
+    "id": "Stage2-118",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8dc33aae68555a63eb8c": {
+    "id": "Stage2-118",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "3707b3fc7e25c5c92544": {
+    "id": "Stage2-118",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "b6c6e22a9d794149c730": {
+    "id": "Stage2-118",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "1d338ee9e274137cc133": {
+    "id": "Stage2-118",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c160f3be4dfcbcc97ff7": {
+    "id": "Stage2-118",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "dae47099a449dac83220": {
+    "id": "Stage2-118",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "1a5cca83b54c8b27c8cd": {
+    "id": "Stage2-118",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f43ba7b8cbaf3246e89d": {
+    "id": "Stage2-118",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "3c0851de62f13a3d890e": {
+    "id": "Stage2-118",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "f82b1a238e78063eb644": {
+    "id": "Stage2-118",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "1038f55f92a785535858": {
+    "id": "Stage2-118",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "1a2e54737a8ce2b400e1": {
+    "id": "Stage2-118",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "acdd45640fe290decc86": {
+    "id": "Stage1-146",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "5da832efcc240a1f737d": {
+    "id": "Stage1-146",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "5a441c37adc7a8d8efdd": {
+    "id": "Stage1-146",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "9926b81fcdd82d2c1e63": {
+    "id": "Stage1-146",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "ebe65b67d315cc2b70ab": {
+    "id": "Stage1-146",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "7b8adaa4b5fe33c70c69": {
+    "id": "Stage1-146",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "0dad5129243e908d7648": {
+    "id": "Stage1-146",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c417600ce6a7c1984000": {
+    "id": "Stage1-146",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8861890d66d725b072e4": {
+    "id": "Stage1-146",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c65c2158a7487f4f0086": {
+    "id": "Stage1-146",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "c0b7870441498ac880e1": {
+    "id": "Stage1-146",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c4dc4c92fa9934107e55": {
+    "id": "Stage1-146",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "408ac1342464a5e560b3": {
+    "id": "Stage1-146",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "34cab55aff11a06da94d": {
+    "id": "Stage1-146",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8b823a5a0287233cf416": {
+    "id": "Stage1-146",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "517251ad8337370706e6": {
+    "id": "Stage1-146",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "86373d0b6e750ab29dd6": {
+    "id": "Stage2-93",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "cb8505c2a30d7fe47eb5": {
+    "id": "Stage2-93",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "d19f7ac3556a831489b3": {
+    "id": "Stage2-93",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "aad09b1eede0bd164df8": {
+    "id": "Stage2-93",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "6b52a76277ec7a490145": {
+    "id": "Stage2-93",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "7e06c9dde7662c029006": {
+    "id": "Stage2-93",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "63d37c5398a5d7fbc8bd": {
+    "id": "Stage2-93",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "2a32aea079e367176b21": {
+    "id": "Stage2-93",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "d73019d236a28bdef868": {
+    "id": "Stage2-93",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "1855d466f061af7f1f5b": {
+    "id": "Stage2-93",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "acc4b07e915bfd14c9f8": {
+    "id": "Stage2-93",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "e35f74202d48b635ce31": {
+    "id": "Stage2-93",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "dad41f9ebf0ee8e54cc9": {
+    "id": "Stage2-93",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "4635783a31e2984db32f": {
+    "id": "Stage2-93",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "c23c478f0b3801d6da74": {
+    "id": "Stage2-93",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "ea44c7e78908bbe1aac5": {
+    "id": "Stage2-93",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "0ce2c80035dcdeaf74f6": {
+    "id": "Stage1-193",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "c78e41b15ef3af47ccc9": {
+    "id": "Stage1-193",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "366b39a3c341f3bca198": {
+    "id": "Stage1-193",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "73fc19d11915c9f4e188": {
+    "id": "Stage1-193",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8592f098247a6334997e": {
+    "id": "Stage1-193",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "6d851b13590ed500f5d7": {
+    "id": "Stage1-193",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a59a7b00a93610419157": {
+    "id": "Stage1-193",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "3d48337fb4b9c1dcf544": {
+    "id": "Stage1-193",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "50d64c8e17fc711c187d": {
+    "id": "Stage1-193",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "02d120909881bbba2c5a": {
+    "id": "Stage1-193",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "24bb45437b54ae5f1797": {
+    "id": "Stage1-193",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "2ed54fd7d97069ead604": {
+    "id": "Stage1-193",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "980642c7cecd90d67669": {
+    "id": "Stage1-193",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "e313b61aa5abaa143646": {
+    "id": "Stage1-193",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "5a8069e4e98342f8fd92": {
+    "id": "Stage1-193",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "4b021b51061fa9e634ef": {
+    "id": "Stage1-193",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "76f4d13b5b1a04e837dc": {
+    "id": "Stage2-411",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "094e74d0c5495989cf8e": {
+    "id": "Stage2-411",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "18b749c5f43edea8ea10": {
+    "id": "Stage2-411",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "9b838ca94409c0ebb2f5": {
+    "id": "Stage2-411",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "0e9fd31ee8aa0f89776d": {
+    "id": "Stage2-411",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d7b1876bbd8503c71a81": {
+    "id": "Stage2-411",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "edac528754d92d713376": {
+    "id": "Stage2-411",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "1a1e1ee6f6f61b81fc20": {
+    "id": "Stage2-411",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "08fa74932418a0c64f5f": {
+    "id": "Stage2-411",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f5bc653cc9b66d273dce": {
+    "id": "Stage2-411",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "acf6a3073265b52032d7": {
+    "id": "Stage2-411",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "4a08e72e31606d658918": {
+    "id": "Stage2-411",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "d6119bac297b53924d74": {
+    "id": "Stage2-411",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "c1e30cfb0fb3f1511129": {
+    "id": "Stage2-411",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "82706e6d176ac020fa7d": {
+    "id": "Stage2-411",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "02448ef719770a6fbc12": {
+    "id": "Stage2-411",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "ae90ab07adab6cd7b014": {
+    "id": "Stage1-344",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "8ec52cb38846bc7970f2": {
+    "id": "Stage1-344",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "7f80fda9a629543ef3e7": {
+    "id": "Stage1-344",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "46841bcc06f05a92461e": {
+    "id": "Stage1-344",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "229269ed740b2d0a63dd": {
+    "id": "Stage1-344",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "24fb7381f7e9feff2bba": {
+    "id": "Stage1-344",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "2af3004cd77bd1540238": {
+    "id": "Stage1-344",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "9fd99b8665b46c688bc0": {
+    "id": "Stage1-344",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "539c75e109a826e207d6": {
+    "id": "Stage1-344",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "085101c8df1fc00a60f4": {
+    "id": "Stage1-344",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "27f599c5bbfbcb0bf7fa": {
+    "id": "Stage1-344",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "d030a9731373167e84d2": {
+    "id": "Stage1-344",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "26434a49589610a70700": {
+    "id": "Stage1-344",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "6b1197acf6f3abe0da85": {
+    "id": "Stage1-344",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "8b275b1f80a9394c3fdb": {
+    "id": "Stage1-344",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "d86753d225df5107d106": {
+    "id": "Stage1-344",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "dba843f0c7a86f0c6022": {
+    "id": "Stage2-386",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "8ae243d5d77b6e3da7df": {
+    "id": "Stage2-386",
+    "method": "B0",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "09028c22f8430bd7fe2b": {
+    "id": "Stage2-386",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "d20385b80d3ef2fed25c": {
+    "id": "Stage2-386",
+    "method": "B0",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "96ebf279bfd57359c33b": {
+    "id": "Stage2-386",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "3525957aaa9a882a31ee": {
+    "id": "Stage2-386",
+    "method": "B1",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "b45a39344f5a38134bdb": {
+    "id": "Stage2-386",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "5d2b16f680d36a2e012a": {
+    "id": "Stage2-386",
+    "method": "B1",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "b3cc6727909085ce6bc3": {
+    "id": "Stage2-386",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "f25e4b6064e3cf77f988": {
+    "id": "Stage2-386",
+    "method": "B2",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "a2e89d1b21f3dddb6ae2": {
+    "id": "Stage2-386",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "B"
+  },
+  "651dbc7ba43d99faaf74": {
+    "id": "Stage2-386",
+    "method": "B2",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "A"
+  },
+  "59e9d05e3a546bb4a1c7": {
+    "id": "Stage2-386",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "c42a4636ee20b17ea623": {
+    "id": "Stage2-386",
+    "method": "Ours",
+    "dimension": "IF",
+    "swap": 1,
+    "generated_label": "B"
+  },
+  "62dd49cbdc6263a6dcb3": {
+    "id": "Stage2-386",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 0,
+    "generated_label": "A"
+  },
+  "b9e77929cecd2459fdd6": {
+    "id": "Stage2-386",
+    "method": "Ours",
+    "dimension": "Quality",
+    "swap": 1,
+    "generated_label": "B"
+  }
+}

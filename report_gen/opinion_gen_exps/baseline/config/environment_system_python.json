@@ -1,0 +1,10 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "packages": {
+    "requests": "2.32.3",
+    "numpy": "1.26.4",
+    "torch": "2.12.1",
+    "sentence-transformers": "5.6.0",
+    "transformers": "5.13.0"
+  }
+}

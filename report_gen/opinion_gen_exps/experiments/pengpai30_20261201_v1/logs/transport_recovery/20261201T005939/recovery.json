@@ -1,0 +1,9 @@
+{
+  "target": "generate_v2",
+  "args": [
+    "--split",
+    "dev"
+  ],
+  "transport": "up to4 inflight, model request starts >=2 seconds apart, shared429 cooldown30..120 seconds; unchanged scientific configuration",
+  "successful_caches": "reused"
+}

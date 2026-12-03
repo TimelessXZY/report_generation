@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-061",
+  "method": "P3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "ae4172855b4bcf7ac0ec",
+  "permutation": [
+    0,
+    3,
+    1,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "审批报备制度需克服地方阻力",
+          "reason": "直接回应了问题中的具体对象（审批报备制度）和矛盾（地方阻力），主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "建立社会事务进校园审批报备制度是减轻教师非教学负担的关键，但这一制度的实施可能会遇到地方教育部门的阻力。",
+          "reason": "主张具体，解释了关键影响机制（地方教育部门的阻力）和实施安排（中央监督和第三方评估）。"
+        },
+        "reasoning": {
+          "quote": "地方教育部门可能因为各种利益关系而放松审批标准，导致制度形同虚设。因此，中央教育工作领导小组需要加强对地方的监督和指导，确保审批报备制度真正落实到位。",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实（地方阻力）与建议（中央监督和第三方评估）。"
+        },
+        "grounding": {
+          "quote": "建立社会事务进校园审批报备制度是减轻教师非教学负担的关键",
+          "reason": "与材料PP-OP-061-E02和PP-OP-061-E03一致，主要内容有合理依据。"
+        },
+        "boundaries": {
+          "quote": "可以引入第三方评估机构，定期检查地方教育部门的执行情况，确保透明和公正。",
+          "reason": "指出了实质相关的适用条件（第三方评估）和限制（地方阻力），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "审批报备制度需克服地方阻力",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "师生获得感需定期评估和反馈",
+          "reason": "直接回应了问题中的具体对象（师生获得感）和矛盾（定期评估和反馈），主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "为了确保这一目标的实现，需要定期评估和反馈师生的获得感，及时调整和优化减负措施。",
+          "reason": "主张具体，解释了关键影响机制（定期评估和反馈）和实施安排（公开平台）。"
+        },
+        "reasoning": {
+          "quote": "这不仅有助于发现潜在问题，还能确保减负工作真正落到实处，而不是流于表面。",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实（师生获得感）与建议（定期评估和公开平台）。"
+        },
+        "grounding": {
+          "quote": "《通知》要求以师生获得感检验专项整治成效",
+          "reason": "与材料PP-OP-061-E03一致，主要内容有合理依据。"
+        },
+        "boundaries": {
+          "quote": "可以建立一个公开的平台，让师生能够匿名提交他们的意见和建议，增强透明度和参与感。",
+          "reason": "指出了实质相关的适用条件（公开平台）和限制（师生反馈），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "师生获得感需定期评估和反馈",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "整合活动需兼顾多样性和针对性",
+          "reason": "直接回应了问题中的具体对象（整合活动）和矛盾（多样性和针对性），主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "整合活动的过程中需要兼顾多样性和针对性，确保不同学校和不同年级的教师能够从中受益。",
+          "reason": "主张具体，解释了关键影响机制（多样性和针对性）和实施安排（教育专家和一线教师参与）。"
+        },
+        "reasoning": {
+          "quote": "过于一刀切的整合可能会导致某些必要的社会事务被忽视，反而增加教师的负担。",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实（整合活动）与建议（教育专家和一线教师参与）。"
+        },
+        "grounding": {
+          "quote": "对社会事务进校园的具体方案进行审核和整合",
+          "reason": "与材料PP-OP-061-E02一致，主要内容有合理依据。"
+        },
+        "boundaries": {
+          "quote": "整合方案应由教育专家和一线教师共同参与制定，确保方案的科学性和实用性。",
+          "reason": "指出了实质相关的适用条件（教育专家和一线教师参与）和限制（多样性和针对性），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "整合活动需兼顾多样性和针对性",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "避免形式主义需建立实效评价机制",
+          "reason": "直接回应了问题中的具体对象（实效评价机制）和矛盾（形式主义），主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "需要建立一套科学的实效评价机制，通过实际效果而非表面痕迹来评估社会事务的成效。",
+          "reason": "主张具体，解释了关键影响机制（实效评价机制）和实施安排（监督小组）。"
+        },
+        "reasoning": {
+          "quote": "这不仅能提高活动的质量，还能增强教师的参与积极性。",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实（形式主义）与建议（实效评价机制和监督小组）。"
+        },
+        "grounding": {
+          "quote": "《通知》强调在社会事务进校园过程中要避免重留痕轻实效的形式主义。",
+          "reason": "与材料PP-OP-061-E01和PP-OP-061-E04一致，主要内容有合理依据。"
+        },
+        "boundaries": {
+          "quote": "可以设立专门的监督小组，负责跟踪和评估活动的实际效果，确保形式主义得到有效遏制。",
+          "reason": "指出了实质相关的适用条件（监督小组）和限制（形式主义），整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "避免形式主义需建立实效评价机制",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"审批报备制度需克服地方阻力\",\n          \"reason\": \"直接回应了问题中的具体对象（审批报备制度）和矛盾（地方阻力），主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立社会事务进校园审批报备制度是减轻教师非教学负担的关键，但这一制度的实施可能会遇到地方教育部门的阻力。\",\n          \"reason\": \"主张具体，解释了关键影响机制（地方教育部门的阻力）和实施安排（中央监督和第三方评估）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"地方教育部门可能因为各种利益关系而放松审批标准，导致制度形同虚设。因此，中央教育工作领导小组需要加强对地方的监督和指导，确保审批报备制度真正落实到位。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实（地方阻力）与建议（中央监督和第三方评估）。\"\n        },\n        \"grounding\": {\n          \"quote\": \"建立社会事务进校园审批报备制度是减轻教师非教学负担的关键\",\n          \"reason\": \"与材料PP-OP-061-E02和PP-OP-061-E03一致，主要内容有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"可以引入第三方评估机构，定期检查地方教育部门的执行情况，确保透明和公正。\",\n          \"reason\": \"指出了实质相关的适用条件（第三方评估）和限制（地方阻力），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"审批报备制度需克服地方阻力\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"师生获得感需定期评估和反馈\",\n          \"reason\": \"直接回应了问题中的具体对象（师生获得感）和矛盾（定期评估和反馈），主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"为了确保这一目标的实现，需要定期评估和反馈师生的获得感，及时调整和优化减负措施。\",\n          \"reason\": \"主张具体，解释了关键影响机制（定期评估和反馈）和实施安排（公开平台）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这不仅有助于发现潜在问题，还能确保减负工作真正落到实处，而不是流于表面。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实（师生获得感）与建议（定期评估和公开平台）。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《通知》要求以师生获得感检验专项整治成效\",\n          \"reason\": \"与材料PP-OP-061-E03一致，主要内容有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"可以建立一个公开的平台，让师生能够匿名提交他们的意见和建议，增强透明度和参与感。\",\n          \"reason\": \"指出了实质相关的适用条件（公开平台）和限制（师生反馈），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"师生获得感需定期评估和反馈\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"整合活动需兼顾多样性和针对性\",\n          \"reason\": \"直接回应了问题中的具体对象（整合活动）和矛盾（多样性和针对性），主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"整合活动的过程中需要兼顾多样性和针对性，确保不同学校和不同年级的教师能够从中受益。\",\n          \"reason\": \"主张具体，解释了关键影响机制（多样性和针对性）和实施安排（教育专家和一线教师参与）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"过于一刀切的整合可能会导致某些必要的社会事务被忽视，反而增加教师的负担。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实（整合活动）与建议（教育专家和一线教师参与）。\"\n        },\n        \"grounding\": {\n          \"quote\": \"对社会事务进校园的具体方案进行审核和整合\",\n          \"reason\": \"与材料PP-OP-061-E02一致，主要内容有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"整合方案应由教育专家和一线教师共同参与制定，确保方案的科学性和实用性。\",\n          \"reason\": \"指出了实质相关的适用条件（教育专家和一线教师参与）和限制（多样性和针对性），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"整合活动需兼顾多样性和针对性\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"避免形式主义需建立实效评价机制\",\n          \"reason\": \"直接回应了问题中的具体对象（实效评价机制）和矛盾（形式主义），主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"需要建立一套科学的实效评价机制，通过实际效果而非表面痕迹来评估社会事务的成效。\",\n          \"reason\": \"主张具体，解释了关键影响机制（实效评价机制）和实施安排（监督小组）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这不仅能提高活动的质量，还能增强教师的参与积极性。\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实（形式主义）与建议（实效评价机制和监督小组）。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《通知》强调在社会事务进校园过程中要避免重留痕轻实效的形式主义。\",\n          \"reason\": \"与材料PP-OP-061-E01和PP-OP-061-E04一致，主要内容有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"可以设立专门的监督小组，负责跟踪和评估活动的实际效果，确保形式主义得到有效遏制。\",\n          \"reason\": \"指出了实质相关的适用条件（监督小组）和限制（形式主义），整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"避免形式主义需建立实效评价机制\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2618,
+    "completion_tokens": 1755,
+    "request_seconds": 54.317098419182,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

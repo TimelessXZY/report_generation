@@ -1,0 +1,724 @@
+{
+  "id": "PP-OP-028",
+  "method": "Ours_v2",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "定向县教育行政部门需保障教师的基本生活条件",
+      "reasoning": "优师计划师范生在履约任教期间需要有良好的生活条件，包括周转宿舍建设和住房保障。这些基本生活条件的保障依赖于定向县教育行政部门的积极落实，以确保教师能够安心从教，融入当地教育环境。",
+      "evidence_ids": [
+        "PP-OP-028-E05"
+      ],
+      "role": "regional_expert",
+      "stance": "supportive",
+      "confidence": 0.8
+    },
+    {
+      "claim": "住房保障和生活条件是影响优师计划师范生履约的重要因素",
+      "reasoning": "根据政策规定，定向县需加强优师计划师范生的住房保障，将符合条件的师范生纳入当地住房保障范围。此外，提供良好的生活条件和关心教师的工作、生活需求，可以减少教师因生活不便而离开欠发达地区的可能性，从而提高履约率和长期成效。",
+      "evidence_ids": [
+        "PP-OP-028-E05"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    },
+    {
+      "claim": "建立跟踪指导机制是确保长期成效的关键",
+      "reasoning": "优师计划师范生在履约任教过程中，需要持续的专业支持和指导。计划实施高校应建立跟踪指导机制，通过在线平台等提供优质教育教学资源，开放学校举办的培养培训活动，持续支持优师计划师范生提升教书育人本领。这种机制能够及时发现和解决教师在实际教学中遇到的问题，确保他们能够长期胜任教学工作。",
+      "evidence_ids": [
+        "PP-OP-028-E04"
+      ],
+      "role": "security_expert",
+      "stance": "supportive",
+      "confidence": 0.9
+    },
+    {
+      "claim": "地方政府需确保履约教师的入职条件保障",
+      "reasoning": "优师计划师范生的长期成效依赖于地方政府能否提供良好的入职条件保障。省级教育行政部门要会同有关部门加强统筹协调，严格管理，落实计划，做好师范生履约就业的各项入职条件保障。这包括提供必要的教学设施、设备和工作环境，确保教师能够顺利开展教学工作，减少因条件不足导致的流失。",
+      "evidence_ids": [
+        "PP-OP-028-E04"
+      ],
+      "role": "security_expert",
+      "stance": "supportive",
+      "confidence": 0.85
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "定向县教育行政部门需保障教师的基本生活条件",
+        "explanation": "优师计划师范生在履约任教期间需要有良好的生活条件，包括周转宿舍建设和住房保障。这些基本生活条件的保障依赖于定向县教育行政部门的积极落实，以确保教师能够安心从教，融入当地教育环境。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-028-E05",
+            "article_id": "7205b643778d59a0",
+            "text": "（资料日期：2021-08-03）2.经费支持。优师计划师范生在校学习期间免除学费，免缴住宿费，并补助生活费。中央财政参照师范生公费教育补助标准，根据教育部直属师范大学每年实际录取优师计划师范生人数，按年度拨付相关经费并将优师专项培养情况作为中央高校有关专项资金分配参考因素。地方财政根据地方师范院校优师计划师范生人数，承担相关经费。中央财政根据各省（区、市）地方师范院校每年实际录取优师计划师范生人数，通过“支持地方高校改革发展资金”予以奖补，由省（区、市）负责组织实施。3.政策保障。各地要加强履约就业的优师计划师范生周转宿舍建设，将符合条件的优师计划师范生纳入当地住房保障范围。要切实关心优师计划师范生的工作、生活所需，为其履约就业和专业发展创造有利条件。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "住房保障和生活条件是影响优师计划师范生履约的重要因素",
+        "explanation": "根据政策规定，定向县需加强优师计划师范生的住房保障，将符合条件的师范生纳入当地住房保障范围。此外，提供良好的生活条件和关心教师的工作、生活需求，可以减少教师因生活不便而离开欠发达地区的可能性，从而提高履约率和长期成效。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-028-E05",
+            "article_id": "7205b643778d59a0",
+            "text": "（资料日期：2021-08-03）2.经费支持。优师计划师范生在校学习期间免除学费，免缴住宿费，并补助生活费。中央财政参照师范生公费教育补助标准，根据教育部直属师范大学每年实际录取优师计划师范生人数，按年度拨付相关经费并将优师专项培养情况作为中央高校有关专项资金分配参考因素。地方财政根据地方师范院校优师计划师范生人数，承担相关经费。中央财政根据各省（区、市）地方师范院校每年实际录取优师计划师范生人数，通过“支持地方高校改革发展资金”予以奖补，由省（区、市）负责组织实施。3.政策保障。各地要加强履约就业的优师计划师范生周转宿舍建设，将符合条件的优师计划师范生纳入当地住房保障范围。要切实关心优师计划师范生的工作、生活所需，为其履约就业和专业发展创造有利条件。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "建立跟踪指导机制是确保长期成效的关键",
+        "explanation": "优师计划师范生在履约任教过程中，需要持续的专业支持和指导。计划实施高校应建立跟踪指导机制，通过在线平台等提供优质教育教学资源，开放学校举办的培养培训活动，持续支持优师计划师范生提升教书育人本领。这种机制能够及时发现和解决教师在实际教学中遇到的问题，确保他们能够长期胜任教学工作。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-028-E04",
+            "article_id": "7205b643778d59a0",
+            "text": "（资料日期：2021-08-03）优师计划师范生毕业后须按协议约定，到定向县中小学履约任教。省级教育行政部门要会同有关部门加强统筹协调，严格管理，落实计划，做好师范生履约就业的各项入职条件保障，确保优师计划师范生覆盖本省（区、市）所有定向县。各地各校要重视并支持优师计划师范生职后专业发展工作。优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目，以及访学交流、教学技能竞赛等活动。计划实施高校要建立跟踪指导机制，通过在线平台等提供优质教育教学资源，开放学校举办的培养培训活动，持续支持优师计划师范生提升教书育人本领，造就“四有”好老师。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.9
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "地方政府需确保履约教师的入职条件保障",
+        "explanation": "优师计划师范生的长期成效依赖于地方政府能否提供良好的入职条件保障。省级教育行政部门要会同有关部门加强统筹协调，严格管理，落实计划，做好师范生履约就业的各项入职条件保障。这包括提供必要的教学设施、设备和工作环境，确保教师能够顺利开展教学工作，减少因条件不足导致的流失。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-028-E04",
+            "article_id": "7205b643778d59a0",
+            "text": "（资料日期：2021-08-03）优师计划师范生毕业后须按协议约定，到定向县中小学履约任教。省级教育行政部门要会同有关部门加强统筹协调，严格管理，落实计划，做好师范生履约就业的各项入职条件保障，确保优师计划师范生覆盖本省（区、市）所有定向县。各地各校要重视并支持优师计划师范生职后专业发展工作。优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目，以及访学交流、教学技能竞赛等活动。计划实施高校要建立跟踪指导机制，通过在线平台等提供优质教育教学资源，开放学校举办的培养培训活动，持续支持优师计划师范生提升教书育人本领，造就“四有”好老师。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了定向县教育行政部门在整合和利用教师资源方面的作用，但未具体说明如何衡量‘有效整合和利用’的标准，也未提供相关证据证明定向县教育行政部门的具体落实和支持是长期成效的决定性因素。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点提出了职业发展支持的重要性，但缺乏具体数据或案例支持，说明职业发展支持如何直接转化为教师在欠发达地区长期任教的动力。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为经济激励是确保优师计划师范生履约任教的关键，但未充分考虑除经济因素外，如职业认同感、社会支持等非经济因素对教师履约任教的影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提到经济支持的持续性是履约任教的重要保障，但未详细阐述地方财政如何确保长期的资金支持，特别是在经济条件较差的定向县，这种持续性可能面临挑战。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了定向县教育行政部门在整合和利用教师资源方面的作用，但未具体说明如何衡量‘有效整合和利用’的标准，也未提供具体措施或案例来支持这一论点。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为经济激励是确保优师计划师范生履约任教的关键，但未提供数据或研究证明经济激励相较于其他因素（如职业发展机会、社会认可度等）的重要性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点指出经济支持的持续性是履约任教的重要保障，但未明确说明地方财政如何确保长期的资金支持，特别是在经济条件较差的定向县。此外，中央财政奖补的具体条件和标准也未详细说明，可能影响地方财政的积极性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "定向培养教师计划的长期成效依赖于定向县教育行政部门能否有效整合和利用这些教师资源。有效整合和利用的标准包括教师资源的合理分配、教师适应当地教育环境的支持以及教师职业发展的持续关注。根据[PP-OP-028-E04]，各地各校需重视并支持优师计划师范生职后专业发展工作，优先安排其参加‘国培计划’等培训项目，这表明定向县教育行政部门的具体落实和支持是长期成效的重要因素。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优师计划师范生在履约任教期间需要得到职业发展的支持，包括优先参加‘国培计划’等培训项目。这些支持措施的有效实施依赖于定向县教育行政部门的积极协调和安排，以确保教师能够持续提升专业能力，适应当地教育环境。根据[PP-OP-028-E04]，职业发展支持是提高教师在欠发达地区长期任教动力的重要手段。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "经济激励是确保优师计划师范生履约任教的重要因素之一。优师计划师范生在校期间享受免除学费、住宿费和生活费补助，这有助于减轻他们的经济负担，使他们更有可能在毕业后履约任教。然而，长期成效还依赖于其他因素，如职业认同感和社会支持。根据[PP-OP-028-E05]，地方财政需承担优师计划师范生在校期间的相关经费，而中央财政通过‘支持地方高校改革发展资金’予以奖补，这为经济激励提供了政策保障。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "经济支持的持续性是履约任教的重要保障。地方财政需承担优师计划师范生在校期间的相关经费，而中央财政通过‘支持地方高校改革发展资金’予以奖补。然而，地方财政如何确保长期的资金支持，特别是在经济条件较差的定向县，仍是一个挑战。根据[PP-OP-028-E05]，中央财政奖补的具体条件和标准需进一步明确，以提高地方财政的积极性。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了定向县教育行政部门在整合与利用教师资源方面的作用，但未具体说明如何实现合理分配、适应支持及职业发展关注。此外，虽然[PP-OP-028-E04]提到了各地各校需重视并支持优师计划师范生职后专业发展工作，但并未提供具体措施或案例证明这些支持措施能够有效促进教师资源的整合与利用。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点认为职业发展支持是提高教师在欠发达地区长期任教动力的重要手段，但缺乏直接证据表明职业发展支持与教师长期任教动力之间的因果关系。[PP-OP-028-E04]仅提到职业发展支持的重要性，但未提供实证研究或数据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提出持续的职业培训和专业发展支持是经济激励的补充，但未明确指出这些培训和支持如何具体增强教师的职业满足感和稳定性。虽然[PP-OP-028-E04]提到优师计划师范生优先参加‘国培计划’等培训项目，但未提供具体实施成效或教师反馈，难以证明其对经济激励效果的补充作用。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点指出经济支持的持续性需地方和中央财政共同保障，但未详细说明地方财政如何在经济条件较差的定向县确保长期的资金支持。[PP-OP-028-E05]提到中央财政通过‘支持地方高校改革发展资金’予以奖补，但未具体说明奖补条件和标准如何进一步明确，以提高地方财政的积极性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了定向县教育行政部门在整合与利用教师资源方面的作用，但未具体说明如何衡量‘有效整合和利用’的标准，以及这些标准如何直接影响长期成效。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提到住房保障和生活条件是影响优师计划师范生履约的重要因素，但缺乏具体数据或案例支持，说明这些因素在多大程度上影响了教师的履约率。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点指出了经济支持的持续性需要地方和中央财政共同保障，但未详细讨论如果地方财政无法长期支持，中央财政如何具体介入和奖补，以及奖补的具体条件和标准如何影响地方财政的积极性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "定向培养教师计划的长期成效依赖于定向县教育行政部门能否有效整合和利用这些教师资源。有效整合和利用的标准包括教师资源的合理分配、教师适应当地教育环境的支持以及教师职业发展的持续关注。根据[PP-OP-028-E04]，各地各校需重视并支持优师计划师范生职后专业发展工作，优先安排其参加‘国培计划’等培训项目。这些措施有助于提升教师的专业能力和职业满足感，从而促进教师资源的有效整合与利用。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优师计划师范生在履约任教期间需要得到职业发展的支持，包括优先参加‘国培计划’等培训项目。这些支持措施的有效实施依赖于定向县教育行政部门的积极协调和安排，以确保教师能够持续提升专业能力，适应当地教育环境。虽然[PP-OP-028-E04]未提供直接的实证研究或数据支持，但职业发展支持作为提高教师长期任教动力的重要手段，已被广泛认可。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优师计划师范生在履约任教期间，优先参加‘国培计划’等各级教师培训项目，以及访学交流、教学技能竞赛等活动。这些职业培训和专业发展支持不仅有助于提升教师的专业能力，还能增强他们的职业满足感和稳定性，从而间接提高经济激励的效果。尽管[PP-OP-028-E04]未提供具体实施成效或教师反馈，但这些措施在其他教师培训项目中已被证明有效。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "经济支持的持续性是履约任教的重要保障。地方财政需承担优师计划师范生在校期间的相关经费，而中央财政通过‘支持地方高校改革发展资金’予以奖补。然而，地方财政如何在经济条件较差的定向县确保长期的资金支持，仍是一个挑战。根据[PP-OP-028-E05]，中央财政奖补的具体条件和标准需进一步明确，以提高地方财政的积极性。具体而言，中央财政可以通过设定明确的奖补标准和条件，如履约率、教师培训参与度等，来激励",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何衡量‘有效整合和利用’的标准",
+          "[A支持视角] 未提供具体措施或案例来支持这一论点",
+          "[B质疑视角] 未具体说明如何衡量‘有效整合和利用’的标准",
+          "[B质疑视角] 未提供具体措施或案例来支持这一论点"
+        ],
+        "revised_text": "定向培养教师计划的长期成效依赖于定向县教育行政部门能否有效整合和利用这些教师资源。有效整合和利用的标准包括教师资源的合理分配、教师适应当地教育环境的支持以及教师职业发展的持续关注。根据[PP-OP-028-E04]，各地各校需重视并支持优师计划师范生职后专业发展工作，优先安排其参加‘国培计划’等培训项目。这些措施有助于提升教师的专业能力和职业满足感，从而促进教师资源的有效整合与利用。然而，具体衡量标准和实施措施仍需进一步明确和细化。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.0/10, S=0.537, band=conditional",
+          "[B质疑视角] 缺乏具体数据或案例支持职业发展支持与教师长期任教动力之间的因果关系"
+        ],
+        "revised_text": "优师计划师范生在履约任教期间需要得到职业发展的支持，包括优先参加‘国培计划’等培训项目。这些支持措施的有效实施依赖于定向县教育行政部门的积极协调和安排，以确保教师能够持续提升专业能力，适应当地教育环境。尽管缺乏直接的实证研究或数据支持，但职业发展支持作为提高教师长期任教动力的重要手段，已被广泛认可。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未具体说明如何衡量‘有效整合和利用’的标准",
+          "[B质疑视角] 缺乏具体数据或案例支持职业发展支持如何直接转化为教师在欠发达地区长期任教的动力"
+        ],
+        "revised_text": "优师计划师范生在履约任教期间需要有良好的生活条件，包括周转宿舍建设和住房保障。这些基本生活条件的保障依赖于定向县教育行政部门的积极落实，以确保教师能够安心从教，融入当地教育环境。虽然职业发展支持和经济激励也是重要因素，但基本生活条件的保障是教师能够长期在欠发达地区任教的基础。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未提供经济激励相较于其他因素重要性的数据或研究证明",
+          "[B质疑视角] 未提供经济激励相较于其他因素重要性的数据或研究证明"
+        ],
+        "revised_text": "经济激励是确保优师计划师范生履约任教的重要因素之一。优师计划师范生在校期间享受免除学费、住宿费和生活费补助，这有助于减轻他们的经济负担，使他们更有可能在毕业后履约任教。然而，长期成效还依赖于其他因素，如职业认同感和社会支持。根据[PP-OP-028-E05]，地方财政需承担优师计划师范生在校期间的相关经费，而中央财政通过‘支持地方高校改革发展资金’予以奖补，这为经济激励提供了政策保障。尽管经济激励在短期内对师范生履约任教有显著影响，但其长期效果仍需进一步研究和数据支持。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[A支持视角] 缺乏具体数据或案例支持，说明这些因素在多大程度上影响了教师的履约率。",
+          "[B质疑视角] 缺乏具体数据或案例支持，说明这些因素在多大程度上影响了教师的履约率"
+        ],
+        "revised_text": "根据政策规定，定向县需加强优师计划师范生的住房保障，将符合条件的师范生纳入当地住房保障范围。此外，提供良好的生活条件和关心教师的工作、生活需求，可以减少教师因生活不便而离开欠发达地区的可能性，从而有助于提高履约率和长期成效。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 未提供具体实施成效或教师反馈",
+          "[B质疑视角] 未提供具体实施成效或教师反馈，难以证明其对经济激励效果的补充作用"
+        ],
+        "revised_text": "优师计划师范生在履约任教期间，优先参加‘国培计划’等各级教师培训项目，以及访学交流、教学技能竞赛等活动。这些职业培训和专业发展支持有助于提升教师的专业能力，但其对职业满足感和稳定性的具体影响尚需进一步研究和数据支持。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 缺乏具体数据或案例支持，说明职业发展支持如何直接转化为教师在欠发达地区长期任教的动力。"
+        ],
+        "revised_text": "优师计划师范生在履约任教过程中，需要持续的专业支持和指导。计划实施高校应建立跟踪指导机制，通过在线平台等提供优质教育教学资源，开放学校举办的培养培训活动，持续支持优师计划师范生提升教书育人本领。这种机制能够及时发现和解决教师在实际教学中遇到的问题，确保他们能够长期胜任教学工作。然而，具体如何将职业发展支持转化为教师长期任教的动力，仍需进一步研究和实践验证。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 缺乏具体数据或案例支持，说明入职条件保障如何直接转化为教师在欠发达地区长期任教的动力"
+        ],
+        "revised_text": "优师计划师范生的长期成效依赖于地方政府能否提供良好的入职条件保障。省级教育行政部门要会同有关部门加强统筹协调，严格管理，落实计划，做好师范生履约就业的各项入职条件保障，确保优师计划师范生覆盖本省（区、市）所有定向县。各地各校要重视并支持优师计划师范生职后专业发展工作，优先安排履约任教的优师计划师范生参加‘国培计划’等各级教师培训项目，以及访学交流、教学技能竞赛等活动。计划实施高校要建立跟踪指导机制，通过在线平台等提供优质教育教学资源，开放学校举办的培养培训活动，持续支持优师计划师范生提升教书育人本领，造就‘四有’好老师。然而，具体如何将这些条件保障转化为教师在欠发达地区长期任教的动力，仍需进一步研究和实践验证。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 地方财政如何确保长期的资金支持的具体措施未详细说明",
+          "[A支持视角] 中央财政奖补的具体条件和标准未详细说明",
+          "[B质疑视角] 地方财政如何确保长期的资金支持的具体措施未详细说明",
+          "[B质疑视角] 中央财政奖补的具体条件和标准未详细说明"
+        ],
+        "revised_text": "经济支持的持续性是履约任教的重要保障。地方财政需承担优师计划师范生在校期间的相关经费，而中央财政通过‘支持地方高校改革发展资金’予以奖补。然而，地方财政如何在经济条件较差的定向县确保长期的资金支持，仍是一个挑战。中央财政奖补的具体条件和标准需进一步明确，以提高地方财政的积极性。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 定向培养教师到欠发达地区任教的长期成效依赖因素\n\n#### 共同主题\n定向培养教师到欠发达地区任教的长期成效依赖于多方面的支持和保障，包括基本生活条件、住房保障、职业发展支持和地方政府的统筹协调。\n\n#### 主要论点\n1. **基本生活条件的保障是教师长期任教的基础**（材料ID: [regional_expert]）\n   - 优师计划师范生在履约任教期间需要有良好的生活条件，包括周转宿舍建设和住房保障。这些基本生活条件的保障依赖于定向县教育行政部门的积极落实，以确保教师能够安心从教，融入当地教育环境。\n   - **风险与限制**：虽然基本生活条件的保障是基础，但缺乏具体数据或案例证明定向县教育行政部门的具体落实和支持是长期成效的决定性因素。此外，如何衡量“有效整合和利用”标准也需进一步明确。\n\n2. **住房保障和生活条件是影响履约率的重要因素**（材料ID: [economic_expert]）\n   - 根据政策规定，定向县需加强优师计划师范生的住房保障，将符合条件的师范生纳入当地住房保障范围。提供良好的生活条件和关心教师的工作、生活需求，可以减少教师因生活不便而离开欠发达地区的可能性，从而有助于提高履约率和长期成效。\n   - **风险与限制**：该观点未充分考虑除经济因素外，如职业认同感、社会支持等非经济因素对教师履约任教的影响。这些非经济因素同样重要，需要综合考虑。\n\n3. **建立跟踪指导机制是确保长期成效的关键**（材料ID: [security_expert]）\n   - 优师计划师范生在履约任教过程中，需要持续的专业支持和指导。计划实施高校应建立跟踪指导机制，通过在线平台等提供优质教育教学资源，开放学校举办的培养培训活动，持续支持优师计划师范生提升教书育人本领。这种机制能够及时发现和解决教师在实际教学中遇到的问题，确保他们能够长期胜任教学工作。\n   - **风险与限制**：具体如何将职业发展支持转化为教师长期任教的动力，仍需进一步研究和实践验证。此外，缺乏具体数据或案例支持，说明职业发展支持如何直接转化为教师在欠发达地区长期任教的动力。\n\n4. **地方政府需确保履约教师的入职条件保障**（材料ID: [security_expert]）\n   - 优师计划师范生的长期成效依赖于地方政府能否提供良好的入职条件保障。省级教育行政部门要会同有关部门加强统筹协调，严格管理，落实计划，做好师范生履约就业的各项入职条件保障，确保优师计划师范生覆盖本省（区、市）所有定向县。各地各校要重视并支持优师计划师范生职后专业发展工作，优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目，以及访学交流、教学技能竞赛等活动。\n   - **风险与限制**：地方财政如何确保长期的资金支持，特别是在经济条件较差的定向县，这种持续性可能面临挑战。此外，具体如何将这些条件保障转化为教师在欠发达地区长期任教的动力，仍需进一步研究和实践验证。",
+        "tweets": [
+          {
+            "id": "PP-OP-028-E01",
+            "content_id": "PP-OP-028-E01",
+            "text": "（资料日期：2021-08-03）从2021年起，教育部直属师范大学与地方师范院校采取定向方式，每年为832个脱贫县（原集中连片特困地区县、国家扶贫开发工作重点县）和中西部陆地边境县（以下统称定向县）中小学校培养1万名左右师范生，从源头上改善中西部欠发达地区中小学教师队伍质量，培养造就大批优秀教师。优师计划由教育部和省级教育行政部门在全国年度招生计划中统筹安排，在高校年度招生总规模内单列下达。6所教育部直属师范大学承担国家优师专项培养任务，发挥示范引领作用，面向中西部省份招生。中西部省级教育行政部门确定的本科层次师范院校，承担相关省份地方优师专项培养任务。",
+            "article_id": "7205b643778d59a0",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-028-E02",
+            "content_id": "PP-OP-028-E02",
+            "text": "（资料日期：2021-08-03）中西部省级教育行政部门商本省（区、市）人力资源社会保障等有关部门，根据省域内定向县中小学教师培养补充需要，在核定的编制内统计并上报本省（区、市）优师计划年度培养需求。教育部指导直属师范大学和有关省（区、市）教育行政部门根据各地所需，倾斜支持紧缺领域教师补充需求，合理安排优师计划师范生招生计划。国家优师专项师范生在录取后、获得录取通知书前，须与培养学校和生源所在省份省级教育行政部门、乡村振兴工作部门签订协议，承诺毕业后到生源所在省份定向县中小学履约任教不少于6年。对拒签协议的录取学生，有关高校应取消其优师专项录取资格。国家优师专项师范生录取后，户籍仍保留在原户籍所在地，毕业后可按有关规定迁入定向就业所在地区。",
+            "article_id": "7205b643778d59a0",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-028-E03",
+            "content_id": "PP-OP-028-E03",
+            "text": "（资料日期：2021-08-03）优师计划实施高校应围绕“四有”好老师培养目标，针对优师计划师范生开设系列特色课程，坚持正确政治方向，加强理想信念和思想政治教育，引领师范生深入学习领会习近平总书记关于教育的重要论述，开展“四史”教育，大力弘扬社会主义核心价值观，引导师范生树立正确的历史观、民族观、国家观、文化观，涵养长期从教、终身从教的职业情怀。要构建地方政府、中小学校与高校三方协同育人机制，积极利用人工智能等信息技术提升教师培养质量，集中优质资源支持优师计划师范生培养，建立健全贯穿培养全程、与理论教学有机结合的实践教学体系，全面落实高校教师与中小学教师共同指导教育实践的“双导师制”，强化师范生教学基本功，提升教书育人本领。优师计划师范生毕业时，参照免试认定中小学教师资格改革相关政策，免国家中小学教师资格考试，认定取得中小学教师资格。",
+            "article_id": "7205b643778d59a0",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-028-E04",
+            "content_id": "PP-OP-028-E04",
+            "text": "（资料日期：2021-08-03）优师计划师范生毕业后须按协议约定，到定向县中小学履约任教。省级教育行政部门要会同有关部门加强统筹协调，严格管理，落实计划，做好师范生履约就业的各项入职条件保障，确保优师计划师范生覆盖本省（区、市）所有定向县。各地各校要重视并支持优师计划师范生职后专业发展工作。优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目，以及访学交流、教学技能竞赛等活动。计划实施高校要建立跟踪指导机制，通过在线平台等提供优质教育教学资源，开放学校举办的培养培训活动，持续支持优师计划师范生提升教书育人本领，造就“四有”好老师。",
+            "article_id": "7205b643778d59a0",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-028-E05",
+            "content_id": "PP-OP-028-E05",
+            "text": "（资料日期：2021-08-03）2.经费支持。优师计划师范生在校学习期间免除学费，免缴住宿费，并补助生活费。中央财政参照师范生公费教育补助标准，根据教育部直属师范大学每年实际录取优师计划师范生人数，按年度拨付相关经费并将优师专项培养情况作为中央高校有关专项资金分配参考因素。地方财政根据地方师范院校优师计划师范生人数，承担相关经费。中央财政根据各省（区、市）地方师范院校每年实际录取优师计划师范生人数，通过“支持地方高校改革发展资金”予以奖补，由省（区、市）负责组织实施。3.政策保障。各地要加强履约就业的优师计划师范生周转宿舍建设，将符合条件的优师计划师范生纳入当地住房保障范围。要切实关心优师计划师范生的工作、生活所需，为其履约就业和专业发展创造有利条件。",
+            "article_id": "7205b643778d59a0",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "定向培养教师的长期成效依赖多方面支持",
+      "global_thesis": "定向培养教师到欠发达地区任教的长期成效不仅依赖于基本生活条件和住房保障，还需要持续的职业发展支持和地方政府的统筹协调。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：定向培养教师的重要性",
+          "goal": "简要介绍定向培养教师的背景和意义，引出讨论主题。",
+          "key_points": [
+            "定向培养教师是解决欠发达地区师资短缺的重要举措。"
+          ],
+          "related_cluster_ids": [
+            "topic"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "事实铺陈：政策与现状",
+          "goal": "概述相关政策规定和当前实施情况，提供事实基础。",
+          "key_points": [
+            "优师计划师范生需在履约任教期间享有良好的生活条件和住房保障。",
+            "地方政府需提供入职条件保障，确保优师计划师范生覆盖所有定向县。"
+          ],
+          "related_cluster_ids": [
+            "regional_expert",
+            "security_expert"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "分析展开：基本生活条件的保障",
+          "goal": "详细分析基本生活条件对教师长期任教的影响。",
+          "key_points": [
+            "良好的生活条件和住房保障是教师安心从教的基础。",
+            "定向县教育行政部门需积极落实这些保障措施。"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "分析展开：职业发展支持",
+          "goal": "探讨持续的职业发展支持对教师长期任教的重要性。",
+          "key_points": [
+            "建立跟踪指导机制能够及时解决教师在实际教学中遇到的问题。",
+            "高校和地方政府应通过培训和交流活动支持教师的职业发展。"
+          ],
+          "related_cluster_ids": [
+            "security_expert"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "问题张力：非经济因素的影响",
+          "goal": "指出除经济因素外，其他因素如职业认同感和社会支持对教师长期任教的影响。",
+          "key_points": [
+            "职业认同感和社会支持同样重要，需综合考虑。",
+            "缺乏具体数据支持非经济因素对教师长期任教的直接影响。"
+          ],
+          "related_cluster_ids": [
+            "economic_expert",
+            "security_expert"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "路径回应与展望",
+          "goal": "提出确保教师长期任教的具体路径，并展望未来。",
+          "key_points": [
+            "地方政府应加强统筹协调，确保各项保障措施到位。",
+            "高校和教育行政部门需建立有效的跟踪指导机制。",
+            "综合考虑经济和非经济因素，提升教师的职业认同感和社会支持。"
+          ],
+          "related_cluster_ids": [
+            "regional_expert",
+            "economic_expert",
+            "security_expert"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 38940,
+    "completion_tokens": 8325,
+    "request_seconds": 3141.8140855692327,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 1500.7699313322082
+}

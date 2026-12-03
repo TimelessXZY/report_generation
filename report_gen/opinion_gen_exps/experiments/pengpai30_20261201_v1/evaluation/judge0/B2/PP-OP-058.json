@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-058",
+  "method": "B2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "95419797c56f6e2de0ea",
+  "permutation": [
+    3,
+    1,
+    0,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强超龄劳动者的职业培训和教育",
+          "reason": "直接回应了超龄劳动者权益保障的问题，特别是关于职业培训的缺口。"
+        },
+        "specificity": {
+          "quote": "政府应建立专门的职业培训和教育体系，提供针对性的培训课程",
+          "reason": "提出了具体的措施和责任主体，明确了培训的内容和目标。"
+        },
+        "reasoning": {
+          "quote": "尽管《规定》中提到用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，但这些培训主要集中在安全和卫生方面，缺乏对超龄劳动者职业技能和适应现代工作环境的培训。",
+          "reason": "指出了现有规定的不足，并提出了改进的理由，逻辑合理。"
+        },
+        "grounding": {
+          "quote": "PP-OP-058-E04",
+          "reason": "依据材料中的规定，支持了关于职业培训的讨论。"
+        },
+        "boundaries": {
+          "quote": "帮助超龄劳动者提升技能，更好地融入劳动力市场",
+          "reason": "提到了培训的目标，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "政府应建立专门的职业培训和教育体系，提供针对性的培训课程，帮助超龄劳动者提升技能，更好地融入劳动力市场，从而提高其就业竞争力和工作满意度。",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 2,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "借鉴历史经验确保政策顺利执行",
+          "reason": "讨论了政策执行的连续性，但与当前问题的直接关联性较弱。"
+        },
+        "specificity": {
+          "quote": "超龄劳动者继续参加职工基本养老保险和医疗保险的规定，可以借鉴过去在养老保险和医疗保险改革中的成功做法",
+          "reason": "提到了具体的政策领域，但未详细说明如何借鉴。"
+        },
+        "reasoning": {
+          "quote": "历史上，我国曾多次调整退休政策和劳动保障制度，如20世纪90年代的养老保险制度改革。这些改革过程中积累的经验和教训可以为当前超龄劳动者权益保障政策的实施提供参考。",
+          "reason": "提供了历史背景，但未充分说明如何具体应用于当前问题。"
+        },
+        "grounding": {
+          "quote": "PP-OP-058-E05",
+          "reason": "依据材料中的规定，但历史经验的引用未明确来源。"
+        },
+        "boundaries": {
+          "quote": "确保政策的连续性和稳定性",
+          "reason": "提到了政策的目标，但未讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "历史上，我国曾多次调整退休政策和劳动保障制度，如20世纪90年代的养老保险制度改革。这些改革过程中积累的经验和教训可以为当前超龄劳动者权益保障政策的实施提供参考。",
+          "reason": "表达清晰，但历史经验的引用略显模糊。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善超龄劳动者工伤保障制度",
+          "reason": "直接回应了超龄劳动者权益保障的问题，特别是工伤保障的缺口。"
+        },
+        "specificity": {
+          "quote": "国家应尽快出台详细的工伤保障办法，明确工伤认定、劳动能力鉴定和赔偿标准",
+          "reason": "提出了具体的措施和责任主体，明确了保障的内容和目标。"
+        },
+        "reasoning": {
+          "quote": "尽管用人单位被要求为超龄劳动者参加工伤保险并缴纳工伤保险费，但具体工伤保障办法尚未制定。这可能导致在实际操作中出现保障不到位的情况，影响超龄劳动者的权益。",
+          "reason": "指出了现有规定的不足，并提出了改进的理由，逻辑合理。"
+        },
+        "grounding": {
+          "quote": "PP-OP-058-E04",
+          "reason": "依据材料中的规定，支持了关于工伤保障的讨论。"
+        },
+        "boundaries": {
+          "quote": "确保超龄劳动者的合法权益得到有效保护",
+          "reason": "提到了保障的目标，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "国家应尽快出台详细的工伤保障办法，明确工伤认定、劳动能力鉴定和赔偿标准，确保超龄劳动者的合法权益得到有效保护。",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立多部门协同机制确保政策全面性",
+          "reason": "回应了超龄劳动者权益保障的问题，特别是政策执行的协同性。"
+        },
+        "specificity": {
+          "quote": "建立多部门协同机制，明确各部门职责，确保政策的全面性和有效性",
+          "reason": "提出了具体的措施和责任主体，明确了协同的内容和目标。"
+        },
+        "reasoning": {
+          "quote": "超龄劳动者权益保障涉及多个方面，包括劳动管理、社会保险、工伤保障等。这些政策的实施需要人力资源社会保障部、国家卫生健康委、应急管理部、国家税务总局、国家医保局等多个部门的协同配合。",
+          "reason": "指出了政策执行的复杂性，并提出了协同的理由，逻辑合理。"
+        },
+        "grounding": {
+          "quote": "PP-OP-058-E01, PP-OP-058-E02, PP-OP-058-E03, PP-OP-058-E04, PP-OP-058-E05, PP-OP-058-E06",
+          "reason": "依据材料中的规定，支持了关于多部门协同的讨论。"
+        },
+        "boundaries": {
+          "quote": "确保政策的全面性和有效性",
+          "reason": "提到了协同的目标，但未详细讨论可能的限制或挑战。"
+        },
+        "clarity": {
+          "quote": "建立多部门协同机制，明确各部门职责，确保政策的全面性和有效性，是补齐超龄劳动者权益保障制度缺口的关键。",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强超龄劳动者的职业培训和教育\",\n          \"reason\": \"直接回应了超龄劳动者权益保障的问题，特别是关于职业培训的缺口。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府应建立专门的职业培训和教育体系，提供针对性的培训课程\",\n          \"reason\": \"提出了具体的措施和责任主体，明确了培训的内容和目标。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"尽管《规定》中提到用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，但这些培训主要集中在安全和卫生方面，缺乏对超龄劳动者职业技能和适应现代工作环境的培训。\",\n          \"reason\": \"指出了现有规定的不足，并提出了改进的理由，逻辑合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-058-E04\",\n          \"reason\": \"依据材料中的规定，支持了关于职业培训的讨论。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"帮助超龄劳动者提升技能，更好地融入劳动力市场\",\n          \"reason\": \"提到了培训的目标，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府应建立专门的职业培训和教育体系，提供针对性的培训课程，帮助超龄劳动者提升技能，更好地融入劳动力市场，从而提高其就业竞争力和工作满意度。\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 2,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"借鉴历史经验确保政策顺利执行\",\n          \"reason\": \"讨论了政策执行的连续性，但与当前问题的直接关联性较弱。\"\n        },\n        \"specificity\": {\n          \"quote\": \"超龄劳动者继续参加职工基本养老保险和医疗保险的规定，可以借鉴过去在养老保险和医疗保险改革中的成功做法\",\n          \"reason\": \"提到了具体的政策领域，但未详细说明如何借鉴。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"历史上，我国曾多次调整退休政策和劳动保障制度，如20世纪90年代的养老保险制度改革。这些改革过程中积累的经验和教训可以为当前超龄劳动者权益保障政策的实施提供参考。\",\n          \"reason\": \"提供了历史背景，但未充分说明如何具体应用于当前问题。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-058-E05\",\n          \"reason\": \"依据材料中的规定，但历史经验的引用未明确来源。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保政策的连续性和稳定性\",\n          \"reason\": \"提到了政策的目标，但未讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"历史上，我国曾多次调整退休政策和劳动保障制度，如20世纪90年代的养老保险制度改革。这些改革过程中积累的经验和教训可以为当前超龄劳动者权益保障政策的实施提供参考。\",\n          \"reason\": \"表达清晰，但历史经验的引用略显模糊。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善超龄劳动者工伤保障制度\",\n          \"reason\": \"直接回应了超龄劳动者权益保障的问题，特别是工伤保障的缺口。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国家应尽快出台详细的工伤保障办法，明确工伤认定、劳动能力鉴定和赔偿标准\",\n          \"reason\": \"提出了具体的措施和责任主体，明确了保障的内容和目标。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"尽管用人单位被要求为超龄劳动者参加工伤保险并缴纳工伤保险费，但具体工伤保障办法尚未制定。这可能导致在实际操作中出现保障不到位的情况，影响超龄劳动者的权益。\",\n          \"reason\": \"指出了现有规定的不足，并提出了改进的理由，逻辑合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-058-E04\",\n          \"reason\": \"依据材料中的规定，支持了关于工伤保障的讨论。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保超龄劳动者的合法权益得到有效保护\",\n          \"reason\": \"提到了保障的目标，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"国家应尽快出台详细的工伤保障办法，明确工伤认定、劳动能力鉴定和赔偿标准，确保超龄劳动者的合法权益得到有效保护。\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立多部门协同机制确保政策全面性\",\n          \"reason\": \"回应了超龄劳动者权益保障的问题，特别是政策执行的协同性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立多部门协同机制，明确各部门职责，确保政策的全面性和有效性\",\n          \"reason\": \"提出了具体的措施和责任主体，明确了协同的内容和目标。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"超龄劳动者权益保障涉及多个方面，包括劳动管理、社会保险、工伤保障等。这些政策的实施需要人力资源社会保障部、国家卫生健康委、应急管理部、国家税务总局、国家医保局等多个部门的协同配合。\",\n          \"reason\": \"指出了政策执行的复杂性，并提出了协同的理由，逻辑合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"PP-OP-058-E01, PP-OP-058-E02, PP-OP-058-E03, PP-OP-058-E04, PP-OP-058-E05, PP-OP-058-E06\",\n          \"reason\": \"依据材料中的规定，支持了关于多部门协同的讨论。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保政策的全面性和有效性\",\n          \"reason\": \"提到了协同的目标，但未详细讨论可能的限制或挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立多部门协同机制，明确各部门职责，确保政策的全面性和有效性，是补齐超龄劳动者权益保障制度缺口的关键。\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3071,
+    "completion_tokens": 1656,
+    "request_seconds": 61.4684688616544,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

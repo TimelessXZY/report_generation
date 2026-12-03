@@ -1,0 +1,17 @@
+{
+  "id": "PP-OP-039",
+  "method": "B2",
+  "split": "test",
+  "status": "failed",
+  "opinions": [],
+  "error": "RuntimeError: Call failed after 3 attempts; trace=a47a2ef860ceff3751db8b96758d8044d5c11438e051273fb9eeb0a2e649f3d3",
+  "elapsed_seconds": 5.001781060360372,
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "request_seconds": 0,
+    "transport_retries": 3,
+    "length_finishes": 0
+  }
+}

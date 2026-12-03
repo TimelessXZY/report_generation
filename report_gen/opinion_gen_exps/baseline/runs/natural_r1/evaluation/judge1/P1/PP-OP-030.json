@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-030",
+  "method": "P1",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "0c668f90c9367a06a978",
+  "permutation": [
+    2,
+    0,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "防范区居民活动范围受限",
+          "reason": "观点直接回应了题目中关于分区管理和居民行动的关系，特别是防范区的具体限制。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确指出了防范区居民的活动限制（减少流动、避免聚集、街镇内活动），具体内容清晰。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了防范区限制的原因（近14天无阳性但需保持警惕），但未深入说明“为什么”需要这种平衡。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E04准确，未引入额外事实或错误推断。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "未提及限制的具体条件或例外情况（如紧急情况下的豁免），仅笼统提到“保持警惕”。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表述简洁，逻辑清晰，读者能快速理解防范区的活动限制。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "防范区人员需减少流动，避免聚集，原则上在所在街镇范围内适当活动",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "三区划分旨在精准防控疫情",
+          "reason": "观点直接抓住了题目核心，解释了分区管理的目的和背景。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张明确，但未具体说明“精准防控”如何体现在三区差异上（如封控区、管控区的具体措施差异）。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了官方通报，解释了“为什么”要分区，但未展开说明分区如何实现“精准”。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E01准确，未引入额外事实。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "未讨论分区可能面临的挑战或权衡（如资源分配、居民配合度），但未绝对化断言。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表述清晰，逻辑连贯，但可更简洁。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "上海实行封控区、管控区、防范区的三区管理，是为了结合实际情况，实施分区分类差异化防控",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "封控区居民需严格遵守封闭管理规定",
+          "reason": "观点直接回应了题目中分区管理和居民行动的关系，聚焦封控区的严格性。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体说明了封控区的管理措施（7天封闭管理+7天居家健康监测，足不出户），内容明确。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了封控区严格管理的目的（彻底阻断病毒传播），但未深入说明“为什么”需要这种严格性。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E02准确，未引入额外事实。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "未提及封控区管理的例外情况（如就医豁免）或居民可能面临的困难。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表述清晰，逻辑连贯，但可更简洁。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "封控区居民需要在7天内完全不出户，接受服务上门的措施",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建议居民严格遵守三区防疫规定",
+          "reason": "观点直接回应了题目中分区管理和居民行动的关系，提出了具体建议。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张明确，但未具体说明“如何”遵守（如遵守哪些具体规定）。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由通过防范区调整的后果（调整为封控区）解释了遵守规定的重要性，逻辑完整。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据材料E04准确，未引入额外事实。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "未讨论居民遵守规定的具体困难或例外情况，但未绝对化断言。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表述清晰，逻辑连贯，但可更简洁。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "如果防范区内出现阳性感染者，整个区域将调整为封控区",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"防范区居民活动范围受限\",\n          \"reason\": \"观点直接回应了题目中关于分区管理和居民行动的关系，特别是防范区的具体限制。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出了防范区居民的活动限制（减少流动、避免聚集、街镇内活动），具体内容清晰。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了防范区限制的原因（近14天无阳性但需保持警惕），但未深入说明“为什么”需要这种平衡。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E04准确，未引入额外事实或错误推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"未提及限制的具体条件或例外情况（如紧急情况下的豁免），仅笼统提到“保持警惕”。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表述简洁，逻辑清晰，读者能快速理解防范区的活动限制。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"防范区人员需减少流动，避免聚集，原则上在所在街镇范围内适当活动\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"三区划分旨在精准防控疫情\",\n          \"reason\": \"观点直接抓住了题目核心，解释了分区管理的目的和背景。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张明确，但未具体说明“精准防控”如何体现在三区差异上（如封控区、管控区的具体措施差异）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了官方通报，解释了“为什么”要分区，但未展开说明分区如何实现“精准”。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E01准确，未引入额外事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"未讨论分区可能面临的挑战或权衡（如资源分配、居民配合度），但未绝对化断言。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表述清晰，逻辑连贯，但可更简洁。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"上海实行封控区、管控区、防范区的三区管理，是为了结合实际情况，实施分区分类差异化防控\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"封控区居民需严格遵守封闭管理规定\",\n          \"reason\": \"观点直接回应了题目中分区管理和居民行动的关系，聚焦封控区的严格性。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"具体说明了封控区的管理措施（7天封闭管理+7天居家健康监测，足不出户），内容明确。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了封控区严格管理的目的（彻底阻断病毒传播），但未深入说明“为什么”需要这种严格性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E02准确，未引入额外事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"未提及封控区管理的例外情况（如就医豁免）或居民可能面临的困难。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表述清晰，逻辑连贯，但可更简洁。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"封控区居民需要在7天内完全不出户，接受服务上门的措施\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建议居民严格遵守三区防疫规定\",\n          \"reason\": \"观点直接回应了题目中分区管理和居民行动的关系，提出了具体建议。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张明确，但未具体说明“如何”遵守（如遵守哪些具体规定）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由通过防范区调整的后果（调整为封控区）解释了遵守规定的重要性，逻辑完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据材料E04准确，未引入额外事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"未讨论居民遵守规定的具体困难或例外情况，但未绝对化断言。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表述清晰，逻辑连贯，但可更简洁。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"如果防范区内出现阳性感染者，整个区域将调整为封控区\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2856,
+    "completion_tokens": 1530,
+    "request_seconds": 36.63601629342884,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

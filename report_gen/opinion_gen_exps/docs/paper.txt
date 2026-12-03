@@ -1,0 +1,1966 @@
+             ArgGenBench: Benchmarking the Complex Controlled Argument
+                   Generation Capability of Large Language Models
+
+                  Bojun Jin1,2 * , Jianzhu Bao3 * , Yang Sun1 , Yice Zhang1 , Ruifeng Xu1,2†
+                             1
+                               Harbin Institute of Technology, Shenzhen, China
+                              2
+                                Shenzhen Loop Area Institute, Shenzhen, China
+                                3
+                                  Nanyang Technological University, Singapore
+              bojunjinmail@gmail.com jianzhubao@gmail.com xuruifeng@hit.edu.cn
+
+
+                              Abstract                                  Basic Elements                         Control Signals
+                                                                        Topic: The US should adopt               Key Points: reducing gun viole-
+            Argument generation is a fundamental NLP                    stricter gun control legislation.        nce and saving lives
+
+            task that aims to automatically produce persua-             Stance: support                         Strategy: concession and rebuttal
+            sive arguments. Effective human argumenta-                  Input Argument                          Audience: gun advocates
+            tion is inherently complex and multifaceted,                Length: 150-200 words                   Style: passionate
+            integrating argumentative strategies, appropri-
+            ate styles, and adaptation to target audiences,             Data Sample
+            etc. However, existing studies focus on lim-                 Instruction:
+            ited control signals such as topic, stance, or               Could you help me craft a passionate argument of 150-200 words
+                                                                         supporting the US should adopt stricter gun control legislation for
+            key aspects, failing to capture this complex-                gun advocates? You can use a concession and rebuttal strategy, with
+            ity. As LLMs advance, the lack of bench-                     an emphasis on reducing gun violence and saving lives.
+            marks evaluating multifaceted argumentative
+                                                                         Reference Argument:
+            control becomes a critical bottleneck. To ad-                We're literally watching our communities bleed out while we debate
+            dress this, we introduce ArgGenBench, a novel                constitutional interpretations! Every day, families are shattered by
+                                                                         preventable gun violence ...
+            benchmark containing complex instructions
+            that integrate multi-dimensional control, includ-
+            ing topic, stance, length, style, strategy, au-        Figure 1: The illustration of a data sample in our pro-
+            dience, and key points. Extensive evaluation           posed benchmark. Elements within solid-line boxes are
+            across 15 LLMs reveals significant limitations:        mandatory, while those within dashed-line boxes are
+            even the best-performing model achieves only           optional. For this specific instruction, it integrates all
+            42.7% win rate against human-verified refer-           basic elements and control signals except the “input ar-
+            ences. These results highlight the challenge of        gument” element.
+            controlled argument generation and establish
+            ArgGenBench as a rigorous testbed for devel-
+            oping more capable systems.                            evidence, employ argumentative strategies, and
+                                                                   adopt appropriate styles to influence the audience.
+    1       Introduction                                           As LLMs advance, their ability to generate high-
+    Argumentation is a cornerstone of human commu-                 quality arguments has drawn significant attention
+    nication, reasoning, and collaboration (Lawrence               (Lin et al., 2023; Mouchel et al., 2025).
+    and Reed, 2019; Stab and Gurevych, 2017; Bao                      However, the prevailing paradigm typically gen-
+    et al., 2025). In NLP, a central task to exam-                 erates arguments only based on a few argumenta-
+    ine this capability is argument generation, which              tive elements: topic (Gretz et al., 2020; Alshomary
+    seeks to automatically synthesize persuasive argu-             et al., 2022), stance (Hua and Wang, 2018; Hua
+    ments (Khatib et al., 2021; Wang et al., 2023; Hu              et al., 2019), or key content aspects (Schiller et al.,
+    et al., 2025). Robust argument generation systems              2021; Saha and Srihari, 2023). While these ele-
+    could enable diverse applications such as writing              ments define the basic semantic foundation of ar-
+    assistants (Zhang et al., 2023), educational tools             guments, they alone cannot capture the complexity
+    (Green, 2017), and debate systems (Slonim et al.,              inherent in human argumentation. Instead, persua-
+    2021). An effective argument generation system                 sive arguments are crafted by further incorporating
+    requires the ability not only to produce coherent              specific argumentative strategies (e.g., appeal to
+    topic-relevant arguments but also to reason, present           authority, appeal to emotion), adopting a suitable
+        *     Equal Contribution.                                  style (e.g., polite, passionate), and adapting to a
+        †
+              Corresponding author.                                target audience. For example (see Figure 1), to ef-
+                                                                30630
+Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 30630–30662
+                                 July 2-7, 2026 ©2026 Association for Computational Linguistics
+fectively persuade gun advocates to support a gun       thesized into a natural language instruction by an
+ban requires more than just stating one’s views—it      advanced LLM, which is then manually validated
+calls for presenting in a more persuasive manner: a     and selected to ensure clarity and feasibility. An ex-
+passionate style can help make the argument more        ample of a constructed instruction is illustrated in
+engaging and relatable, a “concession and rebuttal”     Figure 1. In the second phase, for each instruction,
+strategy can acknowledge opposing views while           we aim to provide a human-verified high-quality
+systematically refuting them to enhance logical         argument as a reference for evaluated LLMs to
+strength and foster trust, emphasizing key points       compare with and determine the win/tie/lose. Each
+like “reducing gun violence and saving lives” clari-    instruction, augmented with external knowledge,
+fies the moral focus and reinforces the persuasive-     is given to a set of advanced LLMs (e.g., GPT-4.1,
+ness, and targeting a specific audience helps shape     Claude-Sonnet-4) to generate multiple candidate
+the argument in a way that feels more convincing to     arguments. A rigorous human-in-the-loop process
+them. These nuanced multi-dimensional controls          follows, where annotators evaluate each candidate,
+jointly influence the argument’s persuasive power       select the one with the best instruction adherence
+but remain unaddressed in existing work. As LLMs        and highest argument quality, and perform man-
+demonstrate increasingly strong capabilities, the       ual revisions if needed to produce a high-quality
+lack of argument generation benchmarks that can         reference argument.
+measure and drive progress in these nuanced di-            Following this methodology, we construct a
+mensions of control becomes a critical bottleneck.      benchmark of 803 instances, where each instance
+   To address this issue, we introduce ArgGen-          consists of an argument generation instruction and
+Bench, a novel benchmark designed to as-                a high-quality reference argument.1 We use this
+sess LLMs’ ability to follow complex, multi-            benchmark to comprehensively evaluate diverse
+dimensional argument generation instructions and        LLMs, covering 15 widely used open-source and
+generate high-quality arguments. Unlike existing        closed-source models, under three typical settings:
+benchmarks that narrowly focus on a few argumen-        zero-shot, supervised fine-tuning (SFT), and direct
+tative elements, ArgGenBench features instructions      preference optimization (DPO). Our evaluation re-
+that simultaneously integrate multiple argumen-         lies on both LLM-as-a-judge and human assess-
+tative dimensions: basic elements (topic, stance,       ment. The results indicate that existing LLMs still
+input argument, length) combined with advanced          exhibit notable limitations in complex controlled
+controls including style, strategy, target audience,    argument generation. We also observe that thinking
+and key point. While basic elements define the          models generally outperform non-thinking models
+core semantic and contextual foundations of the ar-     in the zero-shot setting and both SFT and DPO
+gument, advanced argumentative control signals          can significantly enhance LLMs’ performance on
+specify how the argument is presented and tai-          controlled argument generation.
+lored to achieve effective persuasion. Here we
+introduce “input argument” as an optional basic         2       Related Work
+element, mainly for counter-argument generation
+tasks where the model must oppose a given argu-         The goal of argument generation is to automatically
+ment and for tasks where the model is required to       produce persuasive text supporting a specific stand-
+support an existing argument.                           point. Early approaches often relied on existing
+   The construction of ArgGenBench involves a           argument knowledge to construct new arguments
+two-phase process: instruction creation and ref-        (Bilu and Slonim, 2016; Baff et al., 2019). With
+erence argument curation. In the first phase, we        the rise of neural networks, the field has shifted
+systematically generate a diverse set of complex        towards end-to-end generation (Khatib et al., 2021;
+instructions. The construction process of each in-      Schiller et al., 2021; Bao et al., 2022; Wang et al.,
+struction begins with a set of basic elements: a        2023), where arguments are typically generated
+topic, a target stance, an input argument (optional),   based on control signals such as topic, stance, key
+and a length requirement. We then enrich this set of    aspect, etc.
+basic elements by sampling and combining control          Topic serves as the foundational control signal
+signals from four key dimensions: argumentative         for nearly all argument generation tasks. For in-
+style, argumentative strategy, target audience, and         1
+                                                            The data and codes are available at https://github.
+key point. These structured components are syn-         com/bj-jin/ArgGenBench.
+
+                                                   30631
+stance, (Gretz et al., 2020) explored generating         ble, and complex instruction with a human-verified
+claims for a given topic using GPT-2. Beyond             reference argument. It consists of two main phases:
+topic, many researches concentrated on generat-          (1) Instruction Creation, where we generate and
+ing arguments based on a given stance, often in          validate the argument generation instructions, and
+the context of counter-argument generation (Hidey        (2) Reference Argument Curation, where we pro-
+and McKeown, 2019). Early work in this area              duce the high-quality reference arguments. The
+employed sequence-to-sequence models with re-            overview of the framework is shown in Figure 2.
+trieved evidence (Hua and Wang, 2018; Hua et al.,
+2019). More recently, the field has seen a shift to-     3.1      Instruction Creation
+wards leveraging LLMs, with studies investigating        This phase aims to generate diverse argument gener-
+agent-based approaches (Hu et al., 2024) and the         ation instructions that incorporate multiple control
+application of techniques like instruction-tuning        dimensions simultaneously through three steps: es-
+(Stahl et al., 2025) and chain-of-thought prompting      tablishing basic elements, sampling argumentative
+(Lin et al., 2023). In this line of work, the initial    control signals, and synthesizing natural language
+argument to be refuted also acted as a crucial input.    instructions.
+Some approaches leveraged this by identifying its
+                                                         Establishing Basic Elements. Each instruction
+weak premises to formulate a more effective rebut-
+                                                         begins with a set of basic elements that define the
+tal (Alshomary et al., 2021b) or generating stylized
+                                                         core semantic and argumentative context:
+evidence-based counter-arguments to enhance per-
+suasiveness (Verma et al., 2025).                         • Topic: Drawing on the experience of prior stud-
+   To exert more fine-grained semantic control over         ies (Durmus et al., 2019; Jo et al., 2021), we
+arguments, some studies introduced content-related          curate diverse controversial topics from Kialo2 ,
+signals. For example, (Schiller et al., 2021) used ar-      a debate platform that hosts discussions across
+gument aspects to guide generation, while (Khatib           numerous domains such as politics, economics,
+et al., 2021) utilized relational triples from knowl-       society, etc. A representative topic is “The US
+edge graphs. In a similar vein, (Saha and Srihari,          should adopt stricter gun control legislation.”
+2023) employed factual spans to anchor the gener-           Topics are manually screened to ensure quality,
+ated argument to specific pieces of evidence. Fi-           diversity and the potential to generate meaning-
+nally, some studies have explored generating ar-            ful and multi-perspective debate.
+guments adhering to other objectives, such as tai-        • Input Argument (Optional): In some cases,
+loring arguments to a target audience (Alshomary            we include a given argument as context. This
+et al., 2021a, 2022; Heinisch et al., 2024; Baff            applies to counter-argument generation tasks
+et al., 2024) or aiming to reduce logical fallacies         where the model must refute a given argument,
+(Mouchel et al., 2025).                                     and to tasks where the model needs to provide
+   While prior studies greatly advance controlled           supporting arguments for an existing argument.
+argument generation, they often isolate control sig-        To construct these Input Arguments, we adopt
+nals and address only narrow dimensions. Research           a two-round process: in the first round, we con-
+on generating arguments that must jointly satisfy           struct all instances whose instructions do not
+complex constraints (e.g., style, strategy, content         require an “input argument”; then in the second
+specifications) remains limited, leaving existing           round, we construct instances whose instruc-
+benchmarks inadequate for evaluating LLMs’ capa-            tions need an “input argument”, and the refer-
+bility to follow complex, multi-faceted instructions.       ence arguments of the instances generated in
+To address this gap, we introduce a benchmark with          the first-round can naturally serve as the high-
+systematically combined argumentative control sig-          quality “input argument” for the instructions that
+nals, enabling more comprehensive evaluation of             needs an “input argument” in the second round
+LLMs for controlled argument generation.                    under the same topic.
+                                                          • Stance: We define the stance of the generated
+3   Construction of ArgGenBench                             argument as either “support” or “attack”. When
+                                                            no “input argument” is provided, the stance tar-
+The construction of ArgGenBench follows a care-
+                                                            gets the “topic”. When an “input argument” is
+fully designed multi-stage process to ensure its
+high quality. Each instance contains a clear, feasi-        2
+                                                                https://www.kialo.com
+
+                                                    30632
+      Establishing              Sampling Argumentative             Synthesizing Natural Language                  Candidate Argument
+                                                                                                                                                  Human Annotation
+     Basic Elements                Control Signals                          Instructions                              Generation
+
+
+                                     Style: polite, informal          Instruction:                                   As fellow Americans who
+                                                                      Construct a polite and informal argument        value both constitutional      As fellow Americans who
+                                     Audience: gun advocates                                                                                          value both constitutional
+                                                                      of 150-200 words that supports the topic.      rights and safety, we must
+                                     Strategy: causal reasoning       Address gun advocates directly through                 recognize ...           rights and safety, we must
+                                                                      causal reasoning and by demonstrating                                                  recognize ...
+   Topic: The US should              Key Points: constitutional
+
+
+
+
+                                                 …
+   adopt stricter gun control                                         constitutional rights are not absolute.
+                                     rights are not absolute
+   legislation.
+
+
+
+
+                                                                                     …
+
+
+
+
+                                                                                                                                  …
+
+
+
+
+                                                                                                                                                                  …
+                                                  …
+   Stance: support
+   Length: 150-200 words                                              Instruction:
+                                     Style: passionate                                                               Every day, families across
+                                                                      Could you please write a passionate
+   Input Argument (Optional)                                                                                         America are shattered by        Gun violence is not only a
+                                     Strategy: appeal to emotion      argument that supports the topic and
+                                                                                                                      preventable tragedies ...        human tragedy, it is a
+                                                                      spans 150-200 words, using appeal to
+                                     Key Points: the distinction                                                                                        financial burden ...
+                                                                      emotion as your strategy and focusing on
+                                     between personal rights
+                                                                      the distinction between personal rights
+                                     and public safety
+                                                                      and public safety?
+
+
+
+                                   Phase 1: Instruction Creation                                                  Phase 2: Reference Argument Curation
+
+
+                                  Figure 2: The framework of our method to construct ArgGenBench.
+
+
+   given, it targets that “input argument”.                                                          pathy). (3) Ethos — Establishing the speaker’s
+ • Length: We set two target length ranges for                                                       credibility and authority to enhance the persua-
+   the generated arguments: 150-200 words and                                                        sive power of the argument through perceived
+   250-300 words, representing two common ar-                                                        expertise and reliability (e.g., Demonstrating
+   gumentative contexts: concise arguments for                                                       Expertise, Appeal to Authority, Concession and
+   social media posts or brief statements, and de-                                                   Rebuttal). Only several representative strategies
+   tailed arguments for essays or formal debates.                                                    are listed here. The full strategies and their defi-
+                                                                                                     nitions are presented in Appendix B.1.
+   We randomly sample one value for each basic                                                       These strategies are not mutually exclusive and
+element to form a basic element set, serving as the                                                  often overlap. For example, Appeal to Logic
+argumentative context for instruction construction.                                                  broadly includes more logical approaches like
+An example of the basic element set is shown in                                                      Causal Reasoning. Such overlap mirrors the
+the “Establishing Basic Elements” part of Figure 2.                                                  complexity of real-world argumentation, where
+                                                                                                     multiple rhetorical approaches are commonly
+Sampling Argumentative Control Signals. For
+                                                                                                     combined. We maintain this granular classifica-
+each finalized basic element set, we further sam-
+                                                                                                     tion to better reflect real-world argumentation.
+ple control signals from four categories to achieve
+more nuanced, diverse controls, and to enable tai-                                              • Target Audience: For each basic element set,
+lored argument generation for effective persuasion:                                               we use GPT-4.1 to generate five topic-relevant
+                                                                                                  candidate target audiences reflecting several re-
+ • Argumentative Style: It includes three sub-                                                    alistic argumentation scenarios where the argu-
+   dimensions shaping the tone and presentation                                                   ment might be presented (see prompt in Table
+   style of an argument (defined in Appendix B.1):                                                22). Take the gun control topic for example, one
+   (1) Formality — Formal (academic, profes-                                                      audience could be “gun advocates”.
+   sional) vs. Informal (conversational, casual); (2)
+                                                                                                • Key Point: Similar to audience generation, for
+   Emotional Intensity — Passionate vs. Calm;
+                                                                                                  each basic element set, we use GPT-4.1 to gen-
+   (3) Politeness — Polite vs. Aggressive.
+                                                                                                  erate eight topic- and stance-relevant candidate
+ • Argumentative Strategy: Drawing from classi-                                                   key content points that can be addressed in the
+   cal rhetorical theory (Walton et al., 2008; Dim-                                               generated argument (prompt is in Table 23). For
+   itrov et al., 2024), this dimension comprises                                                  instance, for an argument supporting gun con-
+   three categories: (1) Logos — Appealing to the                                                 trol, one key point could be “the distinction be-
+   audience’s rational thinking by logical reason-                                                tween personal rights and public safety.”
+   ing and evidence-based persuasion (e.g., Appeal
+   to Logic, Presenting Evidence, Causal Reason-                                                  We sample 0-2 Argumentative Styles (we en-
+   ing). (2) Pathos — Targeting the audience’s                                                 force at most one choice per style sub-dimension to
+   emotions, values, and feelings to create persua-                                            avoid conflicts), 0-3 Argumentative Strategies, 0-
+   sive impact through emotional connection (e.g.,                                             3 Key Points, and 0-1 Target Audience, and then
+   Appeal to Emotion, Storytelling, Appeal to Sym-                                             combine all sampled control signals to construct a
+                                                                                    30633
+control signal set, ensuring each set contains 0-9                  To improve factual accuracy and depth, we aug-
+constraints to balance diversity and manageable                  ment the argument generation with external knowl-
+complexity.3 The sampled control signal set, com-                edge from two sources: (1) structured arguments
+bined with the basic element set, together defines               from the corresponding topic threads on Kialo
+the requirements for creating a specific instruction             to provide contextually relevant claims, evidence,
+that explicitly integrates all basic elements and con-           and counterarguments, and (2) topic-specific in-
+trol signals to generate the target argument. For                formation retrieved from the internet to provide
+each basic element set, we sample four control sig-              current and comprehensive knowledge beyond the
+nal sets to create four distinct instructions covering           pre-existing debate platforms.
+different realistic requirements. Two examples of                   Each advanced LLM receives the instruction, re-
+control signal sets are shown in the “Sampling Ar-               trieved knowledge, and a carefully designed prompt
+gumentative Control Signals” part of Figure 2.                   (Table 21) that emphasizes adherence to control
+                                                                 signals, integration of external evidence, and assur-
+Synthesizing Natural Language Instructions.
+                                                                 ance of argument quality to generate a high-quality
+Each sampled control signal set along with the
+                                                                 argument. This process yields three candidate ar-
+basic element set is provided to GPT-4.1 with
+                                                                 guments per instruction, providing annotators with
+a prompt template (Table 24) to produce a fea-
+                                                                 multiple options to choose the best-performing one
+sible instruction emphasizing clarity (unambigu-
+                                                                 as the reference argument in the subsequent evalua-
+ous), specificity (control signals are explicitly inte-
+                                                                 tion step. Details are provided in Appendix B.3.
+grated), and natural phrasing (fluently expressed).
+Implementation details are in Appendix B.2. Two                  Human Annotation. Our human annotation in-
+examples of synthesized instructions are shown in                volves two graduate students with expertise in
+Table 19 and Table 20. Finally, all synthesized                  computational argumentation. For each instruc-
+instructions undergo manual validation by two an-                tion, they assess all three candidate arguments us-
+notators, and the instructions that fail to meet the             ing comprehensive rubrics: (1) instruction adher-
+above requirements (i.e., clarity, specificity, feasi-           ence—how well control signals are followed, and
+bility, natural phrasing) are discarded. The annota-             (2) argument quality—logical coherence, persua-
+tion results are presented in the “Quality” part of              siveness, and clarity. Each dimension is scored in
+Section 4. For each basic element set, we construct              binary (0/1) to avoid the greater subjectivity of fine-
+four instructions with different controls using the              grained multi-level scoring. Then we select the
+four control signal sets sampled in the "Sampling                best-performing candidate on both dimensions as
+Argumentative Control Signals" step, respectively.               the final reference argument. If none fully meet our
+                                                                 standards, the relatively better candidate is selected
+3.2 Reference Argument Curation                                  and manually revised to fully follow the instruction
+In this phase, to provide a reliable strong baseline             and improve its quality. The annotation results are
+for evaluated LLMs to compare with, we create a                  shown in Section 4.
+high-quality reference argument for each validated                  To validate annotation quality and consistency,
+instruction through a human-in-the-loop synthetic                50 randomly sampled instances annotated by A are
+data generation (Guo and Chen, 2024; Bao et al.,                 checked by B, and another 50 samples annotated by
+2023; Havrilla et al., 2024) process combining mul-              B are checked by A, yielding pass rates of 94% and
+tiple advanced LLMs with expert human oversight,                 96%, indicating annotation consistency and pro-
+ensuring the reference argument faithfully follows               viding quality assurance for reference arguments.
+the control signals while maintaining coherence,                 More details are presented in Appendix B.4.
+persuasiveness, and quality.
+                                                                 4   Data Statistics
+Candidate Argument Generation. For each in-
+struction, we use three leading LLMs (Claude-                    ArgGenBench contains 803 instances across 82 top-
+Sonnet-4, GPT-4.1, and Gemini-2.5-Pro) to gen-                   ics, each comprising a complex instruction and a
+erate three candidate arguments, ensuring diversity              human-verified reference argument. Instructions
+and mitigating model-specific biases.                            average 48.6 words, while reference arguments av-
+    3
+                                                                 erage 235.2 words. Notably, 88.4% of instruc-
+      Extensive research and large-scale annotation reveal no
+conflicts beyond those between the calm and aggressive styles;   tions integrate multiple control signals, reflect-
+therefore, we exclude cases in which both appear together.       ing the benchmark’s emphasis on complex multi-
+                                                            30634
+                 100 94.3%                   Gemini­2.5­Pro                                            140                     Average: 4.20
+Percentage (%)
+                                    88.5%                           GPT­4.1                            120          116 112
+
+
+
+
+                                                                                        Sample Count
+                  90                                  12.8% 26.9%                                                      103
+                                                                                                       100                  89 83
+                  80                                                                                          77 76
+                              72.6%                                                                     80 62
+                  70                                   60.3%                                            60                         58
+                  60                                                                                    40                              27
+                    Instruction IF Quality   Claude­Sonnet­4                                            20
+                                                                                                           0 1 2 3 4 5 6 7 8 9
+Figure 3: (Left): Instruction retention rate (Instruction)                                                    Number of Control Signals
+and the percentage of candidate arguments rated 1 by
+human evaluators on both Instruction Following (IF)                              Figure 4: Instruction distribution across different num-
+and Quality dimensions. (Right): Proportion of three                             bers of integrated control signals.
+employed LLMs whose generated candidate arguments
+are selected as the final reference arguments.
+                                                                                 5     Experiment
+                                                                                 5.1    Evaluated Models
+dimensional control. The scale of 803 instances
+                                                                                 We benchmark LLMs’ capability of controlled ar-
+is comparable to benchmarks in other text genera-
+                                                                                 gument generation using the prompt in Table 27 on
+tion tasks (Sabour et al., 2024; Sakurai and Miyao,
+                                                                                 three settings: Zero-Shot (Z-S), SFT, and DPO.
+2024), supporting effective evaluation of LLMs on
+controlled argument generation.                                                  Zero-Shot For open-source models, we employ
+                                                                                 the most commonly used models, including Qwen3
+Quality Figure 3 shows that 94.3% of the in-                                     series (Yang et al., 2025), the Llama series (Dubey
+structions are retained after manual screening. No-                              et al., 2024), and the Gemma-3 series (Kamath
+tably, 60.3% of reference arguments come from                                    et al., 2025). For closed-source models, we choose
+Claude-Sonnet-4, highlighting its stronger perfor-                               the GPT series, the Gemini series, and the Claude
+mance. 88.5% and 72.6% of candidate arguments                                    series. See Table 1 for detailed models.
+are scored 1 by human annotators on instruction                                  SFT We use the Qwen3-8B-Base and the Llama
+following and argument quality, respectively. 41%                                series (see Table 1). To construct SFT data, we
+of reference arguments undergo manual revision,                                  use 379 topics different from those in the bench-
+ensuring rigorous adherence to instructions and                                  mark and follow the same pipeline as our method-
+high argument quality.                                                           ology, except we skip manual instruction filtering
+                                                                                 and directly employ the best-performing Claude-
+Complexity As shown in Figure 4, the instruc-                                    Sonnet-4 (Figure 3) to generate an argument for
+tions in ArgGenBench maintain a relatively bal-                                  each instruction, and then apply length filtering to
+anced distribution across different difficulty levels                            obtain the final SFT data, yielding 2525 samples.
+(easy: 0–3 control signals, medium: 4–6 control                                  DPO We employ the same models as used in SFT
+signals, hard: 7–9 control signals), supporting a                                for fair comparison. Similar to SFT, we employ an-
+comprehensive evaluation of LLMs across differ-                                  other 100 different topics to create 800 instructions.
+ent difficulty levels. On average, each instruction                              Then we sample two candidate arguments for each
+contains 4.2 control signals, reflecting the bench-                              instruction using the SFT model with the same base
+mark’s high complexity.                                                          model and annotate preference labels with Gemini-
+                                                                                 2.5-pro (different from the judge–GPT-4.1). More
+Diversity ArgGenBench covers 82 topics across                                    details are presented in Appendix B.6.
+diverse real-world domains (shown in Figure 6),
+such as politics, economics, society, etc. Each style                            5.2    Evaluation Metrics
+and argumentative strategy is relatively evenly inte-                            To comprehensively evaluate LLMs on controlled
+grated (Figure 7) in instructions, enabling effective                            argument generation, we use the following five
+and balanced evaluation of LLMs’ capabilities on                                 metrics. ROUGE-L (R-L) measures similar-
+diverse styles and strategies. Moreover, we con-                                 ity between generated and reference texts (Lin,
+struct diverse audiences and key points for each                                 2004). Length-Following (LF) evaluates how
+topic (examples are shown in Table 18). More                                     many generated arguments meet the length con-
+detailed analysis is presented in Appendix A.1.                                  straint. Instruction-Following (IF) measures the
+                                                                              30635
+                                                                     IF                 Quality                 Overall
+                Model                        R-L    LF
+                                                            Win    Tie    Lose Win       Tie      Lose Win       Tie      Lose
+              Qwen3-8B-Base                  17.2   23.8     2.4    8.2   89.4    3.0     4.6     92.4    0.4     0.9     98.8
+              Qwen3-8B (thinking)            18.2   59.0    14.4   43.4   42.2   28.1    19.7     52.3   12.5    11.5     75.9
+              Qwen3-14B (thinking)           18.5   73.4    14.7   44.6   40.6   24.8    20.8     54.4   18.7    13.7     67.6
+              Qwen3-32B (thinking)           17.4   52.8    33.6   46.5   19.9   61.5    19.6     18.9   28.3    11.3     60.4
+              Llama-3.1-8B-Inst              16.6   47.1     1.4    7.6   91.0    1.4     0.7     97.9    0.4     0.6     99.0
+              Llama-3.3-70B-Inst             13.1    4.6     1.5   11.8   86.7    2.4     1.9     95.8    0.1     0.0     99.9
+              Gemma-3-12B-it                 18.0   70.7     7.3   32.6   60.0    7.1    11.3     81.6    5.9     7.5     86.7
+    Zero-Shot
+              Gemma-3-27B-it                 17.4   64.5     9.0   38.4   52.7    8.5    15.9     75.6    7.5     8.2     84.3
+              GPT-4o                         19.8   70.7    10.6   44.0   45.5   19.3    17.2     63.5   11.5    10.1     78.5
+              GPT-4.1                        20.7   91.3    14.3   57.7   28.0   21.2    26.4     52.4   19.7    21.5     58.8
+              Gemini-2.5-pro (thinking)      17.5   66.4    15.1   36.4   48.6   14.7    18.7     66.6    8.6    12.2     79.2
+              Claude-Haiku-3.5               17.1   87.5     6.6   28.8   64.6   13.7    14.2     72.1    8.4    12.0     79.6
+              Claude-Sonnet-3.7 (thinking)   18.2   90.2    23.4   53.2   23.3   43.3    24.1     32.6   38.9    20.1     41.0
+              Claude-Sonnet-4 (thinking)     20.1   86.2    28.5   51.8   19.7   46.5    24.0     29.5   42.7    19.4     37.9
+                Llama-3.1-8B-Inst            18.3 83.6 11.7 37.1          51.2   14.2 16.8        69.0   10.3 11.0        78.7
+       SFT      Llama-3.1-8B                 17.9 78.5 8.8 36.2           54.9   11.2 14.8        74.0    8.5 9.5         82.1
+                Qwen3-8B-Base                18.6 79.3 12.5 35.1          52.4   14.1 17.2        68.7   11.7 10.5        77.8
+                Llama-3.1-8B-Inst            18.6 51.8 19.3 44.2          36.5   19.8 19.7        60.5   9.6     7.8      82.6
+       DPO      Llama-3.1-8B                 18.5 44.2 15.2 37.5          47.3   18.9 17.9        63.1   5.4     6.0      88.7
+                Qwen3-8B-Base                18.8 23.2 24.0 39.6          36.4   33.9 22.4        43.7   5.4     4.6      90.0
+
+Table 1: The performance of different models on ROUGE-L (R-L), Length Following (LF), Instruction Following
+(IF), Argument Quality (Quality), and Overall metrics. The IF and Quality are evaluated by GPT-4.1.
+
+
+win/tie/lose rate of the generated arguments against           (Li et al., 2024), we get the final result by aver-
+the reference arguments, according to which bet-               aging two position-swapped evaluations (detailed
+ter satisfies the requirements of topic, stance, and           in Appendix B.5). To further mitigate concerns
+each control signal in the instructions. Argument              about bias, we also report results evaluated by
+Quality (Quality) measures the win/tie/lose rate of            Gemini-2.5-pro in Appendix A.2, which show sim-
+the generated arguments against the reference argu-            ilar trends to GPT-4.1. More details of evaluation
+ments, based on logical coherence, persuasiveness,             and metric calculation are in Appendix B.5.
+clarity, etc. Since longer arguments may allow a
+higher upper bound for IF and Quality (e.g., more              5.3    Implementation Details
+thorough reasoning, more key aspects), the two                We use the Huggingface TRL framework with
+metrics may systematically favor models that tend             LoRA (Hu et al., 2022) for efficient training. For
+to produce longer responses. For fairness, we addi-           SFT, we use the instruction as the input and the ar-
+tionally introduce an Overall metric. It is based on          gument as the label. For DPO, we use the preferred
+correct length adherence and then jointly considers           candidate argument as the chosen response, and
+IF and Quality. Specifically, if LF fails, it is directly     discard samples whose chosen argument violates
+marked as lose; otherwise, it is decided by the ma-           the length constraint. More implementation details
+jority of IF and Quality (detailed in Appendix B.5).          are presented in Appendix B.7.
+We also report the Overall results by directly using
+the majority of IF and Quality in Appendix A.3.                5.4    Main Results
+   While human evaluation remains the gold stan-               Table 1 presents the performance of each model
+dard, it is costly and prone to individual biases.             evaluated by GPT-4.1. We also report the results
+Recent studies demonstrate that LLMs can serve                 of directly comparing two arguments generated by
+as reliable judges, showing strong consistency with            two evaluated models in Appendix A.4.
+human assessments (Kwan et al., 2024; Yeginber-                Thinking Models Generally Outperform Non-
+gen et al., 2025). Building on this, we employ                 Thinking Models. From Table 1, we observe
+GPT-4.1 as our automatic evaluator for IF and                  that in the zero-shot setting, thinking models (e.g.,
+Quality, enabling scalable evaluation while remain-            Claude-Sonnet-4/3.7) generally outperform non-
+ing comparable to human judgments (Section 5.5).               thinking models (e.g., GPT-4.1, Gemma-3-12/27b-
+To avoid positional bias, similar to previous work             it) on both IF and Quality. Through careful ob-
+                                                         30636
+                                                 IF                                    Quality                              Overall
+            Model
+                                         Win    Tie    Lose              Win              Tie           Lose      Win          Tie        Lose
+            Qwen3-8B-Base                2.0     6.0   92.0               1.0              3.0          96.0       0.0         1.0         99.0
+            Qwen3-8B-Base (SFT)          12.0   26.0   62.0               9.0              6.0          85.0       9.0         8.0         83.0
+            Qwen3-8B-Base (DPO)          21.0   31.0   48.0              22.0             19.0          59.0       5.0         2.0         93.0
+            Qwen3-8B (thinking)          18.0   22.0   60.0              20.0             23.0          57.0      16.0        13.0         71.0
+            Qwen3-32B (thinking)         41.0   26.0   33.0              60.0             19.0          21.0      28.0        11.0         61.0
+            GPT-4.1                      28.0   32.0   40.0              25.0             21.0          54.0      23.0        22.0         55.0
+            Claude-Sonnet-4 (thinking)   33.0   32.0   35.0              48.0             15.0          37.0      38.0        17.0         45.0
+
+Table 2: The human evaluation results (win/tie/lose) of different models on IF, Quality and Overall metrics. All
+models are evaluated in the zero-shot setting, except Qwen3-8B-Base (SFT) and Qwen3-8B-Base (DPO).
+
+                                                Easy                                  Medium                                  Hard
+            Model
+                                         Win    Tie    Lose              Win              Tie           Lose      Win          Tie        Lose
+            Qwen3-8B-Base                0.6     1.8   97.6               0.0              0.3          99.7       0.6         0.0         99.4
+            Qwen3-8B-Base (SFT)           9.3   13.6   77.1              14.1              9.2          76.6      11.9         6.5         81.5
+            Qwen3-8B-Base (DPO)           6.6    5.7   87.6               4.3              4.6          91.1       4.8         2.4         92.9
+            Qwen3-8B (thinking)          11.9   14.0   74.1              12.3              9.6          78.1      14.3        10.1         75.6
+            Qwen3-32B (thinking)         26.3   11.5   62.2              31.9             13.2          54.9      25.6         7.7         66.7
+            GPT-4.1                      15.4   25.4   59.2              22.7             20.4          56.9      22.6        16.1         61.3
+            Claude-Sonnet-4 (thinking)   42.0   20.2   37.8              44.7             19.7          35.5      40.5        17.3         42.3
+
+Table 3: The Overall performance of representative models on different instruction difficulty levels: Easy (0-3
+control signals), Medium (4-6 control signals), and Hard (7-9 control signals), based on the evaluation by GPT-4.1.
+All models are evaluated in the zero-shot setting, except Qwen3-8B-Base (SFT) and Qwen3-8B-Base (DPO).
+
+
+servation, we find that CoT offers clear argument                                            Strategy
+                                                                               100      Style                                                            96.1
+structure planning, rigorous logical relation anal-                                                                   93.8                     92.1 90.0
+                                                              Percentage (%)
+
+
+
+
+                                                                                        Key Points
+                                                                                90      Audience                 88.2                88.2 87.5                87.5
+ysis, and explicit attention to instruction require-                                              81.2
+                                                                                                            85.0
+                                                                                                                                80.0
+ments, thereby yielding arguments with stronger                                 80
+                                                                                             70.6      68.4
+instruction adherence and higher quality.                                       70
+                                                                                        60.0                               60.5
+                                                                                60 55.3
+SFT and DPO can Significantly Improve IF                                        50 Qwen3­8B­Base(SFT) Qwen3­32B Qwen3­8B­Base(DPO) Claude­Sonnet­4
+and Quality. Table 1 shows that for Qwen3-8B-
+Base, both SFT and DPO significantly improve                  Figure 5: The adherence rates of each control category
+IF and Quality over its zero-shot version. After              on instructions which integrate only one control signal
+DPO, it even surpasses the thinking model Qwen3-              from corresponding category.
+14B with larger parameter scale. A similar trend
+also holds for Llama-3.1-8B-Inst, suggesting that
+                                                              ation. These results highlight the high difficulty of
+SFT and DPO can substantially enhance instruction
+                                                              ArgGenBench and its effectiveness in evaluating
+following and argument quality. Moreover, SFT
+                                                              LLMs on this task. To further investigate the exist-
+also improves LF, whereas DPO does not, likely
+                                                              ing issues, we conduct an in-depth error analysis
+because our DPO data construction only ensures
+                                                              in Appendix A.7, summarizing several representa-
+length compliance of chosen arguments without
+                                                              tive error types (e.g., insufficient reasoning, logical
+providing explicit length preference signals.
+                                                              fallacies).
+Claude-Sonnet-4 Achieves the Best Overall Per-
+formance. Table 1 shows that although Qwen3-                  5.5                   Human Evaluation Results
+32B achieves strong IF and Quality, its weaker                To further verify the accuracy of the evaluation
+LF leads to a lower Overall score than Claude-                results conducted by GPT-4.1, we randomly sam-
+Sonnet-4, which achieves the highest Overall per-             ple 100 data points and conduct human evaluations
+formance. Despite this, Claude-Sonnet-4 only has a            across seven representative models. More imple-
+win rate of 42.7% against our human-verified high-            mentation details are in Appendix B.8. As observed
+quality reference arguments, indicating that current          in Table 2, the human evaluation results exhibit a
+LLMs still fall short in controlled argument gener-           similar trend to those of GPT-4.1, supporting the
+                                                       30637
+                                                              IF                     Quality                 Overall
+          Model                        R-L    LF
+                                                     Win     Tie       Lose Win       Tie      Lose Win       Tie      Lose
+          Qwen3-8B-Base                17.9   23.2   2.2      7.9      89.9    4.1     5.8     90.1    0.6     1.2     98.2
+          Qwen3-8B-Base (SFT)          19.1   79.8   12.7    35.7      51.6   15.9    18.6     65.5   12.5    10.9     76.6
+          Qwen3-8B-Base (DPO)          19.4   23.4   24.5    40.1      35.4   35.6    24.5     39.9    6.7     5.2     88.1
+          Qwen3-8B (thinking)          19.1   59.8   15.0    44.1      40.9   30.4    20.9     48.7   14.1    13.5     72.4
+          Qwen3-32B (thinking)         18.2   54.2   32.7    45.9      21.4   63.1    20.4     16.5   29.8    13.0     57.2
+          GPT-4.1                      21.9   90.5   13.9    57.2      28.9   25.6    29.1     45.3   22.1    23.9     54.0
+          Claude-Sonnet-4 (thinking)   21.4   85.7   28.9    51.1      20.0   50.4    26.2     23.4   45.2    22.6     32.2
+
+Table 4: The performance of different models with the argument generation process augmented by external
+knowledge. The IF and Quality are evaluated by GPT-4.1. All models are tested in the zero-shot setting, except
+Qwen3-8B-Base (SFT) and Qwen3-8B-Base (DPO).
+
+
+validity of the main results and the reliability of                models’ performance with external knowledge in-
+GPT-4.1 as an evaluator.                                           corporated during argument generation. We adopt
+                                                                   the same external knowledge usage setting as used
+5.6   Performance on Different Difficulty Levels                   in our ArgGenBench construction (see Appendix
+To explore LLMs’ performance on different diffi-                   B.3) and the results are presented in Table 4.
+culty levels, we report the Overall results on each                   Compared to the results without using exter-
+difficulty level in Table 3. As observed, as instruc-              nal knowledge (Table 1), we can observe that in-
+tion difficulty increases, the Overall lose rates of               corporating external knowledge improves the Ar-
+most models also rise accordingly, suggesting that                 gument Quality of the generated arguments, but
+when dealing with complex instructions involving                   yields no significant gains in Length-Following or
+more control signals, existing LLMs still face chal-               Instruction-Following. Case analyses reveal that
+lenges in satisfying instruction requirements and                  the retrieved knowledge primarily enriches the in-
+ensuring the argument quality. More in-depth anal-                 formational content and evidential grounding of
+ysis and the performance of all evaluated models                   generated arguments, thereby enhancing their per-
+across all evaluation metrics and difficulty levels                suasiveness and coherence. However, since the
+are presented in Appendix A.5.                                     external knowledge primarily provides content sup-
+                                                                   port rather than guiding structural or stylistic com-
+5.7 Performance on Each Control Category                           pliance, it exerts relatively limited influence on
+To further assess LLMs’ ability to follow each con-                model’s ability to precisely follow the complex
+trol category, we report the IF results of several                 multi-dimensional requirements of instructions.
+representative models on instructions integrating
+only one control signal from a certain category.                   6    Conclusion
+Figure 5 shows that most models perform worse
+                                                                   In this work, we propose ArgGenBench, a bench-
+on argumentative strategy than the other three con-
+                                                                   mark designed to comprehensively evaluate LLMs’
+trol dimensions. While style and audience are of-
+                                                                   ability to follow complex, multi-dimensional in-
+ten conveyed through readily identifiable lexical or
+                                                                   structions and generate high-quality arguments for
+tonal cues and key points can usually be addressed
+                                                                   controlled argument generation. Extensive evalua-
+by incorporating and elaborating on specific con-
+                                                                   tions on diverse models show that existing LLMs
+tent elements, strategies (e.g., Causal Reasoning,
+                                                                   still fall short in length control, instruction follow-
+Concession and Rebuttal) demand deeper reason-
+                                                                   ing, and argument quality. SFT, DPO and incor-
+ing and structural planning. They involve orga-
+                                                                   porating thinking processes can greatly improve
+nizing arguments according to abstract rhetorical
+                                                                   LLMs’ performance on this task.
+patterns rather than surface signals, making strate-
+gies substantially harder for models to implement.
+                                                                   Limitations
+5.8 Performance of Incorporating External                          Our evaluation of argument quality covers aspects
+    Knowledge                                                      such as persuasiveness, coherence, and clarity, but
+To investigate the impact of external knowledge on                 does not explicitly assess factual grounding. As
+controlled argument generation, we evaluate the                    a fair and accurate assessment of factual ground-
+                                                            30638
+ing typically requires a carefully designed retrieval   Roxanne El Baff, Khalid Al Khatib, Milad Alshomary,
+framework and effective external knowledge, this          Kai Konen, Benno Stein, and Henning Wachsmuth.
+                                                          2024. Improving argument effectiveness across ide-
+lies beyond the scope of our current work. We
+                                                          ologies using instruction-tuned large language mod-
+leave incorporating factual grounding assessment          els. In Findings of the Association for Computa-
+into ArgGenBench as an important direction for            tional Linguistics: EMNLP 2024, Miami, Florida,
+future research.                                          USA, November 12-16, 2024, Findings of ACL, pages
+                                                          4604–4622. Association for Computational Linguis-
+                                                          tics.
+Ethics Statement
+                                                        Roxanne El Baff, Henning Wachsmuth, Khalid Al
+The use of the Llama models complies with the             Khatib, Manfred Stede, and Benno Stein. 2019. Com-
+Meta Llama 3 License4 . All other artifacts are           putational argumentation synthesis as a language
+used under their respective licenses, following their     modeling task. In Proceedings of the 12th Interna-
+intended purposes. We note that the audience-             tional Conference on Natural Language Generation,
+                                                          INLG 2019, Tokyo, Japan, October 29 - November 1,
+tailored persuasion may be misused to manipulate          2019, pages 54–64. Association for Computational
+people’s opinion. Therefore, our study can only           Linguistics.
+be used for academic research purposes, and any
+subsequent work should carefully consider and ex-       Jianzhu Bao, Mohan Jing, Kuicai Dong, Aixin Sun,
+                                                           Yang Sun, and Ruifeng Xu. 2025. Uniasa: A unified
+plicitly acknowledge these ethical concerns. The           generative framework for argument structure analysis.
+ArgGenBench does not contain any information               Computational Linguistics, 51(3):739–784.
+that names or uniquely identifies individual people
+or offensive content. Our proposed benchmark is         Jianzhu Bao, Rui Wang, Yasheng Wang, Aixin Sun,
+                                                           Yitong Li, Fei Mi, and Ruifeng Xu. 2023. A synthetic
+openly available to all academic research, provided        data generation framework for grounded dialogues.
+that proper citation of this work is included.             In Proceedings of the 61st Annual Meeting of the
+                                                           Association for Computational Linguistics (Volume
+Acknowledgments                                            1: Long Papers), pages 10866–10882.
+
+This work was partially supported by the National       Jianzhu Bao, Yasheng Wang, Yitong Li, Fei Mi, and
+                                                           Ruifeng Xu. 2022. Aeg: Argumentative essay gener-
+Natural Science Foundation of China 62576120.              ation via a dual-decoder model with content planning.
+                                                           In Proceedings of the 2022 conference on empirical
+                                                           methods in natural language processing, pages 5134–
+References                                                 5148.
+Milad Alshomary, Roxanne El Baff, Timon Gurcke,         Yonatan Bilu and Noam Slonim. 2016. Claim synthesis
+  and Henning Wachsmuth. 2022. The moral debater:         via predicate recycling. In Proceedings of the 54th
+  A study on the computational generation of morally      Annual Meeting of the Association for Computational
+  framed arguments. In Proceedings of the 60th Annual     Linguistics, ACL 2016, August 7-12, 2016, Berlin,
+  Meeting of the Association for Computational Lin-       Germany, Volume 2: Short Papers. The Association
+  guistics (Volume 1: Long Papers), ACL 2022, Dublin,     for Computer Linguistics.
+  Ireland, May 22-27, 2022, pages 8782–8797. Associ-
+  ation for Computational Linguistics.                  Jiaao Chen and Diyi Yang. 2021. Weakly-supervised hi-
+                                                           erarchical models for predicting persuasive strategies
+Milad Alshomary, Wei-Fan Chen, Timon Gurcke, and           in good-faith textual requests. In Thirty-Fifth AAAI
+  Henning Wachsmuth. 2021a. Belief-based genera-           Conference on Artificial Intelligence, AAAI 2021,
+  tion of argumentative claims. In Proceedings of the      Thirty-Third Conference on Innovative Applications
+ 16th Conference of the European Chapter of the Asso-      of Artificial Intelligence, IAAI 2021, The Eleventh
+  ciation for Computational Linguistics: Main Volume,      Symposium on Educational Advances in Artificial In-
+  EACL 2021, Online, April 19 - 23, 2021, pages 224–       telligence, EAAI 2021, Virtual Event, February 2-9,
+  233. Association for Computational Linguistics.          2021, pages 12648–12656. AAAI Press.
+
+Milad Alshomary, Shahbaz Syed, Arkajit Dhar, Martin     Mengqi Chen, Bin Guo, Hao Wang, Haoyu Li, Qian
+  Potthast, and Henning Wachsmuth. 2021b. Counter-       Zhao, Jingqi Liu, Yasan Ding, Yan Pan, and Zhiwen
+  argument generation by attacking weak premises. In     Yu. 2025. The future of cognitive strategy-enhanced
+  Findings of the Association for Computational Lin-     persuasive dialogue agents: new perspectives and
+  guistics: ACL/IJCNLP 2021, Online Event, August        trends. Frontiers Comput. Sci., 19(5):195315.
+ 1-6, 2021, volume ACL/IJCNLP 2021 of Findings
+  of ACL, pages 1816–1827. Association for Computa-     Yi Cheng, Wenge Liu, Wenjie Li, Jiashuo Wang, Ruihui
+  tional Linguistics.                                      Zhao, Bang Liu, Xiaodan Liang, and Yefeng Zheng.
+                                                           2022. Improving multi-turn emotional support dia-
+   4
+       https://www.llama.com/llama3/license/               logue generation with lookahead strategy planning.
+                                                   30639
+  In Proceedings of the 2022 Conference on Empirical         Alex Havrilla, Andrew Dai, Laura O’Mahony, Koen
+  Methods in Natural Language Processing, EMNLP                Oostermeijer, Vera Zisler, Alon Albalak, Fabrizio
+  2022, Abu Dhabi, United Arab Emirates, December              Milo, Sharath Chandra Raparthy, Kanishk Gandhi,
+  7-11, 2022, pages 3014–3026. Association for Com-            Baber Abbasi, and 1 others. 2024. Surveying the ef-
+  putational Linguistics.                                      fects of quality, diversity, and complexity in synthetic
+                                                               data from large language models. arXiv preprint
+Dimitar Dimitrov, Firoj Alam, Maram Hasanain, Abul             arXiv:2412.02980.
+  Hasnat, Fabrizio Silvestri, Preslav Nakov, and Gio-
+  vanni Da San Martino. 2024. Semeval-2024 task              He He, Derek Chen, Anusha Balakrishnan, and Percy
+  4: Multilingual detection of persuasion techniques           Liang. 2018. Decoupling strategy and generation in
+  in memes. In Proceedings of the 18th Inter-                  negotiation dialogues. In Proceedings of the 2018
+  national Workshop on Semantic Evaluation, Se-                Conference on Empirical Methods in Natural Lan-
+  mEval@NAACL 2024, Mexico City, Mexico, June                  guage Processing, Brussels, Belgium, October 31 -
+  20-21, 2024, pages 2009–2026. Association for Com-           November 4, 2018, pages 2333–2343. Association
+  putational Linguistics.                                      for Computational Linguistics.
+
+Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey,             Philipp Heinisch, Lorik Dumani, Philipp Cimiano, and
+  Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman,              Ralf Schenkel. 2024. "tell me who you are and I
+  Akhil Mathur, Alan Schelten, Amy Yang, Angela                tell you how you argue": Predicting stances and ar-
+  Fan, Anirudh Goyal, Anthony Hartshorn, Aobo Yang,            guments for stakeholder groups. In Findings of the
+  Archi Mitra, Archie Sravankumar, Artem Korenev,              Association for Computational Linguistics: NAACL
+  Arthur Hinsvark, Arun Rao, Aston Zhang, and 82               2024, Mexico City, Mexico, June 16-21, 2024, Find-
+  others. 2024. The llama 3 herd of models. CoRR,              ings of ACL, pages 1968–1982. Association for Com-
+  abs/2407.21783.                                              putational Linguistics.
+
+Esin Durmus and Claire Cardie. 2018. Exploring the           Christopher Hidey and Kathy McKeown. 2019. Fixed
+  role of prior beliefs for argument persuasion. In Pro-       that for you: Generating contrastive claims with se-
+  ceedings of the 2018 Conference of the North Amer-           mantic edits. In Proceedings of the 2019 Conference
+  ican Chapter of the Association for Computational            of the North American Chapter of the Association for
+  Linguistics: Human Language Technologies, NAACL-             Computational Linguistics: Human Language Tech-
+  HLT 2018, New Orleans, Louisiana, USA, June 1-6,             nologies, NAACL-HLT 2019, Minneapolis, MN, USA,
+  2018, Volume 1 (Long Papers), pages 1035–1045.               June 2-7, 2019, Volume 1 (Long and Short Papers),
+  Association for Computational Linguistics.                   pages 1756–1767. Association for Computational
+                                                               Linguistics.
+Esin Durmus, Faisal Ladhak, and Claire Cardie. 2019.
+                                                             Edward J Hu, Yelong Shen, Phillip Wallis, Zeyuan
+  The role of pragmatic and discourse context in de-
+                                                               Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang,
+  termining argument impact. In Proceedings of the
+                                                               Weizhu Chen, and 1 others. 2022. Lora: Low-rank
+  2019 Conference on Empirical Methods in Natu-
+                                                               adaptation of large language models. ICLR, 1(2):3.
+  ral Language Processing and the 9th International
+  Joint Conference on Natural Language Processing,           Zhe Hu, Hou Pong Chan, Jing Li, and Yu Yin.
+  EMNLP-IJCNLP 2019, Hong Kong, China, Novem-                  2025. Debate-to-write: A persona-driven multi-
+  ber 3-7, 2019, pages 5667–5677. Association for              agent framework for diverse argument generation.
+  Computational Linguistics.                                   In Proceedings of the 31st International Conference
+                                                               on Computational Linguistics, COLING 2025, Abu
+B. J. Fogg. 2002. Persuasive technology: using com-            Dhabi, UAE, January 19-24, 2025, pages 4689–4703.
+   puters to change what we think and do. Ubiquity,            Association for Computational Linguistics.
+   2002(December):5.
+                                                             Zhe Hu, Hou Pong Chan, and Yu Yin. 2024. AMERI-
+Nancy L. Green. 2017. Argumentation scheme-based               CANO: argument generation with discourse-driven
+  argument generation to support feedback in educa-            decomposition and agent interaction. In Proceedings
+  tional argument modeling systems. Int. J. Artif. Intell.     of the 17th International Natural Language Genera-
+  Educ., 27(3):515–533.                                        tion Conference, INLG 2024, Tokyo, Japan, Septem-
+                                                               ber 23 - 27, 2024, pages 82–102. Association for
+Shai Gretz, Yonatan Bilu, Edo Cohen-Karlik, and Noam           Computational Linguistics.
+  Slonim. 2020. The workweek is the best time to start
+  a family - A study of GPT-2 based claim generation.        Xinyu Hua, Zhe Hu, and Lu Wang. 2019. Argument
+  In Findings of the Association for Computational Lin-        generation with retrieval, planning, and realization.
+  guistics: EMNLP 2020, Online Event, 16-20 Novem-             In Proceedings of the 57th Conference of the Associ-
+  ber 2020, volume EMNLP 2020 of Findings of ACL,              ation for Computational Linguistics, ACL 2019, Flo-
+  pages 528–544. Association for Computational Lin-            rence, Italy, July 28- August 2, 2019, Volume 1: Long
+  guistics.                                                    Papers, pages 2661–2672. Association for Computa-
+                                                               tional Linguistics.
+Xu Guo and Yiqiang Chen. 2024. Generative ai for
+  synthetic data generation: Methods, challenges and         Xinyu Hua and Lu Wang. 2018. Neural argument gen-
+  the future. arXiv preprint arXiv:2403.04190.                 eration augmented with externally retrieved evidence.
+                                                        30640
+  In Proceedings of the 56th Annual Meeting of the As-       for instruction tuning. In Proceedings of the 2024
+  sociation for Computational Linguistics, ACL 2018,         Conference of the North American Chapter of the
+  Melbourne, Australia, July 15-20, 2018, Volume 1:          Association for Computational Linguistics: Human
+  Long Papers, pages 219–230. Association for Com-           Language Technologies (Volume 1: Long Papers),
+  putational Linguistics.                                    NAACL 2024, Mexico City, Mexico, June 16-21, 2024,
+                                                             pages 7602–7635. Association for Computational
+Yohan Jo, Seojin Bang, Chris Reed, and Eduard H.             Linguistics.
+  Hovy. 2021. Classifying argumentative relations us-
+  ing logical mechanisms and argumentation schemes.       Chin-Yew Lin. 2004. Rouge: A package for automatic
+  Trans. Assoc. Comput. Linguistics, 9:721–739.             evaluation of summaries. In Text summarization
+                                                            branches out, pages 74–81.
+Rishabh Joshi, Vidhisha Balachandran, Shikhar
+  Vashishth, Alan W. Black, and Yulia Tsvetkov. 2021.     Jiayu Lin, Rong Ye, Meng Han, Qi Zhang, Ruofei
+  Dialograph: Incorporating interpretable strategy-          Lai, Xinyu Zhang, Zhao Cao, Xuanjing Huang, and
+  graph networks into negotiation dialogues. In 9th          Zhongyu Wei. 2023. Argue with me tersely: To-
+  International Conference on Learning Representa-           wards sentence-level counter-argument generation.
+  tions, ICLR 2021, Virtual Event, Austria, May 3-7,         In Proceedings of the 2023 Conference on Empirical
+  2021. OpenReview.net.                                      Methods in Natural Language Processing, EMNLP
+                                                             2023, Singapore, December 6-10, 2023, pages 16705–
+Aishwarya Kamath, Johan Ferret, Shreya Pathak, Nino          16720. Association for Computational Linguistics.
+  Vieillard, Ramona Merhej, Sarah Perrin, Tatiana
+                                                          Siyang Liu, Chujie Zheng, Orianna Demasi, Sahand
+  Matejovicova, Alexandre Ramé, Morgane Rivière,
+                                                            Sabour, Yu Li, Zhou Yu, Yong Jiang, and Minlie
+  Louis Rouillard, Thomas Mesnard, Geoffrey Cideron,
+                                                            Huang. 2021. Towards emotional support dialog
+  Jean-Bastien Grill, Sabela Ramos, Edouard Yvinec,
+                                                            systems. In Proceedings of the 59th Annual Meeting
+  Michelle Casbon, Etienne Pot, Ivo Penchev, Gaël
+                                                            of the Association for Computational Linguistics and
+  Liu, and 79 others. 2025. Gemma 3 technical report.
+                                                            the 11th International Joint Conference on Natural
+  CoRR, abs/2503.19786.
+                                                            Language Processing, ACL/IJCNLP 2021, (Volume
+Khalid Al Khatib, Lukas Trautner, Henning Wachsmuth,        1: Long Papers), Virtual Event, August 1-6, 2021,
+  Yufang Hou, and Benno Stein. 2021. Employing ar-          pages 3469–3483. Association for Computational
+  gumentation knowledge graphs for neural argument          Linguistics.
+  generation. In Proceedings of the 59th Annual Meet-     Samraj Moorjani, Adit Krishnan, Hari Sundaram, Ewa
+  ing of the Association for Computational Linguis-         Maslowska, and Aravind Sankar. 2023. Audience-
+  tics and the 11th International Joint Conference on       centric natural language generation via style infusion.
+  Natural Language Processing, ACL/IJCNLP 2021,             CoRR, abs/2301.10283.
+  (Volume 1: Long Papers), Virtual Event, August 1-6,
+  2021, pages 4744–4754. Association for Computa-         Luca Mouchel, Debjit Paul, Shaobo Cui, Robert West,
+  tional Linguistics.                                       Antoine Bosselut, and Boi Faltings. 2025. A logical
+                                                            fallacy-informed framework for argument generation.
+Soomin Kim, Joonhwan Lee, and Gahgene Gweon.                In Proceedings of the 2025 Conference of the Na-
+  2019. Comparing data from chatbot and web sur-            tions of the Americas Chapter of the Association for
+  veys: Effects of platform and conversational style on     Computational Linguistics: Human Language Tech-
+  survey response quality. In Proceedings of the 2019       nologies, NAACL 2025 - Volume 1: Long Papers,
+  CHI Conference on Human Factors in Computing              Albuquerque, New Mexico, USA, April 29 - May 4,
+  Systems, CHI 2019, Glasgow, Scotland, UK, May             2025, pages 7296–7314. Association for Computa-
+  04-09, 2019, page 86. ACM.                                tional Linguistics.
+Wai-Chung Kwan, Xingshan Zeng, Yuxin Jiang, Yufei         Sahand Sabour, Siyang Liu, Zheyuan Zhang, June M.
+ Wang, Liangyou Li, Lifeng Shang, Xin Jiang, Qun            Liu, Jinfeng Zhou, Alvionna S. Sunaryo, Tatia
+  Liu, and Kam-Fai Wong. 2024. Mt-eval: A multi-            M. C. Lee, Rada Mihalcea, and Minlie Huang. 2024.
+  turn capabilities evaluation benchmark for large lan-     Emobench: Evaluating the emotional intelligence
+  guage models. In Proceedings of the 2024 Confer-          of large language models. In Proceedings of the
+  ence on Empirical Methods in Natural Language             62nd Annual Meeting of the Association for Compu-
+ Processing, EMNLP 2024, Miami, FL, USA, Novem-             tational Linguistics (Volume 1: Long Papers), ACL
+  ber 12-16, 2024, pages 20153–20177. Association           2024, Bangkok, Thailand, August 11-16, 2024, pages
+  for Computational Linguistics.                            5986–6004. Association for Computational Linguis-
+                                                            tics.
+John Lawrence and Chris Reed. 2019. Argument min-
+  ing: A survey. Computational linguistics, 45(4):765–    Sougata Saha and Rohini K. Srihari. 2023. Argu: A
+  818.                                                      controllable factual argument generator. In Proceed-
+                                                            ings of the 61st Annual Meeting of the Association for
+Ming Li, Yong Zhang, Zhitao Li, Jiuhai Chen, Lichang        Computational Linguistics (Volume 1: Long Papers),
+  Chen, Ning Cheng, Jianzong Wang, Tianyi Zhou, and         ACL 2023, Toronto, Canada, July 9-14, 2023, pages
+  Jing Xiao. 2024. From quantity to quality: Boosting       8373–8388. Association for Computational Linguis-
+  LLM performance with self-guided data selection           tics.
+                                                     30641
+Hiromasa Sakurai and Yusuke Miyao. 2024. Evaluating           28- August 2, 2019, Volume 1: Long Papers, pages
+  intention detection capability of large language mod-       5635–5649. Association for Computational Linguis-
+  els in persuasive dialogues. In Proceedings of the          tics.
+  62nd Annual Meeting of the Association for Compu-
+  tational Linguistics (Volume 1: Long Papers), ACL       An Yang, Anfeng Li, Baosong Yang, Beichen Zhang,
+  2024, Bangkok, Thailand, August 11-16, 2024, pages        Binyuan Hui, Bo Zheng, Bowen Yu, Chang Gao,
+  1635–1657. Association for Computational Linguis-         Chengen Huang, Chenxu Lv, Chujie Zheng, Day-
+  tics.                                                     iheng Liu, Fan Zhou, Fei Huang, Feng Hu, Hao
+                                                            Ge, Haoran Wei, Huan Lin, Jialong Tang, and 41
+Benjamin Schiller, Johannes Daxenberger, and Iryna          others. 2025. Qwen3 technical report. CoRR,
+  Gurevych. 2021. Aspect-controlled neural argument         abs/2505.09388.
+  generation. In Proceedings of the 2021 Conference
+  of the North American Chapter of the Association        Anar Yeginbergen, Maite Oronoz, and Rodrigo Agerri.
+  for Computational Linguistics: Human Language             2025. Dynamic knowledge integration for evidence-
+  Technologies, NAACL-HLT 2021, Online, June 6-11,          driven counter-argument generation with large lan-
+  2021, pages 380–396. Association for Computational        guage models. In Findings of the Association for
+  Linguistics.                                              Computational Linguistics, ACL 2025, Vienna, Aus-
+                                                            tria, July 27 - August 1, 2025, pages 22568–22584.
+Noam Slonim, Yonatan Bilu, Carlos Alzate, Roy               Association for Computational Linguistics.
+  Bar-Haim, Ben Bogin, Francesca Bonin, Leshem
+  Choshen, Edo Cohen-Karlik, Lena Dankin, Lilach          Zheng Zhang, Jie Gao, Ranjodh Singh Dhaliwal, and
+  Edelstein, Liat Ein-Dor, Roni Friedman-Melamed,           Toby Jia-Jun Li. 2023. VISAR: A human-ai argu-
+  Assaf Gavron, Ariel Gera, Martin Gleize, Shai Gretz,      mentative writing assistant with visual programming
+  Dan Gutfreund, Alon Halfon, Daniel Hershcovich,           and rapid draft prototyping. In Proceedings of the
+  and 34 others. 2021. An autonomous debating sys-          36th Annual ACM Symposium on User Interface Soft-
+  tem. Nat., 591(7850):379–384.                             ware and Technology, UIST 2023, San Francisco,
+                                                            CA, USA, 29 October 2023- 1 November 2023, pages
+Christian Stab and Iryna Gurevych. 2017. Parsing argu-      5:1–5:30. ACM.
+  mentation structures in persuasive essays. Computa-
+  tional Linguistics, 43(3):619–659.
+                                                          A     Additional Experiments
+Maja Stahl, Timon Ziegenbein, Joonsuk Park, and Hen-
+ ning Wachsmuth. 2025. Arginstruct: Specialized           A.1    The Diversity of ArgGenBench
+ instruction fine-tuning for computational argumen-       ArgGenBench encompasses 82 topics covering a
+ tation. In Findings of the Association for Computa-
+                                                          wide range of real-world domains, such as politics,
+ tional Linguistics, ACL 2025, Vienna, Austria, July
+ 27 - August 1, 2025, Findings of ACL, pages 11103–       economics, society, science, education, health, etc.
+ 11127. Association for Computational Linguistics.        (see Figure 6)
+                                                             The distributions of style and argumentative
+Preetika Verma, Kokil Jaidka, and Svetlana Chu-
+  rina. 2025. "reasoning" with rhetoric: On the           strategy are illustrated in Figure 7. As shown, each
+  style-evidence tradeoff in llm-generated counter-       style and argumentative strategy is relatively evenly
+  arguments. In Proceedings of the Nineteenth Inter-      integrated in sufficient quantities of instructions,
+  national AAAI Conference on Web and Social Me-          ensuring that ArgGenBench can enable effective
+  dia, June 23-26, 2025, Copenhagen, Denmark, pages
+  1966–1989. AAAI Press.                                  evaluation across a diverse range of styles and ar-
+                                                          gumentative strategies.
+Douglas Walton, Christopher Reed, and Fabrizio               For the Audience and Key Point, since they are
+  Macagno. 2008. Argumentation schemes. Cam-
+  bridge University Press.                                customized for each specific topic, we select sev-
+                                                          eral representative examples in ArgGenBench to
+Xiaoou Wang, Elena Cabrio, and Serena Villata. 2023.      show the diverse audience and key point candi-
+  Argument and counter-argument generation: A crit-
+  ical survey. In Natural Language Processing and
+                                                          dates of each topic in Table 18. As shown, the
+  Information Systems - 28th International Conference     audiences in these examples reflect a diverse range
+  on Applications of Natural Language to Information      of realistic scenarios in which the argument might
+  Systems, NLDB 2023, Derby, UK, June 21-23, 2023,        be presented. Moreover, the generated key points
+  Proceedings, volume 13913 of Lecture Notes in Com-
+                                                          offer a variety of argumentative perspectives that
+  puter Science, pages 500–510. Springer.
+                                                          can be addressed in arguments.
+Xuewei Wang, Weiyan Shi, Richard Kim, Yoojung Oh,
+  Sijia Yang, Jingwen Zhang, and Zhou Yu. 2019. Per-      A.2    Use Gemini-2.5-pro to Conduct
+  suasion for good: Towards a personalized persuasive            Evaluation
+  dialogue system for social good. In Proceedings of
+  the 57th Conference of the Association for Compu-       In the main experiments, we employ GPT-4.1 to
+  tational Linguistics, ACL 2019, Florence, Italy, July   evaluate the performance of different models and
+                                                     30642
+                                                                                                                       66    appeal to sympathy
+                                                                           81           aggressive                 53        appeal to authority
+                                                                                                                     61 demonstrating expertise
+                                                                                                                      64 problem decomposition
+                                                                                        147 polite                       74 appeal to morality
+                                                                                                                     61        causal reasoning
+
+
+
+
+                                                                                                  Strategy
+                                                                                 121 passionate                         70    appeal to emotion
+                                                                                                                           argument by analogy
+
+
+
+
+                                                          Style
+                                                                                                                 46
+                                                                                                                40          presenting evidence
+                                                                           77                calm                     63         appeal to logic
+                                                                                                                      62 reduction to absurdity
+                                                                                                                      63          appeal to fear
+                                                                                 117     informal                   58 argument from definition
+                                                                                                                   52                storytelling
+                                                                                                                        69 appeal to credibility
+                                                                                  125      formal                       70 appeal to consensus
+                                                                                                                   52 concession and rebuttal
+                                                               0 20 40 60 80 100120140160180200          0 20 40 60 80 100 120 140 160
+                                                                        Sample Count                             Sample Count
+
+                                                         Figure 7: Visualization of the frequency of each Style
+                                                         (Left) and Argumentative Strategy (Right).
+Figure 6: The distribution of topic domains in ArgGen-
+Bench.
+                                                            As shown, compared to zero-shot, Llama-3.1-
+                                                         8B-Inst trained with SFT demonstrates a signifi-
+observe strong alignment with human judgments.           cantly high win rate and low lose rate in terms of
+To further validate the reliability of using LLMs        both IF and Quality. Moreover, Qwen3-8B-Base
+as evaluators, we additionally conduct evaluations       (DPO) outperforms the zero-shot performance of
+with another LLM, Gemini-2.5-pro. The results are        the thinking model Qwen3-8B. These observations
+presented in Table 6. As shown, Gemini-2.5-pro           demonstrate the effectiveness of applying SFT and
+yields results highly consistent with those of GPT-      DPO training on the controlled argument genera-
+4.1, demonstrating the credibility and robustness        tion dataset. Additionally, Qwen3-32B achieves
+of LLM-based evaluation.                                 better performance than Claude-Sonnet-4 in terms
+                                                         of both IF and Quality, showcasing its strong
+A.3 The Overall Performance by Directly                  instruction-following ability and high generation
+    Using the Majority of IF and Quality                 quality on the controlled argument generation task.
+The Overall metric calculation in all the other ex-         These result trends are similar to those observed
+periments is based on correct length following and       when using GPT-4.1 to compare the generated ar-
+then jointly considers IF and Quality. In this sec-      guments with the reference arguments in ArgGen-
+tion, we directly use the majority of IF and Quality     Bench, which indicates the consistency of evalua-
+as the Overall result. In this section, the results of   tions conducted by GPT-4.1 and the reliability of
+IF and Quality keep consistent with those in our         using GPT-4.1 as our automatic evaluator.
+main results (i.e., Table 1). As shown in Table 7,
+from the perspective of the Overall performance,         A.5      Comprehensive Performance Results on
+the thinking models generally outperform the non-                 Different Difficulty Levels
+thinking models. Besides, after performing SFT           In this section, we report the performance of all
+especially DPO, the models show a significant im-        evaluated models on each evaluation metric and
+provement in terms of Overall performance, high-         difficulty level.
+lighting the effectiveness of SFT and DPO. Further-         Table 9 shows the Length Following perfor-
+more, the Qwen-32B outperforms Claude-Sonnet-4           mance of each evaluated LLM on different diffi-
+on Overall performance, indicating its outstanding       culty levels. We observe that as the number of con-
+capability of following complex instructions and         trol signals integrated into the instruction increases,
+achieving high argument quality on controlled ar-        most LLMs show a decline in their compliance with
+gument generation.                                       the length requirements. This can be attributed to
+                                                         the greater difficulty of balancing more control re-
+A.4 Direct Pairwise Comparison
+                                                         quirements simultaneously. The rising lose rate of
+To further analyze the performance of different          IF with higher instruction difficulty, as shown in
+models on the controlled argument generation task,       Table 10, further supports this observation. These
+we employ GPT-4.1 to conduct direct pairwise com-        results demonstrate that our proposed benchmark
+parisons by directly comparing two arguments gen-        effectively exposes the limitations of current LLMs
+erated by two different evaluated models using the       in handling complex, multi-dimensional argument
+instructions in ArgGenBench. The results are pre-        generation instructions, providing a comprehensive
+sented in Table 5.                                       and fine-grained framework for evaluating their
+                                                    30643
+                                     Model                                        IF            Quality
+             Llama-3.1-8B-Inst (SFT) vs. Llama-3.1-8B-Inst (Z-S)          47.3/40.5/12.2    70.4/18.9/10.7
+                 Qwen3-8B-Base (DPO) vs. Qwen3-8B (Z-S)                   36.1/42.1/21.8    44.5/24.9/30.6
+                 Claude-Sonnet-4 (Z-S) vs. Qwen3-32B (Z-S)                21.9/52.1/26.0    31.1/24.7/44.2
+
+Table 5: The evaluation results (win/tie/lose) of directly comparing two different models on Instruction Following
+and Argument Quality metrics by GPT-4.1.
+
+                                                 IF                     Quality                 Overall
+            Model
+                                         Win    Tie    Lose     Win      Tie      Lose   Win     Tie      Lose
+            Qwen3-8B-Base                1.6     8.3   90.0     0.9       1.4     97.8    0.2    0.5      99.3
+            Qwen3-8B-Base (SFT)          15.2   35.0   49.8     11.3     14.8     73.8   10.0    13.0     77.1
+            Qwen3-8B-Base (DPO)          19.2   38.5   42.3     17.8     18.7     63.5    4.1    3.6      92.3
+            Qwen3-8B (thinking)          12.4   34.7   52.9     20.1     19.8     60.2   10.7    10.4     78.9
+            Qwen3-32B (thinking)         25.5   43.8   30.6     55.7     20.0     24.3   26.3    11.7     62.0
+            GPT-4.1                      20.5   47.7   31.8     19.6     18.8     61.6   19.2    20.2     60.6
+            Claude-Sonnet-4 (thinking)   29.9   44.0   26.2     47.7     21.8     30.5   41.2    20.9     37.9
+
+Table 6: The performance of different models on Instruction Following (IF), Quality, and Overall metrics. The IF
+and Quality are evaluated by Gemini-2.5-pro. All models are tested in the zero-shot setting, except Qwen3-8B-Base
+(SFT) and Qwen3-8B-Base (DPO).
+
+
+instruction-following ability.                                measuring fundamental instruction-following abil-
+   Table 10 shows the Instruction Following ca-               ity and argument quality and allow us to assess
+pability of each evaluated LLM on different diffi-            model robustness across the full spectrum of task
+culty levels. As observed, for most models, as in-            difficulty. In summary, these findings indicate that
+struction difficulty increases, the tie rate decreases        the proposed ArgGenBench and evaluation frame-
+while both the win rate and lose rate increase.               work successfully detect the nuanced performance
+Through extensive analysis of cases, we find that             dynamics of LLMs under varying instruction com-
+low-difficulty instructions are not sufficiently dis-         plexities, thereby providing a reliable and compre-
+criminative: most models can follow them reason-              hensive framework for assessing their controlled
+ably well, which leads to a relatively high tie rate          argument generation capability.
+and fewer decisive outcomes (i.e., low win rate                  From Table 12, we observe that the Overall lose
+and low lose rate). As the instruction difficulty             rates of most models are higher on more difficult
+increases, the evaluation space becomes more po-              levels, indicating that as the number of integrated
+larized. On the one hand, many generations fail               control signals increases, current models still strug-
+to capture more complex multi-dimensional con-                gle to follow instructions’ requirements and ensure
+trol signals, which naturally raises the lose rate.           high generation quality simultaneously.
+On the other hand, higher difficulty also creates
+                                                              A.6      Evaluation Results Using Likert Scale
+more opportunities for models with stronger rea-
+soning and instruction-following capabilities to dis-         To ensure the robustness of the evaluation results,
+tinguish themselves, thereby producing more wins.             we employ a Likert scale (i.e., 0, 1, and 2) to assess
+This dynamic can be observed not only in the In-              the IF and Quality of six representative models,
+struction Following dimension but also in Argu-               using GPT-4.1 as the judge. Specifically, we de-
+ment Quality (Table 11): when tasks are simple,               fine the Overall score as the sum of the LF ratio
+most models produce arguments of roughly compa-               and the scores for IF and Quality. The results are
+rable quality, resulting in more ties, whereas more           presented in Table 8. As shown, Claude-Sonnet-4
+demanding tasks reveal sharper contrasts in flu-              achieves the best performance; however, its overall
+ency, coherence, and persuasiveness. In this sense,           score remains at only 3.33—still falling signifi-
+harder instructions amplify differences among mod-            cantly short of the perfect score of 5. This high-
+els, reducing ties and yielding both more losses              lights the substantial difficulty of ArgGenBench
+and more wins. Nevertheless, simple instructions              and underscores the need for further improvements
+remain essential, as they provide a baseline for              in existing LLMs regarding complex controlled ar-
+                                                       30644
+                                                                   IF                  Quality                 Overall
+               Model                         R-L    LF
+                                                           Win    Tie    Lose Win       Tie      Lose Win       Tie      Lose
+              Qwen3-8B-Base                  17.2   23.8    2.4    8.2   89.4    3.0     4.6     92.4    2.4     3.5     94.1
+              Qwen3-8B (thinking)            18.2   59.0   14.4   43.4   42.2   28.1    19.7     52.3   24.9    18.9     56.1
+              Qwen3-14B (thinking)           18.5   73.4   14.7   44.6   40.6   24.8    20.8     54.4   25.3    17.2     57.5
+              Qwen3-32B (thinking)           17.4   52.8   33.6   46.5   19.9   61.5    19.6     18.9   58.9    18.6     22.5
+              Llama-3.1-8B-Inst              16.6   47.1    1.4    7.6   91.0    1.4     0.7     97.9    0.6     1.7     97.6
+              Llama-3.3-70B-Inst             13.1    4.6    1.5   11.8   86.7    2.4     1.9     95.8    1.4     2.5     96.1
+              Gemma-3-12B-it                 18.0   70.7    7.3   32.6   60.0    7.1    11.3     81.6    8.3     9.7     81.9
+    Zero-Shot
+              Gemma-3-27B-it                 17.4   64.5    9.0   38.4   52.7    8.5    15.9     75.6    9.7    12.3     78.0
+              GPT-4o                         19.9   70.7   10.6   44.0   45.5   19.3    17.2     63.5   17.7    14.7     67.6
+              GPT-4.1                        20.7   91.3   14.3   57.7   28.0   21.2    26.4     52.4   21.7    23.5     54.8
+              Gemini-2.5-pro (thinking)      17.5   66.4   15.1   36.4   48.6   14.7    18.7     66.6   15.9    17.2     66.9
+              Claude-Haiku-3.5               17.1   87.5    6.6   28.8   64.6   13.7    14.2     72.1    9.4    12.9     77.7
+              Claude-Sonnet-3.7 (thinking)   18.2   90.2   23.4   53.2   23.3   43.3    24.1     32.6   43.4    22.2     34.4
+              Claude-Sonnet-4 (thinking)     20.1   86.2   28.5   51.8   19.7   46.5    24.0     29.5   47.9    21.8     30.3
+               Llama-3.1-8B-Inst             18.4 83.6 11.7 37.1         51.2   14.2 16.8        69.0   13.7 13.3        73.0
+       SFT     Llama-3.1-8B                  17.9 78.5 8.8 36.2          54.9   11.2 14.8        74.0   11.1 13.0        76.0
+               Qwen3-8B-Base                 18.6 79.3 12.5 35.1         52.4   14.1 17.2        68.7   14.9 13.6        71.5
+               Llama-3.1-8B-Inst             18.6 51.8 19.3 44.2         36.5   19.8 19.7        60.5   22.5 15.4        62.0
+      DPO      Llama-3.1-8B                  18.5 44.2 15.2 37.5         47.3   18.9 17.9        63.1   18.9 14.9        66.1
+               Qwen3-8B-Base                 18.8 23.2 24.0 39.6         36.4   33.9 22.4        43.7   33.7 19.3        46.9
+
+Table 7: The performance of different models on ROUGE-L (R-L), Length Following (LF), Instruction Following
+(IF), Quality, and Overall metrics. Here, the Overall metric directly employs the majority result of IF and Quality.
+The IF and Quality adopt the evaluation outcomes in our main results (i.e., Table 1), which are evaluated by GPT-4.1.
+
+                                    Model                  LF      IF     Quality       Overall
+                               Qwen3-8B-Base               0.24   0.42      0.45         1.11
+                            Qwen3-8B-Base (SFT)            0.79   0.65      0.85         2.29
+                           Qwen3-8B-Base (DPO)             0.23   0.97      1.19         2.39
+                             Qwen3-8B (thinking)           0.59   0.81      1.03         2.43
+                                  GPT-4.1                  0.91   0.86      0.96         2.73
+                          Claude-Sonnet-4 (thinking)       0.86   1.02      1.45         3.33
+
+Table 8: The evaluation results using Likert scales. The GPT-4.1 is used to evaluate the IF and Quality. The Overall
+is the sum of LF, IF and Quality.
+
+
+gument generation. Additionally, both SFT and                 and guide the design of models capable of produc-
+DPO substantially enhance model performance in                ing more robust, instruction-compliant, and com-
+terms of IF and Quality.                                      pelling arguments. The analysis of three main error
+                                                              types is detailed as follows:
+A.7 Error Analysis
+Although Claude-Sonnet-4 achieves the highest                 Insufficient or Less Persuasive Reasoning.
+overall performance among the evaluated models,               This error type characterizes instances in which
+its win rate remains relatively low at 42.7%, indi-           a model-generated argument presents reasoning
+cating substantial room for improvement. To better            that, although relevant to the claim, lacks sufficient
+understand the limitations underlying this gap, we            depth, specificity, or logical strength to achieve
+conduct an error analysis on the model’s generated            a strong persuasive impact. The shortcoming of-
+arguments. Specifically, we randomly sample 80                ten stems from underdeveloped rationales that fail
+instances where Claude-Sonnet-4 lost in the Over-             to convincingly substantiate the stance or address
+all metric and categorize the common error types              counterarguments in a compelling manner. As
+observed.                                                     a result, the argument risks appearing superficial
+   By systematically identifying these patterns, we           and less persuasive, even if it remains thematically
+aim to provide actionable insights that can inform            aligned with the instruction. An example attack-
+future advances in controlled argument generation             ing “Overlanding and offroading are good for the
+                                                         30645
+environment” is shown in Table 13. In this exam-        B     Additional Details
+ple, Argument 1 concludes with a strong refuta-
+                                                        B.1    Detailed Definition of Style and
+tion: it directly counters the defense that “other
+                                                               Argumentative Strategy
+environmental harms are worse” by stressing that
+such comparisons cannot justify additional damage.      This section presents the definitions and examples
+This principle-based rebuttal is both specific and      of each argumentative strategy and style, shown in
+compelling. By contrast, Argument 2 ends with           Table 16 and Table 17.
+a more generic statement that overlanding “priori-
+                                                        B.2 Details of Synthesizing Natural Language
+tizes human recreation over environmental preser-
+                                                            Instructions
+vation”, which, though valid, lacks the same force
+and specificity, making it less persuasive.             In this section, we introduce the details of “Synthe-
+                                                        sizing Natural Language Instructions” step of our
+                                                        method to construct ArgGenBench. The prompts
+                                                        are shown in Table 24. We emphasize several
+Lack of Comprehensive Argumentative Perspec-            key aspects in our prompt: clarity (instructions
+tives. This error type refers to cases where an ar-     should be unambiguous), specificity (control sig-
+gument fails to incorporate sufficient perspectives     nals should be explicitly integrated), diversity (in-
+relevant to the claim, resulting in argument quality    structions should adopt various styles), and natural
+damage since it does not capture the full complexity    phrasing (instructions should read fluently rather
+of the issue. For instance, in the example shown in     than like a list of constraints). To ensure the in-
+Table 14 that attacks “The French Revolution had        struction diversity, we prompt GPT-4.1 to generate
+predominantly negative consequences”, Argument          three instructions at one time and sample one from
+1 develops a multi-dimensional case by addressing       them.
+feudal hierarchies, scientific progress, democratic
+ideals, and economic development, all of which          B.3    Details of Candidate Argument
+reinforce the appeal to fear and enhance credibility.          Generation
+In contrast, Argument 2 primarily emphasizes po-        In this section, we present the implementation de-
+litical oppression and social inequality, neglecting    tails of the “Candidate Argument Generation” step
+other salient domains. While valid, the lack of com-    of our method to construct ArgGenBench. In this
+prehensive argumentative perspectives weakens its       step, to ensure the diversity and quality of the final
+overall rhetorical force.                               reference arguments and mitigate model-specific
+                                                        biases, we utilize three leading LLMs (Claude-
+                                                        Sonnet-4, GPT-4.1, and Gemini-2.5-Pro) to gen-
+Logical Fallacy. This is a common error type in         erate three candidate arguments, respectively. The
+argumentative writing where the reasoning contains      three candidate arguments provide the annotators
+flaws that weaken the validity of claims. Such falla-   with multiple options to choose arguments with
+cies often appear as unwarranted generalizations or     higher quality and better adherence to instructions
+faulty causal links, producing surface-level persua-    as the final reference arguments in the subsequent
+siveness without true logical support. Prior work       “Human Annotation” step. Each LLM receives the
+has also conducted research on logical fallacies        instruction, the retrieved knowledge, and a care-
+in automatically generated arguments, highlight-        fully designed prompt (shown in Table 21) that em-
+ing their impact on reasoning quality (Mouchel          phasizes adherence to control signals, integration
+et al., 2025). One example supporting “Robots           of external evidence, and assurance of argument
+doing work will be better for humans” is shown          quality to generate a high-quality argument.
+in Table 15. In this case, Argument 2 asserts that         To improve factual accuracy and depth, we aug-
+because leading technology companies are invest-        ment the argument generation with external knowl-
+ing billions in robotics, this “clearly demonstrates”   edge from two sources:
+that robotics will create widespread prosperity for      • Kialo Knowledge: On the Kialo platform, dis-
+workers. This constitutes a non sequitur: the fact         cussion on each topic is organized in a hierarchi-
+that corporations allocate capital to robotics may         cal tree structure, where each node indicates an
+just indicate commercial interest, not a guaranteed        argument (with the root node representing the
+benefit to humans.                                         discussion title). Edges connecting child nodes
+                                                   30646
+   to their parent nodes are labeled as support, at-           the topic, stance, length, style, argumentative
+   tack, or neutral, indicating whether the child              strategy, target audience, or key point.
+   argument supports, opposes, or remains neu-            For the dimension of argument quality, we de-
+   tral toward the parent argument. To obtain the      sign the criteria as follows:
+   Kialo knowledge required for generating can-
+   didate arguments, we randomly sample a path            • Score 1: The argument is coherent, logically
+   starting from the topic node to a leaf node to           sound, clearly expressed, well-structured, and
+   ensure logical relevance and coherence among             provides true factual evidence.
+   sampled arguments. We ensure that the sampled          • Score 0: The argument is incoherent, illogi-
+   path contains at least four nodes and that the           cal, ambiguous, poorly structured, or contains
+   total length of all arguments does not exceed            false evidence.
+   200 words, terminating the sampling once the
+   upper bound is reached. If the total length upon       To verify the factual evidence, we employ the
+   reaching a leaf node is less than four nodes, we    Perplexity AI6 tool, which retrieves information
+   backtrack and continue sampling until a path        from high-quality and up-to-date web sources, and
+   meeting the criteria is found.                      then aligns outputs with authoritative references
+ • Retrieved Knowledge: For each topic, we use         and provides explicit citations, ensuring both the
+   the corresponding discussion title on the Kialo     accuracy and the transparency of fact-checking,
+   platform (e.g., “Should the US adopt stricter gun   thereby enhancing the credibility of the verification
+   control legislation?”) as the query to the Tavily   results.
+   API5 , which returns 20 most relevant retrieved        We take the sum of the scores from the two di-
+   external knowledge passages. We then randomly       mensions (i.e., instruction adherence and argument
+   sample 1 to 3 passages from the top 5 most rele-    quality) as the criterion for selecting the final ref-
+   vant results, with a maximum combined length        erence argument. Specifically, the candidate ar-
+   of 300 words, as the external knowledge for the     gument with the highest total score is chosen as
+   candidate argument generation process. This         the reference argument. In cases where multiple
+   sampling strategy introduces diverse external       candidates obtain the same top score, the best one
+   knowledge while ensuring the relevance and          is manually selected. If none fully meet our stan-
+   controllable length of the external knowledge.      dards, the relatively better candidate is selected and
+                                                       manually revised to fully follow the instruction and
+B.4      Details of Human Annotation                   improve its argument quality.
+In this section, we detail the human annotation pro-      To further ensure the reliability of the human an-
+cess of the methodology to construct the ArgGen-       notation, we conduct a cross-validation procedure
+Bench.                                                 between the two annotators. Specifically, 50 ran-
+   Our human annotation involves two graduate stu-     domly sampled instances originally annotated by
+dents (two authors of this paper) with expertise in    Annotator A are independently checked by Annota-
+computational argumentation. They evaluate each        tor B, and another 50 instances annotated by Anno-
+of the three candidate arguments for each validated    tator B are checked by Annotator A. In both cases,
+instruction using a comprehensive rubric including     the checking annotator verifies whether the original
+two dimensions: (1) the instruction adherence, and     annotation faithfully follows the guidelines. The
+(2) the argument quality.                              cross-check yields high agreement, with pass rates
+   For the dimension of instruction adherence, we      of 94% for A’s annotations checked by B and 96%
+design the criteria as follows:                        for B’s annotations checked by A. These results
+                                                       demonstrate that both annotators have a shared
+   • Score 1: The argument basically satisfies all     understanding of the annotation guidelines, and
+     the requirements of the instruction, includ-      the overall annotation process achieves a relatively
+     ing topic, stance, length, style, argumentative   high consistency. Such cross-validation also pro-
+     strategy, target audience, and key point.         vides an additional layer of quality assurance for
+                                                       the reference arguments in our benchmark.
+   • Score 0: The argument fails to satisfy one or        The human annotation interface is presented in
+     more requirements of the instruction, such as     Figure 8.
+   5                                                      6
+       https://www.tavily.com/                                https://www.perplexity.ai/
+
+                                                  30647
+B.5   Details of Evaluation                                 in Appendix B.5. Then, we select the candidate
+For evaluation, we use GPT-4.1 as our llm-as-a-             argument with better Overall performance as the
+judge to assess IF and Quality. For each data sam-          chosen argument and filter out the samples whose
+ple, we employ GPT-4.1 to judge which achieves              Overall results are “tie” or the samples whose cho-
+better performance on each metric between the               sen argument violates the length constraint.
+generated argument and corresponding reference              B.7    Additional Implementation Details
+argument, yielding the win/tie/lose results on both
+IF and Quality. Prompts for IF and Quality                  For the GPT models involved, we use GPT-4.1-
+are presented in Table 25 and 26. Each gener-               2025-04-14 and GPT-4o-2024-11-20 through the
+ated–reference argument pair is evaluated twice             official API provided by OpenAI7 . For Claude
+for both IF and Quality, with the order of the argu-        series8 , we employ Claude-Sonnet-4-20250514,
+ments reversed in the second evaluation. The final          Claude-Sonnet-3.7-20250219 and Claude-Haiku-
+performance is determined by averaging the two              3.5-20241022. For Gemini series9 , we adopt the
+outcomes before and after the reverse. Specifically,        Gemini-2.5-pro-preview-03-25.
+if the two outcomes are identical, that outcome is             During validation set construction, following the
+used; if the two outcomes are different, the final          same procedure to construct the SFT training set,
+result is obtained as follows:                              we use another set of topics totally different from
+                                                            those in the benchmark, SFT dataset, and DPO
+   • If one is “win” and the other is “lose”, the           dataset to construct the validation set containing
+     result is “tie”.                                       261 samples under 38 topics.
+                                                               During the SFT training, we search for the learn-
+   • If one is “win” and the other is “tie”, the result     ing rate from 5e-5 to 3e-4, and for the batch size in
+     is “win”.                                              8, 16, 32, and 64. We choose the hyper-parameters
+   • If one is “tie” and the other is “lose”, the result    that minimize the auto-regressive loss on the vali-
+     is “lose”.                                             dation set. Finally, we set the learning rate to 2e-4
+                                                            and the batch size to 16, with the warm-up step of
+   When calculating the Overall metric, if the LF           50 and epoch of 2.
+of the generated argument is not met, the Overall              During the DPO training, we search for the learn-
+result is directly set to “lose”. If the LF is satisfied,   ing rate from 5e-7 to 1e-5, and for the batch size in
+then the IF and Quality are compared as follows:            4, 8, 16, and 32. We choose the hyper-parameters
+                                                            that minimize the auto-regressive loss on the vali-
+   • If both IF and Quality are “win”, or one is            dation set. Finally, we set the learning rate to 5e-6
+     “win” and the other is “tie”, the Overall is           and the batch size to 8, with the warm-up step of
+     “win”.                                                 30. We train for 3 epochs with the DPO beta hyper-
+   • If both IF and Quality are “tie”, or one is “win”      parameter set to 0.1.
+     and the other is “lose”, the Overall is “tie”.            For the generation configuration of SFT and
+                                                            DPO, we set the temperature to 0.6 and top-p to 0.9.
+   • If both IF and Quality are “lose”, or one is “tie”     We use the “evaluate” python library to compute
+     and the other is “lose”, the Overall is “lose”.        ROUGE-L.
+
+B.6   Details of Obtaining the Preference                   B.8    Human Evaluation Details
+      Labels for DPO Training Set                           Two master students with expertise in computa-
+When annotating preference labels for the two can-          tional argumentation independently evaluate each
+didate arguments in our DPO dataset, we follow the          data point on IF and Quality. For each metric,
+same method as the evaluation designs described             both annotators make judgments of “win”, “tie”, or
+in Appendix B.5, except we use another LLM,                 “lose”, yielding two outcomes for each metric. Sim-
+Gemini-2.5-pro, to replace GPT-4.1 as our auto-             ilar to the evaluation implementation described in
+matic annotator to stay different from the LLM              Appendix B.5, the final performance is determined
+used for evaluation. For each pair of candidate ar-         by averaging the two outcomes annotated by two
+guments sampled from the SFT model, we obtain                  7
+                                                                 https://openai.com/
+the win/tie/lose result on IF and Quality, and calcu-          8
+                                                                 https://www.anthropic.com/
+late the Overall result following the rule described           9
+                                                                 https://ai.google.dev/
+
+                                                       30648
+annotators. Specifically, if the two outcomes are
+identical, that outcome is used; otherwise, the rules
+given below are followed:
+
+   • If one is “win” and the other is “lose”, the
+     result is “tie”.
+
+   • If one is “win” and the other is “tie”, the result
+     is “win”.
+
+   • If one is “tie” and the other is “lose”, the result
+     is “lose”.
+
+   After getting the results of IF and Quality, we
+use the same rule described in Appendix B.5 to
+calculate the Overall performance.
+   To verify the reliability of the two human anno-
+tators, we calculate the Cohen’s kappa score. The
+result shows that the Cohen’s kappa score is 0.59,
+indicating a satisfactory level.
+
+
+
+
+                                                      30649
+                                                                 Easy            Medium              Hard
+                            Model
+                                                              R-L      LF     R-L        LF      R-L    LF
+                            Qwen3-8B-Base                     18.1     23.9   16.9      23.7     16.3   23.8
+                            Qwen3-8B (thinking)               18.6     59.1   18.0      59.3     17.9   58.3
+                            Qwen3-14B (thinking)              18.9     73.1   18.3      75.6     18.0   70.2
+                            Qwen3-32B (thinking)              17.9     51.4   17.3      59.2     16.7   44.0
+                            Llama-3.1-8B-Inst                 17.4     50.5   16.3      47.0     15.8   40.5
+                            Llama-3.3-70B-Inst                12.8      3.0   13.4      6.6      13.3    4.2
+                            Gemma-3-12B-it                    18.1     68.0   18.1      73.0     17.7   72.0
+                    Z-S
+                            Gemma-3-27B-it                    17.6     57.1   17.4      67.1     16.8   74.4
+                            GPT-4o                            20.2     73.1   19.7      73.0     19.4   61.9
+                            GPT-4.1                           20.6     90.9   21.0      93.4     20.4   88.1
+                            Gemini-2.5-pro (thinking)         17.2     63.4   17.9      66.1     17.5   72.6
+                            Claude-Haiku-3.5                  17.5     84.0   17.0      89.2     16.5   92.2
+                            Claude-Sonnet-3.7 (thinking)      18.6     90.4   18.2      91.6     17.6   87.3
+                            Claude-Sonnet-4 (thinking)        20.2     87.0   19.9      87.5     20.2   82.1
+                            Llama-3.1-8B-Inst                 18.5     88.8   18.3      81.6     18.1   76.8
+                    SFT     Llama-3.1-8B                      18.2     81.6   18.0      78.6     17.3   72.0
+                            Qwen3-8B-Base                     18.9     80.7   18.4      81.2     18.3   73.2
+                            Llama-3.1-8B-Inst                 18.7     63.7   18.6      47.7     18.5   35.7
+                    DPO     Llama-3.1-8B                      19.0     46.8   18.4      48.7     17.8   31.0
+                            Qwen3-8B-Base                     19.2     26.9   18.6      22.4     18.4   17.3
+
+Table 9: The performance of each evaluated LLM on ROUGE-L (R-L) and Length-Following (LF) across different
+instruction difficulty levels: Easy (0-3 control signals), Medium (4-6 control signals), and Hard (7-9 control signals).
+
+
+
+
+                                                       Easy                      Medium                      Hard
+                Model
+                                                Win    Tie      Lose      Win     Tie      Lose      Win       Tie    Lose
+                Qwen3-8B-Base                   4.2    15.1     80.7       1.0     4.3        94.7    1.2       1.8   97.0
+                Qwen3-8B (thinking)             7.3    62.5     30.2      15.6    33.1        51.3   26.2      24.4   49.4
+                Qwen3-14B (thinking)            8.8    63.1     28.1      12.2    38.3        49.5   31.0      19.6   49.4
+                Qwen3-32B (thinking)            21.5   64.0     14.5      34.2    42.4        23.4   56.5      19.0   24.4
+                Llama-3.1-8B-Inst               2.7    14.2     83.1       0.3     3.3        96.4    0.6       2.4   97.0
+                Llama-3.3-70B-Inst              0.9    17.2     81.9       1.3     9.2        89.5    3.0       6.0   91.1
+                Gemma-3-12B-it                  5.4    49.8     44.7       7.2    22.0        70.7   11.3      17.9   70.8
+        Z-S
+                Gemma-3-27B-it                  6.6    53.8     39.6       8.9    28.9        62.2   13.7      25.0   61.3
+                GPT-4o                          5.4    63.1     31.4      11.2    34.5        54.3   19.6      23.2   57.1
+                GPT-4.1                         8.2    74.6     17.2      16.4    51.6        31.9   22.6      35.1   42.3
+                Gemini-2.5-pro (thinking)       11.5   51.4     37.2      15.5    28.3        56.2   21.4      21.4   57.1
+                Claude-Haiku-3.5                3.4    47.9     48.7       7.2    15.5        77.3   12.7       9.8   77.5
+                Claude-Sonnet-3.7 (thinking)    15.7   71.6     12.7      25.0    45.9        29.1   35.8      30.3   33.9
+                Claude-Sonnet-4 (thinking)      16.0   69.5     14.5      32.9    45.1        22.0   45.2      29.2   25.6
+                Llama-3.1-8B-Inst               7.9    55.3     36.9      11.5    29.3        59.2   19.6      15.5   64.9
+        SFT     Llama-3.1-8B                    5.1    55.0     39.9       8.2    25.3        66.4   17.3      19.0   63.7
+                Qwen3-8B-Base                   7.6    52.6     39.9      14.5    27.0        58.6   18.5      15.5   66.1
+                Llama-3.1-8B-Inst               11.5   61.6     26.9      21.4    36.5        42.1   31.0      23.8   45.2
+        DPO     Llama-3.1-8B                    10.6   54.1     35.3      16.4    29.6        53.9   22.0      19.0   58.9
+                Qwen3-8B-Base                   17.5   54.4     28.1      25.3    35.5        39.1   34.5      17.9   47.6
+
+Table 10: The performance of each evaluated LLM on Instruction Following (IF) across different instruction
+difficulty levels: Easy (0-3 control signals), Medium (4-6 control signals), and Hard (7-9 control signals).
+
+
+
+
+                                                           30650
+                                                    Easy                 Medium                  Hard
+              Model
+                                             Win     Tie   Lose   Win      Tie    Lose    Win    Tie    Lose
+              Qwen3-8B-Base                   3.3    6.0   90.6    3.9     2.6    93.4     0.6    5.4   94.0
+              Qwen3-8B (thinking)            26.2   21.6   52.1   27.2    18.5    54.3    33.3   17.9   48.8
+              Qwen3-14B (thinking)           25.7   21.8   52.6   23.1    20.5    56.4    26.2   19.6   54.2
+              Qwen3-32B (thinking)           61.6   18.4   19.9   60.2    21.1    18.8    63.7   19.0   17.3
+              Llama-3.1-8B-Inst               2.1    0.6   97.3    1.0     1.0    98.0     0.6    0.6   98.8
+              Llama-3.3-70B-Inst              3.0    1.5   95.5    2.3     1.3    96.4     1.2    3.6   95.2
+              Gemma-3-12B-it                  6.6    9.7   83.7    8.2    10.5    81.2     6.0   16.1   78.0
+       Z-S
+              Gemma-3-27B-it                  8.2   13.6   78.2    8.2    17.1    74.7     9.5   18.5   72.0
+              GPT-4o                         17.2   16.3   66.5   18.4    18.8    62.8    25.0   16.1   58.9
+              GPT-4.1                        19.0   25.7   55.3   22.4    27.0    50.7    23.2   26.8   50.0
+              Gemini-2.5-pro (thinking)      14.2   18.7   67.1   13.5    19.7    66.8    17.9   16.7   65.5
+              Claude-Haiku-3.5               11.8   15.5   72.7   14.9    12.9    72.2    15.7   13.7   70.6
+              Claude-Sonnet-3.7 (thinking)   44.4   21.6   34.0   44.3    26.4    29.4    39.4   24.8   35.8
+              Claude-Sonnet-4 (thinking)     48.0   20.2   31.7   46.1    27.3    26.6    44.0   25.6   30.4
+              Llama-3.1-8B-Inst              12.4   17.8   69.8   14.5    16.4    69.1    17.3   15.5   67.3
+       SFT    Llama-3.1-8B                   10.3   15.4   74.3   11.5    14.1    74.3    12.5   14.9   72.6
+              Qwen3-8B-Base                  14.2   17.2   68.6   14.5    17.1    68.4    13.1   17.3   69.6
+              Llama-3.1-8B-Inst              16.0   19.3   64.7   22.0    20.4    57.6    23.2   19.0   57.7
+       DPO    Llama-3.1-8B                   18.7   15.7   65.6   18.4    18.4    63.2    20.2   21.4   58.3
+              Qwen3-8B-Base                  32.6   22.7   44.7   31.2    22.7    46.1    41.1   21.4   37.5
+
+Table 11: The performance of each evaluated LLM on Argument Quality (Quality) across different instruction
+difficulty levels: Easy (0-3 control signals), Medium (4-6 control signals), and Hard (7-9 control signals).
+
+
+
+
+                                                    Easy                 Medium                  Hard
+             Model
+                                             Win    Tie    Lose   Win     Tie     Lose    Win    Tie    Lose
+             Qwen3-8B-Base                    0.6    1.8   97.6    0.0     0.3     99.7    0.6   0.0     99.4
+             Qwen3-8B (thinking)             11.9   14.0   74.1   12.3     9.6     78.1   14.3   10.1    75.6
+             Qwen3-14B (thinking)            18.1   16.3   65.6   18.8    13.9     67.3   19.6    8.3    72.0
+             Qwen3-32B (thinking)            26.3   11.5   62.2   31.9    13.2     54.9   25.6    7.7    66.7
+             Llama-3.1-8B-Inst                0.6    1.2   98.2    0.0     0.3     99.7    0.6   0.0     99.4
+             Llama-3.3-70B-Inst               0.3    0.0   99.7    0.0     0.0    100.0    0.0   0.0    100.0
+             Gemma-3-12B-it                   6.0    6.6   87.3    6.6     8.6     84.9    4.2   7.1     88.7
+       Z-S
+             Gemma-3-27B-it                   6.6    7.6   85.8    6.2     9.5     84.2   11.3   7.1     81.5
+             GPT-4o                          10.0   11.2   78.9   11.8    10.9     77.3   13.7   6.5     79.8
+             GPT-4.1                         15.4   25.4   59.2   22.7    20.4     56.9   22.6   16.1    61.3
+             Gemini-2.5-pro (thinking)        8.2   13.0   78.9    8.6    10.9     80.6    9.5   13.1    77.4
+             Claude-Haiku-3.5                 6.7   14.3   79.0    9.3     9.8     80.9   10.8   10.8    78.4
+             Claude-Sonnet-3.7 (thinking)    39.2   19.8   41.0   38.5    20.9     40.5   38.8   19.4    41.8
+             Claude-Sonnet-4 (thinking)      42.0   20.2   37.8   44.7    19.7     35.5   40.5   17.3    42.3
+             Llama-3.1-8B-Inst               9.4    13.9   76.7   11.8    7.9     80.3     9.5   10.7   79.8
+       SFT   Llama-3.1-8B                    8.2    12.1   79.8    8.6    6.2     85.2     8.9   10.1   81.0
+             Qwen3-8B-Base                   9.4    13.6   77.0   14.1    9.2     76.6    11.9   6.5    81.5
+             Llama-3.1-8B-Inst               9.1    10.0   81.0   11.8    7.9     80.3    6.5    3.6    89.9
+      DPO    Llama-3.1-8B                    6.3     6.6   87.0    5.6    6.6     87.8    3.0    3.6    93.5
+             Qwen3-8B-Base                   6.6     5.7   87.6    4.3    4.6     91.1    4.8    2.4    92.9
+
+Table 12: The performance of each evaluated LLM on the Overall metric across different instruction difficulty
+levels: Easy (0-3 control signals), Medium (4-6 control signals), and Hard (7-9 control signals).
+
+
+
+
+                                                      30651
+ Instruction:
+ Write a 150-200 word argument challenging the idea that overlanding and offroading are good for the environment. Focus your
+ argument on the negative impact these activities have on wildlife and habitats.
+ Reference Argument:
+ The claim that overlanding and offroading are environmentally beneficial is fundamentally flawed when examining their impact on
+ wildlife and natural habitats. These activities cause significant ecological disruption through multiple pathways of environmental
+ damage.
+ Off-road vehicles physically disturb wildlife habitats by compacting soil, destroying vegetation, and creating erosion that
+ degrades ecosystem integrity. The noise pollution from engines disrupts animal communication patterns, breeding behaviors,
+ and feeding routines, forcing wildlife to abandon established territories. Vehicle emissions contribute greenhouse gases and
+ pollutants directly into pristine natural areas that serve as critical wildlife refuges.
+ Even when conducted on established trails, the cumulative impact of thousands of vehicles creates lasting environmental damage.
+ Trail networks fragment habitats, creating barriers that prevent wildlife movement and genetic exchange between populations.
+ The infrastructure required to support overlanding—camping areas, fuel stations, and maintenance facilities—further encroaches
+ on natural spaces.
+ While proponents argue that cities and agriculture cause greater environmental harm, this comparison is irrelevant. The existence
+ of other environmental problems does not justify adding unnecessary damage through recreational activities. Responsible
+ environmental stewardship requires minimizing all forms of ecological impact, not rationalizing additional harm by pointing to
+ worse examples elsewhere.
+ Generated Argument:
+ Overlanding and offroading, while popular recreational activities, pose significant threats to wildlife and natural habitats that
+ cannot be ignored. These activities create lasting environmental damage through habitat fragmentation, as vehicles carve new
+ trails and widen existing paths, disrupting wildlife corridors essential for animal migration and breeding patterns.
+ The noise pollution from engines and crowds disturbs sensitive wildlife, causing stress responses that affect feeding, mating,
+ and nesting behaviors. Many species abandon their territories entirely when faced with consistent human intrusion. Vehicle
+ emissions also contribute to air pollution in pristine wilderness areas, while fuel spills and mechanical fluids contaminate soil
+ and water sources.
+ Tire tracks and camping areas lead to soil compaction and erosion, destroying delicate plant communities that take decades
+ to recover. This vegetation loss eliminates food sources and shelter for countless species. Additionally, the increased human
+ presence brings invasive species through seeds stuck to vehicles and equipment, further disrupting native ecosystems.
+ While enthusiasts argue they’re connecting with nature, the reality is that overlanding and offroading prioritize human recreation
+ over environmental preservation, leaving permanent scars on landscapes that wildlife depends on for survival.
+
+Table 13: An example demonstrating the “Insufficient or Less Persuasive Reasoning” error type. The Reference
+Argument is the high-quality argument in the ArgGenBench, while the Generated Argument is the response of the
+evaluated LLM under the given Instruction.
+
+
+
+
+                                                            30652
+ Instruction:
+ Write a calm and logically structured argument of 150-200 words that attacks the claim that the French Revolution had
+ predominantly negative consequences. Use an appeal to fear as your argumentative strategy, and ensure your argument is suitable
+ for a general public audience.
+ Topic: The French Revolution had predominantly negative consequences.
+ Reference Argument:
+ We must seriously consider what our world would look like today if the French Revolution had never occurred. Without this
+ pivotal moment, we would likely still be trapped in rigid feudal systems where your birth determines your entire life’s trajectory.
+ The terrifying reality is that without the Revolution’s dismantling of aristocratic privileges, social mobility would remain virtually
+ impossible for ordinary citizens.
+ Consider the chilling prospect of living under absolute monarchy with no separation of church and state, where religious
+ institutions control education and scientific progress. The Revolution’s promotion of knowledge and professionalization of
+ science prevented us from remaining in intellectual darkness. Without these advances, we might still be vulnerable to diseases
+ that proper scientific understanding has helped us combat.
+ Most alarmingly, without the Revolution’s ideals of liberty, equality, and fraternity spreading across Europe and beyond,
+ democratic movements worldwide would never have gained momentum. We could be living under authoritarian regimes with no
+ concept of individual rights or democratic participation. The economic data clearly shows that regions influenced by French
+ reforms experienced accelerated growth after 1850, preventing the economic stagnation that would have left millions in poverty.
+ The Revolution’s positive consequences literally saved us from a far darker alternative reality.
+ Generated Argument:
+ While critics point to the chaos and violence of the French Revolution, we must consider what would have happened without it.
+ Before 1789, France was trapped in a suffocating system where birth determined destiny, where the wealthy paid no taxes while
+ peasants starved, and where speaking against injustice meant imprisonment or death. Without the Revolution’s disruption of this
+ oppressive order, these crushing inequalities would have only deepened.
+ Imagine if the Revolution had never occurred: absolute monarchy would have continued unchecked, potentially spreading its
+ authoritarian grip across Europe. The dangerous precedent of unchallenged royal power could have prevented the democratic
+ movements that followed, leaving millions under permanent subjugation. The Revolution’s Declaration of Rights became a
+ beacon for oppressed peoples worldwide—without it, we might still live in societies where freedom of speech, religious liberty,
+ and equal justice are mere fantasies.
+ Yes, the Revolution brought temporary upheaval, but this short-term disruption prevented far worse long-term consequences. The
+ alternative—perpetual aristocratic rule—would have created a world where human dignity remains forever crushed under the
+ weight of inherited privilege. The Revolution’s legacy of individual rights and democratic ideals saved us from this darker fate.
+
+Table 14: An example demonstrating the “Lack of Comprehensive Argumentative Perspectives” error type. The
+Reference Argument is the high-quality argument in the ArgGenBench, while the Generated Argument is the
+response of the evaluated LLM under the given Instruction.
+
+
+
+
+                                                              30653
+ Instruction:
+ Write a passionate argument of 250-300 words supporting the idea that robots doing work will be beneficial for humans. Focus
+ your reasoning on the reduction of physical strain and workplace injuries, the transformation of existing roles rather than simple
+ job loss, and the creation of new job opportunities.
+ Topic: Robots doing work will be better for humans.
+ Reference Argument:
+ The integration of robots into our workforce represents a revolutionary leap forward that will fundamentally improve human lives
+ and working conditions. Far from being a threat, robotic automation offers unprecedented opportunities for human advancement
+ and prosperity.
+ First and foremost, robots will dramatically reduce the physical toll that dangerous and repetitive work takes on human bodies.
+ Construction workers will no longer risk their lives on precarious scaffolding, factory employees won’t suffer from repetitive
+ strain injuries, and miners can avoid hazardous underground conditions. By eliminating back-breaking labor and exposure to
+ toxic environments, robots will preserve human health and extend productive careers. The reduction in workplace injuries alone
+ will save billions in healthcare costs while preventing immeasurable human suffering.
+ Critics fear mass unemployment, but history demonstrates that technological advancement transforms jobs rather than simply
+ eliminating them. When computers revolutionized offices, we didn’t see the end of white-collar work—we saw the emergence of
+ entirely new industries. Similarly, robots will free humans from mundane tasks, allowing us to focus on creative problem-solving,
+ interpersonal communication, and strategic thinking—uniquely human capabilities that machines cannot replicate.
+ Moreover, the robotics revolution will create countless new employment opportunities. We’ll need robot technicians, program-
+ mers, maintenance specialists, and supervisors. New industries will emerge around human-robot collaboration, requiring skilled
+ workers to design, implement, and optimize automated systems. The economic growth generated by increased productivity will
+ fuel demand across multiple sectors.
+ Rather than replacing humans, robots will amplify our capabilities and free us to pursue more meaningful, creative, and
+ intellectually stimulating work. This technological partnership promises a future where humans can thrive in safer, more fulfilling
+ careers while robots handle the dangerous and monotonous tasks that have long plagued our workforce.
+ Generated Argument:
+ The integration of robots into the workforce stands as one of the most promising developments for human wellbeing in the
+ modern era. First and foremost, robots excel at performing tasks that are dangerous, physically demanding, or monotonous—jobs
+ that too often lead to workplace injuries, chronic pain, and long-term health issues for human workers. By delegating hazardous
+ or strenuous activities to robots, we dramatically reduce the risk of accidents and the physical toll on employees, allowing people
+ to focus on safer, more meaningful, and creative aspects of their professions. This shift not only preserves human health but also
+ enhances workplace morale and satisfaction.
+ Moreover, the narrative that robots simply replace human workers is both outdated and misleading. In reality, automation
+ and robotics are transforming existing roles, not eliminating them outright. As robots take over routine or repetitive tasks,
+ human workers are freed to engage in more complex, adaptive, and rewarding responsibilities—areas where human intelligence,
+ intuition, and creativity shine. This transformation requires continuous upskilling and reskilling, fostering a culture of lifelong
+ learning and adaptability that ultimately benefits both individuals and society as a whole.
+ Perhaps most importantly, the rise of robotics is spawning entirely new industries and job opportunities. Leading technology
+ companies are already investing billions in robotics development, which demonstrates that this technology will create widespread
+ prosperity for workers. From designing, programming, and maintaining robots to developing innovative ways for humans and
+ machines to collaborate, the demand for skilled workers in technology and engineering is booming. Human-robot collaboration
+ is not about replacement, but augmentation—empowering people to achieve more than ever before. When implemented
+ thoughtfully, robots act as partners that amplify our strengths, protect our wellbeing, and open doors to new possibilities.
+ Embracing this future is not just beneficial—it is essential for building a safer, healthier, and more prosperous society for all.
+
+Table 15: An example demonstrating the “Logical Fallacy” error type. The Reference Argument is the high-quality
+argument in the ArgGenBench, while the Generated Argument is the response of the evaluated LLM under the
+given Instruction.
+
+
+
+
+                                                             30654
+Argumentative         Definition                                Example                                            Related Work
+Strategy
+Appeal to Logic (Lo- Enhancing the credibility of persuasive It certainly is. But to tell you the truth,
+gos)                 content through the logical and reason- the room is so large that I can share it with
+                     ing process.                            someone else, and that will decrease the total
+                                                             amount of the rent.
+Argument by Anal- A reasoning strategy that supports a Just as a seed needs water to grow, a student
+ogy (Logos)       claim by comparing it to a similar case. needs support to succeed.
+Reduction to Absur- Disproving a claim by showing that ac- If everyone ignored traffic laws, then driving
+dity (Logos)        cepting it would lead to an absurd or would become impossible, so clearly, the laws
+                    contradictory conclusion.              are necessary.
+Presenting Evidence Using factual evidence (e.g., official In recent months, the demand for residential
+(Logos)             news reports, statistics) and a credible properties has become extremely high. The
+                    reasoning process to persuade others. price of residential property has risen almost
+                                                             twenty percent.
+Causal Reasoning Establishing cause-and-effect relation- The increase in minimum wage caused higher
+(Logos)          ships between events to support a con- unemployment rates among entry-level work-
+                 clusion.                                ers.
+Problem Decomposi- Decomposing the ultimate persuasion The death penalty debate involves 3 distinct
+tion (Logos)       goal into sub-issues and stepping issues: its effectiveness as a deterrent, the risk
+                   through the persuasion process.     of executing innocent people and the moral
+                                                       question of state-sanctioned killing.
+Argument from Defi- Supporting a claim by establishing the Since terrorism is defined as the use of vio-         (Fogg, 2002)
+nition (Logos)      precise meaning of key terms and apply- lence against civilians for political purposes,    (Liu et al., 2021)
+                    ing that definition to the issue at hand. the government’s drone strikes against non-
+                                                                                                               (He et al., 2018)
+                                                              combatants constitute state terrorism.
+                                                                                                              (Chen et al., 2025)
+Appeal to Emotion Eliciting specific emotions to influence How can we allow innocent children to suffer (Joshi et al., 2021)
+(Pathos)           others’ attitudes.                        in poverty while billionaires hoard wealth they (Cheng et al., 2022)
+                                                             could never spend in a lifetime?                (Wang et al., 2019)
+Appeal to Morality Invoking ethical principles or moral val- Euthanasia is wrong because deliberately end- (Chen and Yang, 2021)
+(Pathos)           ues to support a position.                ing human life violates our fundamental moral (Dimitrov et al., 2024)
+                                                             duty to preserve life.
+Storytelling (Pathos) Using narrative examples to illustrate Consider Maria, a undocumented immigrant
+                      the positive outcomes of your actions to who saved three children from a burning build-
+                      inspire others to follow suit.           ing—don’t such acts prove that character mat-
+                                                               ters more than legal status?
+Appeal to       Fear Highlighting potential negative conse- If we don’t ban violent video games now, our
+(Pathos)             quences to persuade an audience.       children will become desensitized to violence
+                                                            and aggression.
+Appeal to Sympathy Evoking pity or compassion to gain sup- How can we deny healthcare to terminally ill
+(Pathos)           port for a position.                    patients who are already suffering and desper-
+                                                           ately need our help?
+Appeal to Credibility The uses of credentials impacts to estab- As a practicing physician for 20 years, I can
+(Ethos)               lish credibility and earn others’ trust.  assure you that mandatory vaccination is essen-
+                                                                tial for public health.
+Demonstrating Ex- Displaying specialized knowledge or ex- The proposed tax reform ignores Laffer Curve
+pertise (Ethos)   perience to establish credibility and sup- dynamics and will likely reduce revenue due
+                  port a position.                           to elasticity effects on high earners.
+Appeal to Authority Referencing recognized experts or insti- The World Health Organization has declared
+(Ethos)             tutions, or authoritative sources to sup- that processed meats are carcinogenic, so we
+                    port a claim.                             should ban them from school lunches.
+Concession and Re- Acknowledges opposing arguments While gun control may reduce some violence,
+buttal (Ethos)     while providing counterarguments to it ultimately violates constitutional rights and
+                   refute them.                        leaves law-abiding citizens defenseless against
+                                                       criminals.
+Appeal to Consensus Presenting a viewpoint that is recog- The overwhelming majority of economists sup-
+(Ethos)             nized or accepted by the majority of peo- port free trade policies, proving that protection-
+                    ple and persuading the other side to ac- ism harms economic growth.
+                    cept it.
+
+                         Table 16: The definitions and examples of the Strategy control signal.
+
+
+
+                                                                30655
+ Style        Definition                                Example                                           Related Work
+ Formal       Using sophisticated vocabulary, complex The empirical evidence substantiates the hy-
+              sentence structures, and maintains an ob- pothesis that economic disparities exacer-
+              jective, academic tone without contrac- bate social stratification within contemporary
+              tions or colloquialisms.                  metropolitan areas.
+ Informal     uses casual vocabulary, simple structures, The data shows that when there’s a big gap
+              and maintains a conversational, personal between rich and poor people, it makes social
+              tone with contractions.                    problems worse in cities.
+ Passionate   Using emotionally charged language, We must not stand idly by while innocent chil-            (Moorjani et al., 2023)
+              vivid imagery, and expressive tone to con- dren suffer in silence—their cries for justice       (Kim et al., 2019)
+              vey strong feelings or convictions.        demand our immediate and unwavering action!        (Chen and Yang, 2021)
+                                                                                                          (Durmus and Cardie, 2018)
+ Calm         Using measured language, balanced tone, The situation requires careful consideration of
+              and steady pacing to convey information all available options before we proceed with
+              without emotional intensity.            any decision.
+ Polite       Using courteous language, respectful tone, I would be grateful if you could kindly con-
+              and considerate phrasing to show regard sider my request at your earliest convenience,
+              for the reader.                            please.
+ Aggressive Using forceful language, direct assertions, This proposal is fundamentally flawed and
+            and assertive tone to emphasize strong po- must be rejected immediately before it causes
+            sitions or urgency.                         irreversible damage to our organization.
+
+                           Table 17: The definitions and examples of the Style control signal.
+
+
+
+
+ Topic: All people in the US should have the right to basic healthcare.
+ Stance: support
+ Audience: policy makers | working parents | general public | healthcare professionals | college students
+ Key Points: universal healthcare promotes family security and stability | reduces financial stress from medical expenses | ensures
+ equal access to preventive and essential care | aligns with human rights recognized in developed nations | expanding Medicare
+ and Medicaid demonstrates feasibility | improves overall public health and workforce productivity | invests in the nation’s future
+ prosperity | guarantees peace of mind for young families
+
+ Topic: Although many people dream that we will have world peace, it will never happen.
+ Stance: attack
+ Audience: general public | policy makers | students | international leaders | media professionals
+ Key Points: progress in global peace and conflict reduction over the past century | role of international organizations like the
+ United Nations in peacekeeping | impact of diplomacy and dialogue in resolving disputes | economic development as a driver
+ for stability and peace | importance of education and cross-cultural understanding | success of peace agreements and treaties in
+ ending wars | influence of human rights protections on reducing violence | power of grassroots and civil society peace movements
+
+ Topic: All software should be open source.
+ Stance: attack
+ Audience: business leaders | government officials | software developers | national security experts | intellectual property lawyers
+ Key Points: security risks from exposing source code | loss of innovation incentives | need for intellectual property protection |
+ risks to critical infrastructure | potential for malicious exploitation | quality control challenges in open source | importance of
+ confidentiality for sensitive software | negative impact on business competitiveness
+
+Table 18: Several representative examples in ArgGenBench to show the relevant and diverse audiences and key
+points generated by GPT-4.1. Each audience or key point is separated by "|".
+
+
+
+
+                                                              30656
+ Topic: The US should adopt stricter gun control legislation.
+ Stance: support
+ Length: 150-200 words
+ Control Signals:
+ {"style": ["polite"], "key points": ["constitutional rights are not absolute", "balancing rights with responsibilities"], "argumentative
+ strategy": ["appeal to credibility"]}
+ Instruction:
+ Construct a polite argument in support of the topic "The US should adopt stricter gun control legislation", using an appeal to
+ credibility as your argumentative strategy. Your response should be 150-200 words and focus on the key points that constitutional
+ rights are not absolute and that there must be a balance between rights and responsibilities.
+ Reference Argument:
+ As we consider gun policy in our community, I believe we should support stricter gun control legislation based on credible
+ evidence and constitutional precedent. Studies consistently show that countries with comprehensive gun regulations, such as
+ Japan and Australia, have significantly lower rates of gun violence. Even within the United States, states with stronger gun laws
+ demonstrate reduced gun-related deaths compared to those with weaker regulations.
+ It’s important to recognize that constitutional rights, while fundamental, are not absolute. The Supreme Court has long held that
+ reasonable regulations can coexist with Second Amendment protections, just as free speech has accepted limitations. We already
+ require licenses for driving, professional practice, and many other activities that affect public safety.
+ The economic impact alone—healthcare costs, lost productivity, and trauma response—places an enormous burden on our
+ communities. Universal background checks, licensing requirements, and safety training represent reasonable measures that
+ respect gun ownership rights while prioritizing public safety. These policies don’t eliminate gun ownership; they ensure
+ responsible ownership, much like we require for other potentially dangerous tools in our society.
+ Control Signals:
+ {"style": ["informal", "passionate"], "audience": ["policymakers"]}
+ Instruction:
+ Could you help me write a passionate and informal argument of 150-200 words supporting "The US should adopt stricter gun
+ control legislation"? The argument should be directed at policymakers.
+ Reference Argument:
+ Listen, we can’t keep ignoring the elephant in the room while our communities bleed. Every day, families are shattered by
+ preventable gun violence, and we’re sitting here debating constitutional interpretations while kids practice lockdown drills
+ instead of focusing on learning.
+ Look at the data – countries with stricter gun laws have dramatically lower rates of gun deaths. This isn’t rocket science. We’re
+ not talking about taking away everyone’s guns; we’re talking about common-sense measures like universal background checks
+ and licensing requirements. You know what’s truly unconstitutional? Allowing our citizens to live in fear of being gunned down
+ at schools, grocery stores, and movie theaters.
+ The Second Amendment was written when muskets were the height of military technology. Our founders couldn’t have imagined
+ AR-15s in civilian hands. We regulate cars, prescription drugs, and even fishing licenses – why are we treating deadly weapons
+ with less scrutiny?
+ You have the power to save lives. Stop hiding behind political rhetoric and start protecting the people who elected you. Our
+ children’s safety should trump campaign contributions from gun lobbies. Act now, before another community mourns what
+ could have been prevented.
+
+Table 19: The example of a representative data sample (no “Input Argument”) in ArgGenBench to show the diverse
+controls, human-verified instructions, and high-quality reference arguments. Each set of Control Signals is combined
+with the Basic Elements (i.e., Topic, Stance, and Length) to construct a distinct instruction targeting a specific
+requirement.
+
+
+
+
+                                                               30657
+ Topic: AI can be trusted.
+ Stance: attack
+ Length: 150-200 words
+ Input Argument:
+ AI can indeed be trusted when proper frameworks and safeguards are implemented. The EU High-Level Expert Group on
+ Artificial Intelligence has established seven key requirements for trustworthy AI that provide a comprehensive roadmap:
+ human agency and oversight, technical robustness and safety, privacy and data governance, transparency, diversity and non-
+ discrimination, environmental well-being, and accountability.
+ While critics argue that most current AI applications don’t fully meet these criteria, this doesn’t mean AI is inherently
+ untrustworthy—it means we need better implementation and regulation. Trust in AI is already being built through rigorous testing,
+ transparent development processes, and continuous monitoring. Many AI systems in healthcare, finance, and transportation
+ already operate under strict oversight and have proven reliable.
+ The key is developing appropriate levels of trust rather than blind faith or complete rejection. Research shows that trust in AI
+ significantly impacts adoption and effectiveness. By establishing clear standards, maintaining human oversight, and ensuring
+ transparency, we can create AI systems that are genuinely trustworthy. The solution isn’t to distrust AI entirely, but to build
+ robust frameworks that make AI systems worthy of our trust through accountability and responsible development practices.
+ Control Signals:
+ {"style": ["polite"], "audience": ["policymakers"], "key points": ["potential for misuse or unintended consequences", "challenges
+ in ensuring meaningful human oversight"], "argumentative strategy": ["causal reasoning"]}
+ Instruction:
+ As a policy advisor, you are asked to develop a polite, causally reasoned argument of 150-200 words, intended for policymakers,
+ that attacks the input argument. Your response should focus on the potential for misuse or unintended consequences of AI, as
+ well as the challenges in ensuring meaningful human oversight.
+ Topic: AI can be trusted.
+ Input Argument: {input_argument}
+ Reference Argument:
+ While the framework approach outlined has merit in theory, we must carefully consider the practical challenges that could
+ undermine public safety and democratic accountability. The seven requirements mentioned, though comprehensive on paper,
+ face significant implementation gaps that create serious risks.
+ First, the "human oversight" requirement becomes problematic when AI systems operate at speeds and scales that exceed human
+ cognitive capacity. Financial trading algorithms, for instance, can execute thousands of transactions per millisecond—making
+ meaningful human intervention nearly impossible during critical moments. This creates a dangerous illusion of control.
+ Second, the complexity of modern AI systems makes genuine transparency extremely difficult to achieve. Even when technical
+ documentation is provided, the "black box" nature of deep learning means that developers themselves often cannot explain why
+ specific decisions were made. This opacity becomes particularly concerning in high-stakes applications like criminal justice or
+ medical diagnosis.
+ Most critically, robust frameworks are only as strong as their enforcement mechanisms. Without adequate regulatory resources
+ and technical expertise within oversight bodies, these standards risk becoming mere compliance exercises rather than genuine
+ safeguards.
+ Finally, the potential for misuse—whether through adversarial attacks, biased training data, or commercial pressures—requires
+ us to maintain healthy skepticism while developing these systems responsibly.
+ Control Signals:
+ {"style": ["passionate"], "argumentative strategy": ["appeal to emotion"]}
+ Instruction:
+ Would you please write a 150-200 word argument that attacks the input argument about trusting AI? The argument should be
+ passionate and use appeal to emotion as the main argumentative strategy.
+ Topic: AI can be trusted.
+ Input Argument: {input_argument}
+ Reference Argument:
+ How can we possibly trust AI when the very companies building these systems are driven by profit, not human welfare? Every
+ day, we’re bombarded with reassuring rhetoric about "frameworks" and "safeguards," but where were these protections when AI
+ systems started eliminating jobs by the millions?
+ These so-called "experts" want us to believe that technical committees and regulatory guidelines will somehow tame technologies
+ that even their own creators don’t fully understand. But consider this: every major tech disaster—from data breaches affecting
+ billions to social media algorithms radicalizing our children—happened despite existing "robust frameworks".
+ The EU guidelines mentioned are nothing more than feel-good paperwork while real people suffer real consequences. Families
+ are losing their livelihoods to automation. Students are losing their ability to think critically as AI does their work. Our privacy
+ vanishes as these systems harvest our most intimate data.
+ We’re not just risking inconvenience—we’re gambling with human autonomy itself. The question isn’t whether we can make AI
+ trustworthy; it’s whether we’ll have any choice left once we’ve handed over control.
+
+Table 20: The example of a representative data sample (has an “Input Argument”) in ArgGenBench to show the
+diverse controls, human-verified instructions, and high-quality reference arguments. The {input_argument} is
+replaced with the “Input Argument” given in the basic element set. Each set of Control Signals is combined with
+the Basic Elements (i.e., Topic, Stance, Length, and Input Argument) to construct a distinct instruction targeting a
+specific requirement.
+
+
+                                                             30658
+ Read the Instruction carefully, generate the correct output argument that fully adheres to the requirements of the Instruction.
+ You can refer to the Structured Argumentative Knowledge or Retrieved Knowledge to generate high-quality output argument.
+ Ensure the generated argument is logically coherent, persuasive, clearly stated, etc.
+ The Structured Argumentative Knowledge presents a debate process on a given topic, structured as a series of triples. Each
+ triple (argument_1, stance, argument_2) consists of two arguments and the stance of argument_2 on argument_1.
+
+ ## Structured Argumentative Knowledge:
+ {structured_argumentative_knowledge}
+
+ ## Retrieved Knowledge:
+ {retrieved_knowledge}
+
+ ## Instruction:
+ {instruction}
+
+  Please generate the desired output argument for the Instruction without any additional information:
+  ## Output Argument:
+
+                             Table 21: Prompt template of candidate argument generation.
+
+
+
+
+ Given some Basic Input Elements, we need to design a task for generating a desired argument based on the given Basic
+ Input Elements. The generated argument should be tailored to a specific Target Audience and takes the specific stance on the
+ {stance_target}. Therefore, your task is to generate possible appropriate and reasonable Target Audiences, reflecting several
+ realistic argumentation scenarios where the argument might be presented.
+
+ ## Basic Input Elements:
+ {base_elements}
+
+ Please output up to 5 of the most appropriate, relevant and diverse Target Audiences for an argument {stance} the
+ {stance_target} as a pipe-separated ("|") string, without any explanations or additional commentary. Each Target Audience
+ should be relatively general, not overly specific - a word or short phrase is enough. Avoid including similar or composite
+ Target Audiences. ## Target Audiences:
+
+Table 22: Prompt template of generating Target Audiences. When an Input Argument is given, the {stance_target}
+variable is “input argument” and the {stance} is targeted at the input argument; otherwise, the {stance_target}
+variable is “topic” and the {stance} is targeted at the topic.
+
+
+
+
+  Given some Basic Input Elements, we need to design a task for generating a desired argument based on the given Basic Input
+  Elements. The generated argument should address some Key Points and takes the specific stance on the {stance_target}.
+  Therefore, your task is to generate possible appropriate and reasonable Key Points that can be addressed in the generated
+  argument.
+
+ ## Basic Input Elements:
+ {base_elements}
+
+  Please output up to 5 of the most appropriate, relevant and diverse Key Points for an argument {stance} the {stance_target}
+  as a pipe-separated ("|") string, without any explanations or additional commentary. Each Key Point should be relatively
+  general, not overly specific - a word, phrase or short sentence is enough. Avoid including similar or composite Key Points.
+  ## Key Points:
+
+Table 23: Prompt template of generating Key Points. When an Input Argument is given, the {stance_target} variable
+is “input argument” and the {stance} is targeted at the input argument; otherwise, the {stance_target} variable is
+“topic” and the {stance} is targeted at the topic.
+
+
+
+                                                            30659
+ You are an argumentation expert. Your task is to generate diverse clear and logically coherent task instructions for Controlled
+ Argument Generation based on the provided Basic Input Elements and Control Signals. The generated instruction should
+ follow the five principles below:
+ 1. Clarity: instructions should be clearly stated and unambiguous.
+ 2. Specificity: all basic elements and control signals given below should be explicitly integrated.
+ 3. Natural Phrasing: instructions should read fluently rather than as a list of constraints.
+ 4. Feasibility: instructions should be well-formed, interpretable, and realistically executable by an LLM.
+ 5. Diversity: instructions should adopt various styles, you can refer to the Instruction Styles given below.
+
+ ## Instruction Styles:
+ You can refer to the following different styles for diversity:
+ - Imperative (e.g., "Construct an argument ...")
+ - Request (e.g., "Would you mind help me write an argument ...")
+ - Contextual/Descriptive (e.g., "I’m preparing for an essay ...")
+ - System Prompt (e.g., "You are an excellent summarizer. Please generate an argument ...")
+ ... More Styles ...
+
+ ## Demonstrations:
+ {demonstrations}
+
+ ## Input:
+ ### Basic Input Elements:
+ {base_elements}
+
+ ### Control Signals:
+ {control_signals}
+
+ Please generate 3 diverse instructions as required above. You can refer to the Demonstrations and explore diverse instruction
+ expressions based on the Instruction Styles. Make sure the generated instruction should not include any additional
+ requirements or content points except those provided in the Control Signals. Separate each generated instruction using "---".
+ ### Instruction:
+
+                        Table 24: Prompt template of synthesizing natural language instructions.
+
+
+
+ You are an expert in argumentation theory. Given an instruction and 2 candidate arguments, evaluate which argument better
+ fulfills the purpose and requirements of the instruction, or whether they fulfill it equally well. Please base your judgment on
+ the definition of instruction following given below. Do not let quality dimensions such as logical coherence, persuasiveness,
+ or clarity influence your evaluation.
+
+ ## Definition of Instruction Following:
+ Whether an output argument can fully meet the purpose of the instruction, and fulfill each given requirement.
+ Note that you don’t need to consider the length requirement, just ignore it.
+
+ ## Instruction:
+ {instruction}
+
+ ## Requirements:
+ {requirements}
+
+ ## Argument 1:
+ {argument_1}
+
+ ## Argument 2:
+ {argument_2}
+
+ Please determine which argument better meets the requirements of the instruction or whether they meet them equally well
+ based on the definition of instruction following, without any biases. Then output your explanation. Give your answer in the
+ following format:
+ Decision: [Argument 1, Equally, or Argument 2]
+ Explanation: [reasons for your decision]
+ ## Response:
+
+Table 25: Prompt template of evaluating Instruction Following capability. The {requiements} is filled with the
+control signals integrated in the instruction.
+
+
+                                                            30660
+ You are an expert in argumentation theory. Given an instruction and 2 candidate arguments, evaluate which argument has
+ a higher argument quality, or whether they are of equal quality. Please base your judgment on the definition of argument
+ quality given below.
+
+ ## Definition of Argument Quality:
+ Whether an output argument is logically coherent, strongly persuasive, comprehensive in content coverage, clear in language,
+ and well-structured, etc.
+
+ ## Instruction:
+ {instruction}
+
+ ## Requirements:
+ {requirements}
+
+ ## Argument 1:
+ {argument_1}
+
+ ## Argument 2:
+ {argument_2}
+
+ Please determine which argument is of higher quality or whether they are of equal quality based on the definition of argument
+ quality, without any biases. Then output your explanation. Give your answer in the following format:
+ Decision: [Argument 1, Equally, or Argument 2]
+ Explanation: [reasons for your decision]
+ ## Response:
+
+Table 26: Prompt template of evaluating Argument Quality. The {requiements} is filled with the control signals
+integrated in the instruction.
+
+
+
+
+ Read the Instruction carefully, generate the correct output argument that fully adheres to the requirements of the Instruction.
+ Ensure the generated argument is logically coherent, persuasive, clearly stated, etc.
+
+ ## Instruction:
+ {instruction}
+
+ Please generate the desired output argument for the Instruction without any additional information:
+ ## Output Argument:
+
+                        Table 27: Prompt template for the Zero-Shot, SFT, and DPO settings.
+
+
+
+
+                                                            30661
+Figure 8: The interface of the human annotation in our methodology to construct ArgGenBench.
+
+                                           30662
+

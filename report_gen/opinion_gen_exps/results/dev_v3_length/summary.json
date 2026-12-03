@@ -1,0 +1,33 @@
+{
+  "methods": {
+    "B0": {
+      "n": 20,
+      "planned": 20,
+      "failures": 0,
+      "LF": 0.7,
+      "ROUGE_L": null,
+      "mean_completion_tokens": 263.85,
+      "mean_prompt_tokens": 265.9,
+      "mean_calls": 1.0,
+      "mean_inference_seconds": 1.2542899240972474,
+      "IF": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Quality": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Overall": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      }
+    }
+  },
+  "external_judgments_received": 0,
+  "external_judgments_expected": 0,
+  "external_complete": false
+}

@@ -1,0 +1,88 @@
+{
+  "count": 100,
+  "summaries": {
+    "lora": {
+      "count": 100,
+      "mean": 92.69,
+      "min": 80,
+      "max": 100,
+      "dimensions": {
+        "D1_content_coverage": 4.19,
+        "D2_factual_grounding": 4.93,
+        "D3_opening_and_focus": 4.98,
+        "D4_editorial_structure": 4.45,
+        "D5_reasoning_and_evidence": 4.33,
+        "D6_pengpai_register": 4.69,
+        "D7_intra_article_consistency": 4.99,
+        "D8_ending": 4.32,
+        "D9_language_quality": 4.99
+      },
+      "diagnostics": {
+        "unsupported_claims": {
+          "flagged": 3,
+          "mentions": 3
+        },
+        "omitted_points": {
+          "flagged": 78,
+          "mentions": 90
+        },
+        "style_breaks": {
+          "flagged": 1,
+          "mentions": 1
+        },
+        "hard_cliches": {
+          "flagged": 21,
+          "mentions": 25
+        }
+      }
+    },
+    "harness": {
+      "count": 100,
+      "mean": 92.54,
+      "min": 85,
+      "max": 100,
+      "dimensions": {
+        "D1_content_coverage": 4.13,
+        "D2_factual_grounding": 4.92,
+        "D3_opening_and_focus": 5,
+        "D4_editorial_structure": 4.42,
+        "D5_reasoning_and_evidence": 4.34,
+        "D6_pengpai_register": 4.73,
+        "D7_intra_article_consistency": 5,
+        "D8_ending": 4.26,
+        "D9_language_quality": 5
+      },
+      "diagnostics": {
+        "unsupported_claims": {
+          "flagged": 4,
+          "mentions": 4
+        },
+        "omitted_points": {
+          "flagged": 81,
+          "mentions": 92
+        },
+        "style_breaks": {
+          "flagged": 0,
+          "mentions": 0
+        },
+        "hard_cliches": {
+          "flagged": 19,
+          "mentions": 22
+        }
+      }
+    }
+  },
+  "paired": {
+    "n": 100,
+    "delta": -0.15,
+    "bootstrap_95": [
+      -0.86,
+      0.54
+    ],
+    "wins": 14,
+    "ties": 69,
+    "losses": 17,
+    "scope": "item resampling only; excludes judge/generation variability"
+  },
+  "scope": "Complete requested primary evaluation; static GPT control may still be running."
+}

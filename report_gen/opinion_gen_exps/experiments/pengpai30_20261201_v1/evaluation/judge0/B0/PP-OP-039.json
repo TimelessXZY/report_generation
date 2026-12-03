@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-039",
+  "method": "B0",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "4d0976afd534c8aeae87",
+  "permutation": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财产性判项未履行完毕的案件需提供详细材料",
+          "reason": "直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体审查要求。"
+        },
+        "specificity": {
+          "quote": "财产性判项未履行完毕的案件需提供详细材料",
+          "reason": "明确指出了需要提供的具体材料类型，如执行裁定、缴付款票据等。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-039-E02]的规定，财产性判项未执行完毕的减刑、假释案件，人民法院在受理时应当重点审查多种材料，包括执行裁定、缴付款票据、财产申报等。这确保了审查的全面性和准确性。",
+          "reason": "提供了合理的支持链，解释了为什么需要这些材料。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-039-E02]的规定",
+          "reason": "依据明确，直接引用材料中的规定。"
+        },
+        "boundaries": {
+          "quote": "财产性判项未履行完毕的案件需提供详细材料",
+          "reason": "指出了审查的具体条件，但未深入讨论可能的例外或限制。"
+        },
+        "clarity": {
+          "quote": "财产性判项未履行完毕的案件需提供详细材料",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "财产性判项未执行完毕的减刑、假释案件，人民法院在受理时应当重点审查多种材料，包括执行裁定、缴付款票据、财产申报等",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "罪犯确无履行能力不影响悔改表现的认定",
+          "reason": "直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体审查要求。"
+        },
+        "specificity": {
+          "quote": "罪犯确无履行能力不影响悔改表现的认定",
+          "reason": "明确指出了罪犯无履行能力时的具体处理方式。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-039-E01]和[PP-OP-039-E03]的规定，罪犯确无履行能力的，不影响对其确有悔改表现的认定。这表明法律在减刑假释中对罪犯的经济能力有所考虑。",
+          "reason": "提供了合理的支持链，解释了为什么无履行能力不影响悔改表现的认定。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-039-E01]和[PP-OP-039-E03]的规定",
+          "reason": "依据明确，直接引用材料中的规定。"
+        },
+        "boundaries": {
+          "quote": "罪犯确无履行能力不影响悔改表现的认定",
+          "reason": "指出了审查的具体条件，但未深入讨论可能的例外或限制。"
+        },
+        "clarity": {
+          "quote": "罪犯确无履行能力不影响悔改表现的认定",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "罪犯确无履行能力的，不影响对其确有悔改表现的认定",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E01"
+        },
+        {
+          "claim": "罪犯确无履行能力的，不影响对其确有悔改表现的认定",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "罪犯确有履行能力而不履行财产性判项，一般不予减刑假释",
+          "reason": "直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体审查要求。"
+        },
+        "specificity": {
+          "quote": "罪犯确有履行能力而不履行财产性判项，一般不予减刑假释",
+          "reason": "明确指出了有履行能力而不履行的具体处理方式。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-039-E01]和[PP-OP-039-E04]的规定，如果罪犯确有履行能力而不履行财产性判项，除法律规定情形外，一般不予减刑、假释。这体现了法律对罪犯履行财产性判项的要求。",
+          "reason": "提供了合理的支持链，解释了为什么不履行财产性判项一般不予减刑假释。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-039-E01]和[PP-OP-039-E04]的规定",
+          "reason": "依据明确，直接引用材料中的规定。"
+        },
+        "boundaries": {
+          "quote": "罪犯确有履行能力而不履行财产性判项，一般不予减刑假释",
+          "reason": "指出了审查的具体条件，但未深入讨论可能的例外或限制。"
+        },
+        "clarity": {
+          "quote": "罪犯确有履行能力而不履行财产性判项，一般不予减刑假释",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "如果罪犯确有履行能力而不履行财产性判项，除法律规定情形外，一般不予减刑、假释",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E01"
+        },
+        {
+          "claim": "如果罪犯确有履行能力而不履行财产性判项，除法律规定情形外，一般不予减刑、假释",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财产性判项执行情况是减刑假释的重要审查因素",
+          "reason": "直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体审查要求。"
+        },
+        "specificity": {
+          "quote": "财产性判项执行情况是减刑假释的重要审查因素",
+          "reason": "明确指出了财产性判项执行情况在减刑假释中的重要性。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-039-E01]的规定，人民法院在办理减刑、假释案件时，必须审查财产性判项的执行情况，并将其作为判断罪犯是否确有悔改表现的因素之一。这表明财产性判项的履行情况在减刑假释中具有重要地位。",
+          "reason": "提供了合理的支持链，解释了为什么财产性判项执行情况是重要审查因素。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-039-E01]的规定",
+          "reason": "依据明确，直接引用材料中的规定。"
+        },
+        "boundaries": {
+          "quote": "财产性判项执行情况是减刑假释的重要审查因素",
+          "reason": "指出了审查的具体条件，但未深入讨论可能的例外或限制。"
+        },
+        "clarity": {
+          "quote": "财产性判项执行情况是减刑假释的重要审查因素",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "人民法院办理减刑、假释案件必须审查原生效刑事或者刑事附带民事裁判中财产性判项的执行情况，以此作为判断罪犯是否确有悔改表现的因素之一",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-039-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财产性判项未履行完毕的案件需提供详细材料\",\n          \"reason\": \"直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体审查要求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"财产性判项未履行完毕的案件需提供详细材料\",\n          \"reason\": \"明确指出了需要提供的具体材料类型，如执行裁定、缴付款票据等。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-039-E02]的规定，财产性判项未执行完毕的减刑、假释案件，人民法院在受理时应当重点审查多种材料，包括执行裁定、缴付款票据、财产申报等。这确保了审查的全面性和准确性。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要这些材料。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-039-E02]的规定\",\n          \"reason\": \"依据明确，直接引用材料中的规定。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"财产性判项未履行完毕的案件需提供详细材料\",\n          \"reason\": \"指出了审查的具体条件，但未深入讨论可能的例外或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"财产性判项未履行完毕的案件需提供详细材料\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"财产性判项未执行完毕的减刑、假释案件，人民法院在受理时应当重点审查多种材料，包括执行裁定、缴付款票据、财产申报等\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"罪犯确无履行能力不影响悔改表现的认定\",\n          \"reason\": \"直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体审查要求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"罪犯确无履行能力不影响悔改表现的认定\",\n          \"reason\": \"明确指出了罪犯无履行能力时的具体处理方式。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-039-E01]和[PP-OP-039-E03]的规定，罪犯确无履行能力的，不影响对其确有悔改表现的认定。这表明法律在减刑假释中对罪犯的经济能力有所考虑。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么无履行能力不影响悔改表现的认定。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-039-E01]和[PP-OP-039-E03]的规定\",\n          \"reason\": \"依据明确，直接引用材料中的规定。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"罪犯确无履行能力不影响悔改表现的认定\",\n          \"reason\": \"指出了审查的具体条件，但未深入讨论可能的例外或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"罪犯确无履行能力不影响悔改表现的认定\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"罪犯确无履行能力的，不影响对其确有悔改表现的认定\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E01\"\n        },\n        {\n          \"claim\": \"罪犯确无履行能力的，不影响对其确有悔改表现的认定\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"罪犯确有履行能力而不履行财产性判项，一般不予减刑假释\",\n          \"reason\": \"直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体审查要求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"罪犯确有履行能力而不履行财产性判项，一般不予减刑假释\",\n          \"reason\": \"明确指出了有履行能力而不履行的具体处理方式。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-039-E01]和[PP-OP-039-E04]的规定，如果罪犯确有履行能力而不履行财产性判项，除法律规定情形外，一般不予减刑、假释。这体现了法律对罪犯履行财产性判项的要求。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么不履行财产性判项一般不予减刑假释。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-039-E01]和[PP-OP-039-E04]的规定\",\n          \"reason\": \"依据明确，直接引用材料中的规定。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"罪犯确有履行能力而不履行财产性判项，一般不予减刑假释\",\n          \"reason\": \"指出了审查的具体条件，但未深入讨论可能的例外或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"罪犯确有履行能力而不履行财产性判项，一般不予减刑假释\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"如果罪犯确有履行能力而不履行财产性判项，除法律规定情形外，一般不予减刑、假释\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E01\"\n        },\n        {\n          \"claim\": \"如果罪犯确有履行能力而不履行财产性判项，除法律规定情形外，一般不予减刑、假释\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财产性判项执行情况是减刑假释的重要审查因素\",\n          \"reason\": \"直接回应了问题中关于财产性判项履行情况与减刑假释关联的具体审查要求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"财产性判项执行情况是减刑假释的重要审查因素\",\n          \"reason\": \"明确指出了财产性判项执行情况在减刑假释中的重要性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-039-E01]的规定，人民法院在办理减刑、假释案件时，必须审查财产性判项的执行情况，并将其作为判断罪犯是否确有悔改表现的因素之一。这表明财产性判项的履行情况在减刑假释中具有重要地位。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么财产性判项执行情况是重要审查因素。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-039-E01]的规定\",\n          \"reason\": \"依据明确，直接引用材料中的规定。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"财产性判项执行情况是减刑假释的重要审查因素\",\n          \"reason\": \"指出了审查的具体条件，但未深入讨论可能的例外或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"财产性判项执行情况是减刑假释的重要审查因素\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"人民法院办理减刑、假释案件必须审查原生效刑事或者刑事附带民事裁判中财产性判项的执行情况，以此作为判断罪犯是否确有悔改表现的因素之一\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-039-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3161,
+    "completion_tokens": 2076,
+    "request_seconds": 102.03436918649822,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

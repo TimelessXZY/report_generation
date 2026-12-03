@@ -1,0 +1,105 @@
+{
+  "id": "PP-OP-014",
+  "question": "机关食堂向公众开放，怎样才能成为可持续的公共服务？",
+  "background": "多地宣布假期开放机关食堂，一些地方已经探索常态化开放。",
+  "background_source_sids": [
+    0,
+    1,
+    13
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-014-C1",
+      "perspective": "公共资源",
+      "claim": "开放机关食堂可盘活公共资源，并建立城市与游客之间亲民的情感联系。",
+      "evidence_spans": [
+        {
+          "sid": 4,
+          "text": "而越来越多的政府食堂向社会开放，也体现出政府盘活公共资源的努力，让公共服务多了一分温度。",
+          "start": 154,
+          "end": 198
+        },
+        {
+          "sid": 6,
+          "text": "然而，政府机关食堂向群众敞开大门，不只是多了一个就餐选择，更呈现出一个地方热辣滚烫的烟火气以及亲民、友善的态度。",
+          "start": 225,
+          "end": 281
+        },
+        {
+          "sid": 8,
+          "text": "端起餐盘的那一刻，一座城市、一个地方和广大游客就已经建立了亲切的情感连接。",
+          "start": 331,
+          "end": 368
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-014-C2",
+      "perspective": "运营品质",
+      "claim": "常态化需制度保障，守住食品安全和成本底线，改进采购及服务。",
+      "evidence_spans": [
+        {
+          "sid": 14,
+          "text": "所以，政府食堂若想要更好地服务民众，关键还是要做好制度化的建设。",
+          "start": 610,
+          "end": 642
+        },
+        {
+          "sid": 15,
+          "text": "一方面，牢牢守住安全和成本底线，不仅价格要亲民，还必须吃得美味、吃得放心。",
+          "start": 642,
+          "end": 679
+        },
+        {
+          "sid": 17,
+          "text": "这就要求，食堂的运营者必须在采购上多想办法，在服务上多花心思，突出机关食堂“安全、健康、便捷”的优势。",
+          "start": 707,
+          "end": 758
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-014-C3",
+      "perspective": "利益协调",
+      "claim": "应协调职工和公众用餐，采用微利定价，避免过度挤压周边餐馆。",
+      "evidence_spans": [
+        {
+          "sid": 18,
+          "text": "另一方面，还要做好两个协同，既要保障内部职工，也要服务外来食客；既要为民服务，又不能与过度挤压周边餐馆。",
+          "start": 758,
+          "end": 810
+        },
+        {
+          "sid": 19,
+          "text": "用餐时间上要学会“弹钢琴”，定价上也要强调“成本加成、微利运营”原则。",
+          "start": 810,
+          "end": 845
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-014-C4",
+      "perspective": "服务连续性",
+      "claim": "开放不应只是节假日特殊安排，应持续惠及更多人。",
+      "evidence_spans": [
+        {
+          "sid": 20,
+          "text": "政贵有恒，公众非常期待，政府食堂的开放不再是特殊的安排，而是“家常便饭”。",
+          "start": 845,
+          "end": 882
+        },
+        {
+          "sid": 21,
+          "text": "这样一来，就能让公共资源惠及更多百姓，让更多游客真正感受到一座城市的民生温度。",
+          "start": 882,
+          "end": 921
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

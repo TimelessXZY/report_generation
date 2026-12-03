@@ -1,0 +1,229 @@
+{
+  "id": "PP-OP-076",
+  "method": "B0",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "18d30fb4234d220cdf08",
+  "permutation": [
+    2,
+    0,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "保护内部举报人信息，防止打击报复",
+          "reason": "直接回应了如何让知情员工愿意发声的核心问题，与题目需求高度契合。"
+        },
+        "specificity": {
+          "quote": "保护内部举报人信息，防止打击报复",
+          "reason": "明确指出了保护信息和防止打击报复两个具体措施，内容具体且有实质指向。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E05]，市场监督管理部门应加强对内部举报人个人信息的保护，未经同意不得泄露其身份信息、举报内容和奖励情况。同时，企业不得对内部举报人进行打击报复，否则将依法承担责任。这有助于消除内部举报人的后顾之忧，鼓励其积极举报。",
+          "reason": "理由清晰解释了保护信息和防止打击报复如何消除举报人的顾虑，支持了结论。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E05]，市场监督管理部门应加强对内部举报人个人信息的保护，未经同意不得泄露其身份信息、举报内容和奖励情况。同时，企业不得对内部举报人进行打击报复，否则将依法承担责任。",
+          "reason": "依据直接引用了材料[PP-OP-076-E05]的内容，事实准确且可靠。"
+        },
+        "boundaries": {
+          "quote": "这有助于消除内部举报人的后顾之忧，鼓励其积极举报。",
+          "reason": "指出了保护措施的作用边界（消除后顾之忧），但未深入讨论可能存在的其他限制或权衡。"
+        },
+        "clarity": {
+          "quote": "保护内部举报人信息，防止打击报复",
+          "reason": "表达简洁明了，主张和理由逻辑清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门应加强对内部举报人个人信息的保护，未经同意不得泄露其身份信息、举报内容和奖励情况。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E05"
+        },
+        {
+          "claim": "企业不得对内部举报人进行打击报复，否则将依法承担责任。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "明确内部举报人的范围，增强制度的适用性",
+          "reason": "直接回应了如何让更多知情员工愿意发声的问题，与题目需求高度契合。"
+        },
+        "specificity": {
+          "quote": "明确内部举报人的范围，增强制度的适用性",
+          "reason": "具体指出了明确内部举报人范围这一措施，并解释了其目的（增强适用性）。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E01]，内部举报人不仅包括企业内部员工，还包括与企业有业务联系的人员和临时聘用人员。这扩大了举报制度的适用范围，有助于更多知情者参与食品安全监督。",
+          "reason": "理由解释了扩大范围如何有助于更多知情者参与，但论证链条较为简单。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E01]，内部举报人不仅包括企业内部员工，还包括与企业有业务联系的人员和临时聘用人员。",
+          "reason": "依据直接引用了材料[PP-OP-076-E01]的内容，事实准确且可靠。"
+        },
+        "boundaries": {
+          "quote": "这扩大了举报制度的适用范围，有助于更多知情者参与食品安全监督。",
+          "reason": "指出了扩大范围的作用，但未讨论可能带来的管理复杂性或边界问题。"
+        },
+        "clarity": {
+          "quote": "明确内部举报人的范围，增强制度的适用性",
+          "reason": "表达简洁明了，主张和理由逻辑清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "内部举报人不仅包括企业内部员工，还包括与企业有业务联系的人员和临时聘用人员。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "畅通举报渠道，提高举报便利性",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，与题目需求高度契合。"
+        },
+        "specificity": {
+          "quote": "畅通举报渠道，提高举报便利性",
+          "reason": "具体指出了畅通举报渠道这一措施，并解释了其目的（提高便利性）。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E02]，市场监督管理部门应公开举报奖励规定，畅通互联网、电话、传真、邮寄地址、窗口等举报渠道。这有助于降低举报门槛，使内部举报人更容易发声。",
+          "reason": "理由解释了畅通渠道如何降低举报门槛，但论证链条较为简单。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E02]，市场监督管理部门应公开举报奖励规定，畅通互联网、电话、传真、邮寄地址、窗口等举报渠道。",
+          "reason": "依据直接引用了材料[PP-OP-076-E02]的内容，事实准确且可靠。"
+        },
+        "boundaries": {
+          "quote": "这有助于降低举报门槛，使内部举报人更容易发声。",
+          "reason": "指出了畅通渠道的作用，但未讨论可能存在的其他限制或权衡。"
+        },
+        "clarity": {
+          "quote": "畅通举报渠道，提高举报便利性",
+          "reason": "表达简洁明了，主张和理由逻辑清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门应公开举报奖励规定，畅通互联网、电话、传真、邮寄地址、窗口等举报渠道。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化奖励流程，提高奖励标准",
+          "reason": "直接回应了如何激励知情员工愿意发声的问题，与题目需求高度契合。"
+        },
+        "specificity": {
+          "quote": "优化奖励流程，提高奖励标准",
+          "reason": "具体指出了优化奖励流程和提高奖励标准两个措施，内容具体且有实质指向。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E04]和[PP-OP-076-E07]，市场监督管理部门应优化奖励资金审核发放流程，减少不必要的个人信息获取。对于重大违法行为的举报，经财政部门同意后，可适当提高奖励标准。这有助于提高内部举报人的积极性和参与度。",
+          "reason": "理由解释了优化流程和提高标准如何提高积极性，但论证链条较为简单。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E04]和[PP-OP-076-E07]，市场监督管理部门应优化奖励资金审核发放流程，减少不必要的个人信息获取。对于重大违法行为的举报，经财政部门同意后，可适当提高奖励标准。",
+          "reason": "依据部分引用了材料[PP-OP-076-E04]的内容，但[PP-OP-076-E07]未在材料中提供，因此依据部分可靠。"
+        },
+        "boundaries": {
+          "quote": "这有助于提高内部举报人的积极性和参与度。",
+          "reason": "指出了奖励措施的作用，但未讨论可能带来的财政压力或边界问题。"
+        },
+        "clarity": {
+          "quote": "优化奖励流程，提高奖励标准",
+          "reason": "表达简洁明了，主张和理由逻辑清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门应优化奖励资金审核发放流程，减少不必要的个人信息获取。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E04"
+        },
+        {
+          "claim": "对于重大违法行为的举报，经财政部门同意后，可适当提高奖励标准。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E04"
+        },
+        {
+          "claim": "市场监督管理部门应优化奖励资金审核发放流程，减少不必要的个人信息获取。",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": true
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"保护内部举报人信息，防止打击报复\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的核心问题，与题目需求高度契合。\"\n        },\n        \"specificity\": {\n          \"quote\": \"保护内部举报人信息，防止打击报复\",\n          \"reason\": \"明确指出了保护信息和防止打击报复两个具体措施，内容具体且有实质指向。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E05]，市场监督管理部门应加强对内部举报人个人信息的保护，未经同意不得泄露其身份信息、举报内容和奖励情况。同时，企业不得对内部举报人进行打击报复，否则将依法承担责任。这有助于消除内部举报人的后顾之忧，鼓励其积极举报。\",\n          \"reason\": \"理由清晰解释了保护信息和防止打击报复如何消除举报人的顾虑，支持了结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E05]，市场监督管理部门应加强对内部举报人个人信息的保护，未经同意不得泄露其身份信息、举报内容和奖励情况。同时，企业不得对内部举报人进行打击报复，否则将依法承担责任。\",\n          \"reason\": \"依据直接引用了材料[PP-OP-076-E05]的内容，事实准确且可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于消除内部举报人的后顾之忧，鼓励其积极举报。\",\n          \"reason\": \"指出了保护措施的作用边界（消除后顾之忧），但未深入讨论可能存在的其他限制或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"保护内部举报人信息，防止打击报复\",\n          \"reason\": \"表达简洁明了，主张和理由逻辑清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门应加强对内部举报人个人信息的保护，未经同意不得泄露其身份信息、举报内容和奖励情况。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E05\"\n        },\n        {\n          \"claim\": \"企业不得对内部举报人进行打击报复，否则将依法承担责任。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"明确内部举报人的范围，增强制度的适用性\",\n          \"reason\": \"直接回应了如何让更多知情员工愿意发声的问题，与题目需求高度契合。\"\n        },\n        \"specificity\": {\n          \"quote\": \"明确内部举报人的范围，增强制度的适用性\",\n          \"reason\": \"具体指出了明确内部举报人范围这一措施，并解释了其目的（增强适用性）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E01]，内部举报人不仅包括企业内部员工，还包括与企业有业务联系的人员和临时聘用人员。这扩大了举报制度的适用范围，有助于更多知情者参与食品安全监督。\",\n          \"reason\": \"理由解释了扩大范围如何有助于更多知情者参与，但论证链条较为简单。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E01]，内部举报人不仅包括企业内部员工，还包括与企业有业务联系的人员和临时聘用人员。\",\n          \"reason\": \"依据直接引用了材料[PP-OP-076-E01]的内容，事实准确且可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这扩大了举报制度的适用范围，有助于更多知情者参与食品安全监督。\",\n          \"reason\": \"指出了扩大范围的作用，但未讨论可能带来的管理复杂性或边界问题。\"\n        },\n        \"clarity\": {\n          \"quote\": \"明确内部举报人的范围，增强制度的适用性\",\n          \"reason\": \"表达简洁明了，主张和理由逻辑清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"内部举报人不仅包括企业内部员工，还包括与企业有业务联系的人员和临时聘用人员。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"畅通举报渠道，提高举报便利性\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，与题目需求高度契合。\"\n        },\n        \"specificity\": {\n          \"quote\": \"畅通举报渠道，提高举报便利性\",\n          \"reason\": \"具体指出了畅通举报渠道这一措施，并解释了其目的（提高便利性）。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E02]，市场监督管理部门应公开举报奖励规定，畅通互联网、电话、传真、邮寄地址、窗口等举报渠道。这有助于降低举报门槛，使内部举报人更容易发声。\",\n          \"reason\": \"理由解释了畅通渠道如何降低举报门槛，但论证链条较为简单。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E02]，市场监督管理部门应公开举报奖励规定，畅通互联网、电话、传真、邮寄地址、窗口等举报渠道。\",\n          \"reason\": \"依据直接引用了材料[PP-OP-076-E02]的内容，事实准确且可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于降低举报门槛，使内部举报人更容易发声。\",\n          \"reason\": \"指出了畅通渠道的作用，但未讨论可能存在的其他限制或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"畅通举报渠道，提高举报便利性\",\n          \"reason\": \"表达简洁明了，主张和理由逻辑清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门应公开举报奖励规定，畅通互联网、电话、传真、邮寄地址、窗口等举报渠道。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化奖励流程，提高奖励标准\",\n          \"reason\": \"直接回应了如何激励知情员工愿意发声的问题，与题目需求高度契合。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化奖励流程，提高奖励标准\",\n          \"reason\": \"具体指出了优化奖励流程和提高奖励标准两个措施，内容具体且有实质指向。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E04]和[PP-OP-076-E07]，市场监督管理部门应优化奖励资金审核发放流程，减少不必要的个人信息获取。对于重大违法行为的举报，经财政部门同意后，可适当提高奖励标准。这有助于提高内部举报人的积极性和参与度。\",\n          \"reason\": \"理由解释了优化流程和提高标准如何提高积极性，但论证链条较为简单。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E04]和[PP-OP-076-E07]，市场监督管理部门应优化奖励资金审核发放流程，减少不必要的个人信息获取。对于重大违法行为的举报，经财政部门同意后，可适当提高奖励标准。\",\n          \"reason\": \"依据部分引用了材料[PP-OP-076-E04]的内容，但[PP-OP-076-E07]未在材料中提供，因此依据部分可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于提高内部举报人的积极性和参与度。\",\n          \"reason\": \"指出了奖励措施的作用，但未讨论可能带来的财政压力或边界问题。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化奖励流程，提高奖励标准\",\n          \"reason\": \"表达简洁明了，主张和理由逻辑清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门应优化奖励资金审核发放流程，减少不必要的个人信息获取。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E04\"\n        },\n        {\n          \"claim\": \"对于重大违法行为的举报，经财政部门同意后，可适当提高奖励标准。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E04\"\n        },\n        {\n          \"claim\": \"市场监督管理部门应优化奖励资金审核发放流程，减少不必要的个人信息获取。\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": true\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2993,
+    "completion_tokens": 2230,
+    "request_seconds": 63.59971177671105,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

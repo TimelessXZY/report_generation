@@ -1,0 +1,722 @@
+{
+  "id": "PP-OP-034",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "dev",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "保障货运通畅需明确地方责任",
+      "reasoning": "取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费，有助于保障货运通畅。然而，这些措施的实施效果依赖于地方政府的具体执行。会议强调各地各部门要增强紧迫感，狠抓落实，国务院将对地方落实稳经济举措进行督查，地方政府需抓紧出台符合地方实际的稳经济政策，以确保措施的有效执行。",
+      "evidence_ids": [
+        "PP-OP-034-E03",
+        "PP-OP-034-E05"
+      ]
+    },
+    {
+      "claim": "银行延期还本付息政策需配套激励机制以确保执行效果",
+      "reasoning": "中小微企业和个体工商户的贷款、货车车贷、暂时遇困个人房贷消费贷等，支持银行年内延期还本付息。这一政策有助于缓解企业的短期资金压力，但为了确保银行积极执行，需要配套相应的激励机制，如财政补贴或风险补偿基金。",
+      "evidence_ids": [
+        "PP-OP-034-E02"
+      ]
+    },
+    {
+      "claim": "加强资金使用监管以防止金融风险累积",
+      "reasoning": "会议决定增加退税1400多亿元，全年退减税总量2.64万亿元，以及将中小微企业、个体工商户和特困行业缓缴养老等三项社保费政策延至年底，预计今年缓缴3200亿元。这些大规模的资金支持措施需要加强监管，以防止资金被滥用，确保资金真正用于支持市场主体，避免金融风险的累积。",
+      "evidence_ids": [
+        "PP-OP-034-E01"
+      ]
+    },
+    {
+      "claim": "细化政策实施细节以确保监管到位",
+      "reasoning": "会议强调各地各部门要增强紧迫感，狠抓落实，并要求有关部门对一揽子措施尽快逐项细化并公布实施。细化政策实施细节有助于确保监管措施的有效性，防止政策执行中的漏洞和资金滥用，从而更好地支持市场主体渡过难关。",
+      "evidence_ids": [
+        "PP-OP-034-E05"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "保障货运通畅需明确地方责任",
+        "explanation": "取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费，有助于保障货运通畅。然而，这些措施的实施效果依赖于地方政府的具体执行。会议强调各地各部门要增强紧迫感，狠抓落实，国务院将对地方落实稳经济举措进行督查，地方政府需抓紧出台符合地方实际的稳经济政策，以确保措施的有效执行。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-034-E03",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）优化复工达产政策，完善对“白名单”企业服务。保障货运通畅，取消来自疫情低风险地区通行限制，一律取消不合理限高等规定和收费。客货运司机等在异地核酸检测，同等享受免费政策。增加1500亿元民航应急贷款，支持航空业发行2000亿元债券。有序增加国内国际客运航班，制定便利外企人员往来措施。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-034-E05",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）落实地方煤炭产量责任，调整煤矿核增产能政策，加快办理保供煤矿手续。再开工一批水电煤电等能源项目。做好失业保障、低保和困难群众救助等工作。视情及时启动社会救助和保障标准与物价上涨挂钩联动机制。会议强调，各地各部门要增强紧迫感，狠抓落实。有关部门要对一揽子措施尽快逐项细化并公布实施。国务院将对地方落实稳经济举措进行督查，地方政府要抓紧出台符合地方实际的稳经济政策。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "银行延期还本付息政策需配套激励机制以确保执行效果",
+        "explanation": "中小微企业和个体工商户的贷款、货车车贷、暂时遇困个人房贷消费贷等，支持银行年内延期还本付息。这一政策有助于缓解企业的短期资金压力，但为了确保银行积极执行，需要配套相应的激励机制，如财政补贴或风险补偿基金。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-034-E02",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）将今年普惠小微贷款支持工具额度和支持比例增加一倍。对中小微企业和个体工商户贷款、货车车贷、暂时遇困个人房贷消费贷，支持银行年内延期还本付息；汽车央企发放的900亿元商用货车贷款，要银企联动延期半年还本付息。将商业汇票承兑期限由1年缩短至6个月。推进平台企业合法合规境内外上市。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.6
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "加强资金使用监管以防止金融风险累积",
+        "explanation": "会议决定增加退税1400多亿元，全年退减税总量2.64万亿元，以及将中小微企业、个体工商户和特困行业缓缴养老等三项社保费政策延至年底，预计今年缓缴3200亿元。这些大规模的资金支持措施需要加强监管，以防止资金被滥用，确保资金真正用于支持市场主体，避免金融风险的累积。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-034-E01",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）新华社北京5月23日电 日前，国务院总理李克强主持召开国务院常务会议，进一步部署稳经济一揽子措施，努力推动经济回归正常轨道、确保运行在合理区间。会议决定，实施6方面33项措施，主要包括：着力稳市场主体稳就业。在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元。将中小微企业、个体工商户和5个特困行业缓缴养老等三项社保费政策延至年底，并扩围至其他特困行业，预计今年缓缴3200亿元。将失业保险留工培训补助扩大至所有困难参保企业。对中小微企业吸纳高校毕业生的，加大扩岗补助等支持。各地要加大小微企业、个体工商户水电气费、房租等支持。今年专项债8月底前基本使用到位，支持范围扩大到新型基础设施等。国家融资担保基金再担保合作业务新增1万亿元以上。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "细化政策实施细节以确保监管到位",
+        "explanation": "会议强调各地各部门要增强紧迫感，狠抓落实，并要求有关部门对一揽子措施尽快逐项细化并公布实施。细化政策实施细节有助于确保监管措施的有效性，防止政策执行中的漏洞和资金滥用，从而更好地支持市场主体渡过难关。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-034-E05",
+            "article_id": "289c8958c6ff3a49",
+            "text": "（资料日期：2022-05-24）落实地方煤炭产量责任，调整煤矿核增产能政策，加快办理保供煤矿手续。再开工一批水电煤电等能源项目。做好失业保障、低保和困难群众救助等工作。视情及时启动社会救助和保障标准与物价上涨挂钩联动机制。会议强调，各地各部门要增强紧迫感，狠抓落实。有关部门要对一揽子措施尽快逐项细化并公布实施。国务院将对地方落实稳经济举措进行督查，地方政府要抓紧出台符合地方实际的稳经济政策。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：优化复工达产政策确实有助于减少企业在复工复产过程中的障碍，但该观点未提供具体数据或案例证明这些政策能够显著提高生产效率。此外，对于‘白名单’企业的服务优化具体措施也未详细说明。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：增加退税和缓缴社保费等措施确实可以减轻中小微企业的财务负担，但该观点缺乏对这些政策如何具体操作以及如何确保资金能够精准到达需要帮助的企业手中的论述。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：增加普惠小微贷款支持工具额度和支持比例理论上可以缓解企业资金压力，但该观点未充分讨论银行在执行过程中可能遇到的风险，以及如何平衡风险与支持力度。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：建立多层级督查机制以强化政策执行监督的观点合理，但未具体说明督查机制如何构建，以及在实际操作中如何避免增加地方政府和企业的行政负担。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：解释中提到的‘取消不合理限高等规定和收费’的具体内容和标准未在提供的证据中明确，存在概念模糊的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：虽然提到增加退税和缓缴社保费等措施可以减轻企业负担，但未具体说明这些措施如何转化为企业实际的资金流动改善，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：解释中提到的‘具体消费增长的幅度还需考虑市场信心和消费者购买力等因素’，但未提供具体的数据或研究支持这一推论，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：虽然提出了建立多层级督查机制的建议，但未详细说明督查机制的具体构成和运作方式，存在概念偷换和政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化复工达产政策，完善对‘白名单’企业服务，可以减少企业在复工复产过程中的障碍。取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费，有助于企业及时获取原材料和产品运输，从而促进生产恢复。然而，具体提高生产效率的程度需进一步研究和评估。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "增加退税1400多亿元，全年退减税总量2.64万亿元，以及将中小微企业、个体工商户和特困行业缓缴养老等三项社保费政策延至年底，预计今年缓缴3200亿元，这些措施可以显著减轻中小微企业的财务负担。为了确保资金能够精准到达需要帮助的企业手中，需要地方政府细化政策实施细节，加强资金使用监管。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "普惠小微贷款支持工具额度和支持比例增加一倍，这将显著增加中小微企业和个体工商户的贷款额度，降低其融资成本，从而缓解资金压力。然而，银行在执行过程中可能面临风险控制的挑战，需要建立相应的风险评估和管理机制，确保资金安全。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "会议指出，国务院将对地方落实稳经济举措进行督查，地方政府要抓紧出台符合地方实际的稳经济政策。建立多层级的督查机制，可以确保政策在各级政府得到有效执行，防止政策落实不到位或资金被挪用。然而，督查机制的具体构建和运作方式需进一步明确，以避免增加地方政府和企业的行政负担。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然取消来自疫情低风险地区的通行限制和不合理限高等规定有助于促进生产恢复，但该观点未充分讨论如何在保障安全的同时执行这些政策，特别是在疫情形势可能快速变化的情况下，如何动态调整政策以减少企业障碍。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：增加退税和缓缴社保费确实可以减轻中小微企业的财务负担，但该观点未提及如何解决地方政府财政压力增加的问题，特别是在经济下行期间，地方政府的财政收入可能减少，这可能影响政策的持续性和有效性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：增加普惠小微贷款支持工具额度和支持比例有助于缓解企业资金压力，但该观点未充分探讨银行在风险控制方面可能遇到的具体挑战，以及如何平衡支持小微企业与银行自身风险之间的关系。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：建立多层级督查机制确实可以强化政策执行监督，但该观点未详细说明如何构建有效的督查机制，以及如何避免督查过程中可能产生的形式主义和官僚主义问题，这些问题可能会增加地方政府和企业的行政负担。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然优化复工达产政策和取消不合理限制有助于企业恢复生产，但具体提高生产效率的程度需进一步研究和评估，这表明存在一定的证据不足问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：增加退税和缓缴社保费确实可以减轻中小微企业的财务负担，但需要地方政府细化政策实施细节，加强资金使用监管，这可能涉及政策执行风险，特别是地方政府的执行能力和意愿。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：建立多层级督查机制强化政策执行监督是必要的，但督查机制的具体构建和运作方式需进一步明确，以避免增加地方政府和企业的行政负担，这涉及到政策执行风险和可能的立场偏差。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化复工达产政策，完善对‘白名单’企业服务，可以减少企业在复工复产过程中的障碍。取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费，有助于企业及时获取原材料和产品运输，从而促进生产恢复。然而，具体提高生产效率的程度需进一步研究和评估。同时，需要建立动态调整机制，确保在疫情形势变化时能够及时调整政策，保障安全与生产恢复的平衡。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "增加退税1400多亿元，全年退减税总量2.64万亿元，以及将中小微企业、个体工商户和特困行业缓缴养老等三项社保费政策延至年底，预计今年缓缴3200亿元，这些措施可以显著减轻中小微企业的财务负担。为了确保资金能够精准到达需要帮助的企业手中，需要地方政府细化政策实施细节，加强资金使用监管。同时，应考虑地方政府财政压力增加的问题，通过中央财政转移支付等方式提供支持，确保政策的持续性和有效性。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "普惠小微贷款支持工具额度和支持比例增加一倍，这将显著增加中小微企业和个体工商户的贷款额度，降低其融资成本，从而缓解资金压力。然而，银行在执行过程中可能面临风险控制的挑战，需要建立相应的风险评估和管理机制，确保资金安全。同时，应探讨如何平衡支持小微企业与银行自身风险之间的关系，例如通过政府提供部分风险补偿。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "会议指出，国务院将对地方落实稳经济举措进行督查，地方政府要抓紧出台符合地方实际的稳经济政策。建立多层级的督查机制，可以确保政策在各级政府得到有效执行，防止政策落实不到位或资金被挪用。然而，督查机制的具体构建和运作方式需进一步明确，以避免增加地方政府和企业的行政负担。应通过简化督查流程和明确督查标准，减少形式主义和官僚主义问题。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 取消不合理限高等规定和收费的具体内容和标准未明确",
+          "[A支持视角] 动态调整机制的具体措施未详细说明",
+          "[B质疑视角] 取消不合理限高等规定和收费的具体内容和标准未明确",
+          "[B质疑视角] 具体提高生产效率的程度需进一步研究和评估"
+        ],
+        "revised_text": "优化复工达产政策，完善对‘白名单’企业服务，可以减少企业在复工复产过程中的障碍。取消来自疫情低风险地区的通行限制，有助于企业及时获取原材料和产品运输，从而促进生产恢复。然而，具体提高生产效率的程度需进一步研究和评估。同时，需要建立动态调整机制，确保在疫情形势变化时能够及时调整政策，保障安全与生产恢复的平衡。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明政策如何转化为企业实际的资金流动改善",
+          "[A支持视角] 未详细论述地方政府财政压力增加的具体解决措施",
+          "[B质疑视角] 缺乏对政策具体操作的详细说明",
+          "[B质疑视角] 未具体说明措施如何转化为企业实际的资金流动改善",
+          "[B质疑视角] 未提及如何解决地方政府财政压力增加的问题"
+        ],
+        "revised_text": "增加退税1400多亿元，全年退减税总量2.64万亿元，以及将中小微企业、个体工商户和特困行业缓缴养老等三项社保费政策延至年底，预计今年缓缴3200亿元，这些措施可以在一定程度上减轻中小微企业的财务负担。为了确保资金能够精准到达需要帮助的企业手中，需要地方政府细化政策实施细节，加强资金使用监管。同时，应考虑地方政府财政压力增加的问题，通过中央财政转移支付等方式提供支持，确保政策的持续性和有效性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 观点未详细说明地方政府具体如何出台符合地方实际的稳经济政策，以及这些政策的具体内容和实施方式。"
+        ],
+        "revised_text": "取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费，有助于保障货运通畅。然而，这些措施的实施效果依赖于地方政府的具体执行。会议强调各地各部门要增强紧迫感，狠抓落实，国务院将对地方落实稳经济举措进行督查，地方政府需尽快出台具体、可操作的稳经济政策，以确保措施的有效执行。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 质询指出的风险控制具体挑战和平衡措施未在原观点中充分讨论",
+          "[B质疑视角] 未充分讨论银行在执行过程中可能遇到的具体风险控制挑战"
+        ],
+        "revised_text": "普惠小微贷款支持工具额度和支持比例增加一倍，这将增加中小微企业和个体工商户的贷款额度，降低其融资成本，从而缓解资金压力。然而，银行在执行过程中可能面临风险控制的挑战，例如信用风险和操作风险，需要建立相应的风险评估和管理机制，确保资金安全。同时，应探讨如何平衡支持小微企业与银行自身风险之间的关系，例如通过政府提供部分风险补偿。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 具体消费增长的幅度还需考虑市场信心和消费者购买力等因素，但未提供具体的数据或研究支持这一推论。",
+          "[B质疑视角] 具体消费增长的幅度还需考虑市场信心和消费者购买力等因素，但未提供具体的数据或研究支持这一推论"
+        ],
+        "revised_text": "阶段性减征部分乘用车购置税600亿元，这一措施将直接降低购车成本，可能刺激消费者购买乘用车。然而，具体消费增长的幅度还需进一步研究市场信心和消费者购买力等因素。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass",
+          "[B质疑视角] 未详细说明激励机制的具体形式和操作方法"
+        ],
+        "revised_text": "中小微企业和个体工商户的贷款、货车车贷、暂时遇困个人房贷消费贷等，支持银行年内延期还本付息。这一政策有助于缓解企业的短期资金压力，但为了确保银行积极执行，需要配套相应的激励机制，如财政补贴或风险补偿基金。具体来说，可以通过设立专项财政补贴，对执行延期还本付息政策的银行给予一定的资金支持，同时建立风险补偿基金，为银行在执行过程中可能遇到的风险提供保障。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未详细说明具体监管措施",
+          "[B质疑视角] 未讨论如何平衡监管与资金流动效率"
+        ],
+        "revised_text": "会议决定增加退税1400多亿元，全年退减税总量2.64万亿元，以及将中小微企业、个体工商户和特困行业缓缴养老等三项社保费政策延至年底，预计今年缓缴3200亿元。这些大规模的资金支持措施需要加强监管，以防止资金被滥用，确保资金真正用于支持市场主体，避免金融风险的累积。具体监管措施包括但不限于：建立透明的资金流向追踪机制，定期审计受惠企业的资金使用情况，以及设立专门的监管机构来监督政策的执行。同时，需要平衡监管的严格性与资金流动的效率，确保政策能够及时有效地支持市场主体。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未详细说明具体细化措施如何防止资金滥用",
+          "[B质疑视角] 未提供具体案例或数据证明细化措施的有效性"
+        ],
+        "revised_text": "会议强调各地各部门要增强紧迫感，狠抓落实，并要求有关部门对一揽子措施尽快逐项细化并公布实施。细化政策实施细节有助于确保监管措施的有效性，防止政策执行中的漏洞。具体来说，可以通过明确资金使用范围、加强审计监督和建立反馈机制等措施来提高政策的透明度和执行力，从而更好地支持市场主体渡过难关。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.625,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=5.5/10, S=0.625, band=pass",
+          "[A支持视角] 督查机制的具体构建和运作方式需进一步明确",
+          "[B质疑视角] 督查机制的具体构建和运作方式需进一步明确",
+          "[B质疑视角] 如何避免形式主义和官僚主义问题未详细说明"
+        ],
+        "revised_text": "会议指出，国务院将对地方落实稳经济举措进行督查，地方政府要抓紧出台符合地方实际的稳经济政策。建立多层级的督查机制，可以确保政策在各级政府得到有效执行，防止政策落实不到位或资金被挪用。然而，督查机制的具体构建和运作方式需进一步明确，以避免增加地方政府和企业的行政负担。应通过简化督查流程和明确督查标准，减少形式主义和官僚主义问题。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 经济下行和疫情冲击下，一揽子稳经济措施应怎样帮助市场主体渡过难关？\n\n#### 保障货运通畅需明确地方责任\n会议强调取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费，有助于保障货运通畅。然而，这些措施的实施效果依赖于地方政府的具体执行。国务院将对地方落实稳经济举措进行督查，地方政府需尽快出台具体、可操作的稳经济政策，以确保措施的有效执行。尽管如此，该观点未提供具体数据或案例证明这些政策能够显著提高生产效率，且对于“取消不合理限高等规定和收费”的具体内容和标准存在概念模糊的风险。（材料ID：topic_regional_expert_1）\n\n#### 银行延期还本付息政策需配套激励机制以确保执行效果\n会议决定支持中小微企业、个体工商户和暂时遇困个人的贷款、货车车贷等年内延期还本付息。这一政策有助于缓解企业的短期资金压力，但为了确保银行积极执行，需要配套相应的激励机制，如财政补贴或风险补偿基金。具体来说，可以通过设立专项财政补贴，对执行延期还本付息政策的银行给予一定的资金支持，同时建立风险补偿基金，为银行在执行过程中可能遇到的风险提供保障。然而，该观点未充分讨论银行在执行过程中可能遇到的风险，以及如何平衡风险与支持力度。（材料ID：topic_economic_expert_1）\n\n#### 加强资金使用监管以防止金融风险累积\n会议决定增加退税1400多亿元，全年退减税总量2.64万亿元，以及将中小微企业、个体工商户和特困行业缓缴养老等三项社保费政策延至年底，预计今年缓缴3200亿元。这些大规模的资金支持措施需要加强监管，以防止资金被滥用，确保资金真正用于支持市场主体，避免金融风险的累积。具体监管措施包括建立透明的资金流向追踪机制，定期审计受惠企业的资金使用情况，以及设立专门的监管机构来监督政策的执行。然而，该观点缺乏对这些政策如何具体操作以及如何确保资金能够精准到达需要帮助的企业手中的论述。（材料ID：topic_security_expert_1）\n\n#### 细化政策实施细节以确保监管到位\n会议要求有关部门对一揽子措施尽快逐项细化并公布实施。细化政策实施细节有助于确保监管措施的有效性，防止政策执行中的漏洞。具体来说，可以通过明确资金使用范围、加强审计监督和建立反馈机制等措施来提高政策的透明度和执行力，从而更好地支持市场主体渡过难关。然而，该观点未具体说明督查机制如何构建，以及在实际操作中如何避免增加地方政府和企业的行政负担。（材料ID：topic_security_expert_2）",
+        "tweets": [
+          {
+            "id": "PP-OP-034-E01",
+            "content_id": "PP-OP-034-E01",
+            "text": "（资料日期：2022-05-24）新华社北京5月23日电 日前，国务院总理李克强主持召开国务院常务会议，进一步部署稳经济一揽子措施，努力推动经济回归正常轨道、确保运行在合理区间。会议决定，实施6方面33项措施，主要包括：着力稳市场主体稳就业。在更多行业实施存量和增量全额留抵退税，增加退税1400多亿元，全年退减税总量2.64万亿元。将中小微企业、个体工商户和5个特困行业缓缴养老等三项社保费政策延至年底，并扩围至其他特困行业，预计今年缓缴3200亿元。将失业保险留工培训补助扩大至所有困难参保企业。对中小微企业吸纳高校毕业生的，加大扩岗补助等支持。各地要加大小微企业、个体工商户水电气费、房租等支持。今年专项债8月底前基本使用到位，支持范围扩大到新型基础设施等。国家融资担保基金再担保合作业务新增1万亿元以上。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-034-E02",
+            "content_id": "PP-OP-034-E02",
+            "text": "（资料日期：2022-05-24）将今年普惠小微贷款支持工具额度和支持比例增加一倍。对中小微企业和个体工商户贷款、货车车贷、暂时遇困个人房贷消费贷，支持银行年内延期还本付息；汽车央企发放的900亿元商用货车贷款，要银企联动延期半年还本付息。将商业汇票承兑期限由1年缩短至6个月。推进平台企业合法合规境内外上市。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-034-E03",
+            "content_id": "PP-OP-034-E03",
+            "text": "（资料日期：2022-05-24）优化复工达产政策，完善对“白名单”企业服务。保障货运通畅，取消来自疫情低风险地区通行限制，一律取消不合理限高等规定和收费。客货运司机等在异地核酸检测，同等享受免费政策。增加1500亿元民航应急贷款，支持航空业发行2000亿元债券。有序增加国内国际客运航班，制定便利外企人员往来措施。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-034-E04",
+            "content_id": "PP-OP-034-E04",
+            "text": "（资料日期：2022-05-24）放宽汽车限购，阶段性减征部分乘用车购置税600亿元。因城施策支持刚性和改善性住房需求。优化审批，新开工一批水利特别是大型引水灌溉、交通、老旧小区改造、地下综合管廊等项目，引导银行提供规模性长期贷款。启动新一轮农村公路建设改造。支持发行3000亿元铁路建设债券。加大以工代赈力度。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-034-E05",
+            "content_id": "PP-OP-034-E05",
+            "text": "（资料日期：2022-05-24）落实地方煤炭产量责任，调整煤矿核增产能政策，加快办理保供煤矿手续。再开工一批水电煤电等能源项目。做好失业保障、低保和困难群众救助等工作。视情及时启动社会救助和保障标准与物价上涨挂钩联动机制。会议强调，各地各部门要增强紧迫感，狠抓落实。有关部门要对一揽子措施尽快逐项细化并公布实施。国务院将对地方落实稳经济举措进行督查，地方政府要抓紧出台符合地方实际的稳经济政策。",
+            "article_id": "289c8958c6ff3a49",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "稳经济措施需明确责任与配套激励",
+      "global_thesis": "在经济下行和疫情冲击下，一揽子稳经济措施需明确地方政府责任、配套银行激励机制、加强资金监管，并细化政策实施细节，以确保市场主体真正受益。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景概述",
+          "goal": "简要介绍当前经济形势和疫情对市场主体的影响，引出一揽子稳经济措施的必要性。",
+          "key_points": [
+            "2022年5月，经济下行压力加大，疫情冲击导致市场主体面临多重困难。",
+            "政府出台一揽子稳经济措施，旨在缓解市场主体的压力。"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "保障货运通畅",
+          "goal": "阐述取消不合理通行限制和收费的具体措施，强调地方政府的责任。",
+          "key_points": [
+            "会议强调取消来自疫情低风险地区的通行限制，取消不合理限高等规定和收费。",
+            "国务院将对地方落实稳经济举措进行督查，地方政府需尽快出台具体、可操作的政策。"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "银行延期还本付息政策",
+          "goal": "讨论银行延期还本付息政策的实施效果，提出配套激励机制的必要性。",
+          "key_points": [
+            "会议决定支持中小微企业、个体工商户和暂时遇困个人的贷款、货车车贷等年内延期还本付息。",
+            "为确保银行积极执行，需要配套相应的激励机制，如财政补贴或风险补偿基金。"
+          ],
+          "related_cluster_ids": [
+            "topic_economic_expert_1"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "资金使用监管",
+          "goal": "分析大规模资金支持措施可能带来的金融风险，强调加强监管的重要性。",
+          "key_points": [
+            "会议决定增加退税1400多亿元，全年退减税总量2.64万亿元，以及将中小微企业、个体工商户和特困行业缓缴养老等三项社保费政策延至年底，预计今年缓缴3200亿元。",
+            "这些措施需要加强监管，以防止资金被滥用，确保资金真正用于支持市场主体。"
+          ],
+          "related_cluster_ids": [
+            "topic_security_expert_1"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "细化政策实施细节",
+          "goal": "探讨细化政策实施细节的具体措施，确保监管到位，防止政策执行中的漏洞。",
+          "key_points": [
+            "会议要求有关部门对一揽子措施尽快逐项细化并公布实施。",
+            "通过明确资金使用范围、加强审计监督和建立反馈机制等措施来提高政策的透明度和执行力。"
+          ],
+          "related_cluster_ids": [
+            "topic_security_expert_2"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "展望与建议",
+          "goal": "总结全文，提出进一步的建议和展望，强调政策的综合性和协调性。",
+          "key_points": [
+            "一揽子稳经济措施需综合考虑地方政府责任、银行激励机制和资金监管。",
+            "建议政府进一步细化政策实施细节，确保各项措施能够精准落地，真正帮助市场主体渡过难关。"
+          ],
+          "related_cluster_ids": []
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 34903,
+    "completion_tokens": 7837,
+    "request_seconds": 664.2429647492245,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 470.0079613486305
+}

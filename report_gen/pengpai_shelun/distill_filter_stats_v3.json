@@ -1,0 +1,60 @@
+{
+  "total_candidates": 1100,
+  "passed": 924,
+  "pass_rate": 0.84,
+  "filter_thresholds": {
+    "sim_min": 4,
+    "D1_min": 4,
+    "D2_min": 4,
+    "D4_min": 3,
+    "D6_min": 3,
+    "chars_min": 600
+  },
+  "reject_reasons": {
+    "D2<4": 148,
+    "sim<4": 28
+  },
+  "passed_article_chars": {
+    "mean": 1167.2,
+    "min": 635,
+    "max": 1718
+  },
+  "passed_score_stats": {
+    "sim_score": {
+      "mean": 4.449,
+      "dist": {
+        "4": 509,
+        "5": 415
+      }
+    },
+    "D1": {
+      "mean": 4.998,
+      "dist": {
+        "4": 2,
+        "5": 922
+      }
+    },
+    "D2": {
+      "mean": 4.545,
+      "dist": {
+        "4": 420,
+        "5": 504
+      }
+    },
+    "D4": {
+      "mean": 4.996,
+      "dist": {
+        "4": 4,
+        "5": 920
+      }
+    },
+    "D6": {
+      "mean": 4.123,
+      "dist": {
+        "3": 9,
+        "4": 792,
+        "5": 123
+      }
+    }
+  }
+}

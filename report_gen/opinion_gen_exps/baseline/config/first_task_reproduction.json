@@ -1,0 +1,34 @@
+[
+  {
+    "method": "P1",
+    "id": "PP-OP-003",
+    "status": "ok",
+    "opinions": 4,
+    "logical_recorded_calls": 6,
+    "format_repair": false
+  },
+  {
+    "method": "P2",
+    "id": "PP-OP-003",
+    "status": "ok",
+    "opinions": 4,
+    "logical_recorded_calls": 16,
+    "format_repair": false
+  },
+  {
+    "method": "P3",
+    "id": "PP-OP-003",
+    "status": "ok",
+    "opinions": 5,
+    "logical_recorded_calls": 16,
+    "format_repair": false
+  },
+  {
+    "method": "P4",
+    "id": "PP-OP-003",
+    "status": "ok",
+    "opinions": 4,
+    "logical_recorded_calls": 25,
+    "format_repair": false
+  }
+]

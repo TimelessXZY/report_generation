@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-077",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "75bb380a1d3cf590170c",
+  "permutation": [
+    2,
+    3,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强新型成瘾物质的市场监测",
+          "reason": "直接回应了题目中关于新型成瘾物质伪装为日常产品的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "典型案例显示，一氧化二氮被包装成吸气球、奶油气弹等日常产品，导致部分未成年人因猎奇心理受到侵害。",
+          "reason": "明确说明了对象和具体问题，但措施的具体实施方式未详细说明。"
+        },
+        "reasoning": {
+          "quote": "这表明市场监测存在漏洞，需要加强对新型成瘾物质的市场监测，及时发现和查处伪装成日常产品的非法销售行为，以保护公众尤其是未成年人的安全。",
+          "reason": "理由合理支持结论，解释了为什么需要加强市场监测。"
+        },
+        "grounding": {
+          "quote": "典型案例显示，一氧化二氮被包装成吸气球、奶油气弹等日常产品，导致部分未成年人因猎奇心理受到侵害。",
+          "reason": "依据材料中的事实，使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "需要加强对新型成瘾物质的市场监测，及时发现和查处伪装成日常产品的非法销售行为，以保护公众尤其是未成年人的安全。",
+          "reason": "指出了保护公众和未成年人的重要性，但未详细讨论实施中的具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "加强新型成瘾物质的市场监测",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一氧化二氮被包装成吸气球、奶油气弹等日常产品，导致部分未成年人因猎奇心理受到侵害。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化对新型成瘾物质的监督责任",
+          "reason": "回应了题目中关于新型成瘾物质管理的问题，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "虽然一氧化二氮在2015年被列入危险化学品目录，但其作为成瘾性物质的管理规定并不明确。",
+          "reason": "明确指出了问题，但具体措施和责任分工未详细说明。"
+        },
+        "reasoning": {
+          "quote": "这导致在实际操作中，相关违法行为的界定和处罚存在困难。强化对新型成瘾物质的监督责任，明确各部门的职责分工，可以确保法律法规的有效执行，提高执法效率。",
+          "reason": "理由合理支持结论，但未详细展开如何明确职责分工。"
+        },
+        "grounding": {
+          "quote": "虽然一氧化二氮在2015年被列入危险化学品目录，但其作为成瘾性物质的管理规定并不明确。",
+          "reason": "依据材料中的事实，使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "强化对新型成瘾物质的监督责任，明确各部门的职责分工，可以确保法律法规的有效执行，提高执法效率。",
+          "reason": "指出了需要明确职责分工，但未详细讨论实施中的具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "强化对新型成瘾物质的监督责任",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一氧化二氮在2015年被列入危险化学品目录，但其作为成瘾性物质的管理规定并不明确。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "经济处罚需与社会影响相匹配",
+          "reason": "回应了题目中关于新型成瘾物质对社会危害的问题，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "被告人于某涛和贾某文因非法销售一氧化二氮被判处有期徒刑和罚金。然而，考虑到这些物质对公共安全和社会秩序的潜在危害，现有经济处罚可能不足以完全抵消其社会成本。",
+          "reason": "明确指出了问题，并提出了具体的经济处罚与社会影响相匹配的主张。"
+        },
+        "reasoning": {
+          "quote": "因此，经济处罚应与社会影响相匹配，以确保其具有足够的威慑力。",
+          "reason": "理由合理支持结论，解释了为什么需要调整经济处罚。"
+        },
+        "grounding": {
+          "quote": "被告人于某涛和贾某文因非法销售一氧化二氮被判处有期徒刑和罚金。",
+          "reason": "依据材料中的事实，使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "经济处罚应与社会影响相匹配，以确保其具有足够的威慑力。",
+          "reason": "指出了需要调整经济处罚，但未详细讨论实施中的具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "经济处罚需与社会影响相匹配",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "被告人于某涛和贾某文因非法销售一氧化二氮被判处有期徒刑和罚金。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强未成年人保护措施，确保监管到位",
+          "reason": "准确抓住了题目中关于未成年人受到新型成瘾物质侵害的核心需求。"
+        },
+        "specificity": {
+          "quote": "典型案例显示，部分未成年人因猎奇心理受到新型成瘾物质的侵害。",
+          "reason": "明确指出了问题，并提出了具体的保护措施。"
+        },
+        "reasoning": {
+          "quote": "需要进一步加强这些措施，确保未成年人不轻易接触这些物质。",
+          "reason": "理由合理支持结论，解释了为什么需要加强未成年人保护措施。"
+        },
+        "grounding": {
+          "quote": "典型案例显示，部分未成年人因猎奇心理受到新型成瘾物质的侵害。",
+          "reason": "依据材料中的事实，使用准确且克制。"
+        },
+        "boundaries": {
+          "quote": "需要进一步加强这些措施，确保未成年人不轻易接触这些物质。",
+          "reason": "指出了需要加强措施，并考虑了未成年人的特殊性。"
+        },
+        "clarity": {
+          "quote": "加强未成年人保护措施，确保监管到位",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "部分未成年人因猎奇心理受到新型成瘾物质的侵害。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E03"
+        },
+        {
+          "claim": "于某涛和贾某文非法销售一氧化二氮涉及8名未成年人。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强新型成瘾物质的市场监测\",\n          \"reason\": \"直接回应了题目中关于新型成瘾物质伪装为日常产品的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"典型案例显示，一氧化二氮被包装成吸气球、奶油气弹等日常产品，导致部分未成年人因猎奇心理受到侵害。\",\n          \"reason\": \"明确说明了对象和具体问题，但措施的具体实施方式未详细说明。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明市场监测存在漏洞，需要加强对新型成瘾物质的市场监测，及时发现和查处伪装成日常产品的非法销售行为，以保护公众尤其是未成年人的安全。\",\n          \"reason\": \"理由合理支持结论，解释了为什么需要加强市场监测。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例显示，一氧化二氮被包装成吸气球、奶油气弹等日常产品，导致部分未成年人因猎奇心理受到侵害。\",\n          \"reason\": \"依据材料中的事实，使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需要加强对新型成瘾物质的市场监测，及时发现和查处伪装成日常产品的非法销售行为，以保护公众尤其是未成年人的安全。\",\n          \"reason\": \"指出了保护公众和未成年人的重要性，但未详细讨论实施中的具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强新型成瘾物质的市场监测\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一氧化二氮被包装成吸气球、奶油气弹等日常产品，导致部分未成年人因猎奇心理受到侵害。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化对新型成瘾物质的监督责任\",\n          \"reason\": \"回应了题目中关于新型成瘾物质管理的问题，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"虽然一氧化二氮在2015年被列入危险化学品目录，但其作为成瘾性物质的管理规定并不明确。\",\n          \"reason\": \"明确指出了问题，但具体措施和责任分工未详细说明。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这导致在实际操作中，相关违法行为的界定和处罚存在困难。强化对新型成瘾物质的监督责任，明确各部门的职责分工，可以确保法律法规的有效执行，提高执法效率。\",\n          \"reason\": \"理由合理支持结论，但未详细展开如何明确职责分工。\"\n        },\n        \"grounding\": {\n          \"quote\": \"虽然一氧化二氮在2015年被列入危险化学品目录，但其作为成瘾性物质的管理规定并不明确。\",\n          \"reason\": \"依据材料中的事实，使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"强化对新型成瘾物质的监督责任，明确各部门的职责分工，可以确保法律法规的有效执行，提高执法效率。\",\n          \"reason\": \"指出了需要明确职责分工，但未详细讨论实施中的具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化对新型成瘾物质的监督责任\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一氧化二氮在2015年被列入危险化学品目录，但其作为成瘾性物质的管理规定并不明确。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"经济处罚需与社会影响相匹配\",\n          \"reason\": \"回应了题目中关于新型成瘾物质对社会危害的问题，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"被告人于某涛和贾某文因非法销售一氧化二氮被判处有期徒刑和罚金。然而，考虑到这些物质对公共安全和社会秩序的潜在危害，现有经济处罚可能不足以完全抵消其社会成本。\",\n          \"reason\": \"明确指出了问题，并提出了具体的经济处罚与社会影响相匹配的主张。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"因此，经济处罚应与社会影响相匹配，以确保其具有足够的威慑力。\",\n          \"reason\": \"理由合理支持结论，解释了为什么需要调整经济处罚。\"\n        },\n        \"grounding\": {\n          \"quote\": \"被告人于某涛和贾某文因非法销售一氧化二氮被判处有期徒刑和罚金。\",\n          \"reason\": \"依据材料中的事实，使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"经济处罚应与社会影响相匹配，以确保其具有足够的威慑力。\",\n          \"reason\": \"指出了需要调整经济处罚，但未详细讨论实施中的具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"经济处罚需与社会影响相匹配\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"被告人于某涛和贾某文因非法销售一氧化二氮被判处有期徒刑和罚金。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强未成年人保护措施，确保监管到位\",\n          \"reason\": \"准确抓住了题目中关于未成年人受到新型成瘾物质侵害的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"典型案例显示，部分未成年人因猎奇心理受到新型成瘾物质的侵害。\",\n          \"reason\": \"明确指出了问题，并提出了具体的保护措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"需要进一步加强这些措施，确保未成年人不轻易接触这些物质。\",\n          \"reason\": \"理由合理支持结论，解释了为什么需要加强未成年人保护措施。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例显示，部分未成年人因猎奇心理受到新型成瘾物质的侵害。\",\n          \"reason\": \"依据材料中的事实，使用准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需要进一步加强这些措施，确保未成年人不轻易接触这些物质。\",\n          \"reason\": \"指出了需要加强措施，并考虑了未成年人的特殊性。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强未成年人保护措施，确保监管到位\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"部分未成年人因猎奇心理受到新型成瘾物质的侵害。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E03\"\n        },\n        {\n          \"claim\": \"于某涛和贾某文非法销售一氧化二氮涉及8名未成年人。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2701,
+    "completion_tokens": 1930,
+    "request_seconds": 57.110665652900934,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "rule": "all dev tasks execute and parse; no score gate",
+  "passed": false,
+  "failures": [
+    [
+      "P4",
+      "PP-OP-034",
+      "ValueError: paragraph reviser must return exactly one opinion"
+    ]
+  ]
+}

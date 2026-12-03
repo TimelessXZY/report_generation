@@ -1,0 +1,229 @@
+{
+  "id": "PP-OP-008",
+  "method": "P4",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "c8cd9c77d5f07bb25c09",
+  "permutation": [
+    1,
+    3,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高成品粮出品率和副产品利用率",
+          "reason": "直接回应了粮食生产和消费如何回应精细加工食品消费需求的问题，聚焦于加工环节的优化。"
+        },
+        "specificity": {
+          "quote": "提高成品粮出品率和副产品利用率",
+          "reason": "明确提出了具体措施，如利用米糠、麸皮等副产品，并提及制定加工标准，内容具体。"
+        },
+        "reasoning": {
+          "quote": "通过制定科学的加工标准和合理利用副产品，可以提高成品粮的出品率，减少资源浪费。",
+          "reason": "理由解释了如何通过科学标准和副产品利用提高出品率，逻辑链完整，但未详述具体机制。"
+        },
+        "grounding": {
+          "quote": "提高成品粮出品率和副产品利用率",
+          "reason": "依据材料E03和E04，明确提到过度加工问题及副产品利用，支持充分。"
+        },
+        "boundaries": {
+          "quote": "提高成品粮出品率和副产品利用率",
+          "reason": "指出了资源浪费问题，但未明确说明副产品利用可能的技术或经济限制。"
+        },
+        "clarity": {
+          "quote": "提高成品粮出品率和副产品利用率",
+          "reason": "表达清晰，措施和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "米糠、麸皮等副产品的合理利用可以提高资源利用率",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E04"
+        },
+        {
+          "claim": "制定科学的加工标准可以提高成品粮的出品率",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善法律法规和标准，建立粮食损失浪费评估机制",
+          "reason": "直接回应了粮食生产和消费如何回应精细加工食品消费需求的问题，聚焦于制度层面。"
+        },
+        "specificity": {
+          "quote": "完善法律法规和标准，建立粮食损失浪费评估机制",
+          "reason": "提出了具体措施，如制定《粮食安全保障法》和评估机制，但未详细说明如何实施。"
+        },
+        "reasoning": {
+          "quote": "完善相关法律法规和标准，建立粮食损失浪费评估机制，可以有效监控和减少粮食损失浪费。",
+          "reason": "理由解释了法律法规和评估机制的作用，逻辑合理，但未详述具体效果。"
+        },
+        "grounding": {
+          "quote": "完善法律法规和标准，建立粮食损失浪费评估机制",
+          "reason": "依据材料E05和E06，明确提到相关法律法规和评估机制，支持充分。"
+        },
+        "boundaries": {
+          "quote": "完善法律法规和标准，建立粮食损失浪费评估机制",
+          "reason": "指出了监控和减少粮食损失浪费的必要性，并提及评估机制的作用，边界意识较强。"
+        },
+        "clarity": {
+          "quote": "完善法律法规和标准，建立粮食损失浪费评估机制",
+          "reason": "表达清晰，措施和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "制定《粮食安全保障法》",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E06"
+        },
+        {
+          "claim": "建立全链条粮食损失浪费评估指标体系",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "引导消费者改变过度追求“精米白面”的饮食习惯",
+          "reason": "直接回应了粮食生产和消费如何回应精细加工食品消费需求的问题，聚焦于消费端。"
+        },
+        "specificity": {
+          "quote": "引导消费者改变过度追求“精米白面”的饮食习惯",
+          "reason": "提出了具体措施，如制定加工标准和普及全谷物食品的好处，但未详细说明如何引导。"
+        },
+        "reasoning": {
+          "quote": "消费者对“精米白面”的过度追求是导致粮食过度加工的主要原因之一。",
+          "reason": "理由解释了消费者追求“精米白面”与粮食过度加工的关系，但未详述具体机制。"
+        },
+        "grounding": {
+          "quote": "引导消费者改变过度追求“精米白面”的饮食习惯",
+          "reason": "依据材料E04，明确提到引导消费者走出过度追求“精米白面”的饮食误区，支持充分。"
+        },
+        "boundaries": {
+          "quote": "引导消费者改变过度追求“精米白面”的饮食习惯",
+          "reason": "指出了消费者饮食习惯的问题，但未明确说明改变习惯可能面临的挑战。"
+        },
+        "clarity": {
+          "quote": "引导消费者改变过度追求“精米白面”的饮食习惯",
+          "reason": "表达清晰，措施和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "政府正在引导消费者逐步走出过度追求“精米白面”的饮食误区",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "适度加工技术的研发与推广",
+          "reason": "直接回应了粮食生产和消费如何回应精细加工食品消费需求的问题，聚焦于加工技术。"
+        },
+        "specificity": {
+          "quote": "适度加工技术的研发与推广",
+          "reason": "明确提出了具体技术，如低温升碾米设备和柔性大米加工设备，内容具体。"
+        },
+        "reasoning": {
+          "quote": "通过研发和推广适度加工技术，可以有效减少粮食损失，提高成品粮的营养价值。",
+          "reason": "理由解释了适度加工技术的作用，逻辑链完整，但未详述具体机制。"
+        },
+        "grounding": {
+          "quote": "适度加工技术的研发与推广",
+          "reason": "依据材料E03和E04，明确提到过度加工问题及适度加工技术，支持充分。"
+        },
+        "boundaries": {
+          "quote": "适度加工技术的研发与推广",
+          "reason": "指出了过度加工的问题，但未明确说明技术实施可能面临的限制。"
+        },
+        "clarity": {
+          "quote": "适度加工技术的研发与推广",
+          "reason": "表达清晰，措施和理由明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "过度加工现象在原粮加工成成品粮的过程中普遍存在",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E03"
+        },
+        {
+          "claim": "推广低温升碾米设备和柔性大米加工设备",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-008-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高成品粮出品率和副产品利用率\",\n          \"reason\": \"直接回应了粮食生产和消费如何回应精细加工食品消费需求的问题，聚焦于加工环节的优化。\"\n        },\n        \"specificity\": {\n          \"quote\": \"提高成品粮出品率和副产品利用率\",\n          \"reason\": \"明确提出了具体措施，如利用米糠、麸皮等副产品，并提及制定加工标准，内容具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过制定科学的加工标准和合理利用副产品，可以提高成品粮的出品率，减少资源浪费。\",\n          \"reason\": \"理由解释了如何通过科学标准和副产品利用提高出品率，逻辑链完整，但未详述具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"提高成品粮出品率和副产品利用率\",\n          \"reason\": \"依据材料E03和E04，明确提到过度加工问题及副产品利用，支持充分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提高成品粮出品率和副产品利用率\",\n          \"reason\": \"指出了资源浪费问题，但未明确说明副产品利用可能的技术或经济限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"提高成品粮出品率和副产品利用率\",\n          \"reason\": \"表达清晰，措施和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"米糠、麸皮等副产品的合理利用可以提高资源利用率\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E04\"\n        },\n        {\n          \"claim\": \"制定科学的加工标准可以提高成品粮的出品率\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善法律法规和标准，建立粮食损失浪费评估机制\",\n          \"reason\": \"直接回应了粮食生产和消费如何回应精细加工食品消费需求的问题，聚焦于制度层面。\"\n        },\n        \"specificity\": {\n          \"quote\": \"完善法律法规和标准，建立粮食损失浪费评估机制\",\n          \"reason\": \"提出了具体措施，如制定《粮食安全保障法》和评估机制，但未详细说明如何实施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"完善相关法律法规和标准，建立粮食损失浪费评估机制，可以有效监控和减少粮食损失浪费。\",\n          \"reason\": \"理由解释了法律法规和评估机制的作用，逻辑合理，但未详述具体效果。\"\n        },\n        \"grounding\": {\n          \"quote\": \"完善法律法规和标准，建立粮食损失浪费评估机制\",\n          \"reason\": \"依据材料E05和E06，明确提到相关法律法规和评估机制，支持充分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"完善法律法规和标准，建立粮食损失浪费评估机制\",\n          \"reason\": \"指出了监控和减少粮食损失浪费的必要性，并提及评估机制的作用，边界意识较强。\"\n        },\n        \"clarity\": {\n          \"quote\": \"完善法律法规和标准，建立粮食损失浪费评估机制\",\n          \"reason\": \"表达清晰，措施和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"制定《粮食安全保障法》\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E06\"\n        },\n        {\n          \"claim\": \"建立全链条粮食损失浪费评估指标体系\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"引导消费者改变过度追求“精米白面”的饮食习惯\",\n          \"reason\": \"直接回应了粮食生产和消费如何回应精细加工食品消费需求的问题，聚焦于消费端。\"\n        },\n        \"specificity\": {\n          \"quote\": \"引导消费者改变过度追求“精米白面”的饮食习惯\",\n          \"reason\": \"提出了具体措施，如制定加工标准和普及全谷物食品的好处，但未详细说明如何引导。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"消费者对“精米白面”的过度追求是导致粮食过度加工的主要原因之一。\",\n          \"reason\": \"理由解释了消费者追求“精米白面”与粮食过度加工的关系，但未详述具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"引导消费者改变过度追求“精米白面”的饮食习惯\",\n          \"reason\": \"依据材料E04，明确提到引导消费者走出过度追求“精米白面”的饮食误区，支持充分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"引导消费者改变过度追求“精米白面”的饮食习惯\",\n          \"reason\": \"指出了消费者饮食习惯的问题，但未明确说明改变习惯可能面临的挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"引导消费者改变过度追求“精米白面”的饮食习惯\",\n          \"reason\": \"表达清晰，措施和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"政府正在引导消费者逐步走出过度追求“精米白面”的饮食误区\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"适度加工技术的研发与推广\",\n          \"reason\": \"直接回应了粮食生产和消费如何回应精细加工食品消费需求的问题，聚焦于加工技术。\"\n        },\n        \"specificity\": {\n          \"quote\": \"适度加工技术的研发与推广\",\n          \"reason\": \"明确提出了具体技术，如低温升碾米设备和柔性大米加工设备，内容具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过研发和推广适度加工技术，可以有效减少粮食损失，提高成品粮的营养价值。\",\n          \"reason\": \"理由解释了适度加工技术的作用，逻辑链完整，但未详述具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"适度加工技术的研发与推广\",\n          \"reason\": \"依据材料E03和E04，明确提到过度加工问题及适度加工技术，支持充分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"适度加工技术的研发与推广\",\n          \"reason\": \"指出了过度加工的问题，但未明确说明技术实施可能面临的限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"适度加工技术的研发与推广\",\n          \"reason\": \"表达清晰，措施和理由明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"过度加工现象在原粮加工成成品粮的过程中普遍存在\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E03\"\n        },\n        {\n          \"claim\": \"推广低温升碾米设备和柔性大米加工设备\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-008-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3080,
+    "completion_tokens": 1910,
+    "request_seconds": 41.69036880508065,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

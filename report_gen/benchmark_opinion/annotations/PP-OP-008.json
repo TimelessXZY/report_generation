@@ -1,0 +1,84 @@
+{
+  "id": "PP-OP-008",
+  "question": "对精米精面等精细加工食品的消费需求，粮食生产和消费应如何回应？",
+  "background": "有关部门提出推进从田间到餐桌的节粮减损，一些消费者追求精细粮食，企业据此加工程度较高。",
+  "background_source_sids": [
+    1,
+    11
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-008-C1",
+      "perspective": "粮食安全",
+      "claim": "保障粮食安全不能只靠增产，还应从全链条减少损耗。",
+      "evidence_spans": [
+        {
+          "sid": 16,
+          "text": "当前国际形势复杂，单纯依靠进口粮食，往往存在极大不确定性，而我国粮食需求处于刚性增长之中，端牢“国人饭碗”，殊为不易。",
+          "start": 606,
+          "end": 665
+        },
+        {
+          "sid": 17,
+          "text": "在维持粮食增产的同时，尽力节粮减损确是一种可行选择。",
+          "start": 665,
+          "end": 691
+        },
+        {
+          "sid": 18,
+          "text": "而切实推进全链条节粮减损，意味着各个环节、各个利益相关者都应有所作为，如成品粮生产、收购、储运、消费，等等。",
+          "start": 691,
+          "end": 745
+        },
+        {
+          "sid": 19,
+          "text": "减损就是增产，降耗就是增收。",
+          "start": 745,
+          "end": 759
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-008-C2",
+      "perspective": "加工方式",
+      "claim": "粮食并非加工越精细越好，过度加工会增加损耗。",
+      "evidence_spans": [
+        {
+          "sid": 14,
+          "text": "因过度加工我国每年损失粮食150亿斤以上。",
+          "start": 550,
+          "end": 571
+        },
+        {
+          "sid": 21,
+          "text": "专家说得很清楚，超过一定标准的过度加工会增加粮食损耗，粮食加工不一定是越“细”越好。",
+          "start": 841,
+          "end": 883
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-008-C3",
+      "perspective": "消费观念",
+      "claim": "倡导节约不应道德绑架，而应推动消费者以科学健康取代排场和面子。",
+      "evidence_spans": [
+        {
+          "sid": 20,
+          "text": "在号召全民节粮减损时不必搞道德绑架，但是作为富有文明意识的现代公民，我们有责任拒绝铺张的生活，有责任选择更具节约气质的生活方式，特别是应选择更契合科学精神的消费观。",
+          "start": 759,
+          "end": 841
+        },
+        {
+          "sid": 23,
+          "text": "无论在饮食消费还是在其他方面，变“爱面子”为“重科学”，变“讲排场”为“求健康”，都很有必要。",
+          "start": 902,
+          "end": 949
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

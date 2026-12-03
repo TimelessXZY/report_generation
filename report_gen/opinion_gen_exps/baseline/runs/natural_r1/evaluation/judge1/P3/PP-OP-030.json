@@ -1,0 +1,258 @@
+{
+  "id": "PP-OP-030",
+  "method": "P3",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "d24c70cb25fd616fcd22",
+  "permutation": [
+    4,
+    2,
+    1,
+    0,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "社区服务保障需建立高效机制",
+          "reason": "观点直接回应了分区管理背景下居民行动与社区服务的关系，符合题目要求。"
+        },
+        "specificity": {
+          "quote": "社区应建立高效的物资配送机制，确保居民能够无接触地领取必需品。此外，对于因病就医等特殊情况，社区应提供必要的协助和指导",
+          "reason": "明确提出了社区服务保障的具体内容，包括物资配送和医疗协助，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "社区服务保障的高效机制是分区管理成功的关键",
+          "reason": "理由解释了社区服务保障与分区管理成功之间的联系，但未充分展开如何支持这一结论。"
+        },
+        "grounding": {
+          "quote": "在封控区和管控区内，居民的日常生活和健康需求需要得到充分保障",
+          "reason": "依据材料中封控区和管控区的管理规定，合理推断居民需求，支持观点。"
+        },
+        "boundaries": {
+          "quote": "社区服务保障的高效机制是分区管理成功的关键",
+          "reason": "指出了社区服务保障的重要性，但未明确说明其适用条件和潜在限制。"
+        },
+        "clarity": {
+          "quote": "社区应建立高效的物资配送机制，确保居民能够无接触地领取必需品",
+          "reason": "表达清晰，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "封控区和管控区内，居民的日常生活和健康需求需要得到充分保障",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E02, PP-OP-030-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "防范区内的人员活动范围受限",
+          "reason": "观点准确抓住了题目中分区管理对居民行动的影响，直接回应问题。"
+        },
+        "specificity": {
+          "quote": "防范区内的人员虽然可以适当活动，但活动范围原则上限制在所在街镇内，不得流动到封控区和管控区",
+          "reason": "具体说明了防范区内人员活动范围的具体限制，内容明确。"
+        },
+        "reasoning": {
+          "quote": "这有助于减少跨区域的人员流动，降低疫情传播的风险",
+          "reason": "理由解释了活动范围受限的原因，但未充分展开如何支持这一结论。"
+        },
+        "grounding": {
+          "quote": "防范区内的人员活动范围原则上限制在所在街镇内，不得流动到封控区和管控区",
+          "reason": "依据材料中防范区的管理规定，直接支持观点。"
+        },
+        "boundaries": {
+          "quote": "防范区内的人员活动范围受限",
+          "reason": "指出了活动范围受限，但未明确说明其适用条件和潜在限制。"
+        },
+        "clarity": {
+          "quote": "防范区内的人员活动范围原则上限制在所在街镇内，不得流动到封控区和管控区",
+          "reason": "表达清晰，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "防范区内的人员活动范围原则上限制在所在街镇内，不得流动到封控区和管控区",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "封控区和管控区的居民需严格遵守居家隔离规定",
+          "reason": "观点直接回应了分区管理背景下居民行动与防疫规定的关系，符合题目要求。"
+        },
+        "specificity": {
+          "quote": "封控区和管控区的居民在7天封闭管理和7天居家健康监测期间，必须严格遵守‘足不出户’和‘人不出小区、严禁聚集’的规定",
+          "reason": "明确提出了封控区和管控区居民需遵守的具体规定，内容具体。"
+        },
+        "reasoning": {
+          "quote": "任何违反规定的行为都可能导致整个小区再次被封控",
+          "reason": "理由解释了遵守规定的重要性，并提供了合理的支持链。"
+        },
+        "grounding": {
+          "quote": "封控区和管控区的居民在7天封闭管理和7天居家健康监测期间，必须严格遵守‘足不出户’和‘人不出小区、严禁聚集’的规定",
+          "reason": "依据材料中封控区和管控区的管理规定，直接支持观点。"
+        },
+        "boundaries": {
+          "quote": "封控区和管控区的居民需严格遵守居家隔离规定",
+          "reason": "指出了遵守规定的重要性，但未明确说明其适用条件和潜在限制。"
+        },
+        "clarity": {
+          "quote": "封控区和管控区的居民在7天封闭管理和7天居家健康监测期间，必须严格遵守‘足不出户’和‘人不出小区、严禁聚集’的规定",
+          "reason": "表达清晰，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "封控区和管控区的居民在7天封闭管理和7天居家健康监测期间，必须严格遵守‘足不出户’和‘人不出小区、严禁聚集’的规定",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E02, PP-OP-030-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "分区管理有助于精准防控疫情",
+          "reason": "观点直接回应了分区管理对疫情防控的作用，符合题目要求。"
+        },
+        "specificity": {
+          "quote": "这种精准防控不仅提高了防疫效率，还减少了对低风险区域的不必要限制",
+          "reason": "提出了分区管理的具体作用，但未充分展开关键机制或条件。"
+        },
+        "reasoning": {
+          "quote": "根据市政府副秘书长顾洪辉的通报，上海实施封控区、管控区、防范区的分区分类差异化防控，能够更精准地控制疫情传播",
+          "reason": "理由解释了分区管理如何支持精准防控，并提供了合理的支持链。"
+        },
+        "grounding": {
+          "quote": "根据市政府副秘书长顾洪辉的通报，上海实施封控区、管控区、防范区的分区分类差异化防控",
+          "reason": "依据材料中市政府副秘书长的通报，直接支持观点。"
+        },
+        "boundaries": {
+          "quote": "这种精准防控不仅提高了防疫效率，还减少了对低风险区域的不必要限制",
+          "reason": "指出了分区管理的双重作用，并考虑了其对低风险区域的影响。"
+        },
+        "clarity": {
+          "quote": "分区管理有助于精准防控疫情",
+          "reason": "表达清晰，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "上海实施封控区、管控区、防范区的分区分类差异化防控",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 4,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "各区将陆续公布并调整‘三区’名单",
+          "reason": "观点回应了分区管理的动态性，与题目相关。"
+        },
+        "specificity": {
+          "quote": "根据初步筛查结果和风险研判情况，各区划定了第一批‘三区’名单，并将陆续公布。后续名单还将根据疫情发展情况及时调整并公布",
+          "reason": "具体说明了‘三区’名单的划定和调整过程，内容具体。"
+        },
+        "reasoning": {
+          "quote": "这种动态调整机制需要高效的疫情监测和数据处理系统支持，以确保信息的准确性和及时性",
+          "reason": "理由解释了动态调整机制的重要性，但未充分展开如何支持这一结论。"
+        },
+        "grounding": {
+          "quote": "根据初步筛查结果和风险研判情况，各区划定了第一批‘三区’名单，并将陆续公布",
+          "reason": "依据材料中关于‘三区’名单划定和公布的信息，直接支持观点。"
+        },
+        "boundaries": {
+          "quote": "各区将陆续公布并调整‘三区’名单",
+          "reason": "指出了‘三区’名单的动态调整，但未明确说明其适用条件和潜在限制。"
+        },
+        "clarity": {
+          "quote": "根据初步筛查结果和风险研判情况，各区划定了第一批‘三区’名单，并将陆续公布",
+          "reason": "表达清晰，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "根据初步筛查结果和风险研判情况，各区划定了第一批‘三区’名单，并将陆续公布",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-030-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"社区服务保障需建立高效机制\",\n          \"reason\": \"观点直接回应了分区管理背景下居民行动与社区服务的关系，符合题目要求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"社区应建立高效的物资配送机制，确保居民能够无接触地领取必需品。此外，对于因病就医等特殊情况，社区应提供必要的协助和指导\",\n          \"reason\": \"明确提出了社区服务保障的具体内容，包括物资配送和医疗协助，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"社区服务保障的高效机制是分区管理成功的关键\",\n          \"reason\": \"理由解释了社区服务保障与分区管理成功之间的联系，但未充分展开如何支持这一结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"在封控区和管控区内，居民的日常生活和健康需求需要得到充分保障\",\n          \"reason\": \"依据材料中封控区和管控区的管理规定，合理推断居民需求，支持观点。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"社区服务保障的高效机制是分区管理成功的关键\",\n          \"reason\": \"指出了社区服务保障的重要性，但未明确说明其适用条件和潜在限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"社区应建立高效的物资配送机制，确保居民能够无接触地领取必需品\",\n          \"reason\": \"表达清晰，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"封控区和管控区内，居民的日常生活和健康需求需要得到充分保障\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E02, PP-OP-030-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"防范区内的人员活动范围受限\",\n          \"reason\": \"观点准确抓住了题目中分区管理对居民行动的影响，直接回应问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"防范区内的人员虽然可以适当活动，但活动范围原则上限制在所在街镇内，不得流动到封控区和管控区\",\n          \"reason\": \"具体说明了防范区内人员活动范围的具体限制，内容明确。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这有助于减少跨区域的人员流动，降低疫情传播的风险\",\n          \"reason\": \"理由解释了活动范围受限的原因，但未充分展开如何支持这一结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"防范区内的人员活动范围原则上限制在所在街镇内，不得流动到封控区和管控区\",\n          \"reason\": \"依据材料中防范区的管理规定，直接支持观点。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"防范区内的人员活动范围受限\",\n          \"reason\": \"指出了活动范围受限，但未明确说明其适用条件和潜在限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"防范区内的人员活动范围原则上限制在所在街镇内，不得流动到封控区和管控区\",\n          \"reason\": \"表达清晰，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"防范区内的人员活动范围原则上限制在所在街镇内，不得流动到封控区和管控区\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"封控区和管控区的居民需严格遵守居家隔离规定\",\n          \"reason\": \"观点直接回应了分区管理背景下居民行动与防疫规定的关系，符合题目要求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"封控区和管控区的居民在7天封闭管理和7天居家健康监测期间，必须严格遵守‘足不出户’和‘人不出小区、严禁聚集’的规定\",\n          \"reason\": \"明确提出了封控区和管控区居民需遵守的具体规定，内容具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"任何违反规定的行为都可能导致整个小区再次被封控\",\n          \"reason\": \"理由解释了遵守规定的重要性，并提供了合理的支持链。\"\n        },\n        \"grounding\": {\n          \"quote\": \"封控区和管控区的居民在7天封闭管理和7天居家健康监测期间，必须严格遵守‘足不出户’和‘人不出小区、严禁聚集’的规定\",\n          \"reason\": \"依据材料中封控区和管控区的管理规定，直接支持观点。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"封控区和管控区的居民需严格遵守居家隔离规定\",\n          \"reason\": \"指出了遵守规定的重要性，但未明确说明其适用条件和潜在限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"封控区和管控区的居民在7天封闭管理和7天居家健康监测期间，必须严格遵守‘足不出户’和‘人不出小区、严禁聚集’的规定\",\n          \"reason\": \"表达清晰，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"封控区和管控区的居民在7天封闭管理和7天居家健康监测期间，必须严格遵守‘足不出户’和‘人不出小区、严禁聚集’的规定\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E02, PP-OP-030-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"分区管理有助于精准防控疫情\",\n          \"reason\": \"观点直接回应了分区管理对疫情防控的作用，符合题目要求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"这种精准防控不仅提高了防疫效率，还减少了对低风险区域的不必要限制\",\n          \"reason\": \"提出了分区管理的具体作用，但未充分展开关键机制或条件。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据市政府副秘书长顾洪辉的通报，上海实施封控区、管控区、防范区的分区分类差异化防控，能够更精准地控制疫情传播\",\n          \"reason\": \"理由解释了分区管理如何支持精准防控，并提供了合理的支持链。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据市政府副秘书长顾洪辉的通报，上海实施封控区、管控区、防范区的分区分类差异化防控\",\n          \"reason\": \"依据材料中市政府副秘书长的通报，直接支持观点。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这种精准防控不仅提高了防疫效率，还减少了对低风险区域的不必要限制\",\n          \"reason\": \"指出了分区管理的双重作用，并考虑了其对低风险区域的影响。\"\n        },\n        \"clarity\": {\n          \"quote\": \"分区管理有助于精准防控疫情\",\n          \"reason\": \"表达清晰，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"上海实施封控区、管控区、防范区的分区分类差异化防控\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 4,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"各区将陆续公布并调整‘三区’名单\",\n          \"reason\": \"观点回应了分区管理的动态性，与题目相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"根据初步筛查结果和风险研判情况，各区划定了第一批‘三区’名单，并将陆续公布。后续名单还将根据疫情发展情况及时调整并公布\",\n          \"reason\": \"具体说明了‘三区’名单的划定和调整过程，内容具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种动态调整机制需要高效的疫情监测和数据处理系统支持，以确保信息的准确性和及时性\",\n          \"reason\": \"理由解释了动态调整机制的重要性，但未充分展开如何支持这一结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据初步筛查结果和风险研判情况，各区划定了第一批‘三区’名单，并将陆续公布\",\n          \"reason\": \"依据材料中关于‘三区’名单划定和公布的信息，直接支持观点。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"各区将陆续公布并调整‘三区’名单\",\n          \"reason\": \"指出了‘三区’名单的动态调整，但未明确说明其适用条件和潜在限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"根据初步筛查结果和风险研判情况，各区划定了第一批‘三区’名单，并将陆续公布\",\n          \"reason\": \"表达清晰，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"根据初步筛查结果和风险研判情况，各区划定了第一批‘三区’名单，并将陆续公布\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-030-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3121,
+    "completion_tokens": 2370,
+    "request_seconds": 56.6121650505811,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

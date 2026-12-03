@@ -1,0 +1,2235 @@
+{
+  "source_id": "54c8bdefa71321d9",
+  "requested_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901240.html",
+  "fetched_at": "2026-11-30T21:00:55+0800",
+  "status": "fetched",
+  "final_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901240.html",
+  "http_status": 200,
+  "sha256": "785b7105b09d6f2f9683ff0aaec77396f2881e7d17c3ffd8db510ad332e161d1",
+  "title": "前三季度国民经济总体保持恢复态势 - 国家统计局",
+  "body_links": [
+    {
+      "label": "",
+      "url": "https://www.stats.gov.cn/znwd/"
+    },
+    {
+      "label": "",
+      "url": "https://www.stats.gov.cn/hd/xmt/"
+    },
+    {
+      "label": "",
+      "url": "https://www.stats.gov.cn/wzgl/rss/"
+    },
+    {
+      "label": "",
+      "url": "javascript:;"
+    },
+    {
+      "label": "",
+      "url": "http://wsxf.stats.gov.cn/"
+    },
+    {
+      "label": "EN",
+      "url": "https://www.stats.gov.cn/english/"
+    },
+    {
+      "label": "首页",
+      "url": "https://www.stats.gov.cn/"
+    },
+    {
+      "label": "机构",
+      "url": "https://www.stats.gov.cn/jg/"
+    },
+    {
+      "label": "新闻",
+      "url": "javascript:;"
+    },
+    {
+      "label": "时政要闻",
+      "url": "https://www.stats.gov.cn/xw/szyw/"
+    },
+    {
+      "label": "统计新闻",
+      "url": "https://www.stats.gov.cn/xw/tjxw/"
+    },
+    {
+      "label": "数据",
+      "url": "https://www.stats.gov.cn/sj/"
+    },
+    {
+      "label": "公开",
+      "url": "https://www.stats.gov.cn/gk/"
+    },
+    {
+      "label": "服务",
+      "url": "https://www.stats.gov.cn/fw/"
+    },
+    {
+      "label": "互动",
+      "url": "https://www.stats.gov.cn/hd/"
+    },
+    {
+      "label": "知识",
+      "url": "https://www.stats.gov.cn/zs/"
+    },
+    {
+      "label": "专题",
+      "url": "https://www.stats.gov.cn/zt_18555/"
+    },
+    {
+      "label": "小",
+      "url": "javascript:;"
+    },
+    {
+      "label": "中",
+      "url": "javascript:;"
+    },
+    {
+      "label": "大",
+      "url": "javascript:;"
+    },
+    {
+      "label": "",
+      "url": "http://service.weibo.com/share/share.php?url=http://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901240.html&title=前三季度国民经济总体保持恢复态势"
+    },
+    {
+      "label": "中央人民政府门户网站",
+      "url": "http://www.gov.cn/"
+    },
+    {
+      "label": "外交部",
+      "url": "http://www.fmprc.gov.cn/"
+    },
+    {
+      "label": "国防部",
+      "url": "http://www.mod.gov.cn/"
+    },
+    {
+      "label": "国家发展改革委",
+      "url": "http://www.ndrc.gov.cn/"
+    },
+    {
+      "label": "教育部",
+      "url": "http://www.moe.gov.cn/"
+    },
+    {
+      "label": "科技部",
+      "url": "http://www.most.gov.cn/"
+    },
+    {
+      "label": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/"
+    },
+    {
+      "label": "国家民委",
+      "url": "https://www.neac.gov.cn/"
+    },
+    {
+      "label": "公安部",
+      "url": "http://www.mps.gov.cn/n16/index.html"
+    },
+    {
+      "label": "国家安全部",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901240.html"
+    },
+    {
+      "label": "民政部",
+      "url": "http://www.mca.gov.cn/"
+    },
+    {
+      "label": "司法部",
+      "url": "http://www.moj.gov.cn/"
+    },
+    {
+      "label": "财政部",
+      "url": "http://www.mof.gov.cn/"
+    },
+    {
+      "label": "人力资源社会保障部",
+      "url": "http://www.mohrss.gov.cn/"
+    },
+    {
+      "label": "自然资源部",
+      "url": "http://www.mnr.gov.cn/"
+    },
+    {
+      "label": "生态环境部",
+      "url": "http://www.mee.gov.cn/"
+    },
+    {
+      "label": "住房城乡建设部",
+      "url": "http://www.mohurd.gov.cn/"
+    },
+    {
+      "label": "交通运输部",
+      "url": "http://www.mot.gov.cn/"
+    },
+    {
+      "label": "水利部",
+      "url": "http://www.mwr.gov.cn/"
+    },
+    {
+      "label": "农业农村部",
+      "url": "http://www.moa.gov.cn/"
+    },
+    {
+      "label": "商务部",
+      "url": "http://www.mofcom.gov.cn/"
+    },
+    {
+      "label": "文化和旅游部",
+      "url": "http://www.mct.gov.cn/"
+    },
+    {
+      "label": "国家卫生健康委",
+      "url": "http://www.nhc.gov.cn/"
+    },
+    {
+      "label": "退役军人事务部",
+      "url": "http://www.mva.gov.cn/"
+    },
+    {
+      "label": "应急管理部",
+      "url": "http://www.mem.gov.cn/"
+    },
+    {
+      "label": "中国人民银行",
+      "url": "http://www.pbc.gov.cn/"
+    },
+    {
+      "label": "审计署",
+      "url": "http://www.audit.gov.cn/"
+    },
+    {
+      "label": "国务院国资委",
+      "url": "http://www.sasac.gov.cn/"
+    },
+    {
+      "label": "海关总署",
+      "url": "http://www.customs.gov.cn/"
+    },
+    {
+      "label": "税务总局",
+      "url": "http://www.chinatax.gov.cn/"
+    },
+    {
+      "label": "市场监管总局",
+      "url": "http://www.samr.gov.cn/"
+    },
+    {
+      "label": "金融监管总局",
+      "url": "http://www.cbirc.gov.cn/"
+    },
+    {
+      "label": "中国证监会",
+      "url": "http://www.csrc.gov.cn/pub/newsite/"
+    },
+    {
+      "label": "广电总局",
+      "url": "http://www.nrta.gov.cn/"
+    },
+    {
+      "label": "体育总局",
+      "url": "http://www.sport.gov.cn/"
+    },
+    {
+      "label": "国家信访局",
+      "url": "http://www.gjxfj.gov.cn/"
+    },
+    {
+      "label": "国家统计局",
+      "url": "http://www.stats.gov.cn/"
+    },
+    {
+      "label": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/"
+    },
+    {
+      "label": "国家国际发展合作署",
+      "url": "http://www.cidca.gov.cn/"
+    },
+    {
+      "label": "国家医保局",
+      "url": "http://www.nhsa.gov.cn/"
+    },
+    {
+      "label": "国务院参事室",
+      "url": "http://www.counsellor.gov.cn/"
+    },
+    {
+      "label": "国管局",
+      "url": "http://www.ggj.gov.cn/"
+    },
+    {
+      "label": "国务院研究室",
+      "url": "http://www.gov.cn/guoqing/2005-12/26/content_2652073.htm"
+    },
+    {
+      "label": "国务院侨办",
+      "url": "https://www.gqb.gov.cn/"
+    },
+    {
+      "label": "国务院港澳办",
+      "url": "http://www.hmo.gov.cn/"
+    },
+    {
+      "label": "国务院台办",
+      "url": "http://www.gwytb.gov.cn/"
+    },
+    {
+      "label": "国家网信办",
+      "url": "http://www.cac.gov.cn/"
+    },
+    {
+      "label": "国务院新闻办",
+      "url": "http://www.scio.gov.cn/"
+    },
+    {
+      "label": "新华社",
+      "url": "http://203.192.6.89/xhs/"
+    },
+    {
+      "label": "中国科学院",
+      "url": "http://www.cas.cn/"
+    },
+    {
+      "label": "中国社科院",
+      "url": "http://www.cssn.cn/"
+    },
+    {
+      "label": "中国工程院",
+      "url": "http://www.cae.cn/cae/html/main/index.html"
+    },
+    {
+      "label": "国务院发展研究中心",
+      "url": "http://www.drc.gov.cn/"
+    },
+    {
+      "label": "中央广电总台",
+      "url": "http://www.cnr.cn/"
+    },
+    {
+      "label": "中国气象局",
+      "url": "http://www.cma.gov.cn/"
+    },
+    {
+      "label": "国家粮食和物资储备局",
+      "url": "http://www.lswz.gov.cn/"
+    },
+    {
+      "label": "国家能源局",
+      "url": "http://www.nea.gov.cn/"
+    },
+    {
+      "label": "国家国防科工局",
+      "url": "http://www.sastind.gov.cn/"
+    },
+    {
+      "label": "国家烟草局",
+      "url": "http://www.tobacco.gov.cn/gjyc/index.shtml"
+    },
+    {
+      "label": "国家移民局",
+      "url": "https://www.nia.gov.cn/"
+    },
+    {
+      "label": "国家林草局",
+      "url": "http://www.forestry.gov.cn/"
+    },
+    {
+      "label": "国家铁路局",
+      "url": "http://www.nra.gov.cn/"
+    },
+    {
+      "label": "中国民航局",
+      "url": "http://www.caac.gov.cn/"
+    },
+    {
+      "label": "国家邮政局",
+      "url": "http://www.spb.gov.cn/"
+    },
+    {
+      "label": "国家文物局",
+      "url": "http://www.ncha.gov.cn/"
+    },
+    {
+      "label": "国家中医药局",
+      "url": "http://www.natcm.gov.cn/"
+    },
+    {
+      "label": "国家疾控局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901240.html"
+    },
+    {
+      "label": "国家矿山安监局",
+      "url": "https://www.chinamine-safety.gov.cn/?ivk_sa=1024320u"
+    },
+    {
+      "label": "国家消防救援局",
+      "url": "https://www.119.gov.cn/"
+    },
+    {
+      "label": "国家外汇局",
+      "url": "http://www.safe.gov.cn/"
+    },
+    {
+      "label": "国家药监局",
+      "url": "https://www.nmpa.gov.cn/"
+    },
+    {
+      "label": "北京",
+      "url": "http://www.beijing.gov.cn/"
+    },
+    {
+      "label": "天津",
+      "url": "http://www.tj.gov.cn/"
+    },
+    {
+      "label": "河北",
+      "url": "http://www.hebei.gov.cn/"
+    },
+    {
+      "label": "山西",
+      "url": "http://www.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古",
+      "url": "http://www.nmg.gov.cn"
+    },
+    {
+      "label": "辽宁",
+      "url": "http://www.ln.gov.cn/"
+    },
+    {
+      "label": "吉林",
+      "url": "http://www.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江",
+      "url": "http://www.hlj.gov.cn/"
+    },
+    {
+      "label": "上海",
+      "url": "http://www.shanghai.gov.cn/"
+    },
+    {
+      "label": "江苏",
+      "url": "http://www.jiangsu.gov.cn/"
+    },
+    {
+      "label": "浙江",
+      "url": "http://www.zj.gov.cn/"
+    },
+    {
+      "label": "安徽",
+      "url": "http://www.ah.gov.cn/"
+    },
+    {
+      "label": "福建",
+      "url": "http://www.fujian.gov.cn/"
+    },
+    {
+      "label": "江西",
+      "url": "http://www.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东",
+      "url": "http://www.shandong.gov.cn/"
+    },
+    {
+      "label": "河南",
+      "url": "http://www.henan.gov.cn/"
+    },
+    {
+      "label": "湖北",
+      "url": "http://www.hubei.gov.cn/"
+    },
+    {
+      "label": "湖南",
+      "url": "http://www.hunan.gov.cn/"
+    },
+    {
+      "label": "广东",
+      "url": "http://www.gd.gov.cn/"
+    },
+    {
+      "label": "广西",
+      "url": "http://www.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南",
+      "url": "http://www.hainan.gov.cn/"
+    },
+    {
+      "label": "重庆",
+      "url": "http://www.cq.gov.cn/"
+    },
+    {
+      "label": "四川",
+      "url": "http://www.sc.gov.cn/"
+    },
+    {
+      "label": "贵州",
+      "url": "http://www.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南",
+      "url": "http://www.yn.gov.cn/"
+    },
+    {
+      "label": "西藏",
+      "url": "http://www.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西",
+      "url": "http://www.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃",
+      "url": "http://www.gansu.gov.cn/"
+    },
+    {
+      "label": "青海",
+      "url": "http://www.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏",
+      "url": "http://www.nx.gov.cn/"
+    },
+    {
+      "label": "新疆",
+      "url": "http://www.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团",
+      "url": "http://www.xjbt.gov.cn/"
+    },
+    {
+      "label": "北京局",
+      "url": "https://tjj.beijing.gov.cn/"
+    },
+    {
+      "label": "天津局",
+      "url": "http://stats.tj.gov.cn"
+    },
+    {
+      "label": "河北局",
+      "url": "http://tjj.hebei.gov.cn/"
+    },
+    {
+      "label": "山西局",
+      "url": "http://tjj.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古局",
+      "url": "http://tj.nmg.gov.cn/"
+    },
+    {
+      "label": "辽宁局",
+      "url": "http://tjj.ln.gov.cn/"
+    },
+    {
+      "label": "吉林局",
+      "url": "http://tjj.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江局",
+      "url": "http://tjj.hlj.gov.cn/"
+    },
+    {
+      "label": "上海局",
+      "url": "http://tjj.sh.gov.cn/"
+    },
+    {
+      "label": "江苏局",
+      "url": "http://tj.jiangsu.gov.cn/index.html"
+    },
+    {
+      "label": "浙江局",
+      "url": "http://tjj.zj.gov.cn/"
+    },
+    {
+      "label": "安徽局",
+      "url": "http://tjj.ah.gov.cn/"
+    },
+    {
+      "label": "福建局",
+      "url": "http://tjj.fujian.gov.cn/"
+    },
+    {
+      "label": "江西局",
+      "url": "http://tjj.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东局",
+      "url": "http://tjj.shandong.gov.cn/"
+    },
+    {
+      "label": "河南局",
+      "url": "http://tjj.henan.gov.cn/"
+    },
+    {
+      "label": "湖北局",
+      "url": "http://tjj.hubei.gov.cn"
+    },
+    {
+      "label": "湖南局",
+      "url": "http://tjj.hunan.gov.cn/"
+    },
+    {
+      "label": "广东局",
+      "url": "http://stats.gd.gov.cn/"
+    },
+    {
+      "label": "广西局",
+      "url": "http://tjj.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南局",
+      "url": "http://stats.hainan.gov.cn"
+    },
+    {
+      "label": "重庆局",
+      "url": "http://tjj.cq.gov.cn/"
+    },
+    {
+      "label": "四川局",
+      "url": "http://tjj.sc.gov.cn/"
+    },
+    {
+      "label": "贵州局",
+      "url": "http://stjj.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南局",
+      "url": "http://stats.yn.gov.cn/"
+    },
+    {
+      "label": "西藏局",
+      "url": "http://tjj.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西局",
+      "url": "http://tjj.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃局",
+      "url": "http://tjj.gansu.gov.cn/"
+    },
+    {
+      "label": "青海局",
+      "url": "http://tjj.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏局",
+      "url": "http://tj.nx.gov.cn/"
+    },
+    {
+      "label": "新疆局",
+      "url": "http://tjj.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团局",
+      "url": "http://tjj.xjbt.gov.cn/"
+    },
+    {
+      "label": "天津总队",
+      "url": "http://tjzd.stats.gov.cn/"
+    },
+    {
+      "label": "山西总队",
+      "url": "http://sxzd.stats.gov.cn/"
+    },
+    {
+      "label": "江苏总队",
+      "url": "https://jszd.stats.gov.cn/"
+    },
+    {
+      "label": "浙江总队",
+      "url": "http://zjzd.stats.gov.cn/"
+    },
+    {
+      "label": "安徽总队",
+      "url": "http://ahzd.stats.gov.cn"
+    },
+    {
+      "label": "河南总队",
+      "url": "http://hazd.stats.gov.cn/"
+    },
+    {
+      "label": "湖南总队",
+      "url": "http://hnzd.stats.gov.cn/"
+    },
+    {
+      "label": "广东总队",
+      "url": "http://gdzd.stats.gov.cn/"
+    },
+    {
+      "label": "云南总队",
+      "url": "http://ynzd.stats.gov.cn/"
+    },
+    {
+      "label": "陕西总队",
+      "url": "http://snzd.stats.gov.cn"
+    },
+    {
+      "label": "新疆总队",
+      "url": "http://xjzd.stats.gov.cn/"
+    },
+    {
+      "label": "兵团总队",
+      "url": "http://dczd.xjbt.gov.cn/"
+    },
+    {
+      "label": "中国统计学会",
+      "url": "http://www.nssc.stats.gov.cn"
+    },
+    {
+      "label": "联合国",
+      "url": "https://www.un.org/zh/"
+    },
+    {
+      "label": "联合国经济和社会事务部",
+      "url": "https://www.un.org/zh/desa"
+    },
+    {
+      "label": "联合国统计司",
+      "url": "https://unstats.un.org/UNSDWebsite/"
+    },
+    {
+      "label": "世贸组织",
+      "url": "http://www.wto.org/"
+    },
+    {
+      "label": "粮农组织",
+      "url": "http://www.fao.org/"
+    },
+    {
+      "label": "劳工组织",
+      "url": "http://www.ilo.org/global/lang--en/index.htm"
+    },
+    {
+      "label": "基金组织",
+      "url": "http://www.imf.org/external/chinese/index.htm"
+    },
+    {
+      "label": "工发组织",
+      "url": "https://www.unido.org/"
+    },
+    {
+      "label": "教科文组织",
+      "url": "http://en.unesco.org/"
+    },
+    {
+      "label": "世卫组织",
+      "url": "https://www.who.int/"
+    },
+    {
+      "label": "世界银行",
+      "url": "https://www.worldbank.org/en/home"
+    },
+    {
+      "label": "欧盟",
+      "url": "http://europa.eu/index_en.htm"
+    },
+    {
+      "label": "经合组织",
+      "url": "https://www.oecd.org/"
+    },
+    {
+      "label": "联合国开发署",
+      "url": "http://www.undp.org/content/undp/en/home.html"
+    },
+    {
+      "label": "联合国人口基金",
+      "url": "http://www.unfpa.org/public/"
+    },
+    {
+      "label": "联合国环境署",
+      "url": "https://www.unenvironment.org/"
+    },
+    {
+      "label": "联合国儿童基金",
+      "url": "https://www.unicef.org/"
+    },
+    {
+      "label": "世界粮食计划署",
+      "url": "http://www.wfp.org/"
+    },
+    {
+      "label": "国际组织网站",
+      "url": "https://www.stats.gov.cn/xglj/gjzz/202302/t20230219_1913504.html"
+    },
+    {
+      "label": "联系我们",
+      "url": "https://www.stats.gov.cn/wzgl/202302/t20230217_1912858.html"
+    },
+    {
+      "label": "服务条款",
+      "url": "https://www.stats.gov.cn/wzgl/202302/t20230217_1912857.html"
+    },
+    {
+      "label": "网站地图",
+      "url": "https://www.stats.gov.cn/wzgl/wzdt/"
+    },
+    {
+      "label": "京ICP备05034670号-2",
+      "url": "https://beian.miit.gov.cn"
+    },
+    {
+      "label": "京公网安备 11040102700142号",
+      "url": "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700142"
+    },
+    {
+      "label": "中央人民政府门户网站",
+      "url": "http://www.gov.cn/"
+    },
+    {
+      "label": "外交部",
+      "url": "http://www.fmprc.gov.cn/"
+    },
+    {
+      "label": "国防部",
+      "url": "http://www.mod.gov.cn/"
+    },
+    {
+      "label": "国家发展改革委",
+      "url": "http://www.ndrc.gov.cn/"
+    },
+    {
+      "label": "教育部",
+      "url": "http://www.moe.gov.cn/"
+    },
+    {
+      "label": "科技部",
+      "url": "http://www.most.gov.cn/"
+    },
+    {
+      "label": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/"
+    },
+    {
+      "label": "国家民委",
+      "url": "https://www.neac.gov.cn/"
+    },
+    {
+      "label": "公安部",
+      "url": "http://www.mps.gov.cn/n16/index.html"
+    },
+    {
+      "label": "国家安全部",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901240.html"
+    },
+    {
+      "label": "民政部",
+      "url": "http://www.mca.gov.cn/"
+    },
+    {
+      "label": "司法部",
+      "url": "http://www.moj.gov.cn/"
+    },
+    {
+      "label": "财政部",
+      "url": "http://www.mof.gov.cn/"
+    },
+    {
+      "label": "人力资源社会保障部",
+      "url": "http://www.mohrss.gov.cn/"
+    },
+    {
+      "label": "自然资源部",
+      "url": "http://www.mnr.gov.cn/"
+    },
+    {
+      "label": "生态环境部",
+      "url": "http://www.mee.gov.cn/"
+    },
+    {
+      "label": "住房城乡建设部",
+      "url": "http://www.mohurd.gov.cn/"
+    },
+    {
+      "label": "交通运输部",
+      "url": "http://www.mot.gov.cn/"
+    },
+    {
+      "label": "水利部",
+      "url": "http://www.mwr.gov.cn/"
+    },
+    {
+      "label": "农业农村部",
+      "url": "http://www.moa.gov.cn/"
+    },
+    {
+      "label": "商务部",
+      "url": "http://www.mofcom.gov.cn/"
+    },
+    {
+      "label": "文化和旅游部",
+      "url": "http://www.mct.gov.cn/"
+    },
+    {
+      "label": "国家卫生健康委",
+      "url": "http://www.nhc.gov.cn/"
+    },
+    {
+      "label": "退役军人事务部",
+      "url": "http://www.mva.gov.cn/"
+    },
+    {
+      "label": "应急管理部",
+      "url": "http://www.mem.gov.cn/"
+    },
+    {
+      "label": "中国人民银行",
+      "url": "http://www.pbc.gov.cn/"
+    },
+    {
+      "label": "审计署",
+      "url": "http://www.audit.gov.cn/"
+    },
+    {
+      "label": "国务院国资委",
+      "url": "http://www.sasac.gov.cn/"
+    },
+    {
+      "label": "海关总署",
+      "url": "http://www.customs.gov.cn/"
+    },
+    {
+      "label": "税务总局",
+      "url": "http://www.chinatax.gov.cn/"
+    },
+    {
+      "label": "市场监管总局",
+      "url": "http://www.samr.gov.cn/"
+    },
+    {
+      "label": "金融监管总局",
+      "url": "http://www.cbirc.gov.cn/"
+    },
+    {
+      "label": "中国证监会",
+      "url": "http://www.csrc.gov.cn/pub/newsite/"
+    },
+    {
+      "label": "广电总局",
+      "url": "http://www.nrta.gov.cn/"
+    },
+    {
+      "label": "体育总局",
+      "url": "http://www.sport.gov.cn/"
+    },
+    {
+      "label": "国家信访局",
+      "url": "http://www.gjxfj.gov.cn/"
+    },
+    {
+      "label": "国家统计局",
+      "url": "http://www.stats.gov.cn/"
+    },
+    {
+      "label": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/"
+    },
+    {
+      "label": "国家国际发展合作署",
+      "url": "http://www.cidca.gov.cn/"
+    },
+    {
+      "label": "国家医保局",
+      "url": "http://www.nhsa.gov.cn/"
+    },
+    {
+      "label": "国务院参事室",
+      "url": "http://www.counsellor.gov.cn/"
+    },
+    {
+      "label": "国管局",
+      "url": "http://www.ggj.gov.cn/"
+    },
+    {
+      "label": "国务院研究室",
+      "url": "http://www.gov.cn/guoqing/2005-12/26/content_2652073.htm"
+    },
+    {
+      "label": "国务院侨办",
+      "url": "https://www.gqb.gov.cn/"
+    },
+    {
+      "label": "国务院港澳办",
+      "url": "http://www.hmo.gov.cn/"
+    },
+    {
+      "label": "国务院台办",
+      "url": "http://www.gwytb.gov.cn/"
+    },
+    {
+      "label": "国家网信办",
+      "url": "http://www.cac.gov.cn/"
+    },
+    {
+      "label": "国务院新闻办",
+      "url": "http://www.scio.gov.cn/"
+    },
+    {
+      "label": "新华社",
+      "url": "http://203.192.6.89/xhs/"
+    },
+    {
+      "label": "中国科学院",
+      "url": "http://www.cas.cn/"
+    },
+    {
+      "label": "中国社科院",
+      "url": "http://www.cssn.cn/"
+    },
+    {
+      "label": "中国工程院",
+      "url": "http://www.cae.cn/cae/html/main/index.html"
+    },
+    {
+      "label": "国务院发展研究中心",
+      "url": "http://www.drc.gov.cn/"
+    },
+    {
+      "label": "中央广电总台",
+      "url": "http://www.cnr.cn/"
+    },
+    {
+      "label": "中国气象局",
+      "url": "http://www.cma.gov.cn/"
+    },
+    {
+      "label": "国家粮食和物资储备局",
+      "url": "http://www.lswz.gov.cn/"
+    },
+    {
+      "label": "国家能源局",
+      "url": "http://www.nea.gov.cn/"
+    },
+    {
+      "label": "国家国防科工局",
+      "url": "http://www.sastind.gov.cn/"
+    },
+    {
+      "label": "国家烟草局",
+      "url": "http://www.tobacco.gov.cn/gjyc/index.shtml"
+    },
+    {
+      "label": "国家移民局",
+      "url": "https://www.nia.gov.cn/"
+    },
+    {
+      "label": "国家林草局",
+      "url": "http://www.forestry.gov.cn/"
+    },
+    {
+      "label": "国家铁路局",
+      "url": "http://www.nra.gov.cn/"
+    },
+    {
+      "label": "中国民航局",
+      "url": "http://www.caac.gov.cn/"
+    },
+    {
+      "label": "国家邮政局",
+      "url": "http://www.spb.gov.cn/"
+    },
+    {
+      "label": "国家文物局",
+      "url": "http://www.ncha.gov.cn/"
+    },
+    {
+      "label": "国家中医药局",
+      "url": "http://www.natcm.gov.cn/"
+    },
+    {
+      "label": "国家疾控局",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901240.html"
+    },
+    {
+      "label": "国家矿山安监局",
+      "url": "https://www.chinamine-safety.gov.cn/?ivk_sa=1024320u"
+    },
+    {
+      "label": "国家消防救援局",
+      "url": "https://www.119.gov.cn/"
+    },
+    {
+      "label": "国家外汇局",
+      "url": "http://www.safe.gov.cn/"
+    },
+    {
+      "label": "国家药监局",
+      "url": "https://www.nmpa.gov.cn/"
+    },
+    {
+      "label": "北京",
+      "url": "http://www.beijing.gov.cn/"
+    },
+    {
+      "label": "天津",
+      "url": "http://www.tj.gov.cn/"
+    },
+    {
+      "label": "河北",
+      "url": "http://www.hebei.gov.cn/"
+    },
+    {
+      "label": "山西",
+      "url": "http://www.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古",
+      "url": "http://www.nmg.gov.cn"
+    },
+    {
+      "label": "辽宁",
+      "url": "http://www.ln.gov.cn/"
+    },
+    {
+      "label": "吉林",
+      "url": "http://www.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江",
+      "url": "http://www.hlj.gov.cn/"
+    },
+    {
+      "label": "上海",
+      "url": "http://www.shanghai.gov.cn/"
+    },
+    {
+      "label": "江苏",
+      "url": "http://www.jiangsu.gov.cn/"
+    },
+    {
+      "label": "浙江",
+      "url": "http://www.zj.gov.cn/"
+    },
+    {
+      "label": "安徽",
+      "url": "http://www.ah.gov.cn/"
+    },
+    {
+      "label": "福建",
+      "url": "http://www.fujian.gov.cn/"
+    },
+    {
+      "label": "江西",
+      "url": "http://www.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东",
+      "url": "http://www.shandong.gov.cn/"
+    },
+    {
+      "label": "河南",
+      "url": "http://www.henan.gov.cn/"
+    },
+    {
+      "label": "湖北",
+      "url": "http://www.hubei.gov.cn/"
+    },
+    {
+      "label": "湖南",
+      "url": "http://www.hunan.gov.cn/"
+    },
+    {
+      "label": "广东",
+      "url": "http://www.gd.gov.cn/"
+    },
+    {
+      "label": "广西",
+      "url": "http://www.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南",
+      "url": "http://www.hainan.gov.cn/"
+    },
+    {
+      "label": "重庆",
+      "url": "http://www.cq.gov.cn/"
+    },
+    {
+      "label": "四川",
+      "url": "http://www.sc.gov.cn/"
+    },
+    {
+      "label": "贵州",
+      "url": "http://www.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南",
+      "url": "http://www.yn.gov.cn/"
+    },
+    {
+      "label": "西藏",
+      "url": "http://www.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西",
+      "url": "http://www.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃",
+      "url": "http://www.gansu.gov.cn/"
+    },
+    {
+      "label": "青海",
+      "url": "http://www.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏",
+      "url": "http://www.nx.gov.cn/"
+    },
+    {
+      "label": "新疆",
+      "url": "http://www.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团",
+      "url": "http://www.xjbt.gov.cn/"
+    },
+    {
+      "label": "北京局",
+      "url": "https://tjj.beijing.gov.cn/"
+    },
+    {
+      "label": "天津局",
+      "url": "http://stats.tj.gov.cn"
+    },
+    {
+      "label": "河北局",
+      "url": "http://tjj.hebei.gov.cn/"
+    },
+    {
+      "label": "山西局",
+      "url": "http://tjj.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古局",
+      "url": "http://tj.nmg.gov.cn/"
+    },
+    {
+      "label": "辽宁局",
+      "url": "http://tjj.ln.gov.cn/"
+    },
+    {
+      "label": "吉林局",
+      "url": "http://tjj.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江局",
+      "url": "http://tjj.hlj.gov.cn/"
+    },
+    {
+      "label": "上海局",
+      "url": "http://tjj.sh.gov.cn/"
+    },
+    {
+      "label": "江苏局",
+      "url": "http://tj.jiangsu.gov.cn/index.html"
+    },
+    {
+      "label": "浙江局",
+      "url": "http://tjj.zj.gov.cn/"
+    },
+    {
+      "label": "安徽局",
+      "url": "http://tjj.ah.gov.cn/"
+    },
+    {
+      "label": "福建局",
+      "url": "http://tjj.fujian.gov.cn/"
+    },
+    {
+      "label": "江西局",
+      "url": "http://tjj.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东局",
+      "url": "http://tjj.shandong.gov.cn/"
+    },
+    {
+      "label": "河南局",
+      "url": "http://tjj.henan.gov.cn/"
+    },
+    {
+      "label": "湖北局",
+      "url": "http://tjj.hubei.gov.cn"
+    },
+    {
+      "label": "湖南局",
+      "url": "http://tjj.hunan.gov.cn/"
+    },
+    {
+      "label": "广东局",
+      "url": "http://stats.gd.gov.cn/"
+    },
+    {
+      "label": "广西局",
+      "url": "http://tjj.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南局",
+      "url": "http://stats.hainan.gov.cn"
+    },
+    {
+      "label": "重庆局",
+      "url": "http://tjj.cq.gov.cn/"
+    },
+    {
+      "label": "四川局",
+      "url": "http://tjj.sc.gov.cn/"
+    },
+    {
+      "label": "贵州局",
+      "url": "http://stjj.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南局",
+      "url": "http://stats.yn.gov.cn/"
+    },
+    {
+      "label": "西藏局",
+      "url": "http://tjj.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西局",
+      "url": "http://tjj.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃局",
+      "url": "http://tjj.gansu.gov.cn/"
+    },
+    {
+      "label": "青海局",
+      "url": "http://tjj.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏局",
+      "url": "http://tj.nx.gov.cn/"
+    },
+    {
+      "label": "新疆局",
+      "url": "http://tjj.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团局",
+      "url": "http://tjj.xjbt.gov.cn/"
+    },
+    {
+      "label": "天津总队",
+      "url": "http://tjzd.stats.gov.cn/"
+    },
+    {
+      "label": "山西总队",
+      "url": "http://sxzd.stats.gov.cn/"
+    },
+    {
+      "label": "江苏总队",
+      "url": "https://jszd.stats.gov.cn/"
+    },
+    {
+      "label": "浙江总队",
+      "url": "http://zjzd.stats.gov.cn/"
+    },
+    {
+      "label": "安徽总队",
+      "url": "http://ahzd.stats.gov.cn"
+    },
+    {
+      "label": "河南总队",
+      "url": "http://hazd.stats.gov.cn/"
+    },
+    {
+      "label": "湖南总队",
+      "url": "http://hnzd.stats.gov.cn/"
+    },
+    {
+      "label": "广东总队",
+      "url": "http://gdzd.stats.gov.cn/"
+    },
+    {
+      "label": "云南总队",
+      "url": "http://ynzd.stats.gov.cn/"
+    },
+    {
+      "label": "陕西总队",
+      "url": "http://snzd.stats.gov.cn"
+    },
+    {
+      "label": "新疆总队",
+      "url": "http://xjzd.stats.gov.cn/"
+    },
+    {
+      "label": "兵团总队",
+      "url": "http://dczd.xjbt.gov.cn/"
+    },
+    {
+      "label": "中国统计学会",
+      "url": "http://www.nssc.stats.gov.cn"
+    },
+    {
+      "label": "联合国",
+      "url": "https://www.un.org/zh/"
+    },
+    {
+      "label": "联合国经济和社会事务部",
+      "url": "https://www.un.org/zh/desa"
+    },
+    {
+      "label": "联合国统计司",
+      "url": "https://unstats.un.org/UNSDWebsite/"
+    },
+    {
+      "label": "世贸组织",
+      "url": "http://www.wto.org/"
+    },
+    {
+      "label": "粮农组织",
+      "url": "http://www.fao.org/"
+    },
+    {
+      "label": "劳工组织",
+      "url": "http://www.ilo.org/global/lang--en/index.htm"
+    },
+    {
+      "label": "基金组织",
+      "url": "http://www.imf.org/external/chinese/index.htm"
+    },
+    {
+      "label": "工发组织",
+      "url": "https://www.unido.org/"
+    },
+    {
+      "label": "教科文组织",
+      "url": "http://en.unesco.org/"
+    },
+    {
+      "label": "世卫组织",
+      "url": "https://www.who.int/"
+    },
+    {
+      "label": "世界银行",
+      "url": "https://www.worldbank.org/en/home"
+    },
+    {
+      "label": "欧盟",
+      "url": "http://europa.eu/index_en.htm"
+    },
+    {
+      "label": "经合组织",
+      "url": "https://www.oecd.org/"
+    },
+    {
+      "label": "联合国开发署",
+      "url": "http://www.undp.org/content/undp/en/home.html"
+    },
+    {
+      "label": "联合国人口基金",
+      "url": "http://www.unfpa.org/public/"
+    },
+    {
+      "label": "联合国环境署",
+      "url": "https://www.unenvironment.org/"
+    },
+    {
+      "label": "联合国儿童基金",
+      "url": "https://www.unicef.org/"
+    },
+    {
+      "label": "世界粮食计划署",
+      "url": "http://www.wfp.org/"
+    },
+    {
+      "label": "国际组织网站",
+      "url": "https://www.stats.gov.cn/xglj/gjzz/202302/t20230219_1913504.html"
+    }
+  ],
+  "text": "前三季度国民经济总体保持恢复态势 - 国家统计局\nEN\n搜索\n首页\n机构\n新闻\n时政要闻\n统计新闻\n数据\n公开\n服务\n互动\n知识\n专题\n前三季度国民经济总体保持恢复态势\n2021/10/18 10:00\n|\nAa\n字体：\n小\n中\n大\n|\n分享到：\n（\n2021\n年\n10\n月\n18\n日）\n国家统计局\n前三季度，面对复杂严峻的国内外环境，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央、国务院决策部署，科学统筹疫情防控和经济社会发展，强化宏观政策跨周期调节，有效应对疫情汛情等多重考验，国民经济持续恢复发展，主要宏观指标总体处于合理区间，就业形势基本稳定，居民收入继续增加，国际收支保持平衡，经济结构调整优化，质量效益稳步提升，社会大局和谐稳定。\n初步核算，前三季度国内生产总值\n823131\n亿元，按可比价格计算，同比增长\n9.8%\n，两年平均增长\n5.2%\n，比上半年两年平均增速回落\n0.1\n个百分点。分季度看，一季度同比增长\n18.3%\n，两年平均增长\n5.0%\n；二季度同比增长\n7.9%\n，两年平均增长\n5.5%\n；三季度同比增长\n4.9%\n，两年平均增长\n4.9%\n。分产业看，前三季度第一产业增加值\n51430\n亿元，同比增长\n7.4%\n，两年平均增长\n4.8%\n；第二产业增加值\n320940\n亿元，同比增长\n10.6%\n，两年平均增长\n5.7%\n；第三产业增加值\n450761\n亿元，同比增长\n9.5%\n，两年平均增长\n4.9%\n。从环比看，三季度国内生产总值增长\n0.2%\n。\n一、农业生产形势较好，畜牧业生产快速增长\n前三季度，农业（种植业）增加值同比增长\n3.4%\n，两年平均增长\n3.6%\n。全国夏粮早稻产量合计\n17384\n万吨（\n3477\n亿斤），比上年增加\n369\n万吨（\n74\n亿斤），增长\n2.2%\n。秋粮播种面积稳中有增，其中，玉米播种面积增加较多；主要秋粮作物总体长势较好，全年粮食生产有望再获丰收。前三季度，猪牛羊禽肉产量\n6428\n万吨，同比增长\n22.4%\n，其中猪肉、羊肉、牛肉、禽肉产量同比分别增长\n38.0%\n、\n5.3%\n、\n3.9%\n、\n3.8%\n；牛奶产量同比增长\n8.0%\n，禽蛋产量下降\n2.4%\n。三季度末，生猪存栏\n43764\n万头，同比增长\n18.2%\n；其中，能繁殖母猪存栏\n4459\n万头，增长\n16.7%\n。\n二、工业生产持续增长，企业效益稳步提升\n前三季度，全国规模以上工业增加值同比增长\n11.8%\n，两年平均增长\n6.4%\n。\n9\n月份，规模以上工业增加值同比增长\n3.1%\n，两年平均增长\n5.0%\n；环比增长\n0.05%\n。分三大门类看，前三季度采矿业增加值同比增长\n4.7%\n，制造业增长\n12.5%\n，电力、热力、燃气及水生产和供应业增长\n12.0%\n。高技术制造业增加值同比增长\n20.1%\n，两年平均增长\n12.8%\n。分产品看，前三季度新能源汽车、工业机器人、集成电路产量同比分别增长\n172.5%\n、\n57.8%\n、\n43.1%\n，两年平均增速均超过\n28%\n。分经济类型看，前三季度国有控股企业增加值同比增长\n9.6%\n；股份制企业增长\n12.0%\n，外商及港澳台商投资企业增长\n11.6%\n；私营企业增长\n13.1%\n。\n9\n月份，制造业采购经理指数（\nPMI\n）为\n49.6%\n，其中高技术制造业\nPMI\n为\n54.0%\n，高于上月\n0.3\n个百分点；企业生产经营活动预期指数为\n56.4%\n。\n1-8\n月份，全国规模以上工业企业实现利润总额\n56051\n亿元，同比增长\n49.5%\n，两年平均增长\n19.5%\n；规模以上工业企业营业收入利润率为\n7.01%\n，同比提高\n1.20\n个百分点。\n三、服务业稳步恢复，现代服务业增势较好\n前三季度，第三产业持续增长。分行业看，前三季度信息传输、软件和信息技术服务业，交通运输、仓储和邮政业增加值同比分别增长\n19.3%\n、\n15.3%\n，两年平均分别增长\n17.6%\n、\n6.2%\n。\n9\n月份，全国服务业生产指数同比增长\n5.2%\n，比上月加快\n0.4\n个百分点；两年平均增长\n5.3%\n，加快\n0.9\n个百分点。\n1-8\n月份，全国规模以上服务业企业营业收入同比增长\n25.6%\n，两年平均增长\n10.7%\n。\n9\n月份，服务业商务活动指数为\n52.4%\n，高于上月\n7.2\n个百分点。从行业情况看，上月受疫情汛情冲击较为严重的铁路运输、航空运输、住宿、餐饮、生态保护及环境治理等行业商务活动指数均大幅回升至临界点以上。从市场预期看，服务业业务活动预期指数为\n58.9%\n，高于上月\n1.6\n个百分点，其中铁路运输、航空运输、邮政快递等行业均高于\n65.0%\n。\n四、市场销售保持增长，升级类和基本生活类商品销售增长较快\n前三季度，社会消费品零售总额\n318057\n亿元，同比增长\n16.4%\n，两年平均增长\n3.9%\n。\n9\n月份，社会消费品零售总额\n36833\n亿元，同比增长\n4.4%\n，比上月加快\n1.9\n个百分点；两年平均增长\n3.8%\n，加快\n2.3\n个百分点；环比增长\n0.30%\n。按经营单位所在地分，前三季度城镇消费品零售额\n275888\n亿元，同比增长\n16.5%\n，两年平均增长\n3.9%\n；乡村消费品零售额\n42169\n亿元，同比增长\n15.6%\n，两年平均增长\n3.8%\n。按消费类型分，前三季度商品零售\n285307\n亿元，同比增长\n15.0%\n，两年平均增长\n4.5%\n；餐饮收入\n32750\n亿元，同比增长\n29.8%\n，两年平均下降\n0.6%\n。按商品类别分，前三季度限额以上单位金银珠宝类、体育娱乐用品类、文化办公用品类等升级类商品零售额同比分别增长\n41.6%\n、\n28.6%\n、\n21.7%\n；饮料类、服装鞋帽针纺织品类、日用品类等基本生活类商品零售额同比分别增长\n23.4%\n、\n20.6%\n、\n16.0%\n。前三季度，全国网上零售额\n91871\n亿元，同比增长\n18.5%\n。其中，实物商品网上零售额\n75042\n亿元，同比增长\n15.2%\n；占社会消费品零售总额的比重为\n23.6%\n。\n五、固定资产投资规模扩大，高技术产业和社会领域投资快速增长\n前三季度，全国固定资产投资（不含农户）\n397827\n亿元，同比增长\n7.3%\n，两年平均增长\n3.8%\n；\n9\n月份环比增长\n0.17%\n。分领域看，前三季度基础设施投资同比增长\n1.5%\n，两年平均增长\n0.4%\n；制造业投资同比增长\n14.8%\n，两年平均增长\n3.3%\n；房地产开发投资同比增长\n8.8%\n，两年平均增长\n7.2%\n。全国商品房销售面积\n130332\n万平方米，同比增长\n11.3%\n，两年平均增长\n4.6%\n；商品房销售额\n134795\n亿元，同比增长\n16.6%\n，两年平均增长\n10.0%\n。分产业看，前三季度第一产业投资同比增长\n14.0%\n，第二产业投资增长\n12.2%\n，第三产业投资增长\n5.0%\n。民间投资同比增长\n9.8%\n，两年平均增长\n3.7%\n。高技术产业投资同比增长\n18.7%\n，两年平均增长\n13.8%\n；其中高技术制造业和高技术服务业投资同比分别增长\n25.4%\n、\n6.6%\n。高技术制造业中，计算机及办公设备制造业、航空航天器及设备制造业投资同比分别增长\n40.8%\n、\n38.5%\n；高技术服务业中，电子商务服务业、检验检测服务业投资同比分别增长\n43.8%\n、\n23.7%\n。社会领域投资同比增长\n11.8%\n，两年平均增长\n10.5%\n；其中卫生投资、教育投资同比分别增长\n31.4%\n、\n10.4%\n。\n六、货物进出口较快增长，贸易结构持续改善\n前三季度，货物进出口总额\n283264\n亿元，同比增长\n22.7%\n。其中，出口\n155477\n亿元，增长\n22.7%\n；进口\n127787\n亿元，增长\n22.6%\n；进出口相抵，贸易顺差\n27691\n亿元。\n9\n月份，进出口总额\n35329\n亿元，同比增长\n15.4%\n。其中，出口\n19830\n亿元，增长\n19.9%\n；进口\n15498\n亿元，增长\n10.1%\n。前三季度，机电产品出口同比增长\n23%\n，高于整体出口增速\n0.3\n个百分点，占出口总额的比重为\n58.8%\n。一般贸易进出口占进出口总额的比重为\n61.8%\n，比上年同期提高\n1.4\n个百分点。民营企业进出口同比增长\n28.5%\n，占进出口总额的比重为\n48.2%\n。\n七、居民消费价格温和上涨，工业生产者出厂价格涨幅扩大\n前三季度，全国居民消费价格（\nCPI\n）同比上涨\n0.6%\n，涨幅比上半年扩大\n0.1\n个百分点。其中，\n9\n月份全国居民消费价格同比上涨\n0.7%\n，涨幅比上月回落\n0.1\n个百分点；环比持平。前三季度，城市居民消费价格上涨\n0.7%\n，农村居民消费价格上涨\n0.4%\n。分类别看，前三季度食品烟酒价格同比下降\n0.5%\n，衣着价格上涨\n0.2%\n，居住价格上涨\n0.6%\n，生活用品及服务价格上涨\n0.2%\n，交通通信价格上涨\n3.3%\n，教育文化娱乐价格上涨\n1.6%\n，医疗保健价格上涨\n0.3%\n，其他用品及服务价格下降\n1.6%\n。在食品烟酒价格中，猪肉价格同比下降\n28.0%\n，粮食价格上涨\n1.0%\n，鲜菜价格上涨\n1.3%\n，鲜果价格上涨\n2.7%\n。前三季度，扣除食品和能源价格后的核心\nCPI\n同比上涨\n0.7%\n，涨幅比上半年扩大\n0.3\n个百分点。\n前三季度，全国工业生产者出厂价格同比上涨\n6.7%\n，涨幅比上半年扩大\n1.6\n个百分点；其中\n9\n月份同比上涨\n10.7%\n，环比上涨\n1.2%\n。前三季度，全国工业生产者购进价格同比上涨\n9.3%\n，涨幅比上半年扩大\n2.2\n个百分点；其中\n9\n月份同比上涨\n14.3%\n，环比上涨\n1.1%\n。\n八、就业形势基本稳定，城镇调查失业率稳中有降\n前三季度，全国城镇新增就业\n1045\n万人，完成全年目标的\n95.0%\n。\n9\n月份，全国城镇调查失业率为\n4.9%\n，比上月下降\n0.2\n个百分点，比上年同期下降\n0.5\n个百分点。本地户籍人口调查失业率为\n5.0%\n，外来户籍人口调查失业率为\n4.8%\n。\n16-24\n岁人口、\n25-59\n岁人口调查失业率分别为\n14.6%\n、\n4.2%\n。\n31\n个大城市城镇调查失业率为\n5.0%\n，比上月下降\n0.3\n个百分点。全国企业就业人员周平均工作时间为\n47.8\n小时，比上月增加\n0.3\n小时。三季度末，外出务工农村劳动力总量\n18303\n万人，比二季度末增加\n70\n万人。\n九、居民收入与经济增长基本同步，城乡居民人均收入比缩小\n前三季度，全国居民人均可支配收入\n26265\n元，同比名义增长\n10.4%\n，两年平均增长\n7.1%\n；扣除价格因素同比实际增长\n9.7%\n，两年平均增长\n5.1%\n，与经济增长基本同步。按常住地分，城镇居民人均可支配收入\n35946\n元，同比名义增长\n9.5%\n，实际增长\n8.7%\n；农村居民人均可支配收入\n13726\n元，同比名义增长\n11.6%\n，实际增长\n11.2%\n。从收入来源看，全国居民人均工资性收入、经营净收入、财产净收入、转移净收入同比分别名义增长\n10.6%\n、\n12.4%\n、\n11.4%\n、\n7.9%\n。城乡居民人均收入比值\n2.62\n，比上年同期缩小\n0.05\n。全国居民人均可支配收入中位数\n22157\n元，同比名义增长\n8.0%\n。\n总的来看，前三季度国民经济总体保持恢复态势，结构调整稳步推进，推动高质量发展取得新进展。但也要看到，当前国际环境不确定性因素增多，国内经济恢复仍不稳固、不均衡。下一步，要坚持以习近平新时代中国特色社会主义思想为指导，按照党中央、国务院决策部署，坚持稳中求进工作总基调，完整准确全面贯彻新发展理念，加快构建新发展格局，抓好常态化疫情防控，强化宏观政策跨周期调节，着力促进经济持续健康发展，着力深化改革开放创新，不断激发市场活力、增强发展动力、释放内需潜力，努力保持经济运行在合理区间，确保完成全年经济社会发展主要目标任务。\n附注\n（\n1\n）两年平均增速是指以\n2019\n年相应同期数为基数，采用几何平均的方法计算的增速。\n（\n2\n）国内生产总值、规模以上工业增加值及其分类项目增长速度按可比价计算，为实际增长速度；其他指标除特殊说明外，按现价计算，为名义增长速度。\n（\n3\n）根据季节调整模型自动修正结果，对近一年来各期国内生产总值、规模以上工业增加值、固定资产投资（不含农户）、社会消费品零售总额环比增速进行修订。修订结果及\n2021\n年三季度\nGDP\n环比数据、\n2021\n年\n9\n月份其他指标环比数据如下：\n2020\n年以来各季度\nGDP\n环比增速分别为\n-9.5%\n、\n10.7%\n、\n2.9%\n、\n3.2%\n、\n0.2%\n、\n1.2%\n和\n0.2%\n。\n其他指标环比数据表\n规模以上工业增加值\n环比增速（\n%\n）\n固定资产投资\n（不含农户）\n环比增速（\n%\n）\n社会消费品零售总额\n环比增速（\n%\n）\n2020\n年\n9\n月份\n1.03\n0.\n1\n1\n3.73\n10\n月份\n0.70\n0.19\n0.16\n11\n月份\n0.60\n0.18\n1.12\n12\n月份\n0.63\n0.19\n0.79\n2021\n年\n1\n月份\n0.64\n0.00\n-0.20\n2\n月份\n0.66\n0.07\n0.79\n3\n月份\n0.60\n0.05\n0.70\n4\n月份\n0.52\n0.11\n0.01\n5\n月份\n0.51\n0.14\n0.67\n6\n月份\n0.50\n0.14\n0.43\n7\n月份\n0.25\n0.\n08\n-0.23\n8\n月份\n0.31\n0.1\n8\n0.22\n9\n月份\n0.05\n0.17\n0.30\n（\n4\n）规模以上工业的统计范围为年主营业务收入\n2000\n万元及以上的工业企业。\n由于规模以上工业企业范围每年发生变化，为保证本年数据与上年可比，计算产品产量等各项指标同比增长速度所采用的同期数与本期的企业统计范围尽可能相一致，和上年公布的数据存在口径差异。主要原因：一是统计单位范围发生变化。每年有部分企业达到规模纳入调查范围，也有部分企业因规模变小退出调查范围，还有新建投产企业、破产、注（吊）销企业等影响。二是部分企业集团（公司）产品产量数据存在跨地区重复统计现象，根据专项调查对企业集团（公司）跨地区重复产量进行了剔重。\n（\n5\n）服务业生产指数是指剔除价格因素后，服务业报告期相对于基期的产出变化。\n（\n6\n）社会消费品零售总额统计范围是从事商品零售活动或提供餐饮服务的法人企业、产业活动单位和个体户。其中，限额以上单位是指年主营业务收入\n2000\n万元及以上的批发业企业（单位）、\n500\n万元及以上的零售业企业（单位）、\n200\n万元及以上的住宿和餐饮业企业（单位）。\n由于限额以上批发和零售业、住宿和餐饮业企业（单位）范围每年发生变化，为保证本年数据与上年可比，计算限额以上单位消费品零售额等各项指标同比增长速度所采用的同期数与本期的企业（单位）统计范围相一致，和上年公布的数据存在口径差异。主要原因是每年都有部分企业（单位）达到限额标准纳入调查范围，同时也有部分企业（单位）因规模变小达不到限额标准退出调查范围，还有新开业企业、破产、注（吊）销企业（单位）的影响。\n网上零售额是指通过公共网络交易平台（包括自建网站和第三方平台）实现的商品和服务零售额之和。商品和服务包括实物商品和非实物商品（如虚拟商品、服务类商品等）。\n社会消费品零售总额包括实物商品网上零售额，不包括非实物商品网上零售额。\n（\n7\n）根据统计执法检查和统计调查制度规定，对上年同期固定资产投资数据进行修订，增速按可比口径计算。\n（\n8\n）就业人员是指\n16\n周岁及以上，有劳动能力，为取得劳动报酬或经营收入而从事一定社会劳动的人员。\n（\n9\n）全国居民人均可支配收入中位数是指将所有调查户按人均可支配收入水平从低到高顺序排列，处于最中间位置的调查户的人均可支配收入。\n（\n10\n）进出口数据来源于海关总署；城镇新增就业人员数据来源于人力资源和社会保障部。\n（\n11\n）部分数据因四舍五入，存在总计与分项合计不等的情况。\n附表\n2021\n年\n9\n月份及前三季度主要统计数据\n指 标\n9\n月\n1-9\n月\n绝对量\n同比增长\n（\n%\n）\n绝对量\n同比增长\n（\n%\n）\n一、国内生产总值（亿元）\n290964\n（三季度）\n4.9\n（三季度）\n823131\n9.8\n第一产业\n23028\n（三季度）\n7.1\n（三季度）\n51430\n7.4\n第二产业\n113786\n（三季度）\n3.6\n（三季度）\n320940\n10.6\n第三产业\n154150\n（三季度）\n5.4\n（三季度）\n450761\n9.5\n二、农业\n猪牛羊禽肉（万吨）\n…\n…\n6428\n22.4\n其中：猪肉（万吨）\n…\n…\n3917\n38.0\n生猪存栏（万头）\n…\n…\n43764\n18.2\n生猪出栏（万头）\n…\n…\n49193\n35.9\n三、规模以上工业增加值\n…\n3.1\n…\n11.8\n（一）分三大门类\n采矿业\n…\n3.2\n…\n4.7\n制造业\n…\n2.4\n…\n12.5\n电力、热力、燃气及水生产和供应业\n…\n9.7\n…\n12.0\n（二）分经济类型\n其中：国有控股企业\n…\n4.5\n…\n9.6\n其中：股份制企业\n…\n4.0\n…\n12.0\n外商及港澳台商投资企业\n…\n0.4\n…\n11.6\n其中：私营企业\n…\n2.8\n…\n13.1\n（三）主要行业增加值\n纺织业\n…\n-5.8\n…\n3.7\n化学原料和化学制品制造业\n…\n0.0\n…\n10.8\n非金属矿物制品业\n…\n-1.1\n…\n12.6\n黑色金属冶炼和压延加工业\n…\n-9.7\n…\n5.0\n通用设备制造业\n…\n3.0\n…\n17.1\n汽车制造业\n…\n-8.2\n…\n9.4\n铁路、船舶、航空航天和其他运输设备制造业\n…\n7.9\n…\n11.3\n电气机械和器材制造业\n…\n6.8\n…\n21.4\n计算机、通信和其他电子设备制造业\n…\n9.5\n…\n16.8\n电力、热力生产和供应业\n…\n8.9\n…\n11.4\n（四）主要产品产量\n发电量（亿千瓦时）\n6751\n4.9\n60721\n10.7\n生铁\n(\n万吨\n)\n6519\n-16.1\n67107\n-1.3\n粗钢\n(\n万吨\n)\n7375\n-21.2\n80589\n2.0\n钢材\n(\n万吨\n)\n10195\n-14.8\n102035\n4.6\n水泥\n(\n万吨\n)\n20504\n-13.0\n177770\n5.3\n原油加工量（万吨）\n5607\n-2.6\n52687\n6.2\n十种有色金属\n(\n万吨\n)\n523\n-1.6\n4842\n7.9\n原煤\n(\n万吨\n)\n33410\n-0.9\n293059\n3.7\n焦炭（万吨）\n3718\n-9.6\n35745\n1.3\n硫酸（折\n100\n％）\n(\n万吨\n)\n794\n1.6\n7045\n7.4\n烧碱（折\n100\n％）\n(\n万吨\n)\n312\n-1.4\n2851\n6.3\n乙烯\n(\n万吨\n)\n223\n9.3\n2089\n23.1\n化学纤维\n(\n万吨\n)\n534\n-2.0\n5037\n13.5\n平板玻璃\n(\n万重量箱\n)\n8423\n4.4\n76376\n9.9\n微型计算机设备\n(\n万台\n)\n4334\n12.0\n33833\n30.7\n集成电路\n(\n亿块\n)\n304\n21.4\n2675\n43.1\n汽车\n(\n万辆\n)\n218\n.\n6\n-13.7\n1855.4\n9\n.\n4\n其中：\n轿车\n(\n万辆\n)\n82\n.\n5\n-9.5\n678.0\n10\n.\n0\n（五）产品销售率（\n%\n）\n98\n.\n2\n-0.4\n(\n百分点\n)\n97\n.\n8\n0\n.\n1\n(\n百分点\n)\n（六）出口交货值（亿元）\n13391\n16.8\n103664\n19\n.\n4\n四、服务业生产指数\n…\n5.2\n…\n16.3\n五、固定资产投资（不含农户）\n（亿元）\n…\n…\n397827\n7.3\n其中：民间投资\n…\n…\n227473\n9.8\n分产业\n第一产业\n…\n…\n10395\n14.0\n第二产业\n…\n…\n119071\n12.2\n第三产业\n…\n…\n268360\n5.0\n全国建筑业总产值（亿元）\n…\n…\n191283\n13.9\n全国建筑业房屋建筑施工面积\n（亿平方米）\n…\n…\n135.0\n8.4\n六、房地产开发\n（一）房地产开发投资（亿元）\n…\n…\n112568\n8.8\n其中：住宅\n…\n…\n84906\n10.9\n办公楼\n…\n…\n4446\n-0.5\n商业营业用房\n…\n…\n9423\n-1.3\n（二）房屋施工面积（万平方米）\n…\n…\n928065\n7.9\n其中：住宅\n…\n…\n656884\n8.2\n办公楼\n…\n…\n35993\n2.5\n商业营业用房\n…\n…\n87465\n-0.7\n（三）房屋新开工面积（万平方米）\n…\n…\n152944\n-4.5\n其中：住宅\n…\n…\n113374\n-3.3\n办公楼\n…\n…\n3847\n-20.3\n商业营业用房\n…\n…\n10778\n-17.5\n（四）房屋竣工面积（万平方米）\n…\n…\n51013\n23.4\n其中：住宅\n…\n…\n36816\n24.4\n办公楼\n…\n…\n1662\n17.4\n商业营业用房\n…\n…\n4632\n10.3\n（五）商品房销售面积（万平方米）\n…\n…\n130332\n11.3\n其中：住宅\n…\n…\n115432\n11.4\n办公楼\n…\n…\n2257\n3.1\n商业营业用房\n…\n…\n5972\n0.7\n（六）商品房销售额（亿元）\n…\n…\n134795\n16.6\n其中：住宅\n…\n…\n121957\n17.8\n办公楼\n…\n…\n3179\n0.5\n商业营业用房\n…\n…\n6437\n0.5\n（七）房地产开发企业到位资金\n（亿元）\n…\n…\n151486\n11.1\n其中：国内贷款\n…\n…\n18770\n-8.4\n利用外资\n…\n…\n59\n-36.9\n自筹资金\n…\n…\n47212\n6.1\n定金及预收款\n…\n…\n56689\n25.6\n个人按揭贷款\n…\n…\n24124\n10.7\n土地购置面积（万平方米）\n…\n…\n13730\n-8\n.\n5\n商品房待售面积（万平方米）\n…\n…\n50285\n1.4\n七、社会消费品零售总额（亿元）\n36833\n4.4\n318057\n16.4\n其中：限额以上单位消费品零售额\n13902\n2.8\n117588\n17.9\n（一）按经营地分\n城镇\n31462\n4.2\n275888\n16.5\n乡村\n5371\n5.4\n42169\n15.6\n（二）按消费类型分\n餐饮收入\n3831\n3.1\n32750\n29.8\n其中：限额以上单位餐饮收入\n903\n5.5\n7553\n34.8\n商品零售\n33002\n4.5\n285307\n15.0\n其中：限额以上单位商品零售\n12999\n2.7\n110035\n17.0\n粮油、食品类\n1506\n9.2\n12087\n10.3\n饮料类\n262\n10.1\n2088\n23.4\n烟酒类\n490\n16.0\n3430\n25.8\n服装鞋帽、针纺织品类\n1063\n-4.8\n9641\n20.6\n化妆品类\n317\n3.9\n2783\n17.9\n金银珠宝类\n263\n20.1\n2246\n41.6\n日用品类\n584\n0.5\n5261\n16.0\n家用电器和音像器材类\n739\n6.6\n6580\n13.5\n中西药品类\n508\n8.6\n4196\n10.5\n文化办公用品类\n396\n22.6\n2877\n21.7\n家具类\n151\n3.4\n1205\n20.7\n通讯器材类\n508\n22.8\n4323\n17.5\n石油及制品类\n1840\n17.3\n14900\n20.3\n汽车类\n3535\n-11.8\n32066\n15.5\n建筑及装潢材料类\n175\n13.3\n1379\n24.9\n八、进出口（亿元）\n进出口总额\n35329\n15.4\n283264\n22.7\n出口额\n19830\n19.9\n155477\n22.7\n进口额\n15498\n10.1\n127787\n22.6\n九、居民消费价格\n…\n0.7\n…\n0.6\n其中：城市\n…\n0.8\n…\n0.7\n农村\n…\n0.2\n…\n0.4\n其中：食品\n…\n-5.2\n…\n-1.6\n非食品\n…\n2.0\n…\n1.1\n其中：消费品\n…\n0.2\n…\n0.6\n服务\n…\n1.4\n…\n0.7\n分类别\n食品烟酒\n…\n-2.8\n…\n-0.5\n衣着\n…\n0.5\n…\n0.2\n居住\n…\n1.3\n…\n0.6\n生活用品及服务\n…\n0.5\n…\n0.2\n交通通信\n…\n5.8\n…\n3.3\n教育文化娱乐\n…\n3.2\n…\n1.6\n医疗保健\n…\n0.4\n…\n0.3\n其他用品及服务\n…\n-2.8\n…\n-1.6\n十、工业生产者出厂价格\n…\n10.7\n…\n6.7\n生产资料\n…\n14.2\n…\n8.9\n采掘\n…\n49.4\n…\n26.7\n原材料\n…\n20.4\n…\n13.2\n加工\n…\n8.9\n…\n5.6\n生活资料\n…\n0.4\n…\n0.2\n食品\n…\n0.7\n…\n1.5\n衣着\n…\n0.4\n…\n-0.6\n一般日用品\n…\n0.4\n…\n0.2\n耐用消费品\n…\n0.2\n…\n-0.8\n十一、工业生产者购进价格\n…\n14.3\n…\n9.3\n燃料、动力类\n…\n30.3\n…\n14.1\n黑色金属材料类\n…\n23.3\n…\n20.9\n有色金属材料及电线类\n…\n22.6\n…\n20.1\n化工原料类\n…\n20.7\n…\n12.3\n木材及纸浆类\n…\n7.2\n…\n4.9\n建筑材料及非金属类\n…\n7.9\n…\n2.8\n其它工业原材料及半成品类\n…\n4.9\n…\n2.7\n农副产品类\n…\n2.6\n…\n4.9\n纺织原料类\n…\n7.6\n…\n3.5\n十二、农产品生产者价格\n…\n-8.0\n（三季度）\n…\n-1.1\n农业产品\n…\n6.5\n（三季度）\n…\n10.7\n谷物\n…\n9.8\n（三季度）\n…\n17.6\n小麦\n…\n8.5\n（三季度）\n…\n6.4\n稻谷\n…\n2.5\n（三季度）\n…\n3.1\n玉米\n…\n21.0\n（三季度）\n…\n31.2\n油料\n…\n6.3\n（三季度）\n…\n5.2\n蔬菜\n…\n-1.8\n（三季度）\n…\n1.5\n水果\n…\n4.8\n（三季度）\n…\n1.1\n茶叶\n…\n0.9\n（三季度）\n…\n2.4\n林业产品\n…\n6.6\n（三季度）\n…\n3.9\n木材\n…\n5.3\n（三季度）\n…\n1.3\n饲养动物及其产品\n…\n-29.0\n（三季度）\n…\n-15.8\n生猪\n…\n-55.5\n（三季度）\n…\n-31.4\n活牛\n…\n2.9\n（三季度）\n…\n6.8\n活羊\n…\n0.0\n（三季度）\n…\n4.7\n活家禽\n…\n3.1\n（三季度）\n…\n4.6\n禽蛋\n…\n17.6\n（三季度）\n…\n14.6\n渔业产品\n…\n10.2\n（三季度）\n…\n10.3\n十三、居民收入和支出（元\n/\n人）\n（一）全国居民人均可支配收入\n…\n…\n26265\n9.7\n按常住地分\n城镇居民\n…\n…\n35946\n8.7\n农村居民\n…\n…\n13726\n11.2\n按收入来源分\n工资性收入\n…\n…\n14917\n10.6\n经营净收入\n…\n…\n4136\n12.4\n财产净收入\n…\n…\n2329\n11.4\n转移净收入\n…\n…\n4884\n7.9\n（二）全国居民人均可支配收入中位数\n…\n…\n22157\n8.0\n（三）全国居民人均消费支出\n…\n…\n17275\n15.1\n城镇居民\n…\n…\n21981\n13.4\n农村居民\n…\n…\n11179\n18.1\n（四）外出务工农村劳动力\n（万人，三季度末）\n…\n…\n18303\n2.0\n外出务工农村劳动力月均收入（元\n/\n人）\n…\n…\n4454\n10.4\n注：\n1.\n国内生产总值、规模以上工业增加值及其分类项目增长速度均按可比价计算；全国及分城乡居民人均可支配收入和人均消费支出增速为实际增长速度，全国居民人均可支配收入分项增速、中位数增速为名义增速；其他指标增长速度均按现价计算。\n2.\n全国建筑业企业指具有资质等级的总承包和专业承包建筑业企业，不含劳务分包建筑业企业。\n3.\n农产品生产者价格指农产品生产者直接出售其产品时的价格。\n4.\n进出口数据来源于海关总署。\n5.\n此表中部分数据因四舍五入，存在总计与分项合计不等的情况。\n附图\n（\n2021\n年\n10\n月\n18\n日）\n国家统计局\n前三季度，面对复杂严峻的国内外环境，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央、国务院决策部署，科学统筹疫情防控和经济社会发展，强化宏观政策跨周期调节，有效应对疫情汛情等多重考验，国民经济持续恢复发展，主要宏观指标总体处于合理区间，就业形势基本稳定，居民收入继续增加，国际收支保持平衡，经济结构调整优化，质量效益稳步提升，社会大局和谐稳定。\n初步核算，前三季度国内生产总值\n823131\n亿元，按可比价格计算，同比增长\n9.8%\n，两年平均增长\n5.2%\n，比上半年两年平均增速回落\n0.1\n个百分点。分季度看，一季度同比增长\n18.3%\n，两年平均增长\n5.0%\n；二季度同比增长\n7.9%\n，两年平均增长\n5.5%\n；三季度同比增长\n4.9%\n，两年平均增长\n4.9%\n。分产业看，前三季度第一产业增加值\n51430\n亿元，同比增长\n7.4%\n，两年平均增长\n4.8%\n；第二产业增加值\n320940\n亿元，同比增长\n10.6%\n，两年平均增长\n5.7%\n；第三产业增加值\n450761\n亿元，同比增长\n9.5%\n，两年平均增长\n4.9%\n。从环比看，三季度国内生产总值增长\n0.2%\n。\n一、农业生产形势较好，畜牧业生产快速增长\n前三季度，农业（种植业）增加值同比增长\n3.4%\n，两年平均增长\n3.6%\n。全国夏粮早稻产量合计\n17384\n万吨（\n3477\n亿斤），比上年增加\n369\n万吨（\n74\n亿斤），增长\n2.2%\n。秋粮播种面积稳中有增，其中，玉米播种面积增加较多；主要秋粮作物总体长势较好，全年粮食生产有望再获丰收。前三季度，猪牛羊禽肉产量\n6428\n万吨，同比增长\n22.4%\n，其中猪肉、羊肉、牛肉、禽肉产量同比分别增长\n38.0%\n、\n5.3%\n、\n3.9%\n、\n3.8%\n；牛奶产量同比增长\n8.0%\n，禽蛋产量下降\n2.4%\n。三季度末，生猪存栏\n43764\n万头，同比增长\n18.2%\n；其中，能繁殖母猪存栏\n4459\n万头，增长\n16.7%\n。\n二、工业生产持续增长，企业效益稳步提升\n前三季度，全国规模以上工业增加值同比增长\n11.8%\n，两年平均增长\n6.4%\n。\n9\n月份，规模以上工业增加值同比增长\n3.1%\n，两年平均增长\n5.0%\n；环比增长\n0.05%\n。分三大门类看，前三季度采矿业增加值同比增长\n4.7%\n，制造业增长\n12.5%\n，电力、热力、燃气及水生产和供应业增长\n12.0%\n。高技术制造业增加值同比增长\n20.1%\n，两年平均增长\n12.8%\n。分产品看，前三季度新能源汽车、工业机器人、集成电路产量同比分别增长\n172.5%\n、\n57.8%\n、\n43.1%\n，两年平均增速均超过\n28%\n。分经济类型看，前三季度国有控股企业增加值同比增长\n9.6%\n；股份制企业增长\n12.0%\n，外商及港澳台商投资企业增长\n11.6%\n；私营企业增长\n13.1%\n。\n9\n月份，制造业采购经理指数（\nPMI\n）为\n49.6%\n，其中高技术制造业\nPMI\n为\n54.0%\n，高于上月\n0.3\n个百分点；企业生产经营活动预期指数为\n56.4%\n。\n1-8\n月份，全国规模以上工业企业实现利润总额\n56051\n亿元，同比增长\n49.5%\n，两年平均增长\n19.5%\n；规模以上工业企业营业收入利润率为\n7.01%\n，同比提高\n1.20\n个百分点。\n三、服务业稳步恢复，现代服务业增势较好\n前三季度，第三产业持续增长。分行业看，前三季度信息传输、软件和信息技术服务业，交通运输、仓储和邮政业增加值同比分别增长\n19.3%\n、\n15.3%\n，两年平均分别增长\n17.6%\n、\n6.2%\n。\n9\n月份，全国服务业生产指数同比增长\n5.2%\n，比上月加快\n0.4\n个百分点；两年平均增长\n5.3%\n，加快\n0.9\n个百分点。\n1-8\n月份，全国规模以上服务业企业营业收入同比增长\n25.6%\n，两年平均增长\n10.7%\n。\n9\n月份，服务业商务活动指数为\n52.4%\n，高于上月\n7.2\n个百分点。从行业情况看，上月受疫情汛情冲击较为严重的铁路运输、航空运输、住宿、餐饮、生态保护及环境治理等行业商务活动指数均大幅回升至临界点以上。从市场预期看，服务业业务活动预期指数为\n58.9%\n，高于上月\n1.6\n个百分点，其中铁路运输、航空运输、邮政快递等行业均高于\n65.0%\n。\n四、市场销售保持增长，升级类和基本生活类商品销售增长较快\n前三季度，社会消费品零售总额\n318057\n亿元，同比增长\n16.4%\n，两年平均增长\n3.9%\n。\n9\n月份，社会消费品零售总额\n36833\n亿元，同比增长\n4.4%\n，比上月加快\n1.9\n个百分点；两年平均增长\n3.8%\n，加快\n2.3\n个百分点；环比增长\n0.30%\n。按经营单位所在地分，前三季度城镇消费品零售额\n275888\n亿元，同比增长\n16.5%\n，两年平均增长\n3.9%\n；乡村消费品零售额\n42169\n亿元，同比增长\n15.6%\n，两年平均增长\n3.8%\n。按消费类型分，前三季度商品零售\n285307\n亿元，同比增长\n15.0%\n，两年平均增长\n4.5%\n；餐饮收入\n32750\n亿元，同比增长\n29.8%\n，两年平均下降\n0.6%\n。按商品类别分，前三季度限额以上单位金银珠宝类、体育娱乐用品类、文化办公用品类等升级类商品零售额同比分别增长\n41.6%\n、\n28.6%\n、\n21.7%\n；饮料类、服装鞋帽针纺织品类、日用品类等基本生活类商品零售额同比分别增长\n23.4%\n、\n20.6%\n、\n16.0%\n。前三季度，全国网上零售额\n91871\n亿元，同比增长\n18.5%\n。其中，实物商品网上零售额\n75042\n亿元，同比增长\n15.2%\n；占社会消费品零售总额的比重为\n23.6%\n。\n五、固定资产投资规模扩大，高技术产业和社会领域投资快速增长\n前三季度，全国固定资产投资（不含农户）\n397827\n亿元，同比增长\n7.3%\n，两年平均增长\n3.8%\n；\n9\n月份环比增长\n0.17%\n。分领域看，前三季度基础设施投资同比增长\n1.5%\n，两年平均增长\n0.4%\n；制造业投资同比增长\n14.8%\n，两年平均增长\n3.3%\n；房地产开发投资同比增长\n8.8%\n，两年平均增长\n7.2%\n。全国商品房销售面积\n130332\n万平方米，同比增长\n11.3%\n，两年平均增长\n4.6%\n；商品房销售额\n134795\n亿元，同比增长\n16.6%\n，两年平均增长\n10.0%\n。分产业看，前三季度第一产业投资同比增长\n14.0%\n，第二产业投资增长\n12.2%\n，第三产业投资增长\n5.0%\n。民间投资同比增长\n9.8%\n，两年平均增长\n3.7%\n。高技术产业投资同比增长\n18.7%\n，两年平均增长\n13.8%\n；其中高技术制造业和高技术服务业投资同比分别增长\n25.4%\n、\n6.6%\n。高技术制造业中，计算机及办公设备制造业、航空航天器及设备制造业投资同比分别增长\n40.8%\n、\n38.5%\n；高技术服务业中，电子商务服务业、检验检测服务业投资同比分别增长\n43.8%\n、\n23.7%\n。社会领域投资同比增长\n11.8%\n，两年平均增长\n10.5%\n；其中卫生投资、教育投资同比分别增长\n31.4%\n、\n10.4%\n。\n六、货物进出口较快增长，贸易结构持续改善\n前三季度，货物进出口总额\n283264\n亿元，同比增长\n22.7%\n。其中，出口\n155477\n亿元，增长\n22.7%\n；进口\n127787\n亿元，增长\n22.6%\n；进出口相抵，贸易顺差\n27691\n亿元。\n9\n月份，进出口总额\n35329\n亿元，同比增长\n15.4%\n。其中，出口\n19830\n亿元，增长\n19.9%\n；进口\n15498\n亿元，增长\n10.1%\n。前三季度，机电产品出口同比增长\n23%\n，高于整体出口增速\n0.3\n个百分点，占出口总额的比重为\n58.8%\n。一般贸易进出口占进出口总额的比重为\n61.8%\n，比上年同期提高\n1.4\n个百分点。民营企业进出口同比增长\n28.5%\n，占进出口总额的比重为\n48.2%\n。\n七、居民消费价格温和上涨，工业生产者出厂价格涨幅扩大\n前三季度，全国居民消费价格（\nCPI\n）同比上涨\n0.6%\n，涨幅比上半年扩大\n0.1\n个百分点。其中，\n9\n月份全国居民消费价格同比上涨\n0.7%\n，涨幅比上月回落\n0.1\n个百分点；环比持平。前三季度，城市居民消费价格上涨\n0.7%\n，农村居民消费价格上涨\n0.4%\n。分类别看，前三季度食品烟酒价格同比下降\n0.5%\n，衣着价格上涨\n0.2%\n，居住价格上涨\n0.6%\n，生活用品及服务价格上涨\n0.2%\n，交通通信价格上涨\n3.3%\n，教育文化娱乐价格上涨\n1.6%\n，医疗保健价格上涨\n0.3%\n，其他用品及服务价格下降\n1.6%\n。在食品烟酒价格中，猪肉价格同比下降\n28.0%\n，粮食价格上涨\n1.0%\n，鲜菜价格上涨\n1.3%\n，鲜果价格上涨\n2.7%\n。前三季度，扣除食品和能源价格后的核心\nCPI\n同比上涨\n0.7%\n，涨幅比上半年扩大\n0.3\n个百分点。\n前三季度，全国工业生产者出厂价格同比上涨\n6.7%\n，涨幅比上半年扩大\n1.6\n个百分点；其中\n9\n月份同比上涨\n10.7%\n，环比上涨\n1.2%\n。前三季度，全国工业生产者购进价格同比上涨\n9.3%\n，涨幅比上半年扩大\n2.2\n个百分点；其中\n9\n月份同比上涨\n14.3%\n，环比上涨\n1.1%\n。\n八、就业形势基本稳定，城镇调查失业率稳中有降\n前三季度，全国城镇新增就业\n1045\n万人，完成全年目标的\n95.0%\n。\n9\n月份，全国城镇调查失业率为\n4.9%\n，比上月下降\n0.2\n个百分点，比上年同期下降\n0.5\n个百分点。本地户籍人口调查失业率为\n5.0%\n，外来户籍人口调查失业率为\n4.8%\n。\n16-24\n岁人口、\n25-59\n岁人口调查失业率分别为\n14.6%\n、\n4.2%\n。\n31\n个大城市城镇调查失业率为\n5.0%\n，比上月下降\n0.3\n个百分点。全国企业就业人员周平均工作时间为\n47.8\n小时，比上月增加\n0.3\n小时。三季度末，外出务工农村劳动力总量\n18303\n万人，比二季度末增加\n70\n万人。\n九、居民收入与经济增长基本同步，城乡居民人均收入比缩小\n前三季度，全国居民人均可支配收入\n26265\n元，同比名义增长\n10.4%\n，两年平均增长\n7.1%\n；扣除价格因素同比实际增长\n9.7%\n，两年平均增长\n5.1%\n，与经济增长基本同步。按常住地分，城镇居民人均可支配收入\n35946\n元，同比名义增长\n9.5%\n，实际增长\n8.7%\n；农村居民人均可支配收入\n13726\n元，同比名义增长\n11.6%\n，实际增长\n11.2%\n。从收入来源看，全国居民人均工资性收入、经营净收入、财产净收入、转移净收入同比分别名义增长\n10.6%\n、\n12.4%\n、\n11.4%\n、\n7.9%\n。城乡居民人均收入比值\n2.62\n，比上年同期缩小\n0.05\n。全国居民人均可支配收入中位数\n22157\n元，同比名义增长\n8.0%\n。\n总的来看，前三季度国民经济总体保持恢复态势，结构调整稳步推进，推动高质量发展取得新进展。但也要看到，当前国际环境不确定性因素增多，国内经济恢复仍不稳固、不均衡。下一步，要坚持以习近平新时代中国特色社会主义思想为指导，按照党中央、国务院决策部署，坚持稳中求进工作总基调，完整准确全面贯彻新发展理念，加快构建新发展格局，抓好常态化疫情防控，强化宏观政策跨周期调节，着力促进经济持续健康发展，着力深化改革开放创新，不断激发市场活力、增强发展动力、释放内需潜力，努力保持经济运行在合理区间，确保完成全年经济社会发展主要目标任务。\n附注\n（\n1\n）两年平均增速是指以\n2019\n年相应同期数为基数，采用几何平均的方法计算的增速。\n（\n2\n）国内生产总值、规模以上工业增加值及其分类项目增长速度按可比价计算，为实际增长速度；其他指标除特殊说明外，按现价计算，为名义增长速度。\n（\n3\n）根据季节调整模型自动修正结果，对近一年来各期国内生产总值、规模以上工业增加值、固定资产投资（不含农户）、社会消费品零售总额环比增速进行修订。修订结果及\n2021\n年三季度\nGDP\n环比数据、\n2021\n年\n9\n月份其他指标环比数据如下：\n2020\n年以来各季度\nGDP\n环比增速分别为\n-9.5%\n、\n10.7%\n、\n2.9%\n、\n3.2%\n、\n0.2%\n、\n1.2%\n和\n0.2%\n。\n其他指标环比数据表\n规模以上工业增加值\n环比增速（\n%\n）\n固定资产投资\n（不含农户）\n环比增速（\n%\n）\n社会消费品零售总额\n环比增速（\n%\n）\n2020\n年\n9\n月份\n1.03\n0.\n1\n1\n3.73\n10\n月份\n0.70\n0.19\n0.16\n11\n月份\n0.60\n0.18\n1.12\n12\n月份\n0.63\n0.19\n0.79\n2021\n年\n1\n月份\n0.64\n0.00\n-0.20\n2\n月份\n0.66\n0.07\n0.79\n3\n月份\n0.60\n0.05\n0.70\n4\n月份\n0.52\n0.11\n0.01\n5\n月份\n0.51\n0.14\n0.67\n6\n月份\n0.50\n0.14\n0.43\n7\n月份\n0.25\n0.\n08\n-0.23\n8\n月份\n0.31\n0.1\n8\n0.22\n9\n月份\n0.05\n0.17\n0.30\n（\n4\n）规模以上工业的统计范围为年主营业务收入\n2000\n万元及以上的工业企业。\n由于规模以上工业企业范围每年发生变化，为保证本年数据与上年可比，计算产品产量等各项指标同比增长速度所采用的同期数与本期的企业统计范围尽可能相一致，和上年公布的数据存在口径差异。主要原因：一是统计单位范围发生变化。每年有部分企业达到规模纳入调查范围，也有部分企业因规模变小退出调查范围，还有新建投产企业、破产、注（吊）销企业等影响。二是部分企业集团（公司）产品产量数据存在跨地区重复统计现象，根据专项调查对企业集团（公司）跨地区重复产量进行了剔重。\n（\n5\n）服务业生产指数是指剔除价格因素后，服务业报告期相对于基期的产出变化。\n（\n6\n）社会消费品零售总额统计范围是从事商品零售活动或提供餐饮服务的法人企业、产业活动单位和个体户。其中，限额以上单位是指年主营业务收入\n2000\n万元及以上的批发业企业（单位）、\n500\n万元及以上的零售业企业（单位）、\n200\n万元及以上的住宿和餐饮业企业（单位）。\n由于限额以上批发和零售业、住宿和餐饮业企业（单位）范围每年发生变化，为保证本年数据与上年可比，计算限额以上单位消费品零售额等各项指标同比增长速度所采用的同期数与本期的企业（单位）统计范围相一致，和上年公布的数据存在口径差异。主要原因是每年都有部分企业（单位）达到限额标准纳入调查范围，同时也有部分企业（单位）因规模变小达不到限额标准退出调查范围，还有新开业企业、破产、注（吊）销企业（单位）的影响。\n网上零售额是指通过公共网络交易平台（包括自建网站和第三方平台）实现的商品和服务零售额之和。商品和服务包括实物商品和非实物商品（如虚拟商品、服务类商品等）。\n社会消费品零售总额包括实物商品网上零售额，不包括非实物商品网上零售额。\n（\n7\n）根据统计执法检查和统计调查制度规定，对上年同期固定资产投资数据进行修订，增速按可比口径计算。\n（\n8\n）就业人员是指\n16\n周岁及以上，有劳动能力，为取得劳动报酬或经营收入而从事一定社会劳动的人员。\n（\n9\n）全国居民人均可支配收入中位数是指将所有调查户按人均可支配收入水平从低到高顺序排列，处于最中间位置的调查户的人均可支配收入。\n（\n10\n）进出口数据来源于海关总署；城镇新增就业人员数据来源于人力资源和社会保障部。\n（\n11\n）部分数据因四舍五入，存在总计与分项合计不等的情况。\n附表\n2021\n年\n9\n月份及前三季度主要统计数据\n指 标\n9\n月\n1-9\n月\n绝对量\n同比增长\n（\n%\n）\n绝对量\n同比增长\n（\n%\n）\n一、国内生产总值（亿元）\n290964\n（三季度）\n4.9\n（三季度）\n823131\n9.8\n第一产业\n23028\n（三季度）\n7.1\n（三季度）\n51430\n7.4\n第二产业\n113786\n（三季度）\n3.6\n（三季度）\n320940\n10.6\n第三产业\n154150\n（三季度）\n5.4\n（三季度）\n450761\n9.5\n二、农业\n猪牛羊禽肉（万吨）\n…\n…\n6428\n22.4\n其中：猪肉（万吨）\n…\n…\n3917\n38.0\n生猪存栏（万头）\n…\n…\n43764\n18.2\n生猪出栏（万头）\n…\n…\n49193\n35.9\n三、规模以上工业增加值\n…\n3.1\n…\n11.8\n（一）分三大门类\n采矿业\n…\n3.2\n…\n4.7\n制造业\n…\n2.4\n…\n12.5\n电力、热力、燃气及水生产和供应业\n…\n9.7\n…\n12.0\n（二）分经济类型\n其中：国有控股企业\n…\n4.5\n…\n9.6\n其中：股份制企业\n…\n4.0\n…\n12.0\n外商及港澳台商投资企业\n…\n0.4\n…\n11.6\n其中：私营企业\n…\n2.8\n…\n13.1\n（三）主要行业增加值\n纺织业\n…\n-5.8\n…\n3.7\n化学原料和化学制品制造业\n…\n0.0\n…\n10.8\n非金属矿物制品业\n…\n-1.1\n…\n12.6\n黑色金属冶炼和压延加工业\n…\n-9.7\n…\n5.0\n通用设备制造业\n…\n3.0\n…\n17.1\n汽车制造业\n…\n-8.2\n…\n9.4\n铁路、船舶、航空航天和其他运输设备制造业\n…\n7.9\n…\n11.3\n电气机械和器材制造业\n…\n6.8\n…\n21.4\n计算机、通信和其他电子设备制造业\n…\n9.5\n…\n16.8\n电力、热力生产和供应业\n…\n8.9\n…\n11.4\n（四）主要产品产量\n发电量（亿千瓦时）\n6751\n4.9\n60721\n10.7\n生铁\n(\n万吨\n)\n6519\n-16.1\n67107\n-1.3\n粗钢\n(\n万吨\n)\n7375\n-21.2\n80589\n2.0\n钢材\n(\n万吨\n)\n10195\n-14.8\n102035\n4.6\n水泥\n(\n万吨\n)\n20504\n-13.0\n177770\n5.3\n原油加工量（万吨）\n5607\n-2.6\n52687\n6.2\n十种有色金属\n(\n万吨\n)\n523\n-1.6\n4842\n7.9\n原煤\n(\n万吨\n)\n33410\n-0.9\n293059\n3.7\n焦炭（万吨）\n3718\n-9.6\n35745\n1.3\n硫酸（折\n100\n％）\n(\n万吨\n)\n794\n1.6\n7045\n7.4\n烧碱（折\n100\n％）\n(\n万吨\n)\n312\n-1.4\n2851\n6.3\n乙烯\n(\n万吨\n)\n223\n9.3\n2089\n23.1\n化学纤维\n(\n万吨\n)\n534\n-2.0\n5037\n13.5\n平板玻璃\n(\n万重量箱\n)\n8423\n4.4\n76376\n9.9\n微型计算机设备\n(\n万台\n)\n4334\n12.0\n33833\n30.7\n集成电路\n(\n亿块\n)\n304\n21.4\n2675\n43.1\n汽车\n(\n万辆\n)\n218\n.\n6\n-13.7\n1855.4\n9\n.\n4\n其中：\n轿车\n(\n万辆\n)\n82\n.\n5\n-9.5\n678.0\n10\n.\n0\n（五）产品销售率（\n%\n）\n98\n.\n2\n-0.4\n(\n百分点\n)\n97\n.\n8\n0\n.\n1\n(\n百分点\n)\n（六）出口交货值（亿元）\n13391\n16.8\n103664\n19\n.\n4\n四、服务业生产指数\n…\n5.2\n…\n16.3\n五、固定资产投资（不含农户）\n（亿元）\n…\n…\n397827\n7.3\n其中：民间投资\n…\n…\n227473\n9.8\n分产业\n第一产业\n…\n…\n10395\n14.0\n第二产业\n…\n…\n119071\n12.2\n第三产业\n…\n…\n268360\n5.0\n全国建筑业总产值（亿元）\n…\n…\n191283\n13.9\n全国建筑业房屋建筑施工面积\n（亿平方米）\n…\n…\n135.0\n8.4\n六、房地产开发\n（一）房地产开发投资（亿元）\n…\n…\n112568\n8.8\n其中：住宅\n…\n…\n84906\n10.9\n办公楼\n…\n…\n4446\n-0.5\n商业营业用房\n…\n…\n9423\n-1.3\n（二）房屋施工面积（万平方米）\n…\n…\n928065\n7.9\n其中：住宅\n…\n…\n656884\n8.2\n办公楼\n…\n…\n35993\n2.5\n商业营业用房\n…\n…\n87465\n-0.7\n（三）房屋新开工面积（万平方米）\n…\n…\n152944\n-4.5\n其中：住宅\n…\n…\n113374\n-3.3\n办公楼\n…\n…\n3847\n-20.3\n商业营业用房\n…\n…\n10778\n-17.5\n（四）房屋竣工面积（万平方米）\n…\n…\n51013\n23.4\n其中：住宅\n…\n…\n36816\n24.4\n办公楼\n…\n…\n1662\n17.4\n商业营业用房\n…\n…\n4632\n10.3\n（五）商品房销售面积（万平方米）\n…\n…\n130332\n11.3\n其中：住宅\n…\n…\n115432\n11.4\n办公楼\n…\n…\n2257\n3.1\n商业营业用房\n…\n…\n5972\n0.7\n（六）商品房销售额（亿元）\n…\n…\n134795\n16.6\n其中：住宅\n…\n…\n121957\n17.8\n办公楼\n…\n…\n3179\n0.5\n商业营业用房\n…\n…\n6437\n0.5\n（七）房地产开发企业到位资金\n（亿元）\n…\n…\n151486\n11.1\n其中：国内贷款\n…\n…\n18770\n-8.4\n利用外资\n…\n…\n59\n-36.9\n自筹资金\n…\n…\n47212\n6.1\n定金及预收款\n…\n…\n56689\n25.6\n个人按揭贷款\n…\n…\n24124\n10.7\n土地购置面积（万平方米）\n…\n…\n13730\n-8\n.\n5\n商品房待售面积（万平方米）\n…\n…\n50285\n1.4\n七、社会消费品零售总额（亿元）\n36833\n4.4\n318057\n16.4\n其中：限额以上单位消费品零售额\n13902\n2.8\n117588\n17.9\n（一）按经营地分\n城镇\n31462\n4.2\n275888\n16.5\n乡村\n5371\n5.4\n42169\n15.6\n（二）按消费类型分\n餐饮收入\n3831\n3.1\n32750\n29.8\n其中：限额以上单位餐饮收入\n903\n5.5\n7553\n34.8\n商品零售\n33002\n4.5\n285307\n15.0\n其中：限额以上单位商品零售\n12999\n2.7\n110035\n17.0\n粮油、食品类\n1506\n9.2\n12087\n10.3\n饮料类\n262\n10.1\n2088\n23.4\n烟酒类\n490\n16.0\n3430\n25.8\n服装鞋帽、针纺织品类\n1063\n-4.8\n9641\n20.6\n化妆品类\n317\n3.9\n2783\n17.9\n金银珠宝类\n263\n20.1\n2246\n41.6\n日用品类\n584\n0.5\n5261\n16.0\n家用电器和音像器材类\n739\n6.6\n6580\n13.5\n中西药品类\n508\n8.6\n4196\n10.5\n文化办公用品类\n396\n22.6\n2877\n21.7\n家具类\n151\n3.4\n1205\n20.7\n通讯器材类\n508\n22.8\n4323\n17.5\n石油及制品类\n1840\n17.3\n14900\n20.3\n汽车类\n3535\n-11.8\n32066\n15.5\n建筑及装潢材料类\n175\n13.3\n1379\n24.9\n八、进出口（亿元）\n进出口总额\n35329\n15.4\n283264\n22.7\n出口额\n19830\n19.9\n155477\n22.7\n进口额\n15498\n10.1\n127787\n22.6\n九、居民消费价格\n…\n0.7\n…\n0.6\n其中：城市\n…\n0.8\n…\n0.7\n农村\n…\n0.2\n…\n0.4\n其中：食品\n…\n-5.2\n…\n-1.6\n非食品\n…\n2.0\n…\n1.1\n其中：消费品\n…\n0.2\n…\n0.6\n服务\n…\n1.4\n…\n0.7\n分类别\n食品烟酒\n…\n-2.8\n…\n-0.5\n衣着\n…\n0.5\n…\n0.2\n居住\n…\n1.3\n…\n0.6\n生活用品及服务\n…\n0.5\n…\n0.2\n交通通信\n…\n5.8\n…\n3.3\n教育文化娱乐\n…\n3.2\n…\n1.6\n医疗保健\n…\n0.4\n…\n0.3\n其他用品及服务\n…\n-2.8\n…\n-1.6\n十、工业生产者出厂价格\n…\n10.7\n…\n6.7\n生产资料\n…\n14.2\n…\n8.9\n采掘\n…\n49.4\n…\n26.7\n原材料\n…\n20.4\n…\n13.2\n加工\n…\n8.9\n…\n5.6\n生活资料\n…\n0.4\n…\n0.2\n食品\n…\n0.7\n…\n1.5\n衣着\n…\n0.4\n…\n-0.6\n一般日用品\n…\n0.4\n…\n0.2\n耐用消费品\n…\n0.2\n…\n-0.8\n十一、工业生产者购进价格\n…\n14.3\n…\n9.3\n燃料、动力类\n…\n30.3\n…\n14.1\n黑色金属材料类\n…\n23.3\n…\n20.9\n有色金属材料及电线类\n…\n22.6\n…\n20.1\n化工原料类\n…\n20.7\n…\n12.3\n木材及纸浆类\n…\n7.2\n…\n4.9\n建筑材料及非金属类\n…\n7.9\n…\n2.8\n其它工业原材料及半成品类\n…\n4.9\n…\n2.7\n农副产品类\n…\n2.6\n…\n4.9\n纺织原料类\n…\n7.6\n…\n3.5\n十二、农产品生产者价格\n…\n-8.0\n（三季度）\n…\n-1.1\n农业产品\n…\n6.5\n（三季度）\n…\n10.7\n谷物\n…\n9.8\n（三季度）\n…\n17.6\n小麦\n…\n8.5\n（三季度）\n…\n6.4\n稻谷\n…\n2.5\n（三季度）\n…\n3.1\n玉米\n…\n21.0\n（三季度）\n…\n31.2\n油料\n…\n6.3\n（三季度）\n…\n5.2\n蔬菜\n…\n-1.8\n（三季度）\n…\n1.5\n水果\n…\n4.8\n（三季度）\n…\n1.1\n茶叶\n…\n0.9\n（三季度）\n…\n2.4\n林业产品\n…\n6.6\n（三季度）\n…\n3.9\n木材\n…\n5.3\n（三季度）\n…\n1.3\n饲养动物及其产品\n…\n-29.0\n（三季度）\n…\n-15.8\n生猪\n…\n-55.5\n（三季度）\n…\n-31.4\n活牛\n…\n2.9\n（三季度）\n…\n6.8\n活羊\n…\n0.0\n（三季度）\n…\n4.7\n活家禽\n…\n3.1\n（三季度）\n…\n4.6\n禽蛋\n…\n17.6\n（三季度）\n…\n14.6\n渔业产品\n…\n10.2\n（三季度）\n…\n10.3\n十三、居民收入和支出（元\n/\n人）\n（一）全国居民人均可支配收入\n…\n…\n26265\n9.7\n按常住地分\n城镇居民\n…\n…\n35946\n8.7\n农村居民\n…\n…\n13726\n11.2\n按收入来源分\n工资性收入\n…\n…\n14917\n10.6\n经营净收入\n…\n…\n4136\n12.4\n财产净收入\n…\n…\n2329\n11.4\n转移净收入\n…\n…\n4884\n7.9\n（二）全国居民人均可支配收入中位数\n…\n…\n22157\n8.0\n（三）全国居民人均消费支出\n…\n…\n17275\n15.1\n城镇居民\n…\n…\n21981\n13.4\n农村居民\n…\n…\n11179\n18.1\n（四）外出务工农村劳动力\n（万人，三季度末）\n…\n…\n18303\n2.0\n外出务工农村劳动力月均收入（元\n/\n人）\n…\n…\n4454\n10.4\n注：\n1.\n国内生产总值、规模以上工业增加值及其分类项目增长速度均按可比价计算；全国及分城乡居民人均可支配收入和人均消费支出增速为实际增长速度，全国居民人均可支配收入分项增速、中位数增速为名义增速；其他指标增长速度均按现价计算。\n2.\n全国建筑业企业指具有资质等级的总承包和专业承包建筑业企业，不含劳务分包建筑业企业。\n3.\n农产品生产者价格指农产品生产者直接出售其产品时的价格。\n4.\n进出口数据来源于海关总署。\n5.\n此表中部分数据因四舍五入，存在总计与分项合计不等的情况。\n附图\n[责任编辑:]\n相关链接\n政府机构网站\n地方政府网站\n地方统计网站\n社会团体网站\n国际组织网站\n政府机构网站\n地方政府网站\n地方统计网站\n社会团体网站\n国际组织网站\n中央人民政府门户网站\n外交部\n国防部\n国家发展改革委\n教育部\n科技部\n工业和信息化部\n国家民委\n公安部\n国家安全部\n民政部\n司法部\n财政部\n人力资源社会保障部\n自然资源部\n生态环境部\n住房城乡建设部\n交通运输部\n水利部\n农业农村部\n商务部\n文化和旅游部\n国家卫生健康委\n退役军人事务部\n应急管理部\n中国人民银行\n审计署\n国务院国资委\n海关总署\n税务总局\n市场监管总局\n金融监管总局\n中国证监会\n广电总局\n体育总局\n国家信访局\n国家统计局\n国家知识产权局\n国家国际发展合作署\n国家医保局\n国务院参事室\n国管局\n国务院研究室\n国务院侨办\n国务院港澳办\n国务院台办\n国家网信办\n国务院新闻办\n新华社\n中国科学院\n中国社科院\n中国工程院\n国务院发展研究中心\n中央广电总台\n中国气象局\n国家粮食和物资储备局\n国家能源局\n国家国防科工局\n国家烟草局\n国家移民局\n国家林草局\n国家铁路局\n中国民航局\n国家邮政局\n国家文物局\n国家中医药局\n国家疾控局\n国家矿山安监局\n国家消防救援局\n国家外汇局\n国家药监局\n北京\n天津\n河北\n山西\n内蒙古\n辽宁\n吉林\n黑龙江\n上海\n江苏\n浙江\n安徽\n福建\n江西\n山东\n河南\n湖北\n湖南\n广东\n广西\n海南\n重庆\n四川\n贵州\n云南\n西藏\n陕西\n甘肃\n青海\n宁夏\n新疆\n兵团\n北京局\n天津局\n河北局\n山西局\n内蒙古局\n辽宁局\n吉林局\n黑龙江局\n上海局\n江苏局\n浙江局\n安徽局\n福建局\n江西局\n山东局\n河南局\n湖北局\n湖南局\n广东局\n广西局\n海南局\n重庆局\n四川局\n贵州局\n云南局\n西藏局\n陕西局\n甘肃局\n青海局\n宁夏局\n新疆局\n兵团局\n天津总队\n山西总队\n江苏总队\n浙江总队\n安徽总队\n河南总队\n湖南总队\n广东总队\n云南总队\n陕西总队\n新疆总队\n兵团总队\n中国统计学会\n联合国\n联合国经济和社会事务部\n联合国统计司\n世贸组织\n粮农组织\n劳工组织\n基金组织\n工发组织\n教科文组织\n世卫组织\n世界银行\n欧盟\n经合组织\n联合国开发署\n联合国人口基金\n联合国环境署\n联合国儿童基金\n世界粮食计划署\n国际组织网站\n版权所有: 国家统计局\n联系我们\n服务条款\n网站地图\n地址: 北京市西城区月坛南街57号 (100826)\n京ICP备05034670号-2\n京公网安备 11040102700142号\n网站标识码bm36000002\n中央人民政府门户网站\n外交部\n国防部\n国家发展改革委\n教育部\n科技部\n工业和信息化部\n国家民委\n公安部\n国家安全部\n民政部\n司法部\n财政部\n人力资源社会保障部\n自然资源部\n生态环境部\n住房城乡建设部\n交通运输部\n水利部\n农业农村部\n商务部\n文化和旅游部\n国家卫生健康委\n退役军人事务部\n应急管理部\n中国人民银行\n审计署\n国务院国资委\n海关总署\n税务总局\n市场监管总局\n金融监管总局\n中国证监会\n广电总局\n体育总局\n国家信访局\n国家统计局\n国家知识产权局\n国家国际发展合作署\n国家医保局\n国务院参事室\n国管局\n国务院研究室\n国务院侨办\n国务院港澳办\n国务院台办\n国家网信办\n国务院新闻办\n新华社\n中国科学院\n中国社科院\n中国工程院\n国务院发展研究中心\n中央广电总台\n中国气象局\n国家粮食和物资储备局\n国家能源局\n国家国防科工局\n国家烟草局\n国家移民局\n国家林草局\n国家铁路局\n中国民航局\n国家邮政局\n国家文物局\n国家中医药局\n国家疾控局\n国家矿山安监局\n国家消防救援局\n国家外汇局\n国家药监局\n北京\n天津\n河北\n山西\n内蒙古\n辽宁\n吉林\n黑龙江\n上海\n江苏\n浙江\n安徽\n福建\n江西\n山东\n河南\n湖北\n湖南\n广东\n广西\n海南\n重庆\n四川\n贵州\n云南\n西藏\n陕西\n甘肃\n青海\n宁夏\n新疆\n兵团\n北京局\n天津局\n河北局\n山西局\n内蒙古局\n辽宁局\n吉林局\n黑龙江局\n上海局\n江苏局\n浙江局\n安徽局\n福建局\n江西局\n山东局\n河南局\n湖北局\n湖南局\n广东局\n广西局\n海南局\n重庆局\n四川局\n贵州局\n云南局\n西藏局\n陕西局\n甘肃局\n青海局\n宁夏局\n新疆局\n兵团局\n天津总队\n山西总队\n江苏总队\n浙江总队\n安徽总队\n河南总队\n湖南总队\n广东总队\n云南总队\n陕西总队\n新疆总队\n兵团总队\n中国统计学会\n联合国\n联合国经济和社会事务部\n联合国统计司\n世贸组织\n粮农组织\n劳工组织\n基金组织\n工发组织\n教科文组织\n世卫组织\n世界银行\n欧盟\n经合组织\n联合国开发署\n联合国人口基金\n联合国环境署\n联合国儿童基金\n世界粮食计划署\n国际组织网站",
+  "paragraphs": [
+    {
+      "pid": 0,
+      "text": "前三季度国民经济总体保持恢复态势 - 国家统计局"
+    },
+    {
+      "pid": 14,
+      "text": "前三季度国民经济总体保持恢复态势"
+    },
+    {
+      "pid": 15,
+      "text": "2021/10/18 10:00"
+    },
+    {
+      "pid": 32,
+      "text": "前三季度，面对复杂严峻的国内外环境，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央、国务院决策部署，科学统筹疫情防控和经济社会发展，强化宏观政策跨周期调节，有效应对疫情汛情等多重考验，国民经济持续恢复发展，主要宏观指标总体处于合理区间，就业形势基本稳定，居民收入继续增加，国际收支保持平衡，经济结构调整优化，质量效益稳步提升，社会大局和谐稳定。"
+    },
+    {
+      "pid": 33,
+      "text": "初步核算，前三季度国内生产总值"
+    },
+    {
+      "pid": 35,
+      "text": "亿元，按可比价格计算，同比增长"
+    },
+    {
+      "pid": 41,
+      "text": "个百分点。分季度看，一季度同比增长"
+    },
+    {
+      "pid": 53,
+      "text": "。分产业看，前三季度第一产业增加值"
+    },
+    {
+      "pid": 71,
+      "text": "。从环比看，三季度国内生产总值增长"
+    },
+    {
+      "pid": 74,
+      "text": "一、农业生产形势较好，畜牧业生产快速增长"
+    },
+    {
+      "pid": 75,
+      "text": "前三季度，农业（种植业）增加值同比增长"
+    },
+    {
+      "pid": 89,
+      "text": "。秋粮播种面积稳中有增，其中，玉米播种面积增加较多；主要秋粮作物总体长势较好，全年粮食生产有望再获丰收。前三季度，猪牛羊禽肉产量"
+    },
+    {
+      "pid": 93,
+      "text": "，其中猪肉、羊肉、牛肉、禽肉产量同比分别增长"
+    },
+    {
+      "pid": 114,
+      "text": "二、工业生产持续增长，企业效益稳步提升"
+    },
+    {
+      "pid": 115,
+      "text": "前三季度，全国规模以上工业增加值同比增长"
+    },
+    {
+      "pid": 121,
+      "text": "月份，规模以上工业增加值同比增长"
+    },
+    {
+      "pid": 127,
+      "text": "。分三大门类看，前三季度采矿业增加值同比增长"
+    },
+    {
+      "pid": 131,
+      "text": "，电力、热力、燃气及水生产和供应业增长"
+    },
+    {
+      "pid": 137,
+      "text": "。分产品看，前三季度新能源汽车、工业机器人、集成电路产量同比分别增长"
+    },
+    {
+      "pid": 145,
+      "text": "。分经济类型看，前三季度国有控股企业增加值同比增长"
+    },
+    {
+      "pid": 165,
+      "text": "个百分点；企业生产经营活动预期指数为"
+    },
+    {
+      "pid": 169,
+      "text": "月份，全国规模以上工业企业实现利润总额"
+    },
+    {
+      "pid": 175,
+      "text": "；规模以上工业企业营业收入利润率为"
+    },
+    {
+      "pid": 180,
+      "text": "三、服务业稳步恢复，现代服务业增势较好"
+    },
+    {
+      "pid": 181,
+      "text": "前三季度，第三产业持续增长。分行业看，前三季度信息传输、软件和信息技术服务业，交通运输、仓储和邮政业增加值同比分别增长"
+    },
+    {
+      "pid": 191,
+      "text": "月份，全国服务业生产指数同比增长"
+    },
+    {
+      "pid": 201,
+      "text": "月份，全国规模以上服务业企业营业收入同比增长"
+    },
+    {
+      "pid": 211,
+      "text": "个百分点。从行业情况看，上月受疫情汛情冲击较为严重的铁路运输、航空运输、住宿、餐饮、生态保护及环境治理等行业商务活动指数均大幅回升至临界点以上。从市场预期看，服务业业务活动预期指数为"
+    },
+    {
+      "pid": 215,
+      "text": "个百分点，其中铁路运输、航空运输、邮政快递等行业均高于"
+    },
+    {
+      "pid": 218,
+      "text": "四、市场销售保持增长，升级类和基本生活类商品销售增长较快"
+    },
+    {
+      "pid": 239,
+      "text": "。按经营单位所在地分，前三季度城镇消费品零售额"
+    },
+    {
+      "pid": 251,
+      "text": "。按消费类型分，前三季度商品零售"
+    },
+    {
+      "pid": 263,
+      "text": "。按商品类别分，前三季度限额以上单位金银珠宝类、体育娱乐用品类、文化办公用品类等升级类商品零售额同比分别增长"
+    },
+    {
+      "pid": 269,
+      "text": "；饮料类、服装鞋帽针纺织品类、日用品类等基本生活类商品零售额同比分别增长"
+    },
+    {
+      "pid": 283,
+      "text": "；占社会消费品零售总额的比重为"
+    },
+    {
+      "pid": 286,
+      "text": "五、固定资产投资规模扩大，高技术产业和社会领域投资快速增长"
+    },
+    {
+      "pid": 287,
+      "text": "前三季度，全国固定资产投资（不含农户）"
+    },
+    {
+      "pid": 297,
+      "text": "。分领域看，前三季度基础设施投资同比增长"
+    },
+    {
+      "pid": 321,
+      "text": "。分产业看，前三季度第一产业投资同比增长"
+    },
+    {
+      "pid": 335,
+      "text": "；其中高技术制造业和高技术服务业投资同比分别增长"
+    },
+    {
+      "pid": 339,
+      "text": "。高技术制造业中，计算机及办公设备制造业、航空航天器及设备制造业投资同比分别增长"
+    },
+    {
+      "pid": 343,
+      "text": "；高技术服务业中，电子商务服务业、检验检测服务业投资同比分别增长"
+    },
+    {
+      "pid": 351,
+      "text": "；其中卫生投资、教育投资同比分别增长"
+    },
+    {
+      "pid": 356,
+      "text": "六、货物进出口较快增长，贸易结构持续改善"
+    },
+    {
+      "pid": 385,
+      "text": "。前三季度，机电产品出口同比增长"
+    },
+    {
+      "pid": 391,
+      "text": "。一般贸易进出口占进出口总额的比重为"
+    },
+    {
+      "pid": 395,
+      "text": "个百分点。民营企业进出口同比增长"
+    },
+    {
+      "pid": 400,
+      "text": "七、居民消费价格温和上涨，工业生产者出厂价格涨幅扩大"
+    },
+    {
+      "pid": 413,
+      "text": "个百分点；环比持平。前三季度，城市居民消费价格上涨"
+    },
+    {
+      "pid": 417,
+      "text": "。分类别看，前三季度食品烟酒价格同比下降"
+    },
+    {
+      "pid": 433,
+      "text": "。在食品烟酒价格中，猪肉价格同比下降"
+    },
+    {
+      "pid": 441,
+      "text": "。前三季度，扣除食品和能源价格后的核心"
+    },
+    {
+      "pid": 448,
+      "text": "前三季度，全国工业生产者出厂价格同比上涨"
+    },
+    {
+      "pid": 458,
+      "text": "。前三季度，全国工业生产者购进价格同比上涨"
+    },
+    {
+      "pid": 469,
+      "text": "八、就业形势基本稳定，城镇调查失业率稳中有降"
+    },
+    {
+      "pid": 482,
+      "text": "个百分点。本地户籍人口调查失业率为"
+    },
+    {
+      "pid": 500,
+      "text": "个百分点。全国企业就业人员周平均工作时间为"
+    },
+    {
+      "pid": 504,
+      "text": "小时。三季度末，外出务工农村劳动力总量"
+    },
+    {
+      "pid": 509,
+      "text": "九、居民收入与经济增长基本同步，城乡居民人均收入比缩小"
+    },
+    {
+      "pid": 510,
+      "text": "前三季度，全国居民人均可支配收入"
+    },
+    {
+      "pid": 520,
+      "text": "，与经济增长基本同步。按常住地分，城镇居民人均可支配收入"
+    },
+    {
+      "pid": 532,
+      "text": "。从收入来源看，全国居民人均工资性收入、经营净收入、财产净收入、转移净收入同比分别名义增长"
+    },
+    {
+      "pid": 544,
+      "text": "。全国居民人均可支配收入中位数"
+    },
+    {
+      "pid": 549,
+      "text": "总的来看，前三季度国民经济总体保持恢复态势，结构调整稳步推进，推动高质量发展取得新进展。但也要看到，当前国际环境不确定性因素增多，国内经济恢复仍不稳固、不均衡。下一步，要坚持以习近平新时代中国特色社会主义思想为指导，按照党中央、国务院决策部署，坚持稳中求进工作总基调，完整准确全面贯彻新发展理念，加快构建新发展格局，抓好常态化疫情防控，强化宏观政策跨周期调节，着力促进经济持续健康发展，着力深化改革开放创新，不断激发市场活力、增强发展动力、释放内需潜力，努力保持经济运行在合理区间，确保完成全年经济社会发展主要目标任务。"
+    },
+    {
+      "pid": 555,
+      "text": "年相应同期数为基数，采用几何平均的方法计算的增速。"
+    },
+    {
+      "pid": 558,
+      "text": "）国内生产总值、规模以上工业增加值及其分类项目增长速度按可比价计算，为实际增长速度；其他指标除特殊说明外，按现价计算，为名义增长速度。"
+    },
+    {
+      "pid": 561,
+      "text": "）根据季节调整模型自动修正结果，对近一年来各期国内生产总值、规模以上工业增加值、固定资产投资（不含农户）、社会消费品零售总额环比增速进行修订。修订结果及"
+    },
+    {
+      "pid": 677,
+      "text": "）规模以上工业的统计范围为年主营业务收入"
+    },
+    {
+      "pid": 680,
+      "text": "由于规模以上工业企业范围每年发生变化，为保证本年数据与上年可比，计算产品产量等各项指标同比增长速度所采用的同期数与本期的企业统计范围尽可能相一致，和上年公布的数据存在口径差异。主要原因：一是统计单位范围发生变化。每年有部分企业达到规模纳入调查范围，也有部分企业因规模变小退出调查范围，还有新建投产企业、破产、注（吊）销企业等影响。二是部分企业集团（公司）产品产量数据存在跨地区重复统计现象，根据专项调查对企业集团（公司）跨地区重复产量进行了剔重。"
+    },
+    {
+      "pid": 683,
+      "text": "）服务业生产指数是指剔除价格因素后，服务业报告期相对于基期的产出变化。"
+    },
+    {
+      "pid": 686,
+      "text": "）社会消费品零售总额统计范围是从事商品零售活动或提供餐饮服务的法人企业、产业活动单位和个体户。其中，限额以上单位是指年主营业务收入"
+    },
+    {
+      "pid": 688,
+      "text": "万元及以上的批发业企业（单位）、"
+    },
+    {
+      "pid": 690,
+      "text": "万元及以上的零售业企业（单位）、"
+    },
+    {
+      "pid": 692,
+      "text": "万元及以上的住宿和餐饮业企业（单位）。"
+    },
+    {
+      "pid": 693,
+      "text": "由于限额以上批发和零售业、住宿和餐饮业企业（单位）范围每年发生变化，为保证本年数据与上年可比，计算限额以上单位消费品零售额等各项指标同比增长速度所采用的同期数与本期的企业（单位）统计范围相一致，和上年公布的数据存在口径差异。主要原因是每年都有部分企业（单位）达到限额标准纳入调查范围，同时也有部分企业（单位）因规模变小达不到限额标准退出调查范围，还有新开业企业、破产、注（吊）销企业（单位）的影响。"
+    },
+    {
+      "pid": 694,
+      "text": "网上零售额是指通过公共网络交易平台（包括自建网站和第三方平台）实现的商品和服务零售额之和。商品和服务包括实物商品和非实物商品（如虚拟商品、服务类商品等）。"
+    },
+    {
+      "pid": 695,
+      "text": "社会消费品零售总额包括实物商品网上零售额，不包括非实物商品网上零售额。"
+    },
+    {
+      "pid": 698,
+      "text": "）根据统计执法检查和统计调查制度规定，对上年同期固定资产投资数据进行修订，增速按可比口径计算。"
+    },
+    {
+      "pid": 703,
+      "text": "周岁及以上，有劳动能力，为取得劳动报酬或经营收入而从事一定社会劳动的人员。"
+    },
+    {
+      "pid": 706,
+      "text": "）全国居民人均可支配收入中位数是指将所有调查户按人均可支配收入水平从低到高顺序排列，处于最中间位置的调查户的人均可支配收入。"
+    },
+    {
+      "pid": 709,
+      "text": "）进出口数据来源于海关总署；城镇新增就业人员数据来源于人力资源和社会保障部。"
+    },
+    {
+      "pid": 712,
+      "text": "）部分数据因四舍五入，存在总计与分项合计不等的情况。"
+    },
+    {
+      "pid": 798,
+      "text": "电力、热力、燃气及水生产和供应业"
+    },
+    {
+      "pid": 855,
+      "text": "铁路、船舶、航空航天和其他运输设备制造业"
+    },
+    {
+      "pid": 865,
+      "text": "计算机、通信和其他电子设备制造业"
+    },
+    {
+      "pid": 1114,
+      "text": "（二）房屋施工面积（万平方米）"
+    },
+    {
+      "pid": 1134,
+      "text": "（三）房屋新开工面积（万平方米）"
+    },
+    {
+      "pid": 1154,
+      "text": "（四）房屋竣工面积（万平方米）"
+    },
+    {
+      "pid": 1174,
+      "text": "（五）商品房销售面积（万平方米）"
+    },
+    {
+      "pid": 1257,
+      "text": "七、社会消费品零售总额（亿元）"
+    },
+    {
+      "pid": 1262,
+      "text": "其中：限额以上单位消费品零售额"
+    },
+    {
+      "pid": 1720,
+      "text": "（二）全国居民人均可支配收入中位数"
+    },
+    {
+      "pid": 1746,
+      "text": "外出务工农村劳动力月均收入（元"
+    },
+    {
+      "pid": 1755,
+      "text": "国内生产总值、规模以上工业增加值及其分类项目增长速度均按可比价计算；全国及分城乡居民人均可支配收入和人均消费支出增速为实际增长速度，全国居民人均可支配收入分项增速、中位数增速为名义增速；其他指标增长速度均按现价计算。"
+    },
+    {
+      "pid": 1757,
+      "text": "全国建筑业企业指具有资质等级的总承包和专业承包建筑业企业，不含劳务分包建筑业企业。"
+    },
+    {
+      "pid": 1759,
+      "text": "农产品生产者价格指农产品生产者直接出售其产品时的价格。"
+    },
+    {
+      "pid": 1763,
+      "text": "此表中部分数据因四舍五入，存在总计与分项合计不等的情况。"
+    },
+    {
+      "pid": 1773,
+      "text": "前三季度，面对复杂严峻的国内外环境，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央、国务院决策部署，科学统筹疫情防控和经济社会发展，强化宏观政策跨周期调节，有效应对疫情汛情等多重考验，国民经济持续恢复发展，主要宏观指标总体处于合理区间，就业形势基本稳定，居民收入继续增加，国际收支保持平衡，经济结构调整优化，质量效益稳步提升，社会大局和谐稳定。"
+    },
+    {
+      "pid": 1774,
+      "text": "初步核算，前三季度国内生产总值"
+    },
+    {
+      "pid": 1776,
+      "text": "亿元，按可比价格计算，同比增长"
+    },
+    {
+      "pid": 1782,
+      "text": "个百分点。分季度看，一季度同比增长"
+    },
+    {
+      "pid": 1794,
+      "text": "。分产业看，前三季度第一产业增加值"
+    },
+    {
+      "pid": 1812,
+      "text": "。从环比看，三季度国内生产总值增长"
+    },
+    {
+      "pid": 1815,
+      "text": "一、农业生产形势较好，畜牧业生产快速增长"
+    },
+    {
+      "pid": 1816,
+      "text": "前三季度，农业（种植业）增加值同比增长"
+    },
+    {
+      "pid": 1830,
+      "text": "。秋粮播种面积稳中有增，其中，玉米播种面积增加较多；主要秋粮作物总体长势较好，全年粮食生产有望再获丰收。前三季度，猪牛羊禽肉产量"
+    },
+    {
+      "pid": 1834,
+      "text": "，其中猪肉、羊肉、牛肉、禽肉产量同比分别增长"
+    },
+    {
+      "pid": 1855,
+      "text": "二、工业生产持续增长，企业效益稳步提升"
+    },
+    {
+      "pid": 1856,
+      "text": "前三季度，全国规模以上工业增加值同比增长"
+    },
+    {
+      "pid": 1862,
+      "text": "月份，规模以上工业增加值同比增长"
+    },
+    {
+      "pid": 1868,
+      "text": "。分三大门类看，前三季度采矿业增加值同比增长"
+    },
+    {
+      "pid": 1872,
+      "text": "，电力、热力、燃气及水生产和供应业增长"
+    },
+    {
+      "pid": 1878,
+      "text": "。分产品看，前三季度新能源汽车、工业机器人、集成电路产量同比分别增长"
+    },
+    {
+      "pid": 1886,
+      "text": "。分经济类型看，前三季度国有控股企业增加值同比增长"
+    },
+    {
+      "pid": 1906,
+      "text": "个百分点；企业生产经营活动预期指数为"
+    },
+    {
+      "pid": 1910,
+      "text": "月份，全国规模以上工业企业实现利润总额"
+    },
+    {
+      "pid": 1916,
+      "text": "；规模以上工业企业营业收入利润率为"
+    },
+    {
+      "pid": 1921,
+      "text": "三、服务业稳步恢复，现代服务业增势较好"
+    },
+    {
+      "pid": 1922,
+      "text": "前三季度，第三产业持续增长。分行业看，前三季度信息传输、软件和信息技术服务业，交通运输、仓储和邮政业增加值同比分别增长"
+    },
+    {
+      "pid": 1932,
+      "text": "月份，全国服务业生产指数同比增长"
+    },
+    {
+      "pid": 1942,
+      "text": "月份，全国规模以上服务业企业营业收入同比增长"
+    },
+    {
+      "pid": 1952,
+      "text": "个百分点。从行业情况看，上月受疫情汛情冲击较为严重的铁路运输、航空运输、住宿、餐饮、生态保护及环境治理等行业商务活动指数均大幅回升至临界点以上。从市场预期看，服务业业务活动预期指数为"
+    },
+    {
+      "pid": 1956,
+      "text": "个百分点，其中铁路运输、航空运输、邮政快递等行业均高于"
+    },
+    {
+      "pid": 1959,
+      "text": "四、市场销售保持增长，升级类和基本生活类商品销售增长较快"
+    },
+    {
+      "pid": 1980,
+      "text": "。按经营单位所在地分，前三季度城镇消费品零售额"
+    },
+    {
+      "pid": 1992,
+      "text": "。按消费类型分，前三季度商品零售"
+    },
+    {
+      "pid": 2004,
+      "text": "。按商品类别分，前三季度限额以上单位金银珠宝类、体育娱乐用品类、文化办公用品类等升级类商品零售额同比分别增长"
+    },
+    {
+      "pid": 2010,
+      "text": "；饮料类、服装鞋帽针纺织品类、日用品类等基本生活类商品零售额同比分别增长"
+    },
+    {
+      "pid": 2024,
+      "text": "；占社会消费品零售总额的比重为"
+    },
+    {
+      "pid": 2027,
+      "text": "五、固定资产投资规模扩大，高技术产业和社会领域投资快速增长"
+    },
+    {
+      "pid": 2028,
+      "text": "前三季度，全国固定资产投资（不含农户）"
+    },
+    {
+      "pid": 2038,
+      "text": "。分领域看，前三季度基础设施投资同比增长"
+    },
+    {
+      "pid": 2062,
+      "text": "。分产业看，前三季度第一产业投资同比增长"
+    },
+    {
+      "pid": 2076,
+      "text": "；其中高技术制造业和高技术服务业投资同比分别增长"
+    },
+    {
+      "pid": 2080,
+      "text": "。高技术制造业中，计算机及办公设备制造业、航空航天器及设备制造业投资同比分别增长"
+    },
+    {
+      "pid": 2084,
+      "text": "；高技术服务业中，电子商务服务业、检验检测服务业投资同比分别增长"
+    },
+    {
+      "pid": 2092,
+      "text": "；其中卫生投资、教育投资同比分别增长"
+    },
+    {
+      "pid": 2097,
+      "text": "六、货物进出口较快增长，贸易结构持续改善"
+    },
+    {
+      "pid": 2126,
+      "text": "。前三季度，机电产品出口同比增长"
+    },
+    {
+      "pid": 2132,
+      "text": "。一般贸易进出口占进出口总额的比重为"
+    },
+    {
+      "pid": 2136,
+      "text": "个百分点。民营企业进出口同比增长"
+    },
+    {
+      "pid": 2141,
+      "text": "七、居民消费价格温和上涨，工业生产者出厂价格涨幅扩大"
+    },
+    {
+      "pid": 2154,
+      "text": "个百分点；环比持平。前三季度，城市居民消费价格上涨"
+    },
+    {
+      "pid": 2158,
+      "text": "。分类别看，前三季度食品烟酒价格同比下降"
+    },
+    {
+      "pid": 2174,
+      "text": "。在食品烟酒价格中，猪肉价格同比下降"
+    },
+    {
+      "pid": 2182,
+      "text": "。前三季度，扣除食品和能源价格后的核心"
+    },
+    {
+      "pid": 2189,
+      "text": "前三季度，全国工业生产者出厂价格同比上涨"
+    },
+    {
+      "pid": 2199,
+      "text": "。前三季度，全国工业生产者购进价格同比上涨"
+    },
+    {
+      "pid": 2210,
+      "text": "八、就业形势基本稳定，城镇调查失业率稳中有降"
+    },
+    {
+      "pid": 2223,
+      "text": "个百分点。本地户籍人口调查失业率为"
+    },
+    {
+      "pid": 2241,
+      "text": "个百分点。全国企业就业人员周平均工作时间为"
+    },
+    {
+      "pid": 2245,
+      "text": "小时。三季度末，外出务工农村劳动力总量"
+    },
+    {
+      "pid": 2250,
+      "text": "九、居民收入与经济增长基本同步，城乡居民人均收入比缩小"
+    },
+    {
+      "pid": 2251,
+      "text": "前三季度，全国居民人均可支配收入"
+    },
+    {
+      "pid": 2261,
+      "text": "，与经济增长基本同步。按常住地分，城镇居民人均可支配收入"
+    },
+    {
+      "pid": 2273,
+      "text": "。从收入来源看，全国居民人均工资性收入、经营净收入、财产净收入、转移净收入同比分别名义增长"
+    },
+    {
+      "pid": 2285,
+      "text": "。全国居民人均可支配收入中位数"
+    },
+    {
+      "pid": 2290,
+      "text": "总的来看，前三季度国民经济总体保持恢复态势，结构调整稳步推进，推动高质量发展取得新进展。但也要看到，当前国际环境不确定性因素增多，国内经济恢复仍不稳固、不均衡。下一步，要坚持以习近平新时代中国特色社会主义思想为指导，按照党中央、国务院决策部署，坚持稳中求进工作总基调，完整准确全面贯彻新发展理念，加快构建新发展格局，抓好常态化疫情防控，强化宏观政策跨周期调节，着力促进经济持续健康发展，着力深化改革开放创新，不断激发市场活力、增强发展动力、释放内需潜力，努力保持经济运行在合理区间，确保完成全年经济社会发展主要目标任务。"
+    },
+    {
+      "pid": 2296,
+      "text": "年相应同期数为基数，采用几何平均的方法计算的增速。"
+    },
+    {
+      "pid": 2299,
+      "text": "）国内生产总值、规模以上工业增加值及其分类项目增长速度按可比价计算，为实际增长速度；其他指标除特殊说明外，按现价计算，为名义增长速度。"
+    },
+    {
+      "pid": 2302,
+      "text": "）根据季节调整模型自动修正结果，对近一年来各期国内生产总值、规模以上工业增加值、固定资产投资（不含农户）、社会消费品零售总额环比增速进行修订。修订结果及"
+    },
+    {
+      "pid": 2418,
+      "text": "）规模以上工业的统计范围为年主营业务收入"
+    },
+    {
+      "pid": 2421,
+      "text": "由于规模以上工业企业范围每年发生变化，为保证本年数据与上年可比，计算产品产量等各项指标同比增长速度所采用的同期数与本期的企业统计范围尽可能相一致，和上年公布的数据存在口径差异。主要原因：一是统计单位范围发生变化。每年有部分企业达到规模纳入调查范围，也有部分企业因规模变小退出调查范围，还有新建投产企业、破产、注（吊）销企业等影响。二是部分企业集团（公司）产品产量数据存在跨地区重复统计现象，根据专项调查对企业集团（公司）跨地区重复产量进行了剔重。"
+    },
+    {
+      "pid": 2424,
+      "text": "）服务业生产指数是指剔除价格因素后，服务业报告期相对于基期的产出变化。"
+    },
+    {
+      "pid": 2427,
+      "text": "）社会消费品零售总额统计范围是从事商品零售活动或提供餐饮服务的法人企业、产业活动单位和个体户。其中，限额以上单位是指年主营业务收入"
+    },
+    {
+      "pid": 2429,
+      "text": "万元及以上的批发业企业（单位）、"
+    },
+    {
+      "pid": 2431,
+      "text": "万元及以上的零售业企业（单位）、"
+    },
+    {
+      "pid": 2433,
+      "text": "万元及以上的住宿和餐饮业企业（单位）。"
+    },
+    {
+      "pid": 2434,
+      "text": "由于限额以上批发和零售业、住宿和餐饮业企业（单位）范围每年发生变化，为保证本年数据与上年可比，计算限额以上单位消费品零售额等各项指标同比增长速度所采用的同期数与本期的企业（单位）统计范围相一致，和上年公布的数据存在口径差异。主要原因是每年都有部分企业（单位）达到限额标准纳入调查范围，同时也有部分企业（单位）因规模变小达不到限额标准退出调查范围，还有新开业企业、破产、注（吊）销企业（单位）的影响。"
+    },
+    {
+      "pid": 2435,
+      "text": "网上零售额是指通过公共网络交易平台（包括自建网站和第三方平台）实现的商品和服务零售额之和。商品和服务包括实物商品和非实物商品（如虚拟商品、服务类商品等）。"
+    },
+    {
+      "pid": 2436,
+      "text": "社会消费品零售总额包括实物商品网上零售额，不包括非实物商品网上零售额。"
+    },
+    {
+      "pid": 2439,
+      "text": "）根据统计执法检查和统计调查制度规定，对上年同期固定资产投资数据进行修订，增速按可比口径计算。"
+    },
+    {
+      "pid": 2444,
+      "text": "周岁及以上，有劳动能力，为取得劳动报酬或经营收入而从事一定社会劳动的人员。"
+    },
+    {
+      "pid": 2447,
+      "text": "）全国居民人均可支配收入中位数是指将所有调查户按人均可支配收入水平从低到高顺序排列，处于最中间位置的调查户的人均可支配收入。"
+    },
+    {
+      "pid": 2450,
+      "text": "）进出口数据来源于海关总署；城镇新增就业人员数据来源于人力资源和社会保障部。"
+    },
+    {
+      "pid": 2453,
+      "text": "）部分数据因四舍五入，存在总计与分项合计不等的情况。"
+    },
+    {
+      "pid": 2539,
+      "text": "电力、热力、燃气及水生产和供应业"
+    },
+    {
+      "pid": 2596,
+      "text": "铁路、船舶、航空航天和其他运输设备制造业"
+    },
+    {
+      "pid": 2606,
+      "text": "计算机、通信和其他电子设备制造业"
+    },
+    {
+      "pid": 2855,
+      "text": "（二）房屋施工面积（万平方米）"
+    },
+    {
+      "pid": 2875,
+      "text": "（三）房屋新开工面积（万平方米）"
+    },
+    {
+      "pid": 2895,
+      "text": "（四）房屋竣工面积（万平方米）"
+    },
+    {
+      "pid": 2915,
+      "text": "（五）商品房销售面积（万平方米）"
+    },
+    {
+      "pid": 2998,
+      "text": "七、社会消费品零售总额（亿元）"
+    },
+    {
+      "pid": 3003,
+      "text": "其中：限额以上单位消费品零售额"
+    },
+    {
+      "pid": 3461,
+      "text": "（二）全国居民人均可支配收入中位数"
+    },
+    {
+      "pid": 3487,
+      "text": "外出务工农村劳动力月均收入（元"
+    },
+    {
+      "pid": 3496,
+      "text": "国内生产总值、规模以上工业增加值及其分类项目增长速度均按可比价计算；全国及分城乡居民人均可支配收入和人均消费支出增速为实际增长速度，全国居民人均可支配收入分项增速、中位数增速为名义增速；其他指标增长速度均按现价计算。"
+    },
+    {
+      "pid": 3498,
+      "text": "全国建筑业企业指具有资质等级的总承包和专业承包建筑业企业，不含劳务分包建筑业企业。"
+    },
+    {
+      "pid": 3500,
+      "text": "农产品生产者价格指农产品生产者直接出售其产品时的价格。"
+    },
+    {
+      "pid": 3504,
+      "text": "此表中部分数据因四舍五入，存在总计与分项合计不等的情况。"
+    },
+    {
+      "pid": 3689,
+      "text": "地址: 北京市西城区月坛南街57号 (100826)"
+    },
+    {
+      "pid": 3690,
+      "text": "京ICP备05034670号-2"
+    },
+    {
+      "pid": 3691,
+      "text": "京公网安备 11040102700142号"
+    },
+    {
+      "pid": 3692,
+      "text": "网站标识码bm36000002"
+    }
+  ]
+}

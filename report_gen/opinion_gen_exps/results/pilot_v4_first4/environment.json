@@ -1,0 +1,8 @@
+{
+  "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+  "torch": "2.5.1",
+  "transformers": "4.56.2",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "device": "NVIDIA GeForce RTX 4090",
+  "start_utc": "2026-11-23T14:30:54Z"
+}

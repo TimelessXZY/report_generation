@@ -1,0 +1,78 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "各章节核心事实、数据、政策、问题与展望均得到完整保留和整合，无实质遗漏。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实、数据、政策名称均严格源自草稿，未发现任何未授权的细节或幻觉。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以具体机构（国家林草局）和事件（3月以来4次沙尘天气）起笔，前段即点明问题引发关注。"
+        ],
+        "reason": "开篇具体，迅速建立议题，焦点清晰，符合事件型起笔要求。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "从事件引入→历史对比与影响→成因分析→特点与源头→治理政策与成效→现状压力→治理方向→收束提升，层层推进。"
+        ],
+        "reason": "结构完整，事实与判断交替，从个案分析自然上升到系统性治理和生态文明格局。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "分析沙尘形成条件与春季高发关系，解释源区植被对抑尘能力的影响，用治理数据支持成效与压力判断。"
+        ],
+        "reason": "论证深入，能解释机制（如植被状况影响）、分析现状（成效与压力），证据有效支持推导。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性，如‘沙尘暴不是简单的一场风沙，背后是地表生态、气候条件和人类活动共同作用的结果’，立场克制。"
+        ],
+        "reason": "新闻评论语体鲜明，具体、清晰、理性，无公文腔或口号，句式节奏得当。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、分析力度、立场保持高度协调，从始至终为理性分析视角，无跳跃。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "结尾将防沙治沙置于生态文明建设大格局中，提出‘多一分从容’‘多一分成效’的克制收束。"
+        ],
+        "reason": "在论证基础上推进半步，以明确方向和公共价值自然收束，不空泛。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确，句法自然流畅，衔接顺畅，无格式或表达问题。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，论证结构清晰深入，语言理性克制，完全符合澎湃社论风格与质量标准。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_027"
+}

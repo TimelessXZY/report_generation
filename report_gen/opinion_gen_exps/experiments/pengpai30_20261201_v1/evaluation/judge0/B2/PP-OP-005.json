@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-005",
+  "method": "B2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "96db1a41041b0b535fa8",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化涉企行政执法提升国际竞争力",
+          "reason": "直接回应了如何改善企业经营环境的问题，但国际竞争力的提升是间接效果。"
+        },
+        "specificity": {
+          "quote": "规范涉企行政执法，减少乱收费、乱罚款、乱检查等行为",
+          "reason": "提出了具体的执法问题，但国际竞争力的部分较为泛泛。"
+        },
+        "reasoning": {
+          "quote": "不仅能够改善国内企业的经营环境，还能增强外资企业的信心",
+          "reason": "提供了合理的支持链，但国际投资吸引力的论证略显简单。"
+        },
+        "grounding": {
+          "quote": "上海和深圳龙华区的柔性执法机制",
+          "reason": "引用了具体案例，但未详细说明这些机制如何直接提升国际竞争力。"
+        },
+        "boundaries": {
+          "quote": "优化涉企行政执法提升国际竞争力",
+          "reason": "未考虑提升国际竞争力的具体条件或限制。"
+        },
+        "clarity": {
+          "quote": "规范涉企行政执法，减少乱收费、乱罚款、乱检查等行为",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "上海和深圳龙华区的柔性执法机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立和完善监督与问责机制",
+          "reason": "直接回应了如何规范涉企行政执法的问题。"
+        },
+        "specificity": {
+          "quote": "当前涉企行政执法中存在乱收费、乱罚款、乱检查、违规异地执法、执法标准不一及执法不作为等问题",
+          "reason": "详细列举了具体的执法问题，主张具体。"
+        },
+        "reasoning": {
+          "quote": "需要从制度层面入手，建立和完善涉企行政执法的监督与问责机制",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "乱收费、乱罚款、乱检查、违规异地执法、执法标准不一及执法不作为",
+          "reason": "与材料中的描述一致，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "建立和完善监督与问责机制",
+          "reason": "指出了制度层面的解决方案，但未详细讨论实施中的具体限制。"
+        },
+        "clarity": {
+          "quote": "确保执法行为的合法性和规范性，同时也要强化法治保障，提高违法成本",
+          "reason": "表达清楚，结构紧凑。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "乱收费、乱罚款、乱检查、违规异地执法、执法标准不一及执法不作为",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E01, PP-OP-005-E02, PP-OP-005-E03, PP-OP-005-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善涉企行政执法的长效机制",
+          "reason": "回应了如何规范涉企行政执法的问题，但宏观经济和贸易投资的角度略显偏离核心。"
+        },
+        "specificity": {
+          "quote": "规范涉企行政执法可以显著改善企业的经营环境，降低企业运营的不确定性和成本",
+          "reason": "提出了具体的益处，但长效机制的具体内容未详细说明。"
+        },
+        "reasoning": {
+          "quote": "完善价格法和出台涉企收费违法违规行为处理办法，能够通过制度刚性震慑违规收费行为",
+          "reason": "提供了合理的支持链，但宏观经济影响的论证略显简单。"
+        },
+        "grounding": {
+          "quote": "完善价格法和出台涉企收费违法违规行为处理办法",
+          "reason": "与材料中的描述一致，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "完善涉企行政执法的长效机制",
+          "reason": "未详细讨论长效机制实施中的具体条件或限制。"
+        },
+        "clarity": {
+          "quote": "规范涉企行政执法可以显著改善企业的经营环境，降低企业运营的不确定性和成本",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "完善价格法和出台涉企收费违法违规行为处理办法",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强涉企行政执法透明度和规范性",
+          "reason": "直接回应了如何规范涉企行政执法的问题。"
+        },
+        "specificity": {
+          "quote": "通过完善相关法律法规，如推动《价格法》的修订，并出台具体的处理办法",
+          "reason": "提出了具体的法律修订和处理办法，但透明度和规范性的具体措施未详细说明。"
+        },
+        "reasoning": {
+          "quote": "可以提高执法的透明度和规范性，减少随意性和趋利性执法",
+          "reason": "提供了合理的支持链，但透明度和规范性提升的具体机制略显简单。"
+        },
+        "grounding": {
+          "quote": "推动《价格法》的修订，并出台具体的处理办法",
+          "reason": "与材料中的描述一致，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "加强涉企行政执法透明度和规范性",
+          "reason": "未详细讨论透明度和规范性提升中的具体条件或限制。"
+        },
+        "clarity": {
+          "quote": "通过完善相关法律法规，如推动《价格法》的修订，并出台具体的处理办法",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "推动《价格法》的修订，并出台具体的处理办法",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-005-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化涉企行政执法提升国际竞争力\",\n          \"reason\": \"直接回应了如何改善企业经营环境的问题，但国际竞争力的提升是间接效果。\"\n        },\n        \"specificity\": {\n          \"quote\": \"规范涉企行政执法，减少乱收费、乱罚款、乱检查等行为\",\n          \"reason\": \"提出了具体的执法问题，但国际竞争力的部分较为泛泛。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"不仅能够改善国内企业的经营环境，还能增强外资企业的信心\",\n          \"reason\": \"提供了合理的支持链，但国际投资吸引力的论证略显简单。\"\n        },\n        \"grounding\": {\n          \"quote\": \"上海和深圳龙华区的柔性执法机制\",\n          \"reason\": \"引用了具体案例，但未详细说明这些机制如何直接提升国际竞争力。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化涉企行政执法提升国际竞争力\",\n          \"reason\": \"未考虑提升国际竞争力的具体条件或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"规范涉企行政执法，减少乱收费、乱罚款、乱检查等行为\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"上海和深圳龙华区的柔性执法机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立和完善监督与问责机制\",\n          \"reason\": \"直接回应了如何规范涉企行政执法的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"当前涉企行政执法中存在乱收费、乱罚款、乱检查、违规异地执法、执法标准不一及执法不作为等问题\",\n          \"reason\": \"详细列举了具体的执法问题，主张具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"需要从制度层面入手，建立和完善涉企行政执法的监督与问责机制\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"乱收费、乱罚款、乱检查、违规异地执法、执法标准不一及执法不作为\",\n          \"reason\": \"与材料中的描述一致，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建立和完善监督与问责机制\",\n          \"reason\": \"指出了制度层面的解决方案，但未详细讨论实施中的具体限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"确保执法行为的合法性和规范性，同时也要强化法治保障，提高违法成本\",\n          \"reason\": \"表达清楚，结构紧凑。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"乱收费、乱罚款、乱检查、违规异地执法、执法标准不一及执法不作为\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E01, PP-OP-005-E02, PP-OP-005-E03, PP-OP-005-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善涉企行政执法的长效机制\",\n          \"reason\": \"回应了如何规范涉企行政执法的问题，但宏观经济和贸易投资的角度略显偏离核心。\"\n        },\n        \"specificity\": {\n          \"quote\": \"规范涉企行政执法可以显著改善企业的经营环境，降低企业运营的不确定性和成本\",\n          \"reason\": \"提出了具体的益处，但长效机制的具体内容未详细说明。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"完善价格法和出台涉企收费违法违规行为处理办法，能够通过制度刚性震慑违规收费行为\",\n          \"reason\": \"提供了合理的支持链，但宏观经济影响的论证略显简单。\"\n        },\n        \"grounding\": {\n          \"quote\": \"完善价格法和出台涉企收费违法违规行为处理办法\",\n          \"reason\": \"与材料中的描述一致，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"完善涉企行政执法的长效机制\",\n          \"reason\": \"未详细讨论长效机制实施中的具体条件或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"规范涉企行政执法可以显著改善企业的经营环境，降低企业运营的不确定性和成本\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"完善价格法和出台涉企收费违法违规行为处理办法\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强涉企行政执法透明度和规范性\",\n          \"reason\": \"直接回应了如何规范涉企行政执法的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过完善相关法律法规，如推动《价格法》的修订，并出台具体的处理办法\",\n          \"reason\": \"提出了具体的法律修订和处理办法，但透明度和规范性的具体措施未详细说明。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以提高执法的透明度和规范性，减少随意性和趋利性执法\",\n          \"reason\": \"提供了合理的支持链，但透明度和规范性提升的具体机制略显简单。\"\n        },\n        \"grounding\": {\n          \"quote\": \"推动《价格法》的修订，并出台具体的处理办法\",\n          \"reason\": \"与材料中的描述一致，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强涉企行政执法透明度和规范性\",\n          \"reason\": \"未详细讨论透明度和规范性提升中的具体条件或限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"通过完善相关法律法规，如推动《价格法》的修订，并出台具体的处理办法\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"推动《价格法》的修订，并出台具体的处理办法\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-005-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3004,
+    "completion_tokens": 1695,
+    "request_seconds": 62.389643993228674,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

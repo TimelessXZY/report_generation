@@ -1,0 +1,5 @@
+num_generations: 1
+num_agents: 5
+num_rounds: 5
+save_debate_result: true
+

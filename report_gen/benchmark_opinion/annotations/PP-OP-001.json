@@ -1,0 +1,97 @@
+{
+  "id": "PP-OP-001",
+  "question": "如何评价稳步提高最低工资标准对劳动者和经济发展的影响？",
+  "background": "有关部门宣布将稳步提高最低工资标准，多渠道增加城乡居民收入。",
+  "background_source_sids": [
+    0
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-001-C1",
+      "perspective": "基本民生",
+      "claim": "提高最低工资能直接改善低收入家庭生活，增强其安全感和尊严。",
+      "evidence_spans": [
+        {
+          "sid": 7,
+          "text": "每月增加的看似不多的收入，对很多家庭而言“边际效应”是非常大的，它可能是孩子的学费、家里的菜钱，更是面对生活的底气与安全感。",
+          "start": 351,
+          "end": 413
+        },
+        {
+          "sid": 8,
+          "text": "稳步提高最低工资标准，就是稳稳兜住基本民生的安全之底，让低收入群体的生活更有保障、更有尊严。",
+          "start": 413,
+          "end": 459
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-001-C2",
+      "perspective": "消费需求",
+      "claim": "低收入者增收更容易转为日常消费，因此提高最低工资也能拉动内需。",
+      "evidence_spans": [
+        {
+          "sid": 9,
+          "text": "最低工资标准提升有助于提振消费，激发经济活力。",
+          "start": 459,
+          "end": 482
+        },
+        {
+          "sid": 11,
+          "text": "低收入群体的边际消费倾向最高，他们的增收部分，较容易转化为衣食住行的刚性支出、日常消费，直接拉动内需、活跃市场，为畅通国内大循环、推动经济高质量发展提供重要的推动力。",
+          "start": 525,
+          "end": 608
+        },
+        {
+          "sid": 12,
+          "text": "从这个意义上说，提高最低工资，既是民生举措，也是促进消费的关键抓手。",
+          "start": 608,
+          "end": 642
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-001-C3",
+      "perspective": "收入分配",
+      "claim": "上调最低工资是矫正分配差距、让一线劳动者共享发展成果的制度安排。",
+      "evidence_spans": [
+        {
+          "sid": 15,
+          "text": "适度提高最低工资标准，本质上是优化收入分配结构、促进发展成果由人民共享的制度安排。",
+          "start": 689,
+          "end": 730
+        },
+        {
+          "sid": 16,
+          "text": "当前，我国收入分配领域仍存在行业差距、区域差距，特别是劳动密集型行业的一线劳动者，付出最多辛劳，却往往收入偏低。",
+          "start": 730,
+          "end": 786
+        },
+        {
+          "sid": 17,
+          "text": "上调最低工资，就是以制度之力矫正社会分配，让辛勤付出得到应有回报，让劳动者权益得到坚实保障。",
+          "start": 786,
+          "end": 832
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-001-C4",
+      "perspective": "企业发展",
+      "claim": "工资底线提高也可促使企业摆脱低成本内卷、改进管理。",
+      "evidence_spans": [
+        {
+          "sid": 21,
+          "text": "对企业而言，工资底线抬高不是负担，而是摆脱“内卷式”竞争、提升管理效能的契机；对城市而言，薪资提升是吸引人才、提升竞争力的必然；对国家而言，民生稳固是应对风险挑战、实现高质量发展的底气所在。",
+          "start": 917,
+          "end": 1012
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

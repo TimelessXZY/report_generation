@@ -1,0 +1,78 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "各section核心事实、关系、问题与行动方向全部保留，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实均受草稿支持，仅增加合理连接与判断，无幻觉。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以具体数据起笔，前两段即点明增长趋势与议题焦点"
+        ],
+        "reason": "事件型开篇，前20%清楚建立问题，自然有吸引力。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "引入数据→揭示现象→分析原因→案例举证→建议/收束层层推进"
+        ],
+        "reason": "事实判断交替，个案自然上升至公共议题，结构完整。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "分析政策如何影响行程，案例如何体现文化吸引力，并推导服务短板与产品开发方向"
+        ],
+        "reason": "解释原因、机制、影响及对策，证据有效支持推导。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、有立场且克制，句式有节奏，无公文或口号腔"
+        ],
+        "reason": "新闻评论语体鲜明，符合澎湃社论风格。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、力度、立场和节奏协调一致。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "结尾从‘进得来’‘值得来’推进至‘走得顺’等条件，收束于公共价值"
+        ],
+        "reason": "在论证上推进半步，以明确方向克制收束。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确，句法自然，衔接顺畅，节奏良好。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，论证清晰深入，语体纯正，结构完整，是一篇优秀的澎湃风格社论。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_069"
+}

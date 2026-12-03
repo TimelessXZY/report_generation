@@ -1,0 +1,143 @@
+{
+  "id": "PP-OP-061",
+  "method": "Ours_v3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "0d026e27900dc9a44fd0",
+  "permutation": [
+    1,
+    0,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "准入标准需建立科学评估体系",
+          "reason": "直接回应了《通知》中关于制定准入标准的要求，紧密围绕减轻教师负担的核心问题。"
+        },
+        "specificity": {
+          "quote": "准入标准需建立科学评估体系",
+          "reason": "明确提出了建立科学评估体系的具体主张，有助于筛选出真正有助于教育教学的社会事务。"
+        },
+        "reasoning": {
+          "quote": "为确保准入标准的科学合理性，需要建立科学的评估体系，确保标准的有效筛选功能。",
+          "reason": "提供了合理的支持链，解释了为什么需要科学评估体系来确保准入标准的有效性。"
+        },
+        "grounding": {
+          "quote": "《通知》提出系统摸排社会事务进校园情况，制定准入标准。",
+          "reason": "依据明确，引用了《通知》中的相关内容作为支持。"
+        },
+        "boundaries": {
+          "quote": "这有助于筛选出真正有助于教育教学的社会事务，减轻教师负担。",
+          "reason": "指出了科学评估体系的潜在好处，但未深入讨论可能的限制或实施中的挑战。"
+        },
+        "clarity": {
+          "quote": "准入标准需建立科学评估体系",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "整合社会事务需评估方案科学性与可行性",
+          "reason": "直接回应了《通知》中关于审核和整合社会事务进校园方案的要求，紧密围绕减轻教师负担的核心问题。"
+        },
+        "specificity": {
+          "quote": "整合社会事务需评估方案科学性与可行性",
+          "reason": "明确提出了评估方案科学性和可行性的具体主张，有助于提升进校园活动的质量。"
+        },
+        "reasoning": {
+          "quote": "为确保整合方案的科学性和可行性，需要对方案进行实际审核和评估，解决不同事务之间的协调问题。",
+          "reason": "提供了合理的支持链，解释了为什么需要评估方案的科学性和可行性来解决协调问题。"
+        },
+        "grounding": {
+          "quote": "《通知》要求对社会事务进校园的具体方案进行审核，并可根据工作实际进行整合。",
+          "reason": "依据明确，引用了《通知》中的相关内容作为支持。"
+        },
+        "boundaries": {
+          "quote": "这有助于提升进校园活动的质量，减少形式主义。",
+          "reason": "指出了评估方案的潜在好处，但未深入讨论可能的限制或实施中的挑战。"
+        },
+        "clarity": {
+          "quote": "整合社会事务需评估方案科学性与可行性",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "审批报备制度需明确流程与监督机制",
+          "reason": "直接回应了《通知》中关于建立审批报备制度的要求，紧密围绕减轻教师负担的核心问题。"
+        },
+        "specificity": {
+          "quote": "审批报备制度需明确流程与监督机制",
+          "reason": "明确提出了明确审批流程和监督机制的具体主张，有助于减少随意进入校园的社会事务。"
+        },
+        "reasoning": {
+          "quote": "为确保这一制度的严格执行和透明度，需要明确审批流程和审批机构的设置，加强监督和问责机制。",
+          "reason": "提供了合理的支持链，解释了为什么需要明确审批流程和监督机制来确保制度的严格执行。"
+        },
+        "grounding": {
+          "quote": "《通知》明确要求建立社会事务进校园审批报备制度，严控省、市、县三级社会事务进校园总量，并建立白名单向社会公布。",
+          "reason": "依据明确，引用了《通知》中的相关内容作为支持。"
+        },
+        "boundaries": {
+          "quote": "这有助于减少随意进入校园的社会事务，减轻教师的非教学负担。",
+          "reason": "指出了审批报备制度的潜在好处，但未深入讨论可能的限制或实施中的挑战。"
+        },
+        "clarity": {
+          "quote": "审批报备制度需明确流程与监督机制",
+          "reason": "表达清晰，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"准入标准需建立科学评估体系\",\n          \"reason\": \"直接回应了《通知》中关于制定准入标准的要求，紧密围绕减轻教师负担的核心问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"准入标准需建立科学评估体系\",\n          \"reason\": \"明确提出了建立科学评估体系的具体主张，有助于筛选出真正有助于教育教学的社会事务。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为确保准入标准的科学合理性，需要建立科学的评估体系，确保标准的有效筛选功能。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要科学评估体系来确保准入标准的有效性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《通知》提出系统摸排社会事务进校园情况，制定准入标准。\",\n          \"reason\": \"依据明确，引用了《通知》中的相关内容作为支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于筛选出真正有助于教育教学的社会事务，减轻教师负担。\",\n          \"reason\": \"指出了科学评估体系的潜在好处，但未深入讨论可能的限制或实施中的挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"准入标准需建立科学评估体系\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"整合社会事务需评估方案科学性与可行性\",\n          \"reason\": \"直接回应了《通知》中关于审核和整合社会事务进校园方案的要求，紧密围绕减轻教师负担的核心问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"整合社会事务需评估方案科学性与可行性\",\n          \"reason\": \"明确提出了评估方案科学性和可行性的具体主张，有助于提升进校园活动的质量。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为确保整合方案的科学性和可行性，需要对方案进行实际审核和评估，解决不同事务之间的协调问题。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要评估方案的科学性和可行性来解决协调问题。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《通知》要求对社会事务进校园的具体方案进行审核，并可根据工作实际进行整合。\",\n          \"reason\": \"依据明确，引用了《通知》中的相关内容作为支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于提升进校园活动的质量，减少形式主义。\",\n          \"reason\": \"指出了评估方案的潜在好处，但未深入讨论可能的限制或实施中的挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"整合社会事务需评估方案科学性与可行性\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"审批报备制度需明确流程与监督机制\",\n          \"reason\": \"直接回应了《通知》中关于建立审批报备制度的要求，紧密围绕减轻教师负担的核心问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"审批报备制度需明确流程与监督机制\",\n          \"reason\": \"明确提出了明确审批流程和监督机制的具体主张，有助于减少随意进入校园的社会事务。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为确保这一制度的严格执行和透明度，需要明确审批流程和审批机构的设置，加强监督和问责机制。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要明确审批流程和监督机制来确保制度的严格执行。\"\n        },\n        \"grounding\": {\n          \"quote\": \"《通知》明确要求建立社会事务进校园审批报备制度，严控省、市、县三级社会事务进校园总量，并建立白名单向社会公布。\",\n          \"reason\": \"依据明确，引用了《通知》中的相关内容作为支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这有助于减少随意进入校园的社会事务，减轻教师的非教学负担。\",\n          \"reason\": \"指出了审批报备制度的潜在好处，但未深入讨论可能的限制或实施中的挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"审批报备制度需明确流程与监督机制\",\n          \"reason\": \"表达清晰，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2400,
+    "completion_tokens": 1210,
+    "request_seconds": 39.26632156409323,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

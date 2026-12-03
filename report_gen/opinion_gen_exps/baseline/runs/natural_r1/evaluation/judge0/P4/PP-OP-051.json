@@ -1,0 +1,229 @@
+{
+  "id": "PP-OP-051",
+  "method": "P4",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "c05011c00a83813c360d",
+  "permutation": [
+    2,
+    0,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "引导家长理性选择校外培训",
+          "reason": "直接回应问题中的具体对象，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "家长应多关注孩子的兴趣和特长，选择适合孩子的活动，减少孩子的学习压力",
+          "reason": "明确说明对象涉及何种判断，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "教育部通过多种方式引导家长理性看待校外培训，不盲目跟风报班",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "教育部通过多种方式引导家长理性看待校外培训，不盲目跟风报班",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定。"
+        },
+        "boundaries": {
+          "quote": "家长应多关注孩子的兴趣和特长，选择适合孩子的活动",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体。"
+        },
+        "clarity": {
+          "quote": "家长应多关注孩子的兴趣和特长，选择适合孩子的活动",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "教育部通过多种方式引导家长理性看待校外培训",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强监管，严查变相违规培训",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "教育部明确要求各地教育部门会同相关部门制定工作方案，严查无证无照经营等违规培训行为",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这些措施有助于净化培训市场，减少孩子的学习负担，提高学习兴趣，保护孩子的合法权益",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "教育部明确要求各地教育部门会同相关部门制定工作方案，严查无证无照经营等违规培训行为",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "家长应关注官方发布的培训机构名单，避免选择违规机构",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体。"
+        },
+        "clarity": {
+          "quote": "教育部明确要求各地教育部门会同相关部门制定工作方案，严查无证无照经营等违规培训行为",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "教育部明确要求各地教育部门会同相关部门制定工作方案，严查无证无照经营等违规培训行为",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E01"
+        },
+        {
+          "claim": "采取多种方式对重点场所进行排查，严厉打击变相违规培训",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "开展安全排查，保障学生安全",
+          "reason": "直接回应问题中的具体对象，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "教育部要求各地教育部门联合消防、救援等部门，督促培训机构在寒假前进行安全自查自纠",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这些措施有助于及时发现并整改安全隐患，坚决防范“退费难”“卷钱跑路”等问题",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "教育部要求各地教育部门联合消防、救援等部门，督促培训机构在寒假前进行安全自查自纠",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "家长应关注培训机构的安全记录，确保孩子在培训期间的安全",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体。"
+        },
+        "clarity": {
+          "quote": "教育部要求各地教育部门联合消防、救援等部门，督促培训机构在寒假前进行安全自查自纠",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "教育部要求各地教育部门联合消防、救援等部门，督促培训机构在寒假前进行安全自查自纠",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E03"
+        },
+        {
+          "claim": "常态化开展“爆雷”“冒烟”监测，发现风险苗头第一时间通报公安机关",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "丰富假期活动，提升综合素质",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "教育部鼓励利用春节等传统佳节，组织丰富多彩的体育锻炼、社会实践、文化传承活动",
+          "reason": "给出准确、有辨识度的实质判断，关键对象和机制/条件交代到位。"
+        },
+        "reasoning": {
+          "quote": "这些活动有助于让孩子亲近自然、体悟亲情、传承文化",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "教育部鼓励利用春节等传统佳节，组织丰富多彩的体育锻炼、社会实践、文化传承活动",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "家长可以陪同孩子参观科技馆、博物馆，参与社区组织的冬令营",
+          "reason": "说清条件/代价如何影响判断或措施范围，能兼顾重要利益关系。"
+        },
+        "clarity": {
+          "quote": "教育部鼓励利用春节等传统佳节，组织丰富多彩的体育锻炼、社会实践、文化传承活动",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "教育部鼓励利用春节等传统佳节，组织丰富多彩的体育锻炼、社会实践、文化传承活动",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E05"
+        },
+        {
+          "claim": "学校和社区应积极探索开展托管服务，为部分家长解决照看难题",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"引导家长理性选择校外培训\",\n          \"reason\": \"直接回应问题中的具体对象，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"家长应多关注孩子的兴趣和特长，选择适合孩子的活动，减少孩子的学习压力\",\n          \"reason\": \"明确说明对象涉及何种判断，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"教育部通过多种方式引导家长理性看待校外培训，不盲目跟风报班\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"教育部通过多种方式引导家长理性看待校外培训，不盲目跟风报班\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"家长应多关注孩子的兴趣和特长，选择适合孩子的活动\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体。\"\n        },\n        \"clarity\": {\n          \"quote\": \"家长应多关注孩子的兴趣和特长，选择适合孩子的活动\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"教育部通过多种方式引导家长理性看待校外培训\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强监管，严查变相违规培训\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"教育部明确要求各地教育部门会同相关部门制定工作方案，严查无证无照经营等违规培训行为\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有助于净化培训市场，减少孩子的学习负担，提高学习兴趣，保护孩子的合法权益\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"教育部明确要求各地教育部门会同相关部门制定工作方案，严查无证无照经营等违规培训行为\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"家长应关注官方发布的培训机构名单，避免选择违规机构\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体。\"\n        },\n        \"clarity\": {\n          \"quote\": \"教育部明确要求各地教育部门会同相关部门制定工作方案，严查无证无照经营等违规培训行为\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"教育部明确要求各地教育部门会同相关部门制定工作方案，严查无证无照经营等违规培训行为\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E01\"\n        },\n        {\n          \"claim\": \"采取多种方式对重点场所进行排查，严厉打击变相违规培训\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"开展安全排查，保障学生安全\",\n          \"reason\": \"直接回应问题中的具体对象，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"教育部要求各地教育部门联合消防、救援等部门，督促培训机构在寒假前进行安全自查自纠\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有助于及时发现并整改安全隐患，坚决防范“退费难”“卷钱跑路”等问题\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"教育部要求各地教育部门联合消防、救援等部门，督促培训机构在寒假前进行安全自查自纠\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"家长应关注培训机构的安全记录，确保孩子在培训期间的安全\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体。\"\n        },\n        \"clarity\": {\n          \"quote\": \"教育部要求各地教育部门联合消防、救援等部门，督促培训机构在寒假前进行安全自查自纠\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"教育部要求各地教育部门联合消防、救援等部门，督促培训机构在寒假前进行安全自查自纠\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E03\"\n        },\n        {\n          \"claim\": \"常态化开展“爆雷”“冒烟”监测，发现风险苗头第一时间通报公安机关\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"丰富假期活动，提升综合素质\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"教育部鼓励利用春节等传统佳节，组织丰富多彩的体育锻炼、社会实践、文化传承活动\",\n          \"reason\": \"给出准确、有辨识度的实质判断，关键对象和机制/条件交代到位。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些活动有助于让孩子亲近自然、体悟亲情、传承文化\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"教育部鼓励利用春节等传统佳节，组织丰富多彩的体育锻炼、社会实践、文化传承活动\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"家长可以陪同孩子参观科技馆、博物馆，参与社区组织的冬令营\",\n          \"reason\": \"说清条件/代价如何影响判断或措施范围，能兼顾重要利益关系。\"\n        },\n        \"clarity\": {\n          \"quote\": \"教育部鼓励利用春节等传统佳节，组织丰富多彩的体育锻炼、社会实践、文化传承活动\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"教育部鼓励利用春节等传统佳节，组织丰富多彩的体育锻炼、社会实践、文化传承活动\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E05\"\n        },\n        {\n          \"claim\": \"学校和社区应积极探索开展托管服务，为部分家长解决照看难题\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3043,
+    "completion_tokens": 2008,
+    "request_seconds": 71.32764740288258,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

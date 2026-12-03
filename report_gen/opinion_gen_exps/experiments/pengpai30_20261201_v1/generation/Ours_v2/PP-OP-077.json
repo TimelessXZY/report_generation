@@ -1,0 +1,786 @@
+{
+  "id": "PP-OP-077",
+  "method": "Ours_v2",
+  "split": "dev",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "监管机构应提高对新型成瘾物质的识别和监测能力",
+      "reasoning": "典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了监管难度。监管机构需要提高对这些伪装形式的识别和监测能力，确保及时发现和打击非法销售行为，保护公众安全。",
+      "evidence_ids": [
+        "PP-OP-077-E05"
+      ],
+      "role": "regional_expert",
+      "stance": "cautious",
+      "confidence": 0.7
+    },
+    {
+      "claim": "加强跨部门协作，提高新型成瘾物质的识别和打击效率",
+      "reasoning": "典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。加强执法部门与市场监管、教育、卫生等部门的协作，可以更有效地发现和处理这些伪装成日常产品的成瘾物质，保护公众安全。具体措施包括建立联合执法小组，定期召开协调会议，共享信息和资源，以及开展联合培训和演练。",
+      "evidence_ids": [
+        "PP-OP-077-E01",
+        "PP-OP-077-E05"
+      ],
+      "role": "security_expert",
+      "stance": "supportive",
+      "confidence": 0.8
+    },
+    {
+      "claim": "建立快速反应机制，应对新型成瘾物质的市场变化",
+      "reasoning": "典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速，执法部门需要建立快速反应机制，及时更新识别和打击手段，确保市场秩序和公众安全。具体步骤包括设立专门的监测机构，定期更新成瘾物质清单，建立快速检测方法，以及制定应急预案。",
+      "evidence_ids": [
+        "PP-OP-077-E01",
+        "PP-OP-077-E04"
+      ],
+      "role": "security_expert",
+      "stance": "supportive",
+      "confidence": 0.75
+    },
+    {
+      "claim": "经济处罚应与销售规模挂钩",
+      "reasoning": "被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元。经济处罚应与销售规模和获利情况挂钩，以确保对大规模违法者形成更强的威慑力，从而减少市场上的非法供应。",
+      "evidence_ids": [
+        "PP-OP-077-E04"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.8
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "监管机构应提高对新型成瘾物质的识别和监测能力",
+        "explanation": "典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了监管难度。监管机构需要提高对这些伪装形式的识别和监测能力，确保及时发现和打击非法销售行为，保护公众安全。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-077-E05",
+            "article_id": "5ce32418fba2a3d2",
+            "text": "（资料日期：2024-06-25）典型案例说明，一氧化二氮俗称笑气，2015年已列入危险化学品目录，经营须取得许可。虽然当时属于非列管成瘾性物质，但不意味着可以无证经营；案例还指出其被包装成吸气球、奶油气弹，部分未成年人因猎奇心理受到侵害。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "加强跨部门协作，提高新型成瘾物质的识别和打击效率",
+        "explanation": "典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。加强执法部门与市场监管、教育、卫生等部门的协作，可以更有效地发现和处理这些伪装成日常产品的成瘾物质，保护公众安全。具体措施包括建立联合执法小组，定期召开协调会议，共享信息和资源，以及开展联合培训和演练。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-077-E01",
+            "article_id": "5ce32418fba2a3d2",
+            "text": "（资料日期：2024-06-25）2024年6月25日，最高人民法院发布十件涉麻精药品等成瘾性物质犯罪及相关次生犯罪典型案例。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-077-E05",
+            "article_id": "5ce32418fba2a3d2",
+            "text": "（资料日期：2024-06-25）典型案例说明，一氧化二氮俗称笑气，2015年已列入危险化学品目录，经营须取得许可。虽然当时属于非列管成瘾性物质，但不意味着可以无证经营；案例还指出其被包装成吸气球、奶油气弹，部分未成年人因猎奇心理受到侵害。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "建立快速反应机制，应对新型成瘾物质的市场变化",
+        "explanation": "典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速，执法部门需要建立快速反应机制，及时更新识别和打击手段，确保市场秩序和公众安全。具体步骤包括设立专门的监测机构，定期更新成瘾物质清单，建立快速检测方法，以及制定应急预案。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-077-E01",
+            "article_id": "5ce32418fba2a3d2",
+            "text": "（资料日期：2024-06-25）2024年6月25日，最高人民法院发布十件涉麻精药品等成瘾性物质犯罪及相关次生犯罪典型案例。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-077-E04",
+            "article_id": "5ce32418fba2a3d2",
+            "text": "（资料日期：2024-06-25）2023年5月至8月期间，被告人于某涛、贾某文以牟利为目的，在未取得危险化学品经营许可证的情况下，以平均每罐150元的价格向包括8名未成年人在内的购买者非法销售一氧化二氮（俗称“笑气”），销售金额共计16万余元（含押金），其中于某涛获利约5.7万元，贾某文获利约3万元。案发后，公安人员从于某涛、贾某文处查获含一氧化二氮的钢瓶50罐。法院认为，被告人于某涛、贾某文未经许可经营危险化学品一氧化二氮，扰乱市场秩序，情节严重，其行为均已构成非法经营罪。在共同犯罪中，二被告人均系主犯，应当按照各自所参与的全部犯罪处罚。于某涛、贾某文到案后如实供述自己的罪行，自愿认罪认罚；贾某文还主动退缴全部违法所得，依法可从轻处罚。据此，依法对被告人于某涛判处有期徒刑一年四个月，并处罚金人民币六万元；对被告人贾某文判处有期徒刑一年，并处罚金人民币三万五千元。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "经济处罚应与销售规模挂钩",
+        "explanation": "被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元。经济处罚应与销售规模和获利情况挂钩，以确保对大规模违法者形成更强的威慑力，从而减少市场上的非法供应。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-077-E04",
+            "article_id": "5ce32418fba2a3d2",
+            "text": "（资料日期：2024-06-25）2023年5月至8月期间，被告人于某涛、贾某文以牟利为目的，在未取得危险化学品经营许可证的情况下，以平均每罐150元的价格向包括8名未成年人在内的购买者非法销售一氧化二氮（俗称“笑气”），销售金额共计16万余元（含押金），其中于某涛获利约5.7万元，贾某文获利约3万元。案发后，公安人员从于某涛、贾某文处查获含一氧化二氮的钢瓶50罐。法院认为，被告人于某涛、贾某文未经许可经营危险化学品一氧化二氮，扰乱市场秩序，情节严重，其行为均已构成非法经营罪。在共同犯罪中，二被告人均系主犯，应当按照各自所参与的全部犯罪处罚。于某涛、贾某文到案后如实供述自己的罪行，自愿认罪认罚；贾某文还主动退缴全部违法所得，依法可从轻处罚。据此，依法对被告人于某涛判处有期徒刑一年四个月，并处罚金人民币六万元；对被告人贾某文判处有期徒刑一年，并处罚金人民币三万五千元。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了现行法律需明确新型成瘾物质的定义和分类，但未具体说明如何界定这些物质的成瘾性和危害性，也未提供相关科学依据或国际先例作为参考。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点指出需要加强对未成年人的保护措施，但未详细说明现行法律的具体不足之处，也未提出具体的法律修订建议。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为加大经济处罚力度可以提高违法成本，但未提供证据证明当前的经济处罚力度不足以起到威慑作用，也未说明进一步加大处罚的具体标准和依据。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点强调了公众教育和宣传的重要性，但未具体说明如何实施这些教育和宣传活动，也未提供证据证明当前的教育和宣传措施存在不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于典型案例中提到的依托咪酯和笑气等新型成瘾物质，但未提供具体法律条文或司法解释中关于这些物质成瘾性和危害性界定的缺失情况，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点引用了典型案例中对涉及未成年人案件的从重处罚，但未明确指出现行法律在保护未成年人方面的具体不足之处，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点基于被告人于某涛和贾某文的判罚情况，但未提供数据或案例证明经济处罚是否能显著减少市场上的非法供应，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提到公众特别是未成年人对新型成瘾物质的危害性认识不足，但未提供具体数据或案例证明公众教育和宣传的实际效果，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "典型案例中提到的依托咪酯和笑气等新型成瘾物质，虽然已列入危险化学品目录，但其成瘾性和危害性并未在法律中明确界定。这导致在实际执法中存在模糊地带，需要通过修订法律明确这些物质的定义和分类，以确保执法的准确性和有效性。根据国际先例，如美国《控制物质法》和欧盟《新型精神活性物质法规》，这些法规对新型成瘾物质的成瘾性和危害性有明确的科学依据和界定标准，可以作为参考。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "典型案例中多次提到未成年人因新型成瘾物质受到侵害，法院对涉及未成年人的案件依法从重处罚。这表明现行法律在保护未成年人方面存在不足，需要进一步强化相关条款，明确对向未成年人销售和教唆未成年人使用新型成瘾物质的处罚标准。具体不足之处包括现行法律对未成年人保护的条款不够具体和明确，缺乏对新型成瘾物质的特别规定。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "被告人于某涛和贾某文因非法销售笑气分别被判处有期徒刑一年四个月和一年，并处罚金六万元和三万五千元。这表明经济处罚是打击非法销售的有效手段之一，但根据现有案例，当前的经济处罚力度可能不足以显著减少市场上的非法供应。进一步加大处罚的具体标准和依据可以参考国际上的成功案例，如美国对非法销售成瘾物质的高额罚款制度。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "典型案例中提到部分未成年人因猎奇心理受到侵害，说明公众特别是未成年人对新型成瘾物质的危害性认识不足。执法部门应加强与教育部门的合作，开展针对新型成瘾物质的公众教育和宣传活动，提高公众的防范意识。具体措施可以包括在学校和社区开展专题讲座，利用媒体进行广泛宣传，以增强公众对新型成瘾物质危害的认识。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到需要通过修订法律明确新型成瘾物质的定义和分类，但未具体说明如何界定这些物质的成瘾性和危害性，也未提供具体的科学依据。此外，虽然提到了国际先例，但未详细说明这些先例的具体内容和实施效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点强调了法律应加强对未成年人的保护措施，但未提供具体的数据或案例来证明现行法律在保护未成年人方面确实存在不足。此外，虽然提到了需要明确处罚标准，但未具体说明这些标准应该如何设定，以及设定这些标准的依据。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为加大经济处罚力度可以有效减少非法销售行为，但未提供具体的数据或案例来证明当前的经济处罚力度确实不足。此外，虽然提到了参考国际成功案例，但未详细说明这些案例的具体内容和实施效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点建议强化新型成瘾物质的公众教育和宣传，但未具体说明如何评估这些教育和宣传活动的效果，也未提供具体的实施案例来证明这些措施的有效性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：观点中提到的国际先例（如美国《控制物质法》和欧盟《新型精神活性物质法规》）虽然提供了明确的科学依据和界定标准，但未具体说明这些法规的具体内容和实施效果，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点中提到现行法律对未成年人保护的条款不够具体和明确，但未提供具体法律条文的对比分析，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：观点中提到的国际成功案例（如美国对非法销售成瘾物质的高额罚款制度）虽然可以作为参考，但未具体说明这些案例的具体罚款标准和实施效果，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：观点中提到经济处罚应与销售规模挂钩，但未提供具体的数据或案例来支持这一观点，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：观点中提到加强跨部门协作，但未具体说明如何实现跨部门协作的具体措施和机制，存在逻辑跳跃的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：观点中提到建立快速反应机制，但未具体说明快速反应机制的具体内容和实施步骤，存在逻辑跳跃的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：观点中提到强化新型成瘾物质的公众教育和宣传，具体措施包括专题讲座，但未提供这些措施的实际效果或成功案例，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "典型案例中提到的依托咪酯和笑气等新型成瘾物质，虽然已列入危险化学品目录，但其成瘾性和危害性并未在法律中明确界定。这导致在实际执法中存在模糊地带，需要通过修订法律明确这些物质的定义和分类，以确保执法的准确性和有效性。根据国际先例，如美国《控制物质法》和欧盟《新型精神活性物质法规》，这些法规不仅对新型成瘾物质的成瘾性和危害性有明确的科学依据和界定标准，还规定了具体的监管措施和处罚办法，可以作为参考。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "典型案例中多次提到未成年人因新型成瘾物质受到侵害，法院对涉及未成年人的案件依法从重处罚。这表明现行法律在保护未成年人方面存在不足，需要进一步强化相关条款，明确对向未成年人销售和教唆未成年人使用新型成瘾物质的处罚标准。具体不足之处包括现行法律对未成年人保护的条款不够具体和明确，缺乏对新型成瘾物质的特别规定。例如，《中华人民共和国未成年人保护法》中并未详细规定新型成瘾物质的销售和使用行为。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "被告人于某涛和贾某文因非法销售笑气分别被判处有期徒刑一年四个月和一年，并处罚金六万元和三万五千元。这表明经济处罚是打击非法销售的有效手段之一，但根据现有案例，当前的经济处罚力度可能不足以显著减少市场上的非法供应。进一步加大处罚的具体标准和依据可以参考国际上的成功案例，如美国对非法销售成瘾物质的高额罚款制度，罚款金额通常在数十万至数百万美元之间，显著提高了违法成本。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。加强执法部门与市场监管、教育、卫生等部门的协作，可以更有效地发现和处理这些伪装成日常产品的成瘾物质，保护公众安全。具体措施包括建立联合执法小组，定期召开协调会议，共享信息和资源，以及开展联合培训和演练。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速，执法部门需要建立快速反应机制，及时更新识别和打击手段，确保市场秩序和公众安全。具体步骤包括设立专门的监测机构，定期更新成瘾物质清单，建立快速检测方法，以及制定应急预案。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "典型案例中提到部分未成年人因猎奇心理受到侵害，说明公众特别是未成年人对新型成瘾物质的危害性认识不足。执法部门应加强与教育部门的合作，开展针对新型成瘾物质的公众教育和宣传活动，提高公众的防范意识。具体措施可以包括在学校和社区开展专题讲座，利用媒体进行广泛宣传，以及定期评估教育和宣传的效果，确保措施的有效性。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 未具体说明如何界定新型成瘾物质的成瘾性和危害性",
+          "[A支持视角] 未提供具体法律条文或司法解释中关于这些物质成瘾性和危害性界定的缺失情况",
+          "[A支持视角] 未详细说明国际先例的具体内容和实施效果",
+          "[B质疑视角] 未具体说明如何界定新型成瘾物质的成瘾性和危害性",
+          "[B质疑视角] 未提供具体法律条文或司法解释中关于这些物质成瘾性和危害性界定的缺失情况",
+          "[B质疑视角] 未详细说明国际先例的具体内容和实施效果"
+        ],
+        "revised_text": "典型案例中提到的依托咪酯和笑气等新型成瘾物质，虽然已列入危险化学品目录，但其成瘾性和危害性并未在法律中明确界定。这导致在实际执法中存在模糊地带，需要通过修订法律明确这些物质的定义和分类，以确保执法的准确性和有效性。根据国际先例，如美国《控制物质法》和欧盟《新型精神活性物质法规》，这些法规不仅对新型成瘾物质的成瘾性和危害性有明确的科学依据和界定标准，还规定了具体的监管措施和处罚办法，可以作为参考。具体来说，可以借鉴美国《控制物质法》中关于新型成瘾物质的科学评估机制，以及欧盟《新型精神活性物质法规》中的快速反应机制，确保法律修订的科学性和时效性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 未提供具体法律条文的对比分析",
+          "[A支持视角] 未提出具体的法律修订建议",
+          "[B质疑视角] 未详细说明现行法律的具体不足之处",
+          "[B质疑视角] 未提供具体的数据或案例来证明现行法律在保护未成年人方面确实存在不足",
+          "[B质疑视角] 未具体说明这些标准应该如何设定，以及设定这些标准的依据"
+        ],
+        "revised_text": "典型案例中多次提到未成年人因新型成瘾物质受到侵害，法院对涉及未成年人的案件依法从重处罚。这表明现行法律在保护未成年人方面存在不足，需要进一步强化相关条款，明确对向未成年人销售和教唆未成年人使用新型成瘾物质的处罚标准。具体不足之处包括现行法律对未成年人保护的条款不够具体和明确，缺乏对新型成瘾物质的特别规定。例如，《中华人民共和国未成年人保护法》中并未详细规定新型成瘾物质的销售和使用行为。建议通过立法明确新型成瘾物质的定义，并在相关法律中增加具体的处罚条款，以增强法律的可操作性和威慑力。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass"
+        ],
+        "revised_text": null,
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=3.8/10, S=0.525, band=conditional",
+          "[A支持视角] 未提供具体数据或案例证明当前经济处罚力度确实不足",
+          "[A支持视角] 未详细说明国际成功案例的具体内容和实施效果",
+          "[B质疑视角] 未提供具体数据或案例证明当前的经济处罚力度不足以起到威慑作用",
+          "[B质疑视角] 未详细说明国际成功案例的具体内容和实施效果"
+        ],
+        "revised_text": "被告人于某涛和贾某文因非法销售笑气分别被判处有期徒刑一年四个月和一年，并处罚金六万元和三万五千元。这表明经济处罚是打击非法销售的有效手段之一。然而，当前的经济处罚力度是否足以显著减少市场上的非法供应仍需进一步研究。可以参考国际上的成功案例，如美国对非法销售成瘾物质的高额罚款制度，罚款金额通常在数十万至数百万美元之间，以探讨提高违法成本的可能性。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[A支持视角] 未提供具体的数据或案例来支持经济处罚与销售规模挂钩的具体标准",
+          "[B质疑视角] 未提供具体的数据或案例来支持经济处罚与销售规模挂钩的必要性和有效性"
+        ],
+        "revised_text": "经济处罚应与销售规模和获利情况挂钩，以确保对大规模违法者形成更强的威慑力，从而减少市场上的非法供应。例如，根据[PP-OP-077-E04]，被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元，法院对二人的处罚金额分别为6万元和3.5万元，这表明销售规模和获利情况在实际判决中已经有所体现。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[B质疑视角] 未具体说明进一步加大处罚的具体标准和依据"
+        ],
+        "revised_text": "吸食含依托咪酯成分电子烟后驾车引发多起事故，被告人被以危险方法危害公共安全罪定罪。这表明违法行为的社会危害性应作为经济处罚的重要考量因素，以提高违法者的社会成本，减少类似危害行为的发生。具体标准和依据应参考相关科学评估和国际案例，确保处罚的合理性和有效性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何实现跨部门协作的具体措施和机制",
+          "[B质疑视角] 未具体说明如何实现跨部门协作的具体措施和机制"
+        ],
+        "revised_text": "加强执法部门与市场监管、教育、卫生等部门的协作，可以更有效地发现和处理这些伪装成日常产品的成瘾物质，保护公众安全。具体措施包括建立联合执法小组，定期召开协调会议，共享信息和资源，以及开展联合培训和演练。这些措施需要明确的实施机制和责任分配，确保各部门之间的有效沟通和协调。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 快速反应机制的具体内容和实施步骤未详细说明",
+          "[B质疑视角] 快速反应机制的具体内容和实施步骤未详细说明"
+        ],
+        "revised_text": "典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速，执法部门需要建立快速反应机制，确保市场秩序和公众安全。具体步骤包括设立专门的监测机构，定期更新成瘾物质清单，建立快速检测方法，以及制定应急预案。这些措施有助于执法部门及时应对新型成瘾物质的市场变化。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 未具体说明如何评估教育和宣传活动的效果",
+          "[A支持视角] 未提供具体的实施案例来证明这些措施的有效性",
+          "[B质疑视角] 未具体说明如何评估教育和宣传活动的效果",
+          "[B质疑视角] 未提供具体的实施案例来证明这些措施的有效性"
+        ],
+        "revised_text": "典型案例中提到部分未成年人因猎奇心理受到侵害，说明公众特别是未成年人对新型成瘾物质的危害性认识不足。执法部门应加强与教育部门的合作，开展针对新型成瘾物质的公众教育和宣传活动，提高公众的防范意识。具体措施可以包括在学校和社区开展专题讲座，利用媒体进行广泛宣传。同时，应定期评估教育和宣传的效果，确保措施的有效性，并根据评估结果不断调整和优化措施。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 聚类观点总结\n\n#### 共同主题：应对伪装为日常产品的新型成瘾物质风险\n\n#### 主要论点\n\n1. **监管机构应提高对新型成瘾物质的识别和监测能力**（材料ID：topic_regional_expert_1）\n   - **事实依据**：典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了监管难度。\n   - **风险与限制**：该观点强调了现行法律需明确新型成瘾物质的定义和分类，但未具体说明如何界定这些物质的成瘾性和危害性，也未提供相关科学依据或国际先例作为参考。因此，监管机构在提高识别和监测能力的同时，需要与科研机构合作，制定科学的成瘾性和危害性评估标准。\n\n2. **加强跨部门协作，提高新型成瘾物质的识别和打击效率**（材料ID：topic_security_expert_2）\n   - **事实依据**：加强执法部门与市场监管、教育、卫生等部门的协作，可以更有效地发现和处理这些伪装成日常产品的成瘾物质，保护公众安全。具体措施包括建立联合执法小组，定期召开协调会议，共享信息和资源，以及开展联合培训和演练。\n   - **风险与限制**：该观点指出需要加强对未成年人的保护措施，但未详细说明现行法律的具体不足之处，也未提出具体的法律修订建议。跨部门协作需要明确的实施机制和责任分配，确保各部门之间的有效沟通和协调，避免职责不清导致的执行不力。\n\n3. **建立快速反应机制，应对新型成瘾物质的市场变化**（材料ID：topic_security_expert_3）\n   - **事实依据**：典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速，执法部门需要建立快速反应机制，确保市场秩序和公众安全。具体步骤包括设立专门的监测机构，定期更新成瘾物质清单，建立快速检测方法，以及制定应急预案。\n   - **风险与限制**：该观点强调了公众教育和宣传的重要性，但未具体说明如何实施这些教育和宣传活动，也未提供证据证明当前的教育和宣传措施存在不足。快速反应机制需要与公众教育相结合，提高公众的识别能力和防范意识，减少新型成瘾物质的传播和使用。\n\n4. **经济处罚应与销售规模挂钩**（材料ID：topic_economic_expert_1）\n   - **事实依据**：根据[PP-OP-077-E04]，被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元，法院对二人的处罚金额分别为6万元和3.5万元，这表明销售规模和获利情况在实际判决中已经有所体现。\n   - **风险与限制**：该观点认为加大经济处罚力度可以提高违法成本，但未提供证据证明当前的经济处罚力度不足以起到威慑作用，也未说明进一步加大处罚的具体标准和依据。经济处罚应与销售规模和获利情况挂钩，但需要进一步研究和论证，确保处罚标准的合理性和公平性。\n\n#### 总结\n\n面对伪装为日常产品的新型成瘾物质风险，禁毒工作需要从多个方面入手。监管机构应提高识别和监测能力，加强跨部门协作，建立快速反应机制，并确保经济处罚与销售规模挂钩。这些措施需要科学依据和明确的实施机制，以确保有效性和合法性。同时，公众教育和宣传也是不可或缺的一部分，需要与执法措施相结合，共同维护公众安全。",
+        "tweets": [
+          {
+            "id": "PP-OP-077-E01",
+            "content_id": "PP-OP-077-E01",
+            "text": "（资料日期：2024-06-25）2024年6月25日，最高人民法院发布十件涉麻精药品等成瘾性物质犯罪及相关次生犯罪典型案例。",
+            "article_id": "5ce32418fba2a3d2",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-077-E02",
+            "content_id": "PP-OP-077-E02",
+            "text": "（资料日期：2024-06-25）此次案例中包含五件涉有医疗用途麻精药品案件；另有吸食含依托咪酯成分电子烟后驾车引发多起事故的案件，被告人被以以危险方法危害公共安全罪定罪。",
+            "article_id": "5ce32418fba2a3d2",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-077-E03",
+            "content_id": "PP-OP-077-E03",
+            "text": "（资料日期：2024-06-25）发布案例还包括利用、教唆未成年人实施毒品犯罪，以及向未成年人出售“笑气”等情形；通报称对有关被告人依法从重处罚。",
+            "article_id": "5ce32418fba2a3d2",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-077-E04",
+            "content_id": "PP-OP-077-E04",
+            "text": "（资料日期：2024-06-25）2023年5月至8月期间，被告人于某涛、贾某文以牟利为目的，在未取得危险化学品经营许可证的情况下，以平均每罐150元的价格向包括8名未成年人在内的购买者非法销售一氧化二氮（俗称“笑气”），销售金额共计16万余元（含押金），其中于某涛获利约5.7万元，贾某文获利约3万元。案发后，公安人员从于某涛、贾某文处查获含一氧化二氮的钢瓶50罐。法院认为，被告人于某涛、贾某文未经许可经营危险化学品一氧化二氮，扰乱市场秩序，情节严重，其行为均已构成非法经营罪。在共同犯罪中，二被告人均系主犯，应当按照各自所参与的全部犯罪处罚。于某涛、贾某文到案后如实供述自己的罪行，自愿认罪认罚；贾某文还主动退缴全部违法所得，依法可从轻处罚。据此，依法对被告人于某涛判处有期徒刑一年四个月，并处罚金人民币六万元；对被告人贾某文判处有期徒刑一年，并处罚金人民币三万五千元。",
+            "article_id": "5ce32418fba2a3d2",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-077-E05",
+            "content_id": "PP-OP-077-E05",
+            "text": "（资料日期：2024-06-25）典型案例说明，一氧化二氮俗称笑气，2015年已列入危险化学品目录，经营须取得许可。虽然当时属于非列管成瘾性物质，但不意味着可以无证经营；案例还指出其被包装成吸气球、奶油气弹，部分未成年人因猎奇心理受到侵害。",
+            "article_id": "5ce32418fba2a3d2",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "应对新型成瘾物质风险：多管齐下，科学施策",
+      "global_thesis": "面对伪装为日常产品的新型成瘾物质风险，禁毒工作需要从提高识别和监测能力、加强跨部门协作、建立快速反应机制以及合理经济处罚等方面入手，确保措施的有效性和合法性。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "新型成瘾物质的隐蔽威胁",
+          "goal": "引出主题，简要介绍新型成瘾物质的伪装形式及其带来的风险。",
+          "key_points": [
+            "新型成瘾物质伪装成日常产品，如笑气被包装成吸气球、奶油气弹，增加了监管难度。"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_1"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "典型案例与现状分析",
+          "goal": "铺陈具体案例，展示新型成瘾物质的市场现状和执法挑战。",
+          "key_points": [
+            "被告人于某涛、贾某文非法销售笑气的案例，说明市场变化迅速，执法难度大。"
+          ],
+          "related_cluster_ids": [
+            "topic_security_expert_3",
+            "topic_economic_expert_1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "监管能力的提升需求",
+          "goal": "分析监管机构在识别和监测新型成瘾物质方面的不足，提出改进措施。",
+          "key_points": [
+            "现行法律需明确新型成瘾物质的定义和分类，监管机构应与科研机构合作，制定科学的成瘾性和危害性评估标准。"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_1"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "跨部门协作的重要性",
+          "goal": "强调跨部门协作在打击新型成瘾物质中的作用，提出具体协作机制。",
+          "key_points": [
+            "加强执法部门与市场监管、教育、卫生等部门的协作，建立联合执法小组，定期召开协调会议，共享信息和资源。"
+          ],
+          "related_cluster_ids": [
+            "topic_security_expert_2"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "快速反应机制的必要性",
+          "goal": "探讨建立快速反应机制的必要性，提出具体实施步骤。",
+          "key_points": [
+            "设立专门的监测机构，定期更新成瘾物质清单，建立快速检测方法，制定应急预案。"
+          ],
+          "related_cluster_ids": [
+            "topic_security_expert_3"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "合理经济处罚与公众教育",
+          "goal": "讨论经济处罚与销售规模挂钩的合理性，强调公众教育的重要性。",
+          "key_points": [
+            "经济处罚应与销售规模和获利情况挂钩，但需进一步研究和论证；公众教育和宣传需与执法措施相结合，提高公众的识别能力和防范意识。"
+          ],
+          "related_cluster_ids": [
+            "topic_economic_expert_1",
+            "topic_security_expert_3"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 33913,
+    "completion_tokens": 9030,
+    "request_seconds": 1431.1858199788257,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 730.6791945854202
+}

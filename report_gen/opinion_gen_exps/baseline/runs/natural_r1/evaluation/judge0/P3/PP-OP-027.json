@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-027",
+  "method": "P3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "46cc9c941964523eed95",
+  "permutation": [
+    0,
+    4,
+    2,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "信息系统改造需明确测试标准和时间表",
+          "reason": "直接回应了政策实施中的关键问题，紧密围绕题目需求。"
+        },
+        "specificity": {
+          "quote": "明确信息系统改造的具体测试标准和时间表，包括稳定性、安全性测试和试运行阶段",
+          "reason": "主张具体，解释了关键实施安排。"
+        },
+        "reasoning": {
+          "quote": "这有助于及时发现和解决问题，确保系统在全面实施前达到预期效果",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "例如，可以设定每周一次的系统测试和反馈会议，确保每个环节都经过充分验证",
+          "reason": "与材料一致，具体断言有合理依据。"
+        },
+        "boundaries": {
+          "quote": "确保系统在全面实施前达到预期效果",
+          "reason": "指出了实施的条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "信息系统改造需明确测试标准和时间表",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立数据驱动的反馈机制，持续改进政策",
+          "reason": "直接回应了政策实施中的关键问题，紧密围绕题目需求。"
+        },
+        "specificity": {
+          "quote": "定期收集和分析患者和医护人员的意见和建议",
+          "reason": "主张具体，解释了关键实施安排。"
+        },
+        "reasoning": {
+          "quote": "通过数据分析，可以发现政策实施中的具体问题和瓶颈，及时进行调整和优化",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "例如，可以设置在线反馈表单，患者可以通过手机扫描二维码快速提交反馈",
+          "reason": "与材料一致，具体断言有合理依据。"
+        },
+        "boundaries": {
+          "quote": "及时进行调整和优化",
+          "reason": "指出了实施的条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "建立数据驱动的反馈机制，持续改进政策",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化预约流程，减少患者等待时间",
+          "reason": "直接回应了政策实施中的关键问题，紧密围绕题目需求。"
+        },
+        "specificity": {
+          "quote": "设置分时段预约系统，根据检查报告时间自动匹配复诊号源，以及实行弹性排班",
+          "reason": "主张具体，解释了关键实施安排。"
+        },
+        "reasoning": {
+          "quote": "以减少患者等待时间，提高诊疗效率",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "此外，可以引入患者自助预约终端，方便患者随时调整预约时间",
+          "reason": "与材料一致，具体断言有合理依据。"
+        },
+        "boundaries": {
+          "quote": "提高诊疗效率",
+          "reason": "指出了实施的条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "优化预约流程，减少患者等待时间",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "培训内容应具体化，包括模拟演练",
+          "reason": "直接回应了政策实施中的关键问题，紧密围绕题目需求。"
+        },
+        "specificity": {
+          "quote": "制定具体的培训内容和方式，不仅包括政策解读，还应包括实际操作中的模拟演练",
+          "reason": "主张具体，解释了关键实施安排。"
+        },
+        "reasoning": {
+          "quote": "通过模拟患者回诊流程，医护人员可以更好地理解和应对实际操作中的各种情况",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "模拟演练可以包括不同科室的协作场景，确保各个环节的顺畅衔接",
+          "reason": "与材料一致，具体断言有合理依据。"
+        },
+        "boundaries": {
+          "quote": "确保政策落实到位",
+          "reason": "指出了实施的条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "培训内容应具体化，包括模拟演练",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 4,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "多渠道宣传，确保政策透明度",
+          "reason": "直接回应了政策实施中的关键问题，紧密围绕题目需求。"
+        },
+        "specificity": {
+          "quote": "通过多种渠道进行宣传，包括电子显示屏、官方网站、官微等",
+          "reason": "主张具体，解释了关键实施安排。"
+        },
+        "reasoning": {
+          "quote": "确保政策的透明度和患者的理解",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "可以制作详细的宣传手册和视频教程，帮助患者更好地了解挂号和复诊流程",
+          "reason": "与材料一致，具体断言有合理依据。"
+        },
+        "boundaries": {
+          "quote": "确保政策的透明度和患者的理解",
+          "reason": "指出了实施的条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "多渠道宣传，确保政策透明度",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"信息系统改造需明确测试标准和时间表\",\n          \"reason\": \"直接回应了政策实施中的关键问题，紧密围绕题目需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"明确信息系统改造的具体测试标准和时间表，包括稳定性、安全性测试和试运行阶段\",\n          \"reason\": \"主张具体，解释了关键实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这有助于及时发现和解决问题，确保系统在全面实施前达到预期效果\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"例如，可以设定每周一次的系统测试和反馈会议，确保每个环节都经过充分验证\",\n          \"reason\": \"与材料一致，具体断言有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保系统在全面实施前达到预期效果\",\n          \"reason\": \"指出了实施的条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"信息系统改造需明确测试标准和时间表\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立数据驱动的反馈机制，持续改进政策\",\n          \"reason\": \"直接回应了政策实施中的关键问题，紧密围绕题目需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"定期收集和分析患者和医护人员的意见和建议\",\n          \"reason\": \"主张具体，解释了关键实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过数据分析，可以发现政策实施中的具体问题和瓶颈，及时进行调整和优化\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"例如，可以设置在线反馈表单，患者可以通过手机扫描二维码快速提交反馈\",\n          \"reason\": \"与材料一致，具体断言有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"及时进行调整和优化\",\n          \"reason\": \"指出了实施的条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立数据驱动的反馈机制，持续改进政策\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化预约流程，减少患者等待时间\",\n          \"reason\": \"直接回应了政策实施中的关键问题，紧密围绕题目需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"设置分时段预约系统，根据检查报告时间自动匹配复诊号源，以及实行弹性排班\",\n          \"reason\": \"主张具体，解释了关键实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"以减少患者等待时间，提高诊疗效率\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"此外，可以引入患者自助预约终端，方便患者随时调整预约时间\",\n          \"reason\": \"与材料一致，具体断言有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提高诊疗效率\",\n          \"reason\": \"指出了实施的条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化预约流程，减少患者等待时间\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"培训内容应具体化，包括模拟演练\",\n          \"reason\": \"直接回应了政策实施中的关键问题，紧密围绕题目需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"制定具体的培训内容和方式，不仅包括政策解读，还应包括实际操作中的模拟演练\",\n          \"reason\": \"主张具体，解释了关键实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过模拟患者回诊流程，医护人员可以更好地理解和应对实际操作中的各种情况\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"模拟演练可以包括不同科室的协作场景，确保各个环节的顺畅衔接\",\n          \"reason\": \"与材料一致，具体断言有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保政策落实到位\",\n          \"reason\": \"指出了实施的条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"培训内容应具体化，包括模拟演练\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 4,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"多渠道宣传，确保政策透明度\",\n          \"reason\": \"直接回应了政策实施中的关键问题，紧密围绕题目需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过多种渠道进行宣传，包括电子显示屏、官方网站、官微等\",\n          \"reason\": \"主张具体，解释了关键实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保政策的透明度和患者的理解\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"可以制作详细的宣传手册和视频教程，帮助患者更好地了解挂号和复诊流程\",\n          \"reason\": \"与材料一致，具体断言有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保政策的透明度和患者的理解\",\n          \"reason\": \"指出了实施的条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"多渠道宣传，确保政策透明度\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3039,
+    "completion_tokens": 1723,
+    "request_seconds": 65.29244017414749,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

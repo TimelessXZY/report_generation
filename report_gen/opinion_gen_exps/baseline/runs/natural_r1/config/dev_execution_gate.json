@@ -1,0 +1,5 @@
+{
+  "rule": "all dev tasks execute and parse; no score gate",
+  "passed": true,
+  "failures": []
+}

@@ -1,0 +1,197 @@
+{
+  "id": "PP-OP-028",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "c0d4130fdcbf37dcde62",
+  "permutation": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "定向培养教师政策需克服历史遗留的教育资源分配不均",
+          "reason": "直接回应了题目中关于定向培养教师长期成效的问题，但未完全聚焦于依赖因素。"
+        },
+        "specificity": {
+          "quote": "建议采取以下措施：1) 增加中央和地方财政对中西部教育的专项投入；2) 建立定向教师的持续培训机制，提升其教学能力；3) 改善学校基础设施，提供必要的教学资源和设施。",
+          "reason": "提出了具体的措施，但部分措施与题目中的长期成效依赖因素关联不够紧密。"
+        },
+        "reasoning": {
+          "quote": "历史遗留的教育资源分配不均问题仍可能制约其长期成效。",
+          "reason": "提供了合理的支持链，解释了为什么历史遗留问题会影响长期成效。"
+        },
+        "grounding": {
+          "quote": "根据《中国教育统计年鉴》（2020年版）数据，中西部地区在教育投入、师资力量和教育设施方面与东部发达地区存在显著差距。",
+          "reason": "引用了具体数据，但未提供材料ID，标为unverified。"
+        },
+        "boundaries": {
+          "quote": "历史遗留的教育资源分配不均问题仍可能制约其长期成效。",
+          "reason": "指出了历史遗留问题的影响，但未深入讨论其他可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "定向培养教师政策需克服历史遗留的教育资源分配不均",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "中西部地区在教育投入、师资力量和教育设施方面与东部发达地区存在显著差距。",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制度保障和财政支持是定向培养教师政策成功的关键",
+          "reason": "准确抓住了题目中关于长期成效依赖因素的核心需求。"
+        },
+        "specificity": {
+          "quote": "中央和地方财政为优师计划师范生提供免除学费、住宿费和生活费的资助，同时在履约任教期间提供住房保障和培训支持",
+          "reason": "具体说明了财政支持和制度保障的内容，但未进一步解释如何确保长期成效。"
+        },
+        "reasoning": {
+          "quote": "这些措施有助于缓解定向教师的经济压力和职业发展困境，但长期效果仍需观察。",
+          "reason": "提供了合理的支持链，解释了财政支持和制度保障的作用，但未完全展开长期效果的讨论。"
+        },
+        "grounding": {
+          "quote": "中央和地方财政为优师计划师范生提供免除学费、住宿费和生活费的资助，同时在履约任教期间提供住房保障和培训支持",
+          "reason": "与材料中的内容一致，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "但长期效果仍需观察。",
+          "reason": "指出了长期效果的不确定性，但未深入讨论其他可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "制度保障和财政支持是定向培养教师政策成功的关键",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "欠发达地区的教育基础设施薄弱将影响定向教师的长期效能",
+          "reason": "直接回应了题目中关于定向培养教师长期成效的问题，但未完全聚焦于依赖因素。"
+        },
+        "specificity": {
+          "quote": "具体措施包括：1) 增加教育基础设施建设的财政投入；2) 引入社会力量参与学校基础设施建设；3) 制定明确的时间框架，确保基础设施改善计划的实施。",
+          "reason": "提出了具体的措施，但部分措施与题目中的长期成效依赖因素关联不够紧密。"
+        },
+        "reasoning": {
+          "quote": "优师计划师范生在履约任教期间，需要面对欠发达地区教育基础设施薄弱的现实。",
+          "reason": "提供了合理的支持链，解释了为什么基础设施薄弱会影响长期效能。"
+        },
+        "grounding": {
+          "quote": "根据《中国教育现代化2035》报告，中西部欠发达地区的学校普遍缺乏必要的教学设备和现代化设施。",
+          "reason": "引用了具体报告，但未提供材料ID，标为unverified。"
+        },
+        "boundaries": {
+          "quote": "欠发达地区的教育基础设施薄弱将影响定向教师的长期效能",
+          "reason": "指出了基础设施薄弱的影响，但未深入讨论其他可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "欠发达地区的教育基础设施薄弱将影响定向教师的长期效能",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "中西部欠发达地区的学校普遍缺乏必要的教学设备和现代化设施。",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财政支持和培训机制是定向教师计划长期成效的关键",
+          "reason": "准确抓住了题目中关于长期成效依赖因素的核心需求。"
+        },
+        "specificity": {
+          "quote": "优师计划师范生在校期间享受免除学费、住宿费和生活费补助，这有助于吸引更多优秀学生投身教育事业。同时，履约任教后的优师计划师范生将优先参加各级教师培训项目，提升其教学能力，确保教育质量的持续提升",
+          "reason": "具体说明了财政支持和培训机制的内容，但未进一步解释如何确保长期成效。"
+        },
+        "reasoning": {
+          "quote": "这有助于吸引更多优秀学生投身教育事业。同时，履约任教后的优师计划师范生将优先参加各级教师培训项目，提升其教学能力，确保教育质量的持续提升",
+          "reason": "提供了合理的支持链，解释了财政支持和培训机制的作用，但未完全展开长期效果的讨论。"
+        },
+        "grounding": {
+          "quote": "优师计划师范生在校期间享受免除学费、住宿费和生活费补助，这有助于吸引更多优秀学生投身教育事业。同时，履约任教后的优师计划师范生将优先参加各级教师培训项目，提升其教学能力",
+          "reason": "与材料中的内容一致，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "确保教育质量的持续提升，从而为当地经济和社会发展提供长期支持。",
+          "reason": "指出了长期支持的可能性，但未深入讨论其他可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "财政支持和培训机制是定向教师计划长期成效的关键",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"定向培养教师政策需克服历史遗留的教育资源分配不均\",\n          \"reason\": \"直接回应了题目中关于定向培养教师长期成效的问题，但未完全聚焦于依赖因素。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议采取以下措施：1) 增加中央和地方财政对中西部教育的专项投入；2) 建立定向教师的持续培训机制，提升其教学能力；3) 改善学校基础设施，提供必要的教学资源和设施。\",\n          \"reason\": \"提出了具体的措施，但部分措施与题目中的长期成效依赖因素关联不够紧密。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"历史遗留的教育资源分配不均问题仍可能制约其长期成效。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么历史遗留问题会影响长期成效。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《中国教育统计年鉴》（2020年版）数据，中西部地区在教育投入、师资力量和教育设施方面与东部发达地区存在显著差距。\",\n          \"reason\": \"引用了具体数据，但未提供材料ID，标为unverified。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"历史遗留的教育资源分配不均问题仍可能制约其长期成效。\",\n          \"reason\": \"指出了历史遗留问题的影响，但未深入讨论其他可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"定向培养教师政策需克服历史遗留的教育资源分配不均\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"中西部地区在教育投入、师资力量和教育设施方面与东部发达地区存在显著差距。\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制度保障和财政支持是定向培养教师政策成功的关键\",\n          \"reason\": \"准确抓住了题目中关于长期成效依赖因素的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"中央和地方财政为优师计划师范生提供免除学费、住宿费和生活费的资助，同时在履约任教期间提供住房保障和培训支持\",\n          \"reason\": \"具体说明了财政支持和制度保障的内容，但未进一步解释如何确保长期成效。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有助于缓解定向教师的经济压力和职业发展困境，但长期效果仍需观察。\",\n          \"reason\": \"提供了合理的支持链，解释了财政支持和制度保障的作用，但未完全展开长期效果的讨论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"中央和地方财政为优师计划师范生提供免除学费、住宿费和生活费的资助，同时在履约任教期间提供住房保障和培训支持\",\n          \"reason\": \"与材料中的内容一致，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"但长期效果仍需观察。\",\n          \"reason\": \"指出了长期效果的不确定性，但未深入讨论其他可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"制度保障和财政支持是定向培养教师政策成功的关键\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"欠发达地区的教育基础设施薄弱将影响定向教师的长期效能\",\n          \"reason\": \"直接回应了题目中关于定向培养教师长期成效的问题，但未完全聚焦于依赖因素。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体措施包括：1) 增加教育基础设施建设的财政投入；2) 引入社会力量参与学校基础设施建设；3) 制定明确的时间框架，确保基础设施改善计划的实施。\",\n          \"reason\": \"提出了具体的措施，但部分措施与题目中的长期成效依赖因素关联不够紧密。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"优师计划师范生在履约任教期间，需要面对欠发达地区教育基础设施薄弱的现实。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么基础设施薄弱会影响长期效能。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《中国教育现代化2035》报告，中西部欠发达地区的学校普遍缺乏必要的教学设备和现代化设施。\",\n          \"reason\": \"引用了具体报告，但未提供材料ID，标为unverified。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"欠发达地区的教育基础设施薄弱将影响定向教师的长期效能\",\n          \"reason\": \"指出了基础设施薄弱的影响，但未深入讨论其他可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"欠发达地区的教育基础设施薄弱将影响定向教师的长期效能\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"中西部欠发达地区的学校普遍缺乏必要的教学设备和现代化设施。\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财政支持和培训机制是定向教师计划长期成效的关键\",\n          \"reason\": \"准确抓住了题目中关于长期成效依赖因素的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优师计划师范生在校期间享受免除学费、住宿费和生活费补助，这有助于吸引更多优秀学生投身教育事业。同时，履约任教后的优师计划师范生将优先参加各级教师培训项目，提升其教学能力，确保教育质量的持续提升\",\n          \"reason\": \"具体说明了财政支持和培训机制的内容，但未进一步解释如何确保长期成效。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这有助于吸引更多优秀学生投身教育事业。同时，履约任教后的优师计划师范生将优先参加各级教师培训项目，提升其教学能力，确保教育质量的持续提升\",\n          \"reason\": \"提供了合理的支持链，解释了财政支持和培训机制的作用，但未完全展开长期效果的讨论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划师范生在校期间享受免除学费、住宿费和生活费补助，这有助于吸引更多优秀学生投身教育事业。同时，履约任教后的优师计划师范生将优先参加各级教师培训项目，提升其教学能力\",\n          \"reason\": \"与材料中的内容一致，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保教育质量的持续提升，从而为当地经济和社会发展提供长期支持。\",\n          \"reason\": \"指出了长期支持的可能性，但未深入讨论其他可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"财政支持和培训机制是定向教师计划长期成效的关键\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3270,
+    "completion_tokens": 1843,
+    "request_seconds": 77.0137760816142,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

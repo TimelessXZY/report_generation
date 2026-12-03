@@ -1,0 +1,11 @@
+{
+  "verified_at": 1792228470.7482202,
+  "source_and_input_hashes_match": true,
+  "all_split_ids_unique": true,
+  "all_primary_comparisons_complete": true,
+  "score_arithmetic_recomputed": true,
+  "first_freeze_preserved": true,
+  "all_api_attempts_terminal": true,
+  "budget_passed": true,
+  "tests_passed": 11
+}

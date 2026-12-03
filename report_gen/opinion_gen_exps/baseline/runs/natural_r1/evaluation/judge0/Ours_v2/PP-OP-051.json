@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-051",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "60465d2686b010e2d508",
+  "permutation": [
+    1,
+    2,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化安全自查与专项检查，确保孩子假期安全",
+          "reason": "直接回应了寒假期间孩子安全的问题，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "各地在寒假前联合消防、救援等部门督促指导培训机构至少开展1次安全自查自纠，并制定完善疏散逃生等应急预案",
+          "reason": "主张具体，解释了关键措施和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这些措施有助于及时发现和整改安全隐患，确保孩子在参加培训或活动时的生命安全。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据教育部的通知",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "确保孩子在参加培训或活动时的生命安全",
+          "reason": "指出了安全措施的具体目标，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "强化安全自查与专项检查，确保孩子假期安全",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "各地在寒假前联合消防、救援等部门督促指导培训机构至少开展1次安全自查自纠",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "限制预收费金额可降低家长财务风险",
+          "reason": "直接回应了寒假期间家长财务风险的问题，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "教育部要求培训机构预收费不得超过5000元且须进入本机构收费专用账户",
+          "reason": "主张具体，解释了关键措施和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这可以有效减少家长因培训机构‘退费难’或‘卷钱跑路’而面临的财务风险。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "教育部要求",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "限制预收费金额有助于确保家长的资金安全，减轻经济压力。",
+          "reason": "指出了财务措施的具体目标，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "限制预收费金额可降低家长财务风险",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "教育部要求培训机构预收费不得超过5000元且须进入本机构收费专用账户",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "畅通举报渠道，及时处理违规培训问题",
+          "reason": "直接回应了寒假期间违规培训的问题，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "教育部要求加大监督举报方式宣传力度，畅通举报渠道，用好校外培训社会监督员队伍，认真核查各类问题线索，并及时处理反馈。",
+          "reason": "主张具体，解释了关键措施和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这有助于家长和社会各界及时发现并报告违规培训行为，确保孩子的假期活动不受非法培训的干扰，提高监管的及时性和有效性。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "教育部要求",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "确保孩子的假期活动不受非法培训的干扰",
+          "reason": "指出了监管措施的具体目标，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "畅通举报渠道，及时处理违规培训问题",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "教育部要求加大监督举报方式宣传力度，畅通举报渠道，用好校外培训社会监督员队伍，认真核查各类问题线索，并及时处理反馈。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "确保培训机构的安全是监管的重要内容",
+          "reason": "直接回应了寒假期间培训机构安全的问题，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "教育部通知要求各地在寒假前联合消防、救援等部门督促指导培训机构开展安全自查自纠，制定完善疏散逃生等应急预案，并加强日常管理。",
+          "reason": "主张具体，解释了关键措施和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这不仅有助于防范安全隐患，还能在发现风险苗头时及时通报公安机关，维护学生生命安全。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "教育部通知要求",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "维护学生生命安全",
+          "reason": "指出了安全措施的具体目标，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "确保培训机构的安全是监管的重要内容",
+          "reason": "表达清楚、结构紧凑，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "教育部通知要求各地在寒假前联合消防、救援等部门督促指导培训机构开展安全自查自纠，制定完善疏散逃生等应急预案，并加强日常管理。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-051-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化安全自查与专项检查，确保孩子假期安全\",\n          \"reason\": \"直接回应了寒假期间孩子安全的问题，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"各地在寒假前联合消防、救援等部门督促指导培训机构至少开展1次安全自查自纠，并制定完善疏散逃生等应急预案\",\n          \"reason\": \"主张具体，解释了关键措施和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有助于及时发现和整改安全隐患，确保孩子在参加培训或活动时的生命安全。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据教育部的通知\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保孩子在参加培训或活动时的生命安全\",\n          \"reason\": \"指出了安全措施的具体目标，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化安全自查与专项检查，确保孩子假期安全\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"各地在寒假前联合消防、救援等部门督促指导培训机构至少开展1次安全自查自纠\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"限制预收费金额可降低家长财务风险\",\n          \"reason\": \"直接回应了寒假期间家长财务风险的问题，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"教育部要求培训机构预收费不得超过5000元且须进入本机构收费专用账户\",\n          \"reason\": \"主张具体，解释了关键措施和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这可以有效减少家长因培训机构‘退费难’或‘卷钱跑路’而面临的财务风险。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"教育部要求\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"限制预收费金额有助于确保家长的资金安全，减轻经济压力。\",\n          \"reason\": \"指出了财务措施的具体目标，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"限制预收费金额可降低家长财务风险\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"教育部要求培训机构预收费不得超过5000元且须进入本机构收费专用账户\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"畅通举报渠道，及时处理违规培训问题\",\n          \"reason\": \"直接回应了寒假期间违规培训的问题，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"教育部要求加大监督举报方式宣传力度，畅通举报渠道，用好校外培训社会监督员队伍，认真核查各类问题线索，并及时处理反馈。\",\n          \"reason\": \"主张具体，解释了关键措施和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这有助于家长和社会各界及时发现并报告违规培训行为，确保孩子的假期活动不受非法培训的干扰，提高监管的及时性和有效性。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"教育部要求\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保孩子的假期活动不受非法培训的干扰\",\n          \"reason\": \"指出了监管措施的具体目标，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"畅通举报渠道，及时处理违规培训问题\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"教育部要求加大监督举报方式宣传力度，畅通举报渠道，用好校外培训社会监督员队伍，认真核查各类问题线索，并及时处理反馈。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"确保培训机构的安全是监管的重要内容\",\n          \"reason\": \"直接回应了寒假期间培训机构安全的问题，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"教育部通知要求各地在寒假前联合消防、救援等部门督促指导培训机构开展安全自查自纠，制定完善疏散逃生等应急预案，并加强日常管理。\",\n          \"reason\": \"主张具体，解释了关键措施和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这不仅有助于防范安全隐患，还能在发现风险苗头时及时通报公安机关，维护学生生命安全。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"教育部通知要求\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"维护学生生命安全\",\n          \"reason\": \"指出了安全措施的具体目标，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"确保培训机构的安全是监管的重要内容\",\n          \"reason\": \"表达清楚、结构紧凑，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"教育部通知要求各地在寒假前联合消防、救援等部门督促指导培训机构开展安全自查自纠，制定完善疏散逃生等应急预案，并加强日常管理。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-051-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2891,
+    "completion_tokens": 1729,
+    "request_seconds": 48.7259897403419,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

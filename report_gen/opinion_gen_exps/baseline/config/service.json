@@ -1,0 +1,9 @@
+{
+  "unit": "opinion-baselines-single-20261201.service",
+  "previous_unit": "opinion-baselines-20261201.service",
+  "previous_unit_stopped": true,
+  "mode": "controller directly managed by user systemd; adopts existing workers",
+  "active_runs": [
+    "natural_r1"
+  ]
+}

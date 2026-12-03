@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-076",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "9cbef8e607517cf86c6a",
+  "permutation": [
+    2,
+    1,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高企业内部举报机制透明度",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，但未完全适配情境。"
+        },
+        "specificity": {
+          "quote": "提高企业内部举报机制的透明度，如定期公布举报处理结果和整改措施",
+          "reason": "主张具体，但未详细说明具体实现方式。"
+        },
+        "reasoning": {
+          "quote": "可以增强员工对举报制度的信任，减少对打击报复的担忧",
+          "reason": "理由合理，但未展开关键环节。"
+        },
+        "grounding": {
+          "quote": "材料中提到企业应建立食品质量安全风险内部化解制度，但未明确要求该机制的透明度",
+          "reason": "基本尊重题设，但有小范围过度概括。"
+        },
+        "boundaries": {
+          "quote": "透明度的具体实现方式和效果是确保举报制度有效运行的重要条件",
+          "reason": "指出一个实质相关的适用条件。"
+        },
+        "clarity": {
+          "quote": "提高企业内部举报机制的透明度，如定期公布举报处理结果和整改措施",
+          "reason": "表达清楚，结构紧凑。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "保护举报人个人信息减少打击报复顾虑",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "市场监督管理部门应保护内部举报人的个人信息，不得泄露其身份信息、举报内容和举报奖励等相关情况",
+          "reason": "主张具体，解释关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "这种保护措施可以有效减少举报人因担心被企业打击报复而产生的顾虑，从而提高他们举报食品安全问题的意愿",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "市场监督管理部门应保护内部举报人的个人信息，不得泄露其身份信息、举报内容和举报奖励等相关情况",
+          "reason": "与时间、背景一致；具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "尽管材料中未详细说明具体执行方式和效果，但保护个人信息的具体措施和执行力度是确保举报制度有效运行的关键",
+          "reason": "说清条件/代价如何影响判断或措施范围。"
+        },
+        "clarity": {
+          "quote": "市场监督管理部门应保护内部举报人的个人信息，不得泄露其身份信息、举报内容和举报奖励等相关情况",
+          "reason": "准确简洁，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "平衡举报人安全与法律责任",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，但未完全适配情境。"
+        },
+        "specificity": {
+          "quote": "需要在保护举报人安全的同时，明确举报人的法律责任，以平衡举报的积极性和真实性",
+          "reason": "主张具体，但未详细说明具体实现方式。"
+        },
+        "reasoning": {
+          "quote": "这一规定虽然有助于防止恶意举报，但也可能增加举报人的心理负担，使其在不确定情况下不愿举报",
+          "reason": "理由合理，但未展开关键环节。"
+        },
+        "grounding": {
+          "quote": "材料中提到内部举报人对举报内容的真实性负责，不得提供虚假、伪造证据",
+          "reason": "基本尊重题设，但有小范围过度概括。"
+        },
+        "boundaries": {
+          "quote": "如何在实际操作中平衡这一点仍需进一步明确和探讨",
+          "reason": "指出一个实质相关的适用条件。"
+        },
+        "clarity": {
+          "quote": "需要在保护举报人安全的同时，明确举报人的法律责任，以平衡举报的积极性和真实性",
+          "reason": "表达清楚，结构紧凑。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高重大违法行为的物质奖励标准",
+          "reason": "准确抓住该题核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "对于提供隐蔽性强、危害程度大、社会影响广的违法行为线索的内部举报人，市场监督管理部门可以适当提高奖励标准",
+          "reason": "主张具体，解释关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "这种做法能够更好地激励员工举报重大食品安全问题，因为物质奖励与违法行为的严重性挂钩，能够反映出举报行为的重要性和风险，从而增强员工的参与意愿",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "对于提供隐蔽性强、危害程度大、社会影响广的违法行为线索的内部举报人，市场监督管理部门可以适当提高奖励标准",
+          "reason": "与时间、背景一致；具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "尽管材料中未提供具体评估标准和透明度措施，但确保奖励标准的合理性和透明性是提高举报积极性的重要条件",
+          "reason": "说清条件/代价如何影响判断或措施范围。"
+        },
+        "clarity": {
+          "quote": "对于提供隐蔽性强、危害程度大、社会影响广的违法行为线索的内部举报人，市场监督管理部门可以适当提高奖励标准",
+          "reason": "准确简洁，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高企业内部举报机制透明度\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，但未完全适配情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"提高企业内部举报机制的透明度，如定期公布举报处理结果和整改措施\",\n          \"reason\": \"主张具体，但未详细说明具体实现方式。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"可以增强员工对举报制度的信任，减少对打击报复的担忧\",\n          \"reason\": \"理由合理，但未展开关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"材料中提到企业应建立食品质量安全风险内部化解制度，但未明确要求该机制的透明度\",\n          \"reason\": \"基本尊重题设，但有小范围过度概括。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"透明度的具体实现方式和效果是确保举报制度有效运行的重要条件\",\n          \"reason\": \"指出一个实质相关的适用条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"提高企业内部举报机制的透明度，如定期公布举报处理结果和整改措施\",\n          \"reason\": \"表达清楚，结构紧凑。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"保护举报人个人信息减少打击报复顾虑\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"市场监督管理部门应保护内部举报人的个人信息，不得泄露其身份信息、举报内容和举报奖励等相关情况\",\n          \"reason\": \"主张具体，解释关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种保护措施可以有效减少举报人因担心被企业打击报复而产生的顾虑，从而提高他们举报食品安全问题的意愿\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"市场监督管理部门应保护内部举报人的个人信息，不得泄露其身份信息、举报内容和举报奖励等相关情况\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"尽管材料中未详细说明具体执行方式和效果，但保护个人信息的具体措施和执行力度是确保举报制度有效运行的关键\",\n          \"reason\": \"说清条件/代价如何影响判断或措施范围。\"\n        },\n        \"clarity\": {\n          \"quote\": \"市场监督管理部门应保护内部举报人的个人信息，不得泄露其身份信息、举报内容和举报奖励等相关情况\",\n          \"reason\": \"准确简洁，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"平衡举报人安全与法律责任\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，但未完全适配情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"需要在保护举报人安全的同时，明确举报人的法律责任，以平衡举报的积极性和真实性\",\n          \"reason\": \"主张具体，但未详细说明具体实现方式。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这一规定虽然有助于防止恶意举报，但也可能增加举报人的心理负担，使其在不确定情况下不愿举报\",\n          \"reason\": \"理由合理，但未展开关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"材料中提到内部举报人对举报内容的真实性负责，不得提供虚假、伪造证据\",\n          \"reason\": \"基本尊重题设，但有小范围过度概括。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"如何在实际操作中平衡这一点仍需进一步明确和探讨\",\n          \"reason\": \"指出一个实质相关的适用条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"需要在保护举报人安全的同时，明确举报人的法律责任，以平衡举报的积极性和真实性\",\n          \"reason\": \"表达清楚，结构紧凑。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高重大违法行为的物质奖励标准\",\n          \"reason\": \"准确抓住该题核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"对于提供隐蔽性强、危害程度大、社会影响广的违法行为线索的内部举报人，市场监督管理部门可以适当提高奖励标准\",\n          \"reason\": \"主张具体，解释关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种做法能够更好地激励员工举报重大食品安全问题，因为物质奖励与违法行为的严重性挂钩，能够反映出举报行为的重要性和风险，从而增强员工的参与意愿\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"对于提供隐蔽性强、危害程度大、社会影响广的违法行为线索的内部举报人，市场监督管理部门可以适当提高奖励标准\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"尽管材料中未提供具体评估标准和透明度措施，但确保奖励标准的合理性和透明性是提高举报积极性的重要条件\",\n          \"reason\": \"说清条件/代价如何影响判断或措施范围。\"\n        },\n        \"clarity\": {\n          \"quote\": \"对于提供隐蔽性强、危害程度大、社会影响广的违法行为线索的内部举报人，市场监督管理部门可以适当提高奖励标准\",\n          \"reason\": \"准确简洁，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3037,
+    "completion_tokens": 1565,
+    "request_seconds": 49.77175602782518,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

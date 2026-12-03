@@ -1,0 +1,17 @@
+{
+  "api_host": "api.siliconflow.cn",
+  "temperature": 0,
+  "enable_thinking": false,
+  "api_max_output_tokens": {
+    "external_judge": 4096,
+    "audit_edit": 4096,
+    "verify": 2048,
+    "meta_proposal": 4096
+  },
+  "initial_calibration_note": "Some separate calibration probes used max_tokens=6000; they do not enter pilot_v2 score means.",
+  "primary_model": "Qwen/Qwen2.5-72B-Instruct",
+  "secondary_model": "deepseek-ai/DeepSeek-V3.2",
+  "reference_boundary": "reference_output only in frozen external evaluator; task/meta receive draft and development feedback.",
+  "candidate_selection_note": "baseline is a control, not a mutable candidate. Frozen fixed_repair is an intervention for testing, not a deployment recommendation.",
+  "infrastructure_amendments": "See manifest.json; candidate prompts, scoring template and split unchanged across holdout resume."
+}

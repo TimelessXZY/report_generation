@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-028",
+  "method": "P2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "86c3aa79d31ca996c9bf",
+  "permutation": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "定向培养需精准对接地方教育需求",
+          "reason": "直接回应了问题中关于定向培养教师的核心需求，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "优师计划通过合理安排招生计划和课程设置，针对定向县的具体教育需求，特别是紧缺领域的教师补充需求",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "确保培养的教师能够有效满足地方教育发展的实际需要，提高教师的专业匹配度和教育质量。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "优师计划通过合理安排招生计划和课程设置，针对定向县的具体教育需求",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "确保培养的教师能够有效满足地方教育发展的实际需要",
+          "reason": "指出了适用条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "定向培养需精准对接地方教育需求",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "长期成效依赖于教师内在情感与外部支持的协同作用",
+          "reason": "准确抓住了问题核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "优师计划不仅通过特色课程和思想政治教育培养师范生的职业情感，还通过提供职后培训、生活条件改善等外部支持措施",
+          "reason": "给出准确、有辨识度的实质判断，关键对象和机制交代到位。"
+        },
+        "reasoning": {
+          "quote": "确保教师能够在欠发达地区长期稳定发展，减少人才流失，持续提升教育质量。",
+          "reason": "推理严密且简洁，关键假设合理。"
+        },
+        "grounding": {
+          "quote": "优师计划不仅通过特色课程和思想政治教育培养师范生的职业情感，还通过提供职后培训、生活条件改善等外部支持措施",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "确保教师能够在欠发达地区长期稳定发展，减少人才流失",
+          "reason": "指出了关键条件和权衡，但未深入讨论可能的限制。"
+        },
+        "clarity": {
+          "quote": "长期成效依赖于教师内在情感与外部支持的协同作用",
+          "reason": "准确简洁，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化实践教学与理论学习的紧密结合",
+          "reason": "直接回应了问题中关于定向培养教师的核心需求。"
+        },
+        "specificity": {
+          "quote": "优师计划通过构建地方政府、中小学校与高校三方协同的育人机制，实施‘双导师制’",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "确保师范生的教育实践与理论学习紧密结合，提高其教学能力和适应性，更好地服务于欠发达地区的教育需求。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "优师计划通过构建地方政府、中小学校与高校三方协同的育人机制，实施‘双导师制’",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "确保师范生的教育实践与理论学习紧密结合",
+          "reason": "指出了适用条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "强化实践教学与理论学习的紧密结合",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "系统性政策与财政保障机制是计划成功的关键",
+          "reason": "直接回应了问题中关于定向培养教师的核心需求。"
+        },
+        "specificity": {
+          "quote": "优师计划师范生在校期间享受免除学费、住宿费及生活费补助，中央和地方财政提供必要的经费支持。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "形成系统性的支持机制，确保计划的长期成功。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "优师计划师范生在校期间享受免除学费、住宿费及生活费补助，中央和地方财政提供必要的经费支持。",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "地方政府需为教师提供良好的工作和生活条件，包括住房保障等",
+          "reason": "指出了关键条件和权衡，说清条件如何影响判断或措施范围。"
+        },
+        "clarity": {
+          "quote": "系统性政策与财政保障机制是计划成功的关键",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"定向培养需精准对接地方教育需求\",\n          \"reason\": \"直接回应了问题中关于定向培养教师的核心需求，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优师计划通过合理安排招生计划和课程设置，针对定向县的具体教育需求，特别是紧缺领域的教师补充需求\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保培养的教师能够有效满足地方教育发展的实际需要，提高教师的专业匹配度和教育质量。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划通过合理安排招生计划和课程设置，针对定向县的具体教育需求\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保培养的教师能够有效满足地方教育发展的实际需要\",\n          \"reason\": \"指出了适用条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"定向培养需精准对接地方教育需求\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"长期成效依赖于教师内在情感与外部支持的协同作用\",\n          \"reason\": \"准确抓住了问题核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优师计划不仅通过特色课程和思想政治教育培养师范生的职业情感，还通过提供职后培训、生活条件改善等外部支持措施\",\n          \"reason\": \"给出准确、有辨识度的实质判断，关键对象和机制交代到位。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保教师能够在欠发达地区长期稳定发展，减少人才流失，持续提升教育质量。\",\n          \"reason\": \"推理严密且简洁，关键假设合理。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划不仅通过特色课程和思想政治教育培养师范生的职业情感，还通过提供职后培训、生活条件改善等外部支持措施\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保教师能够在欠发达地区长期稳定发展，减少人才流失\",\n          \"reason\": \"指出了关键条件和权衡，但未深入讨论可能的限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"长期成效依赖于教师内在情感与外部支持的协同作用\",\n          \"reason\": \"准确简洁，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化实践教学与理论学习的紧密结合\",\n          \"reason\": \"直接回应了问题中关于定向培养教师的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优师计划通过构建地方政府、中小学校与高校三方协同的育人机制，实施‘双导师制’\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"确保师范生的教育实践与理论学习紧密结合，提高其教学能力和适应性，更好地服务于欠发达地区的教育需求。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划通过构建地方政府、中小学校与高校三方协同的育人机制，实施‘双导师制’\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保师范生的教育实践与理论学习紧密结合\",\n          \"reason\": \"指出了适用条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化实践教学与理论学习的紧密结合\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"系统性政策与财政保障机制是计划成功的关键\",\n          \"reason\": \"直接回应了问题中关于定向培养教师的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优师计划师范生在校期间享受免除学费、住宿费及生活费补助，中央和地方财政提供必要的经费支持。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"形成系统性的支持机制，确保计划的长期成功。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划师范生在校期间享受免除学费、住宿费及生活费补助，中央和地方财政提供必要的经费支持。\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"地方政府需为教师提供良好的工作和生活条件，包括住房保障等\",\n          \"reason\": \"指出了关键条件和权衡，说清条件如何影响判断或措施范围。\"\n        },\n        \"clarity\": {\n          \"quote\": \"系统性政策与财政保障机制是计划成功的关键\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3082,
+    "completion_tokens": 1529,
+    "request_seconds": 50.81683822441846,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

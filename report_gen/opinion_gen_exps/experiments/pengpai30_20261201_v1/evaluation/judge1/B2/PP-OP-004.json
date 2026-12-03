@@ -1,0 +1,177 @@
+{
+  "id": "PP-OP-004",
+  "method": "B2",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "2a76ea296df8f3f6d97e",
+  "permutation": [
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府和支付机构应加强宣传和教育",
+          "reason": "观点直接回应了小微经营者如何正确使用收款码的问题，与题目核心相关。"
+        },
+        "specificity": {
+          "quote": "政府和支付机构应加强宣传和教育",
+          "reason": "主张明确指出政府和支付机构是行动主体，但未具体说明宣传教育的形式或内容。"
+        },
+        "reasoning": {
+          "quote": "为了确保小微经营者正确理解并使用个人经营收款码...",
+          "reason": "理由解释了宣传教育的目的（减少金融风险），但未详细说明如何支持结论。"
+        },
+        "grounding": {
+          "quote": "为了确保小微经营者正确理解并使用个人经营收款码...",
+          "reason": "理由引用了材料E01、E02、E04，与题设背景一致，但未直接引用具体条款支持风险意识部分。"
+        },
+        "boundaries": {
+          "quote": "为了确保小微经营者正确理解并使用个人经营收款码...",
+          "reason": "未提及宣传教育的成本、效果边界或可能存在的抵触情绪等限制条件。"
+        },
+        "clarity": {
+          "quote": "政府和支付机构应加强宣传和教育",
+          "reason": "表达清晰，主张和理由结构明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "个人经营收款码将增加经营相关功能",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E01"
+        },
+        {
+          "claim": "个人静态码原则上不得用于远程非面对面收款",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 3,
+        "specificity": 2,
+        "reasoning": 2,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "支付码管理措施应保持透明度",
+          "reason": "观点讨论了支付码管理的透明度，与题目相关，但更侧重国际影响而非直接监管安排。"
+        },
+        "specificity": {
+          "quote": "支付码管理措施应保持透明度",
+          "reason": "主张较为笼统，未具体说明透明度的标准或如何实现。"
+        },
+        "reasoning": {
+          "quote": "尽管新设个人经营收款码主要是为了国内金融安全...",
+          "reason": "理由试图建立透明度与外资信心的联系，但逻辑链条不完整，未解释透明度如何直接影响外资信心。"
+        },
+        "grounding": {
+          "quote": "尽管新设个人经营收款码主要是为了国内金融安全...",
+          "reason": "理由引用了材料E01、E04，但“国内金融安全”的具体内容未在材料中明确支持。"
+        },
+        "boundaries": {
+          "quote": "如果透明度不足，可能引发国际社会对资本管制的担忧...",
+          "reason": "指出了透明度不足的潜在后果（国际担忧），但未具体说明如何权衡透明度与安全需求。"
+        },
+        "clarity": {
+          "quote": "支付码管理措施应保持透明度",
+          "reason": "表达清晰，但理由部分涉及国际影响，与题目核心关联性较弱。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "新设个人经营收款码主要是为了国内金融安全",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者应自主选择收款码，兼顾需求与安全",
+          "reason": "观点直接回应了小微经营者如何选择收款码的问题，与题目核心需求高度契合。"
+        },
+        "specificity": {
+          "quote": "小微经营者应自主选择收款码，兼顾需求与安全",
+          "reason": "主张明确指出小微经营者是选择主体，并提出了兼顾需求与安全的原则，具体性较强。"
+        },
+        "reasoning": {
+          "quote": "根据自身业务需求和风险承受能力...",
+          "reason": "理由解释了自主选择的依据（业务需求和风险承受能力），并提及了经营收款码的功能和风险，逻辑较为完整。"
+        },
+        "grounding": {
+          "quote": "根据自身业务需求和风险承受能力...",
+          "reason": "理由引用了材料E01、E02、E04，与题设背景一致，支持了自主选择和功能差异的判断。"
+        },
+        "boundaries": {
+          "quote": "根据自身业务需求和风险承受能力...",
+          "reason": "观点隐含了自主选择的前提是合法性和安全性，但未详细展开其他边界条件。"
+        },
+        "clarity": {
+          "quote": "小微经营者应自主选择收款码，兼顾需求与安全",
+          "reason": "表达清晰，主张和理由结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "个人经营收款码将增加更多功能",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E01"
+        },
+        {
+          "claim": "个人静态码原则上不得用于远程非面对面收款",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府和支付机构应加强宣传和教育\",\n          \"reason\": \"观点直接回应了小微经营者如何正确使用收款码的问题，与题目核心相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府和支付机构应加强宣传和教育\",\n          \"reason\": \"主张明确指出政府和支付机构是行动主体，但未具体说明宣传教育的形式或内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为了确保小微经营者正确理解并使用个人经营收款码...\",\n          \"reason\": \"理由解释了宣传教育的目的（减少金融风险），但未详细说明如何支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"为了确保小微经营者正确理解并使用个人经营收款码...\",\n          \"reason\": \"理由引用了材料E01、E02、E04，与题设背景一致，但未直接引用具体条款支持风险意识部分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"为了确保小微经营者正确理解并使用个人经营收款码...\",\n          \"reason\": \"未提及宣传教育的成本、效果边界或可能存在的抵触情绪等限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府和支付机构应加强宣传和教育\",\n          \"reason\": \"表达清晰，主张和理由结构明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人经营收款码将增加经营相关功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        },\n        {\n          \"claim\": \"个人静态码原则上不得用于远程非面对面收款\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 2,\n        \"reasoning\": 2,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"支付码管理措施应保持透明度\",\n          \"reason\": \"观点讨论了支付码管理的透明度，与题目相关，但更侧重国际影响而非直接监管安排。\"\n        },\n        \"specificity\": {\n          \"quote\": \"支付码管理措施应保持透明度\",\n          \"reason\": \"主张较为笼统，未具体说明透明度的标准或如何实现。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"尽管新设个人经营收款码主要是为了国内金融安全...\",\n          \"reason\": \"理由试图建立透明度与外资信心的联系，但逻辑链条不完整，未解释透明度如何直接影响外资信心。\"\n        },\n        \"grounding\": {\n          \"quote\": \"尽管新设个人经营收款码主要是为了国内金融安全...\",\n          \"reason\": \"理由引用了材料E01、E04，但“国内金融安全”的具体内容未在材料中明确支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"如果透明度不足，可能引发国际社会对资本管制的担忧...\",\n          \"reason\": \"指出了透明度不足的潜在后果（国际担忧），但未具体说明如何权衡透明度与安全需求。\"\n        },\n        \"clarity\": {\n          \"quote\": \"支付码管理措施应保持透明度\",\n          \"reason\": \"表达清晰，但理由部分涉及国际影响，与题目核心关联性较弱。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"新设个人经营收款码主要是为了国内金融安全\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者应自主选择收款码，兼顾需求与安全\",\n          \"reason\": \"观点直接回应了小微经营者如何选择收款码的问题，与题目核心需求高度契合。\"\n        },\n        \"specificity\": {\n          \"quote\": \"小微经营者应自主选择收款码，兼顾需求与安全\",\n          \"reason\": \"主张明确指出小微经营者是选择主体，并提出了兼顾需求与安全的原则，具体性较强。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据自身业务需求和风险承受能力...\",\n          \"reason\": \"理由解释了自主选择的依据（业务需求和风险承受能力），并提及了经营收款码的功能和风险，逻辑较为完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据自身业务需求和风险承受能力...\",\n          \"reason\": \"理由引用了材料E01、E02、E04，与题设背景一致，支持了自主选择和功能差异的判断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"根据自身业务需求和风险承受能力...\",\n          \"reason\": \"观点隐含了自主选择的前提是合法性和安全性，但未详细展开其他边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者应自主选择收款码，兼顾需求与安全\",\n          \"reason\": \"表达清晰，主张和理由结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人经营收款码将增加更多功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        },\n        {\n          \"claim\": \"个人静态码原则上不得用于远程非面对面收款\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```",
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府和支付机构应加强宣传和教育\",\n          \"reason\": \"观点直接回应了小微经营者如何正确使用收款码的问题，与题目核心相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府和支付机构应加强宣传和教育\",\n          \"reason\": \"主张明确指出政府和支付机构是行动主体，但未具体说明宣传教育的形式或内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"为了确保小微经营者正确理解并使用个人经营收款码...\",\n          \"reason\": \"理由解释了宣传教育的目的（减少金融风险），但未详细说明如何支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"为了确保小微经营者正确理解并使用个人经营收款码...\",\n          \"reason\": \"理由引用了材料E01、E02、E04，与题设背景一致，但未直接引用具体条款支持风险意识部分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"为了确保小微经营者正确理解并使用个人经营收款码...\",\n          \"reason\": \"未提及宣传教育的成本、效果边界或可能存在的抵触情绪等限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府和支付机构应加强宣传和教育\",\n          \"reason\": \"表达清晰，主张和理由结构明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人经营收款码将增加经营相关功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        },\n        {\n          \"claim\": \"个人静态码原则上不得用于远程非面对面收款\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 2,\n        \"reasoning\": 2,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"支付码管理措施应保持透明度\",\n          \"reason\": \"观点讨论了支付码管理的透明度，与题目相关，但更侧重国际影响而非直接监管安排。\"\n        },\n        \"specificity\": {\n          \"quote\": \"支付码管理措施应保持透明度\",\n          \"reason\": \"主张较为笼统，未具体说明透明度的标准或如何实现。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"尽管新设个人经营收款码主要是为了国内金融安全...\",\n          \"reason\": \"理由试图建立透明度与外资信心的联系，但逻辑链条不完整，未解释透明度如何直接影响外资信心。\"\n        },\n        \"grounding\": {\n          \"quote\": \"尽管新设个人经营收款码主要是为了国内金融安全...\",\n          \"reason\": \"理由引用了材料E01、E04，但“国内金融安全”的具体内容未在材料中明确支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"如果透明度不足，可能引发国际社会对资本管制的担忧...\",\n          \"reason\": \"指出了透明度不足的潜在后果（国际担忧），但未具体说明如何权衡透明度与安全需求。\"\n        },\n        \"clarity\": {\n          \"quote\": \"支付码管理措施应保持透明度\",\n          \"reason\": \"表达清晰，但理由部分涉及国际影响，与题目核心关联性较弱。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"新设个人经营收款码主要是为了国内金融安全\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者应自主选择收款码，兼顾需求与安全\",\n          \"reason\": \"观点直接回应了小微经营者如何选择收款码的问题，与题目核心需求高度契合。\"\n        },\n        \"specificity\": {\n          \"quote\": \"小微经营者应自主选择收款码，兼顾需求与安全\",\n          \"reason\": \"主张明确指出小微经营者是选择主体，并提出了兼顾需求与安全的原则，具体性较强。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据自身业务需求和风险承受能力...\",\n          \"reason\": \"理由解释了自主选择的依据（业务需求和风险承受能力），并提及了经营收款码的功能和风险，逻辑较为完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据自身业务需求和风险承受能力...\",\n          \"reason\": \"理由引用了材料E01、E02、E04，与题设背景一致，支持了自主选择和功能差异的判断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"根据自身业务需求和风险承受能力...\",\n          \"reason\": \"观点隐含了自主选择的前提是合法性和安全性，但未详细展开其他边界条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者应自主选择收款码，兼顾需求与安全\",\n          \"reason\": \"表达清晰，主张和理由结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人经营收款码将增加更多功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        },\n        {\n          \"claim\": \"个人静态码原则上不得用于远程非面对面收款\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 2,
+    "prompt_tokens": 6091,
+    "completion_tokens": 2826,
+    "request_seconds": 67.37181385606527,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

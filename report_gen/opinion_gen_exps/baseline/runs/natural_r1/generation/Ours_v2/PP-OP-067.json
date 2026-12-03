@@ -1,0 +1,761 @@
+{
+  "id": "PP-OP-067",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "加强疫苗生产供应监测是保障政策实施的基础",
+      "reasoning": "工业和信息化部门、药监部门及各级疾控部门需要加强HPV疫苗的生产供应监测，确保疫苗的稳定生产和及时供应。这一步骤是政策实施的基础，因为只有充足的疫苗供应，才能满足大规模接种的需求。",
+      "evidence_ids": [
+        "PP-OP-067-E03"
+      ]
+    },
+    {
+      "claim": "强化疫苗质量监督检查机制",
+      "reasoning": "药监部门需依法对生产、储存、运输等环节的疫苗质量进行监督检查，确保疫苗在各个环节的质量安全。这是防范疫苗质量问题的关键措施，有助于确保接种的安全性和有效性。",
+      "evidence_ids": [
+        "PP-OP-067-E06"
+      ]
+    },
+    {
+      "claim": "接种点设置与服务优化的成本效益",
+      "reasoning": "合理设置接种点并提供预约、错峰等安排，可以提高接种效率和服务质量，减少因接种不便导致的接种率下降。这需要综合考虑接种需求、接种单位设施和服务区域，确保资源的有效利用。",
+      "evidence_ids": [
+        "PP-OP-067-E05"
+      ]
+    },
+    {
+      "claim": "健康教育和宣传是提高接种率的重要手段",
+      "reasoning": "疾控部门会同卫生健康、教育等部门需要向目标人群及监护人开展健康教育和宣传，及时回应家长关切。这种宣传和教育有助于提高公众对HPV疫苗重要性的认识，从而提高接种率，确保政策目标的实现。",
+      "evidence_ids": [
+        "PP-OP-067-E04"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "加强疫苗生产供应监测是保障政策实施的基础",
+        "explanation": "工业和信息化部门、药监部门及各级疾控部门需要加强HPV疫苗的生产供应监测，确保疫苗的稳定生产和及时供应。这一步骤是政策实施的基础，因为只有充足的疫苗供应，才能满足大规模接种的需求。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-067-E03",
+            "article_id": "5be3abb4ccae7653",
+            "text": "（资料日期：2025-10-30）工业和信息化部门、药监部门及各级疾控部门要加强HPV疫苗生产供应监测，做好生产要素保障，组织生产企业提前做好原辅料准备和生产排期，及时帮助企业解决困难问题，确保疫苗生产稳定。药监部门要根据疫苗产量情况，合理安排批签发资源，保质保量完成批签发工作。在国家疾控局等部门组织领导下，中国疾控中心（中国预科院）要汇总各地疫苗需求信息，按照《中华人民共和国疫苗管理法》及招标采购有关法律法规要求，依法依规开展HPV疫苗集中招标和采购工作。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "强化疫苗质量监督检查机制",
+        "explanation": "药监部门需依法对生产、储存、运输等环节的疫苗质量进行监督检查，确保疫苗在各个环节的质量安全。这是防范疫苗质量问题的关键措施，有助于确保接种的安全性和有效性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-067-E06",
+            "article_id": "5be3abb4ccae7653",
+            "text": "（资料日期：2025-10-30）药监部门要督促指导疫苗生产企业落实主体责任，加强质量管理体系建设，保障疫苗生产质量。要依法对生产、储存、运输等环节的疫苗质量进行监督检查。地方各级疾控机构和接种单位要细化完善管理制度，建立疫苗出入库登记台账，做到账、物相符，严防疫苗违规使用。各相关部门要密切配合，进一步建立健全部门协作机制，合力推进HPV疫苗纳入国家免疫规划有关工作。财政部门按规定做好经费保障。各级疾控部门要会同相关部门，开展调研指导，及时发现并解决问题。中国疾控中心（中国预科院）要组织专家，加强对各地的技术指导和培训。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.9
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "接种点设置与服务优化的成本效益",
+        "explanation": "合理设置接种点并提供预约、错峰等安排，可以提高接种效率和服务质量，减少因接种不便导致的接种率下降。这需要综合考虑接种需求、接种单位设施和服务区域，确保资源的有效利用。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-067-E05",
+            "article_id": "5be3abb4ccae7653",
+            "text": "（资料日期：2025-10-30）通知要求综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排。接种前须告知疫苗品种、作用、不良反应及注意事项，核查禁忌并留观30分钟；教育部门督促学校配合，已有地方免费项目要衔接国家免疫规划。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "健康教育和宣传是提高接种率的重要手段",
+        "explanation": "疾控部门会同卫生健康、教育等部门需要向目标人群及监护人开展健康教育和宣传，及时回应家长关切。这种宣传和教育有助于提高公众对HPV疫苗重要性的认识，从而提高接种率，确保政策目标的实现。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-067-E04",
+            "article_id": "5be3abb4ccae7653",
+            "text": "（资料日期：2025-10-30）通知要求疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育、宣传接种保护作用，及时回应家长关切，并监测接种进展。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了明确部门职责分工的重要性，但未具体说明如何在实际操作中避免职责不清导致的推诿和延误。根据[PP-OP-067-E02]，虽然提到了制定工作措施和明确职责分工，但缺乏具体的执行细节和监督机制。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点提出了财政负担与长期医疗成本节约的观点，但未提供具体的数据支持长期医疗成本节约的论点。[PP-OP-067-E01]中提到纳入国家免疫规划可以降低HPV感染所致宫颈癌等疾病负担，但没有详细说明成本节约的具体数额或比例。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点强调了加强疑似预防接种异常反应监测的重要性，但未具体说明如何确保监测的有效性和及时性。根据[PP-OP-067-E02]，虽然提到了提前对预防接种单位人员进行全员培训，但没有明确说明培训的具体内容、监测标准以及如何确保监测数据的准确性和及时上报。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了明确部门职责分工的重要性，这与[PP-OP-067-E02]中提到的‘制定将HPV疫苗纳入国家免疫规划的工作措施，并明确各项措施的部门职责分工’相吻合，不存在证据不足、逻辑跳跃、概念偷换或立场偏差的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点指出加强疫苗生产供应监测的重要性，这与[PP-OP-067-E03]中‘工业和信息化部门、药监部门及各级疾控部门要加强HPV疫苗生产供应监测’的要求一致，观点合理。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点强调健康教育和宣传的重要性，这与[PP-OP-067-E04]中‘疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育、宣传接种保护作用’的要求相符，观点合理。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为短期内会增加财政负担，但长期可以降低医疗成本，这与[PP-OP-067-E06]中‘财政部门按规定做好经费保障’的要求相呼应，但关于长期医疗成本节约的具体数据和研究支持未在提供的材料中体现，存在一定的证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点提出建立经济激励机制，如对医护人员提供补贴或奖励，以提高其积极性和工作效率。虽然[PP-OP-067-E06]中提到‘财政部门按规定做好经费保障’，但并未具体提及经济激励机制，因此该观点存在一定的推论成分。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点强调合理设置接种点并提供预约、错峰等安排的重要性，这与[PP-OP-067-E05]中‘综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排’的要求一致，观点合理。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点强调强化疫苗质量监督检查机制的重要性，这与[PP-OP-067-E06]中‘药监部门要督促指导疫苗生产企业落实主体责任，加强质量管理体系建设，保障疫苗生产质量’的要求一致，观点合理。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到建立疫苗出入库登记台账，确保账、物相符，这与[PP-OP-067-E06]中‘地方各级疾控机构和接种单位要细化完善管理制度，建立疫苗出入库登记台账’的要求一致，观点合理。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点强调加强疑似预防接种异常反应监测的重要性，这与[PP-OP-067-E02]中‘提前对辖区内预防接种单位人员进行全员培训，确保其能够按照《预防接种工作规范（2023年版）》的要求，做好疑似预防接种异常反应的监测和处置工作’的要求一致，观点合理。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各级疾控部门需会同教育、卫生健康等部门，制定具体的工作措施并明确各部门的职责分工。同时，应建立监督机制，确保各部门按职责分工执行，避免因职责不清导致的推诿和延误。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "将适龄女孩HPV疫苗接种纳入国家免疫规划，短期内会增加国家和地方财政的负担，但长期来看，通过减少宫颈癌的发病率，可以显著降低医疗成本。财政部门需按规定做好经费保障，确保政策顺利实施。具体成本节约的数据和研究支持需进一步收集和分析。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各级疾控部门需提前对辖区内预防接种单位人员进行全员培训，确保其能够按照《预防接种工作规范（2023年版）》的要求，做好疑似预防接种异常反应的监测和处置工作。培训内容应包括监测标准、数据上报流程等，确保监测数据的准确性和及时上报。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了明确部门职责分工与监督机制的重要性，但未具体说明如何在实际操作中避免职责不清导致的推诿和延误。例如，是否需要设立专门的协调机构或定期召开跨部门会议来确保沟通顺畅？",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：虽然观点提到了长期医疗成本节约的可能性，但缺乏具体的研究数据支持这一结论。此外，观点中提到的‘具体成本节约的数据和研究支持需进一步收集和分析’，这实际上是一个需要解决的问题，而非已经完成的证据。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：观点中提到加强疑似预防接种异常反应监测与培训的重要性，但未详细说明如果监测数据不准确或上报不及时，可能会导致哪些具体问题。例如，这是否会影响公众对接种HPV疫苗的信心？",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：观点提出了建立经济激励机制的建议，但未充分考虑可能产生的副作用，如是否会导致医疗资源的不合理分配，或者在激励机制下，医护人员是否可能忽视其他同样重要的公共卫生任务？",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了部门职责分工与监督机制的重要性，这与[PP-OP-067-E02]中提到的‘制定工作措施并明确部门职责分工’相吻合，但未具体说明如何建立有效的监督机制，以及监督机制的具体内容和标准。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点指出短期内财政负担增加与长期医疗成本节约之间的关系，这与[PP-OP-067-E06]中提到的‘财政部门按规定做好经费保障’一致。然而，关于长期医疗成本节约的具体数据和研究支持确实需要进一步收集和分析，以提供更有力的证据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到建立疫苗出入库登记台账的重要性，这与[PP-OP-067-E06]中‘地方各级疾控机构和接种单位要细化完善管理制度，建立疫苗出入库登记台账’的内容相符。但未详细说明如何确保账、物相符的具体措施，以及如何防止疫苗违规使用的具体手段。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点强调了加强疑似预防接种异常反应监测与培训的重要性，这与[PP-OP-067-E02]中‘提前对辖区内预防接种单位人员进行全员培训’的要求一致。但是，对于监测标准和数据上报流程的具体内容没有详细说明，这些内容对于确保监测数据的准确性和及时上报至关重要。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各级疾控部门需会同教育、卫生健康等部门，制定具体的工作措施并明确各部门的职责分工。同时，应设立专门的协调机构或定期召开跨部门会议，确保沟通顺畅，避免因职责不清导致的推诿和延误。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "将适龄女孩HPV疫苗接种纳入国家免疫规划，短期内会增加国家和地方财政的负担，但长期来看，通过减少宫颈癌的发病率，可以显著降低医疗成本。财政部门需按规定做好经费保障，确保政策顺利实施。具体成本节约的数据和研究支持需进一步收集和分析，以提供更有力的证据支持。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各级疾控部门需提前对辖区内预防接种单位人员进行全员培训，确保其能够按照《预防接种工作规范（2023年版）》的要求，做好疑似预防接种异常反应的监测和处置工作。培训内容应包括监测标准、数据上报流程等，确保监测数据的准确性和及时上报。如果监测数据不准确或上报不及时，可能会导致公众对接种HPV疫苗的信心下降，影响接种率。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "为确保HPV疫苗接种的顺利实施，可以考虑建立经济激励机制，如对参与接种工作的医护人员提供补贴或奖励，以提高其积极性和工作效率。同时，药监部门需督促疫苗生产企业加强质量管理，确保疫苗的稳定供应和质量。然而，需注意避免因激励机制导致医疗资源的不合理分配，或医护人员忽视其他同样重要的公共卫生任务。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "地方各级疾控机构和接种单位要细化完善管理制度，建立疫苗出入库登记台账，确保账、物相符，严防疫苗违规使用。具体措施包括定期核对台账与实物，建立严格的出入库审批流程，以及加强对疫苗存储和运输环节的监管，确保疫苗使用的透明度和规范性。",
+        "target_claim_id": "topic_security_expert_2"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何建立有效的监督机制，以及监督机制的具体内容和标准",
+          "[B质疑视角] 观点未具体说明如何在实际操作中避免职责不清导致的推诿和延误，缺乏具体的执行细节和监督机制。"
+        ],
+        "revised_text": "各级疾控部门需会同教育、卫生健康等部门，制定具体的工作措施并明确各部门的职责分工。同时，应设立专门的协调机构或定期召开跨部门会议，确保沟通顺畅，避免因职责不清导致的推诿和延误。建议在具体措施中加入明确的监督机制，如定期检查和评估各部门的工作进展，确保各项措施得到有效落实。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.8,
+        "issues": [
+          "[零和汇总] Sa=8.0/10, Sb=8.0/10, S=0.800, band=pass",
+          "[B质疑视角] 观点解释中提到的‘只有充足的疫苗供应，才能满足大规模接种的需求’虽然合理，但没有直接引用材料中的具体数据或案例支持，属于推论。"
+        ],
+        "revised_text": "工业和信息化部门、药监部门及各级疾控部门需要加强HPV疫苗的生产供应监测，确保疫苗的稳定生产和及时供应。这一步骤是政策实施的重要基础，有助于满足大规模接种的需求。",
+        "band": "pass",
+        "judge_a_support": 8.0,
+        "judge_b_support": 8.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 8.5,
+            "evidence_challenge": 1.5,
+            "reasoning_support": 7.5,
+            "reasoning_challenge": 2.5,
+            "support_strength": 8.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 8.5,
+            "evidence_challenge": 1.5,
+            "reasoning_support": 7.5,
+            "reasoning_challenge": 2.5,
+            "support_strength": 8.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass"
+        ],
+        "revised_text": null,
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.4,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=4.0/10, S=0.400, band=conditional",
+          "[A支持视角] 缺乏具体的数据支持长期医疗成本节约的论点",
+          "[A支持视角] 观点中提到的‘具体成本节约的数据和研究支持需进一步收集和分析’，这实际上是一个需要解决的问题，而非已经完成的证据",
+          "[B质疑视角] 缺乏具体的数据支持长期医疗成本节约的论点",
+          "[B质疑视角] 观点中提到的‘具体成本节约的数据和研究支持需进一步收集和分析’，这实际上是一个需要解决的问题，而非已经完成的证据"
+        ],
+        "revised_text": "将适龄女孩HPV疫苗接种纳入国家免疫规划，短期内会增加国家和地方财政的负担，但长期来看，通过减少宫颈癌的发病率，有望降低医疗成本。财政部门需按规定做好经费保障，确保政策顺利实施。具体成本节约的数据和研究支持需进一步收集和分析，以提供更有力的证据支持。",
+        "band": "conditional",
+        "judge_a_support": 4.0,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 经济激励机制的具体实施细节未在引用证据中明确提及",
+          "[A支持视角] 未充分考虑经济激励机制可能带来的副作用",
+          "[B质疑视角] 经济激励机制的具体实施细节未在引用材料中明确提及",
+          "[B质疑视角] 未充分考虑经济激励机制可能产生的副作用"
+        ],
+        "revised_text": "为确保HPV疫苗接种的顺利实施，可以考虑建立经济激励机制，如对参与接种工作的医护人员提供补贴或奖励，以提高其积极性和工作效率。同时，药监部门需督促疫苗生产企业加强质量管理，确保疫苗的稳定供应和质量。然而，需注意避免因激励机制导致医疗资源的不合理分配，或医护人员忽视其他同样重要的公共卫生任务。具体激励措施和资源分配方案需进一步研究和论证。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass",
+          "[B质疑视角] 观点中的成本效益分析较为笼统，缺乏具体数据支持"
+        ],
+        "revised_text": "合理设置接种点并提供预约、错峰等安排，可以提高接种效率和服务质量，减少因接种不便导致的接种率下降。这需要综合考虑接种需求、接种单位设施和服务区域，确保资源的有效利用。具体成本效益分析需进一步研究和数据支持。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.8,
+        "issues": [
+          "[零和汇总] Sa=8.0/10, Sb=8.0/10, S=0.800, band=pass",
+          "[B质疑视角] 质询方未提出具体挑战，仅重复了主张方的观点"
+        ],
+        "revised_text": null,
+        "band": "pass",
+        "judge_a_support": 8.0,
+        "judge_b_support": 8.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 8.5,
+            "evidence_challenge": 1.5,
+            "reasoning_support": 7.5,
+            "reasoning_challenge": 2.5,
+            "support_strength": 8.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 8.5,
+            "evidence_challenge": 1.5,
+            "reasoning_support": 7.5,
+            "reasoning_challenge": 2.5,
+            "support_strength": 8.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未详细说明如何确保账、物相符的具体措施，以及如何防止疫苗违规使用的具体手段",
+          "[B质疑视角] 未详细说明如何确保账、物相符的具体措施，以及如何防止疫苗违规使用的具体手段"
+        ],
+        "revised_text": "地方各级疾控机构和接种单位要细化完善管理制度，建立疫苗出入库登记台账，确保账、物相符，严防疫苗违规使用。具体措施包括定期核对台账与实物，建立严格的出入库审批流程，以及加强对疫苗存储和运输环节的监管，确保疫苗使用的透明度和规范性。同时，建议定期进行内部审计和外部监督，以确保制度的有效执行。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明培训内容、监测标准以及如何确保监测数据的准确性和及时上报",
+          "[A支持视角] 未详细说明如果监测数据不准确或上报不及时，可能会导致哪些具体问题",
+          "[B质疑视角] 未具体说明培训内容、监测标准以及如何确保监测数据的准确性和及时上报",
+          "[B质疑视角] 未详细说明如果监测数据不准确或上报不及时，可能会导致哪些具体问题"
+        ],
+        "revised_text": "各级疾控部门需提前对辖区内预防接种单位人员进行全员培训，确保其能够按照《预防接种工作规范（2023年版）》的要求，做好疑似预防接种异常反应的监测和处置工作。培训内容应包括监测标准、数据上报流程等，确保监测数据的准确性和及时上报。如果监测数据不准确或上报不及时，可能会导致公众对接种HPV疫苗的信心下降，影响接种率。具体问题可能包括：公众对疫苗安全性的误解增加，导致接种意愿降低；卫生部门无法及时发现和处理异常反应，影响疫苗接种的整体效果。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 将适龄女孩HPV疫苗接种纳入国家免疫规划的价值与落实重点\n\n#### 共同主题\n将适龄女孩HPV疫苗接种纳入国家免疫规划，旨在通过系统性的政策和措施，提高疫苗接种率，减少HPV感染及其相关疾病的发生。这一政策的实施需要多部门的协同合作，确保疫苗的生产供应、质量监督、接种服务和公众教育等各个环节的有效运作。\n\n#### 主要论点\n1. **加强疫苗生产供应监测是保障政策实施的基础**（[regional_expert]，[PP-OP-067-E03]）\n   - **证据依据**：工业和信息化部门、药监部门及各级疾控部门需要加强HPV疫苗的生产供应监测，确保疫苗的稳定生产和及时供应。这一步骤是政策实施的重要基础，有助于满足大规模接种的需求。\n   - **风险与限制**：实际操作中需要避免职责不清导致的推诿和延误，制定具体的工作措施和明确的职责分工，确保监测的有效性和及时性。\n\n2. **强化疫苗质量监督检查机制**（[security_expert]，[PP-OP-067-E02]）\n   - **证据依据**：药监部门需依法对生产、储存、运输等环节的疫苗质量进行监督检查，确保疫苗在各个环节的质量安全。这是防范疫苗质量问题的关键措施，有助于确保接种的安全性和有效性。\n   - **风险与限制**：需要提前对预防接种单位人员进行全员培训，明确培训的具体内容、监测标准以及如何确保监测数据的准确性和及时上报，以保障监测的有效性。\n\n3. **接种点设置与服务优化的成本效益**（[economic_expert]，[PP-OP-067-E01]）\n   - **证据依据**：合理设置接种点并提供预约、错峰等安排，可以提高接种效率和服务质量，减少因接种不便导致的接种率下降。这需要综合考虑接种需求、接种单位设施和服务区域，确保资源的有效利用。\n   - **风险与限制**：具体成本效益分析需进一步研究和数据支持，目前缺乏详细的数据说明长期医疗成本节约的具体数额或比例。\n\n4. **健康教育和宣传是提高接种率的重要手段**（[regional_expert]，[PP-OP-067-E02]）\n   - **证据依据**：疾控部门会同卫生健康、教育等部门需要向目标人群及监护人开展健康教育和宣传，及时回应家长关切。这种宣传和教育有助于提高公众对HPV疫苗重要性的认识，从而提高接种率，确保政策目标的实现。\n   - **风险与限制**：需要制定具体的宣传计划和内容，确保信息的准确性和覆盖面，避免因信息不对称导致的误解和抵触情绪。\n\n#### 总结\n将适龄女孩HPV疫苗接种纳入国家免疫规划是一项系统工程，涉及生产供应、质量监督、接种服务和公众教育等多个方面。各部门需要明确职责分工，加强监测和监督检查，优化接种点设置和服务，开展有效的健康教育和宣传，以确保政策的顺利实施和目标的实现。然而，实际操作中仍需注意避免职责不清、数据不足和信息不对称等风险，确保各项措施的有效性和可持续性。",
+        "tweets": [
+          {
+            "id": "PP-OP-067-E01",
+            "content_id": "PP-OP-067-E01",
+            "text": "（资料日期：2025-10-30）为贯彻落实《中华人民共和国疫苗管理法》《加速消除宫颈癌行动计划（2023—2030年）》等有关要求，切实降低人乳头瘤病毒（HPV）感染所致宫颈癌等疾病负担，充分发挥疫苗在防控传染病中的重要作用，满足防病需要和群众健康需求，经国务院同意，决定自2025年11月10日起，在现行国家免疫规划疫苗基础上，将HPV疫苗纳入国家免疫规划，组织各地为2011年11月10日以后出生的满13周岁女孩免费接种2剂次双价HPV疫苗（间隔6个月）。现就有关工作事宜通知如下。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-067-E02",
+            "content_id": "PP-OP-067-E02",
+            "text": "（资料日期：2025-10-30）各级疾控部门要会同教育、卫生健康等部门，认真开展辖区目标人群数量及既往接种HPV疫苗情况的摸底，精准掌握目标人群数量，并按照免疫程序要求做好疫苗需求统计工作。要结合辖区实际，制定将HPV疫苗纳入国家免疫规划的工作措施，并明确各项措施的部门职责分工。要根据《预防接种工作规范（2023年版）》和中国疾控中心（中国预科院）制订的技术方案（另行印发）等要求，做好免疫规划信息系统适应性改造，针对疫苗使用管理及预防接种的操作、记录、报告、监测、疑似预防接种异常反应监测处置等，提前对辖区内预防接种单位人员进行全员培训。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-067-E03",
+            "content_id": "PP-OP-067-E03",
+            "text": "（资料日期：2025-10-30）工业和信息化部门、药监部门及各级疾控部门要加强HPV疫苗生产供应监测，做好生产要素保障，组织生产企业提前做好原辅料准备和生产排期，及时帮助企业解决困难问题，确保疫苗生产稳定。药监部门要根据疫苗产量情况，合理安排批签发资源，保质保量完成批签发工作。在国家疾控局等部门组织领导下，中国疾控中心（中国预科院）要汇总各地疫苗需求信息，按照《中华人民共和国疫苗管理法》及招标采购有关法律法规要求，依法依规开展HPV疫苗集中招标和采购工作。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-067-E04",
+            "content_id": "PP-OP-067-E04",
+            "text": "（资料日期：2025-10-30）通知要求疾控部门会同卫生健康、教育等部门向目标人群及监护人开展健康教育、宣传接种保护作用，及时回应家长关切，并监测接种进展。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-067-E05",
+            "content_id": "PP-OP-067-E05",
+            "text": "（资料日期：2025-10-30）通知要求综合接种需求、接种单位设施和服务区域设置接种点，提供预约、错峰等安排。接种前须告知疫苗品种、作用、不良反应及注意事项，核查禁忌并留观30分钟；教育部门督促学校配合，已有地方免费项目要衔接国家免疫规划。",
+            "article_id": "5be3abb4ccae7653",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "HPV疫苗纳入国家免疫规划：价值与落实重点",
+      "global_thesis": "将适龄女孩HPV疫苗接种纳入国家免疫规划，不仅有助于减少HPV感染及其相关疾病的发生，还需多部门协同合作，确保政策的有效实施。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景与意义",
+          "goal": "介绍将适龄女孩HPV疫苗接种纳入国家免疫规划的背景和政策初衷，强调其重要性。",
+          "key_points": [
+            "HPV疫苗接种的重要性",
+            "政策出台的背景"
+          ],
+          "related_cluster_ids": [
+            "cluster_0"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "生产供应监测",
+          "goal": "阐述加强HPV疫苗生产供应监测的必要性，说明具体措施和潜在风险。",
+          "key_points": [
+            "工业和信息化部门、药监部门及各级疾控部门的职责",
+            "确保疫苗稳定生产和及时供应的具体措施",
+            "避免职责不清导致的推诿和延误"
+          ],
+          "related_cluster_ids": [
+            "cluster_1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "质量监督检查",
+          "goal": "强调疫苗质量监督检查机制的重要性，说明具体措施和培训要求。",
+          "key_points": [
+            "药监部门对疫苗质量的监督检查",
+            "提前对预防接种单位人员进行全员培训",
+            "确保监测数据的准确性和及时上报"
+          ],
+          "related_cluster_ids": [
+            "cluster_2"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "接种点设置与服务优化",
+          "goal": "讨论合理设置接种点和服务优化的成本效益，指出当前存在的数据不足问题。",
+          "key_points": [
+            "合理设置接种点的具体措施",
+            "提供预约、错峰等安排",
+            "缺乏详细数据支持的成本效益分析"
+          ],
+          "related_cluster_ids": [
+            "cluster_3"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "健康教育与宣传",
+          "goal": "分析健康教育和宣传在提高接种率中的作用，提出具体实施建议。",
+          "key_points": [
+            "疾控部门会同卫生健康、教育等部门开展健康教育和宣传",
+            "及时回应家长关切",
+            "制定具体的宣传计划和内容"
+          ],
+          "related_cluster_ids": [
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "总结与展望",
+          "goal": "总结全文主要观点，展望政策实施的前景和挑战。",
+          "key_points": [
+            "多部门协同合作的重要性",
+            "政策实施的关键环节",
+            "避免职责不清、数据不足和信息不对称等风险",
+            "确保政策的可持续性和有效性"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 34918,
+    "completion_tokens": 7972,
+    "request_seconds": 537.193581705913,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 385.4020324572921
+}

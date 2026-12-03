@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-092",
+  "method": "Ours_native",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "b10b2e7bf002ca6f573e",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "历史路径依赖影响民间投资的参与度",
+          "reason": "明确回应了如何将政策落实到企业的问题，指出历史路径依赖是影响政策落实的关键因素。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "指出了具体障碍如审批流程复杂、信息不对称和融资难，但未明确说明这些障碍如何影响参与度。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由部分解释了历史路径依赖如何构成障碍，但缺乏对具体影响的数据和案例支持。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "引用了PP-OP-092-E02，但关于民营企业调查报告的内容未提供具体来源，标记为unverified。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了历史路径依赖可能构成障碍，但未进一步探讨如何缓解这些障碍。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "审批流程复杂是其参与重大项目的主要障碍之一",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制度创新是扩大民间投资的关键",
+          "reason": "准确抓住了政策落实的核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体说明了制度创新如何通过简化审批流程、降低交易成本和提供更透明的政策支持来吸引民间资本。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由部分解释了制度创新如何优化投资环境和提高要素配置效率，但未完全展开关键环节。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "引用了PP-OP-092-E03，但关于试点项目和潜在风险的内容未提供具体来源，标记为unverified。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了制度创新可能带来的监管不足等问题，但未进一步探讨如何平衡创新与监管。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "可以通过试点项目来评估制度创新的实际效果",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府和社会资本合作新机制将显著提升民间投资规模",
+          "reason": "准确抓住了政策落实的核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确说明了政府和社会资本合作新机制将如何鼓励和支持民营企业参与国家重大工程项目。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由部分解释了政府投资规模增加和政府和社会资本合作新机制的作用，但未完全展开具体提升的机制和效果。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "引用了PP-OP-092-E01和PP-OP-092-E02，但关于政府和社会资本合作项目的成功案例的内容未提供具体来源，标记为unverified。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "未指出政府和社会资本合作新机制可能带来的风险或限制。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "政府和社会资本合作新机制将显著提升民间投资规模",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "重点项目融资和要素保障将提高民间投资的参与度",
+          "reason": "准确抓住了政策落实的核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "具体说明了如何通过全国融资信用服务平台加强重点项目融资和要素保障。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由部分解释了这些措施如何提高民营企业参与度和投资效益，但未完全展开具体如何保障民营企业获得必要的资金和资源支持。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "引用了PP-OP-092-E02和PP-OP-092-E03，但关于融资信用服务平台的使用情况和民营企业获得融资的实际案例的内容未提供具体来源，标记为unverified。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了这些支持措施的实际效果需要进一步的实施路径和证据支持，但未进一步探讨如何平衡支持与监管。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "可以通过分析融资信用服务平台的使用情况和民营企业获得融资的实际案例，评估这些支持措施的有效性",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\"opinions\":[{\"prediction_index\":0,\"scores\":{\"relevance\":4,\"specificity\":3,\"reasoning\":3,\"grounding\":3,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"历史路径依赖影响民间投资的参与度\",\"reason\":\"明确回应了如何将政策落实到企业的问题，指出历史路径依赖是影响政策落实的关键因素。\"},\"specificity\":{\"quote\":\"\",\"reason\":\"指出了具体障碍如审批流程复杂、信息不对称和融资难，但未明确说明这些障碍如何影响参与度。\"},\"reasoning\":{\"quote\":\"\",\"reason\":\"理由部分解释了历史路径依赖如何构成障碍，但缺乏对具体影响的数据和案例支持。\"},\"grounding\":{\"quote\":\"\",\"reason\":\"引用了PP-OP-092-E02，但关于民营企业调查报告的内容未提供具体来源，标记为unverified。\"},\"boundaries\":{\"quote\":\"\",\"reason\":\"指出了历史路径依赖可能构成障碍，但未进一步探讨如何缓解这些障碍。\"},\"clarity\":{\"quote\":\"\",\"reason\":\"表达清晰，结构紧凑，指代明确。\"}},\"fact_checks\":[{\"claim\":\"审批流程复杂是其参与重大项目的主要障碍之一\",\"status\":\"unverified\",\"central\":true,\"source\":null}],\"needs_review\":false},{\"prediction_index\":1,\"scores\":{\"relevance\":5,\"specificity\":4,\"reasoning\":4,\"grounding\":4,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"制度创新是扩大民间投资的关键\",\"reason\":\"准确抓住了政策落实的核心需求，主张和理由紧密对应给定情境。\"},\"specificity\":{\"quote\":\"\",\"reason\":\"具体说明了制度创新如何通过简化审批流程、降低交易成本和提供更透明的政策支持来吸引民间资本。\"},\"reasoning\":{\"quote\":\"\",\"reason\":\"理由部分解释了制度创新如何优化投资环境和提高要素配置效率，但未完全展开关键环节。\"},\"grounding\":{\"quote\":\"\",\"reason\":\"引用了PP-OP-092-E03，但关于试点项目和潜在风险的内容未提供具体来源，标记为unverified。\"},\"boundaries\":{\"quote\":\"\",\"reason\":\"指出了制度创新可能带来的监管不足等问题，但未进一步探讨如何平衡创新与监管。\"},\"clarity\":{\"quote\":\"\",\"reason\":\"表达清楚，结构紧凑，指代明确。\"}},\"fact_checks\":[{\"claim\":\"可以通过试点项目来评估制度创新的实际效果\",\"status\":\"unverified\",\"central\":false,\"source\":null}],\"needs_review\":false},{\"prediction_index\":2,\"scores\":{\"relevance\":5,\"specificity\":3,\"reasoning\":3,\"grounding\":3,\"boundaries\":2,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"政府和社会资本合作新机制将显著提升民间投资规模\",\"reason\":\"准确抓住了政策落实的核心需求，主张和理由紧密对应给定情境。\"},\"specificity\":{\"quote\":\"\",\"reason\":\"明确说明了政府和社会资本合作新机制将如何鼓励和支持民营企业参与国家重大工程项目。\"},\"reasoning\":{\"quote\":\"\",\"reason\":\"理由部分解释了政府投资规模增加和政府和社会资本合作新机制的作用，但未完全展开具体提升的机制和效果。\"},\"grounding\":{\"quote\":\"\",\"reason\":\"引用了PP-OP-092-E01和PP-OP-092-E02，但关于政府和社会资本合作项目的成功案例的内容未提供具体来源，标记为unverified。\"},\"boundaries\":{\"quote\":\"\",\"reason\":\"未指出政府和社会资本合作新机制可能带来的风险或限制。\"},\"clarity\":{\"quote\":\"\",\"reason\":\"表达清楚，结构紧凑，指代明确。\"}},\"fact_checks\":[{\"claim\":\"政府和社会资本合作新机制将显著提升民间投资规模\",\"status\":\"unverified\",\"central\":true,\"source\":null}],\"needs_review\":false},{\"prediction_index\":3,\"scores\":{\"relevance\":5,\"specificity\":4,\"reasoning\":3,\"grounding\":4,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"重点项目融资和要素保障将提高民间投资的参与度\",\"reason\":\"准确抓住了政策落实的核心需求，主张和理由紧密对应给定情境。\"},\"specificity\":{\"quote\":\"\",\"reason\":\"具体说明了如何通过全国融资信用服务平台加强重点项目融资和要素保障。\"},\"reasoning\":{\"quote\":\"\",\"reason\":\"理由部分解释了这些措施如何提高民营企业参与度和投资效益，但未完全展开具体如何保障民营企业获得必要的资金和资源支持。\"},\"grounding\":{\"quote\":\"\",\"reason\":\"引用了PP-OP-092-E02和PP-OP-092-E03，但关于融资信用服务平台的使用情况和民营企业获得融资的实际案例的内容未提供具体来源，标记为unverified。\"},\"boundaries\":{\"quote\":\"\",\"reason\":\"指出了这些支持措施的实际效果需要进一步的实施路径和证据支持，但未进一步探讨如何平衡支持与监管。\"},\"clarity\":{\"quote\":\"\",\"reason\":\"表达清楚，结构紧凑，指代明确。\"}},\"fact_checks\":[{\"claim\":\"可以通过分析融资信用服务平台的使用情况和民营企业获得融资的实际案例，评估这些支持措施的有效性\",\"status\":\"unverified\",\"central\":false,\"source\":null}],\"needs_review\":false}]}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2834,
+    "completion_tokens": 1061,
+    "request_seconds": 24.033524631522596,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

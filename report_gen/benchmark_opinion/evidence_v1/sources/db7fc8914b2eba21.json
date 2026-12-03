@@ -1,0 +1,1859 @@
+{
+  "source_id": "db7fc8914b2eba21",
+  "requested_url": "https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896542.html",
+  "fetched_at": "2026-11-30T21:00:55+0800",
+  "status": "fetched",
+  "final_url": "https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896542.html",
+  "http_status": 200,
+  "sha256": "7d31e95749732f50d11a21eaded0f1b1f7ea8d0b4b3fec9439cf1d2455a98afe",
+  "title": "国家统计局新闻发言人就2021年前三季度国民经济运行情况答记者问 - 国家统计局",
+  "body_links": [
+    {
+      "label": "",
+      "url": "https://www.stats.gov.cn/znwd/"
+    },
+    {
+      "label": "",
+      "url": "https://www.stats.gov.cn/hd/xmt/"
+    },
+    {
+      "label": "",
+      "url": "https://www.stats.gov.cn/wzgl/rss/"
+    },
+    {
+      "label": "",
+      "url": "javascript:;"
+    },
+    {
+      "label": "",
+      "url": "http://wsxf.stats.gov.cn/"
+    },
+    {
+      "label": "EN",
+      "url": "https://www.stats.gov.cn/english/"
+    },
+    {
+      "label": "首页",
+      "url": "https://www.stats.gov.cn/"
+    },
+    {
+      "label": "机构",
+      "url": "https://www.stats.gov.cn/jg/"
+    },
+    {
+      "label": "新闻",
+      "url": "javascript:;"
+    },
+    {
+      "label": "时政要闻",
+      "url": "https://www.stats.gov.cn/xw/szyw/"
+    },
+    {
+      "label": "统计新闻",
+      "url": "https://www.stats.gov.cn/xw/tjxw/"
+    },
+    {
+      "label": "数据",
+      "url": "https://www.stats.gov.cn/sj/"
+    },
+    {
+      "label": "公开",
+      "url": "https://www.stats.gov.cn/gk/"
+    },
+    {
+      "label": "服务",
+      "url": "https://www.stats.gov.cn/fw/"
+    },
+    {
+      "label": "互动",
+      "url": "https://www.stats.gov.cn/hd/"
+    },
+    {
+      "label": "知识",
+      "url": "https://www.stats.gov.cn/zs/"
+    },
+    {
+      "label": "专题",
+      "url": "https://www.stats.gov.cn/zt_18555/"
+    },
+    {
+      "label": "小",
+      "url": "javascript:;"
+    },
+    {
+      "label": "中",
+      "url": "javascript:;"
+    },
+    {
+      "label": "大",
+      "url": "javascript:;"
+    },
+    {
+      "label": "",
+      "url": "http://service.weibo.com/share/share.php?url=http://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896542.html&title=国家统计局新闻发言人就2021年前三季度国民经济运行情况答记者问"
+    },
+    {
+      "label": "中央人民政府门户网站",
+      "url": "http://www.gov.cn/"
+    },
+    {
+      "label": "外交部",
+      "url": "http://www.fmprc.gov.cn/"
+    },
+    {
+      "label": "国防部",
+      "url": "http://www.mod.gov.cn/"
+    },
+    {
+      "label": "国家发展改革委",
+      "url": "http://www.ndrc.gov.cn/"
+    },
+    {
+      "label": "教育部",
+      "url": "http://www.moe.gov.cn/"
+    },
+    {
+      "label": "科技部",
+      "url": "http://www.most.gov.cn/"
+    },
+    {
+      "label": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/"
+    },
+    {
+      "label": "国家民委",
+      "url": "https://www.neac.gov.cn/"
+    },
+    {
+      "label": "公安部",
+      "url": "http://www.mps.gov.cn/n16/index.html"
+    },
+    {
+      "label": "国家安全部",
+      "url": "https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896542.html"
+    },
+    {
+      "label": "民政部",
+      "url": "http://www.mca.gov.cn/"
+    },
+    {
+      "label": "司法部",
+      "url": "http://www.moj.gov.cn/"
+    },
+    {
+      "label": "财政部",
+      "url": "http://www.mof.gov.cn/"
+    },
+    {
+      "label": "人力资源社会保障部",
+      "url": "http://www.mohrss.gov.cn/"
+    },
+    {
+      "label": "自然资源部",
+      "url": "http://www.mnr.gov.cn/"
+    },
+    {
+      "label": "生态环境部",
+      "url": "http://www.mee.gov.cn/"
+    },
+    {
+      "label": "住房城乡建设部",
+      "url": "http://www.mohurd.gov.cn/"
+    },
+    {
+      "label": "交通运输部",
+      "url": "http://www.mot.gov.cn/"
+    },
+    {
+      "label": "水利部",
+      "url": "http://www.mwr.gov.cn/"
+    },
+    {
+      "label": "农业农村部",
+      "url": "http://www.moa.gov.cn/"
+    },
+    {
+      "label": "商务部",
+      "url": "http://www.mofcom.gov.cn/"
+    },
+    {
+      "label": "文化和旅游部",
+      "url": "http://www.mct.gov.cn/"
+    },
+    {
+      "label": "国家卫生健康委",
+      "url": "http://www.nhc.gov.cn/"
+    },
+    {
+      "label": "退役军人事务部",
+      "url": "http://www.mva.gov.cn/"
+    },
+    {
+      "label": "应急管理部",
+      "url": "http://www.mem.gov.cn/"
+    },
+    {
+      "label": "中国人民银行",
+      "url": "http://www.pbc.gov.cn/"
+    },
+    {
+      "label": "审计署",
+      "url": "http://www.audit.gov.cn/"
+    },
+    {
+      "label": "国务院国资委",
+      "url": "http://www.sasac.gov.cn/"
+    },
+    {
+      "label": "海关总署",
+      "url": "http://www.customs.gov.cn/"
+    },
+    {
+      "label": "税务总局",
+      "url": "http://www.chinatax.gov.cn/"
+    },
+    {
+      "label": "市场监管总局",
+      "url": "http://www.samr.gov.cn/"
+    },
+    {
+      "label": "金融监管总局",
+      "url": "http://www.cbirc.gov.cn/"
+    },
+    {
+      "label": "中国证监会",
+      "url": "http://www.csrc.gov.cn/pub/newsite/"
+    },
+    {
+      "label": "广电总局",
+      "url": "http://www.nrta.gov.cn/"
+    },
+    {
+      "label": "体育总局",
+      "url": "http://www.sport.gov.cn/"
+    },
+    {
+      "label": "国家信访局",
+      "url": "http://www.gjxfj.gov.cn/"
+    },
+    {
+      "label": "国家统计局",
+      "url": "http://www.stats.gov.cn/"
+    },
+    {
+      "label": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/"
+    },
+    {
+      "label": "国家国际发展合作署",
+      "url": "http://www.cidca.gov.cn/"
+    },
+    {
+      "label": "国家医保局",
+      "url": "http://www.nhsa.gov.cn/"
+    },
+    {
+      "label": "国务院参事室",
+      "url": "http://www.counsellor.gov.cn/"
+    },
+    {
+      "label": "国管局",
+      "url": "http://www.ggj.gov.cn/"
+    },
+    {
+      "label": "国务院研究室",
+      "url": "http://www.gov.cn/guoqing/2005-12/26/content_2652073.htm"
+    },
+    {
+      "label": "国务院侨办",
+      "url": "https://www.gqb.gov.cn/"
+    },
+    {
+      "label": "国务院港澳办",
+      "url": "http://www.hmo.gov.cn/"
+    },
+    {
+      "label": "国务院台办",
+      "url": "http://www.gwytb.gov.cn/"
+    },
+    {
+      "label": "国家网信办",
+      "url": "http://www.cac.gov.cn/"
+    },
+    {
+      "label": "国务院新闻办",
+      "url": "http://www.scio.gov.cn/"
+    },
+    {
+      "label": "新华社",
+      "url": "http://203.192.6.89/xhs/"
+    },
+    {
+      "label": "中国科学院",
+      "url": "http://www.cas.cn/"
+    },
+    {
+      "label": "中国社科院",
+      "url": "http://www.cssn.cn/"
+    },
+    {
+      "label": "中国工程院",
+      "url": "http://www.cae.cn/cae/html/main/index.html"
+    },
+    {
+      "label": "国务院发展研究中心",
+      "url": "http://www.drc.gov.cn/"
+    },
+    {
+      "label": "中央广电总台",
+      "url": "http://www.cnr.cn/"
+    },
+    {
+      "label": "中国气象局",
+      "url": "http://www.cma.gov.cn/"
+    },
+    {
+      "label": "国家粮食和物资储备局",
+      "url": "http://www.lswz.gov.cn/"
+    },
+    {
+      "label": "国家能源局",
+      "url": "http://www.nea.gov.cn/"
+    },
+    {
+      "label": "国家国防科工局",
+      "url": "http://www.sastind.gov.cn/"
+    },
+    {
+      "label": "国家烟草局",
+      "url": "http://www.tobacco.gov.cn/gjyc/index.shtml"
+    },
+    {
+      "label": "国家移民局",
+      "url": "https://www.nia.gov.cn/"
+    },
+    {
+      "label": "国家林草局",
+      "url": "http://www.forestry.gov.cn/"
+    },
+    {
+      "label": "国家铁路局",
+      "url": "http://www.nra.gov.cn/"
+    },
+    {
+      "label": "中国民航局",
+      "url": "http://www.caac.gov.cn/"
+    },
+    {
+      "label": "国家邮政局",
+      "url": "http://www.spb.gov.cn/"
+    },
+    {
+      "label": "国家文物局",
+      "url": "http://www.ncha.gov.cn/"
+    },
+    {
+      "label": "国家中医药局",
+      "url": "http://www.natcm.gov.cn/"
+    },
+    {
+      "label": "国家疾控局",
+      "url": "https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896542.html"
+    },
+    {
+      "label": "国家矿山安监局",
+      "url": "https://www.chinamine-safety.gov.cn/?ivk_sa=1024320u"
+    },
+    {
+      "label": "国家消防救援局",
+      "url": "https://www.119.gov.cn/"
+    },
+    {
+      "label": "国家外汇局",
+      "url": "http://www.safe.gov.cn/"
+    },
+    {
+      "label": "国家药监局",
+      "url": "https://www.nmpa.gov.cn/"
+    },
+    {
+      "label": "北京",
+      "url": "http://www.beijing.gov.cn/"
+    },
+    {
+      "label": "天津",
+      "url": "http://www.tj.gov.cn/"
+    },
+    {
+      "label": "河北",
+      "url": "http://www.hebei.gov.cn/"
+    },
+    {
+      "label": "山西",
+      "url": "http://www.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古",
+      "url": "http://www.nmg.gov.cn"
+    },
+    {
+      "label": "辽宁",
+      "url": "http://www.ln.gov.cn/"
+    },
+    {
+      "label": "吉林",
+      "url": "http://www.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江",
+      "url": "http://www.hlj.gov.cn/"
+    },
+    {
+      "label": "上海",
+      "url": "http://www.shanghai.gov.cn/"
+    },
+    {
+      "label": "江苏",
+      "url": "http://www.jiangsu.gov.cn/"
+    },
+    {
+      "label": "浙江",
+      "url": "http://www.zj.gov.cn/"
+    },
+    {
+      "label": "安徽",
+      "url": "http://www.ah.gov.cn/"
+    },
+    {
+      "label": "福建",
+      "url": "http://www.fujian.gov.cn/"
+    },
+    {
+      "label": "江西",
+      "url": "http://www.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东",
+      "url": "http://www.shandong.gov.cn/"
+    },
+    {
+      "label": "河南",
+      "url": "http://www.henan.gov.cn/"
+    },
+    {
+      "label": "湖北",
+      "url": "http://www.hubei.gov.cn/"
+    },
+    {
+      "label": "湖南",
+      "url": "http://www.hunan.gov.cn/"
+    },
+    {
+      "label": "广东",
+      "url": "http://www.gd.gov.cn/"
+    },
+    {
+      "label": "广西",
+      "url": "http://www.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南",
+      "url": "http://www.hainan.gov.cn/"
+    },
+    {
+      "label": "重庆",
+      "url": "http://www.cq.gov.cn/"
+    },
+    {
+      "label": "四川",
+      "url": "http://www.sc.gov.cn/"
+    },
+    {
+      "label": "贵州",
+      "url": "http://www.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南",
+      "url": "http://www.yn.gov.cn/"
+    },
+    {
+      "label": "西藏",
+      "url": "http://www.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西",
+      "url": "http://www.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃",
+      "url": "http://www.gansu.gov.cn/"
+    },
+    {
+      "label": "青海",
+      "url": "http://www.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏",
+      "url": "http://www.nx.gov.cn/"
+    },
+    {
+      "label": "新疆",
+      "url": "http://www.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团",
+      "url": "http://www.xjbt.gov.cn/"
+    },
+    {
+      "label": "北京局",
+      "url": "https://tjj.beijing.gov.cn/"
+    },
+    {
+      "label": "天津局",
+      "url": "http://stats.tj.gov.cn"
+    },
+    {
+      "label": "河北局",
+      "url": "http://tjj.hebei.gov.cn/"
+    },
+    {
+      "label": "山西局",
+      "url": "http://tjj.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古局",
+      "url": "http://tj.nmg.gov.cn/"
+    },
+    {
+      "label": "辽宁局",
+      "url": "http://tjj.ln.gov.cn/"
+    },
+    {
+      "label": "吉林局",
+      "url": "http://tjj.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江局",
+      "url": "http://tjj.hlj.gov.cn/"
+    },
+    {
+      "label": "上海局",
+      "url": "http://tjj.sh.gov.cn/"
+    },
+    {
+      "label": "江苏局",
+      "url": "http://tj.jiangsu.gov.cn/index.html"
+    },
+    {
+      "label": "浙江局",
+      "url": "http://tjj.zj.gov.cn/"
+    },
+    {
+      "label": "安徽局",
+      "url": "http://tjj.ah.gov.cn/"
+    },
+    {
+      "label": "福建局",
+      "url": "http://tjj.fujian.gov.cn/"
+    },
+    {
+      "label": "江西局",
+      "url": "http://tjj.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东局",
+      "url": "http://tjj.shandong.gov.cn/"
+    },
+    {
+      "label": "河南局",
+      "url": "http://tjj.henan.gov.cn/"
+    },
+    {
+      "label": "湖北局",
+      "url": "http://tjj.hubei.gov.cn"
+    },
+    {
+      "label": "湖南局",
+      "url": "http://tjj.hunan.gov.cn/"
+    },
+    {
+      "label": "广东局",
+      "url": "http://stats.gd.gov.cn/"
+    },
+    {
+      "label": "广西局",
+      "url": "http://tjj.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南局",
+      "url": "http://stats.hainan.gov.cn"
+    },
+    {
+      "label": "重庆局",
+      "url": "http://tjj.cq.gov.cn/"
+    },
+    {
+      "label": "四川局",
+      "url": "http://tjj.sc.gov.cn/"
+    },
+    {
+      "label": "贵州局",
+      "url": "http://stjj.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南局",
+      "url": "http://stats.yn.gov.cn/"
+    },
+    {
+      "label": "西藏局",
+      "url": "http://tjj.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西局",
+      "url": "http://tjj.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃局",
+      "url": "http://tjj.gansu.gov.cn/"
+    },
+    {
+      "label": "青海局",
+      "url": "http://tjj.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏局",
+      "url": "http://tj.nx.gov.cn/"
+    },
+    {
+      "label": "新疆局",
+      "url": "http://tjj.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团局",
+      "url": "http://tjj.xjbt.gov.cn/"
+    },
+    {
+      "label": "天津总队",
+      "url": "http://tjzd.stats.gov.cn/"
+    },
+    {
+      "label": "山西总队",
+      "url": "http://sxzd.stats.gov.cn/"
+    },
+    {
+      "label": "江苏总队",
+      "url": "https://jszd.stats.gov.cn/"
+    },
+    {
+      "label": "浙江总队",
+      "url": "http://zjzd.stats.gov.cn/"
+    },
+    {
+      "label": "安徽总队",
+      "url": "http://ahzd.stats.gov.cn"
+    },
+    {
+      "label": "河南总队",
+      "url": "http://hazd.stats.gov.cn/"
+    },
+    {
+      "label": "湖南总队",
+      "url": "http://hnzd.stats.gov.cn/"
+    },
+    {
+      "label": "广东总队",
+      "url": "http://gdzd.stats.gov.cn/"
+    },
+    {
+      "label": "云南总队",
+      "url": "http://ynzd.stats.gov.cn/"
+    },
+    {
+      "label": "陕西总队",
+      "url": "http://snzd.stats.gov.cn"
+    },
+    {
+      "label": "新疆总队",
+      "url": "http://xjzd.stats.gov.cn/"
+    },
+    {
+      "label": "兵团总队",
+      "url": "http://dczd.xjbt.gov.cn/"
+    },
+    {
+      "label": "中国统计学会",
+      "url": "http://www.nssc.stats.gov.cn"
+    },
+    {
+      "label": "联合国",
+      "url": "https://www.un.org/zh/"
+    },
+    {
+      "label": "联合国经济和社会事务部",
+      "url": "https://www.un.org/zh/desa"
+    },
+    {
+      "label": "联合国统计司",
+      "url": "https://unstats.un.org/UNSDWebsite/"
+    },
+    {
+      "label": "世贸组织",
+      "url": "http://www.wto.org/"
+    },
+    {
+      "label": "粮农组织",
+      "url": "http://www.fao.org/"
+    },
+    {
+      "label": "劳工组织",
+      "url": "http://www.ilo.org/global/lang--en/index.htm"
+    },
+    {
+      "label": "基金组织",
+      "url": "http://www.imf.org/external/chinese/index.htm"
+    },
+    {
+      "label": "工发组织",
+      "url": "https://www.unido.org/"
+    },
+    {
+      "label": "教科文组织",
+      "url": "http://en.unesco.org/"
+    },
+    {
+      "label": "世卫组织",
+      "url": "https://www.who.int/"
+    },
+    {
+      "label": "世界银行",
+      "url": "https://www.worldbank.org/en/home"
+    },
+    {
+      "label": "欧盟",
+      "url": "http://europa.eu/index_en.htm"
+    },
+    {
+      "label": "经合组织",
+      "url": "https://www.oecd.org/"
+    },
+    {
+      "label": "联合国开发署",
+      "url": "http://www.undp.org/content/undp/en/home.html"
+    },
+    {
+      "label": "联合国人口基金",
+      "url": "http://www.unfpa.org/public/"
+    },
+    {
+      "label": "联合国环境署",
+      "url": "https://www.unenvironment.org/"
+    },
+    {
+      "label": "联合国儿童基金",
+      "url": "https://www.unicef.org/"
+    },
+    {
+      "label": "世界粮食计划署",
+      "url": "http://www.wfp.org/"
+    },
+    {
+      "label": "国际组织网站",
+      "url": "https://www.stats.gov.cn/xglj/gjzz/202302/t20230219_1913504.html"
+    },
+    {
+      "label": "联系我们",
+      "url": "https://www.stats.gov.cn/wzgl/202302/t20230217_1912858.html"
+    },
+    {
+      "label": "服务条款",
+      "url": "https://www.stats.gov.cn/wzgl/202302/t20230217_1912857.html"
+    },
+    {
+      "label": "网站地图",
+      "url": "https://www.stats.gov.cn/wzgl/wzdt/"
+    },
+    {
+      "label": "京ICP备05034670号-2",
+      "url": "https://beian.miit.gov.cn"
+    },
+    {
+      "label": "京公网安备 11040102700142号",
+      "url": "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700142"
+    },
+    {
+      "label": "中央人民政府门户网站",
+      "url": "http://www.gov.cn/"
+    },
+    {
+      "label": "外交部",
+      "url": "http://www.fmprc.gov.cn/"
+    },
+    {
+      "label": "国防部",
+      "url": "http://www.mod.gov.cn/"
+    },
+    {
+      "label": "国家发展改革委",
+      "url": "http://www.ndrc.gov.cn/"
+    },
+    {
+      "label": "教育部",
+      "url": "http://www.moe.gov.cn/"
+    },
+    {
+      "label": "科技部",
+      "url": "http://www.most.gov.cn/"
+    },
+    {
+      "label": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/"
+    },
+    {
+      "label": "国家民委",
+      "url": "https://www.neac.gov.cn/"
+    },
+    {
+      "label": "公安部",
+      "url": "http://www.mps.gov.cn/n16/index.html"
+    },
+    {
+      "label": "国家安全部",
+      "url": "https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896542.html"
+    },
+    {
+      "label": "民政部",
+      "url": "http://www.mca.gov.cn/"
+    },
+    {
+      "label": "司法部",
+      "url": "http://www.moj.gov.cn/"
+    },
+    {
+      "label": "财政部",
+      "url": "http://www.mof.gov.cn/"
+    },
+    {
+      "label": "人力资源社会保障部",
+      "url": "http://www.mohrss.gov.cn/"
+    },
+    {
+      "label": "自然资源部",
+      "url": "http://www.mnr.gov.cn/"
+    },
+    {
+      "label": "生态环境部",
+      "url": "http://www.mee.gov.cn/"
+    },
+    {
+      "label": "住房城乡建设部",
+      "url": "http://www.mohurd.gov.cn/"
+    },
+    {
+      "label": "交通运输部",
+      "url": "http://www.mot.gov.cn/"
+    },
+    {
+      "label": "水利部",
+      "url": "http://www.mwr.gov.cn/"
+    },
+    {
+      "label": "农业农村部",
+      "url": "http://www.moa.gov.cn/"
+    },
+    {
+      "label": "商务部",
+      "url": "http://www.mofcom.gov.cn/"
+    },
+    {
+      "label": "文化和旅游部",
+      "url": "http://www.mct.gov.cn/"
+    },
+    {
+      "label": "国家卫生健康委",
+      "url": "http://www.nhc.gov.cn/"
+    },
+    {
+      "label": "退役军人事务部",
+      "url": "http://www.mva.gov.cn/"
+    },
+    {
+      "label": "应急管理部",
+      "url": "http://www.mem.gov.cn/"
+    },
+    {
+      "label": "中国人民银行",
+      "url": "http://www.pbc.gov.cn/"
+    },
+    {
+      "label": "审计署",
+      "url": "http://www.audit.gov.cn/"
+    },
+    {
+      "label": "国务院国资委",
+      "url": "http://www.sasac.gov.cn/"
+    },
+    {
+      "label": "海关总署",
+      "url": "http://www.customs.gov.cn/"
+    },
+    {
+      "label": "税务总局",
+      "url": "http://www.chinatax.gov.cn/"
+    },
+    {
+      "label": "市场监管总局",
+      "url": "http://www.samr.gov.cn/"
+    },
+    {
+      "label": "金融监管总局",
+      "url": "http://www.cbirc.gov.cn/"
+    },
+    {
+      "label": "中国证监会",
+      "url": "http://www.csrc.gov.cn/pub/newsite/"
+    },
+    {
+      "label": "广电总局",
+      "url": "http://www.nrta.gov.cn/"
+    },
+    {
+      "label": "体育总局",
+      "url": "http://www.sport.gov.cn/"
+    },
+    {
+      "label": "国家信访局",
+      "url": "http://www.gjxfj.gov.cn/"
+    },
+    {
+      "label": "国家统计局",
+      "url": "http://www.stats.gov.cn/"
+    },
+    {
+      "label": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/"
+    },
+    {
+      "label": "国家国际发展合作署",
+      "url": "http://www.cidca.gov.cn/"
+    },
+    {
+      "label": "国家医保局",
+      "url": "http://www.nhsa.gov.cn/"
+    },
+    {
+      "label": "国务院参事室",
+      "url": "http://www.counsellor.gov.cn/"
+    },
+    {
+      "label": "国管局",
+      "url": "http://www.ggj.gov.cn/"
+    },
+    {
+      "label": "国务院研究室",
+      "url": "http://www.gov.cn/guoqing/2005-12/26/content_2652073.htm"
+    },
+    {
+      "label": "国务院侨办",
+      "url": "https://www.gqb.gov.cn/"
+    },
+    {
+      "label": "国务院港澳办",
+      "url": "http://www.hmo.gov.cn/"
+    },
+    {
+      "label": "国务院台办",
+      "url": "http://www.gwytb.gov.cn/"
+    },
+    {
+      "label": "国家网信办",
+      "url": "http://www.cac.gov.cn/"
+    },
+    {
+      "label": "国务院新闻办",
+      "url": "http://www.scio.gov.cn/"
+    },
+    {
+      "label": "新华社",
+      "url": "http://203.192.6.89/xhs/"
+    },
+    {
+      "label": "中国科学院",
+      "url": "http://www.cas.cn/"
+    },
+    {
+      "label": "中国社科院",
+      "url": "http://www.cssn.cn/"
+    },
+    {
+      "label": "中国工程院",
+      "url": "http://www.cae.cn/cae/html/main/index.html"
+    },
+    {
+      "label": "国务院发展研究中心",
+      "url": "http://www.drc.gov.cn/"
+    },
+    {
+      "label": "中央广电总台",
+      "url": "http://www.cnr.cn/"
+    },
+    {
+      "label": "中国气象局",
+      "url": "http://www.cma.gov.cn/"
+    },
+    {
+      "label": "国家粮食和物资储备局",
+      "url": "http://www.lswz.gov.cn/"
+    },
+    {
+      "label": "国家能源局",
+      "url": "http://www.nea.gov.cn/"
+    },
+    {
+      "label": "国家国防科工局",
+      "url": "http://www.sastind.gov.cn/"
+    },
+    {
+      "label": "国家烟草局",
+      "url": "http://www.tobacco.gov.cn/gjyc/index.shtml"
+    },
+    {
+      "label": "国家移民局",
+      "url": "https://www.nia.gov.cn/"
+    },
+    {
+      "label": "国家林草局",
+      "url": "http://www.forestry.gov.cn/"
+    },
+    {
+      "label": "国家铁路局",
+      "url": "http://www.nra.gov.cn/"
+    },
+    {
+      "label": "中国民航局",
+      "url": "http://www.caac.gov.cn/"
+    },
+    {
+      "label": "国家邮政局",
+      "url": "http://www.spb.gov.cn/"
+    },
+    {
+      "label": "国家文物局",
+      "url": "http://www.ncha.gov.cn/"
+    },
+    {
+      "label": "国家中医药局",
+      "url": "http://www.natcm.gov.cn/"
+    },
+    {
+      "label": "国家疾控局",
+      "url": "https://www.stats.gov.cn/sj/sjjd/202302/t20230202_1896542.html"
+    },
+    {
+      "label": "国家矿山安监局",
+      "url": "https://www.chinamine-safety.gov.cn/?ivk_sa=1024320u"
+    },
+    {
+      "label": "国家消防救援局",
+      "url": "https://www.119.gov.cn/"
+    },
+    {
+      "label": "国家外汇局",
+      "url": "http://www.safe.gov.cn/"
+    },
+    {
+      "label": "国家药监局",
+      "url": "https://www.nmpa.gov.cn/"
+    },
+    {
+      "label": "北京",
+      "url": "http://www.beijing.gov.cn/"
+    },
+    {
+      "label": "天津",
+      "url": "http://www.tj.gov.cn/"
+    },
+    {
+      "label": "河北",
+      "url": "http://www.hebei.gov.cn/"
+    },
+    {
+      "label": "山西",
+      "url": "http://www.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古",
+      "url": "http://www.nmg.gov.cn"
+    },
+    {
+      "label": "辽宁",
+      "url": "http://www.ln.gov.cn/"
+    },
+    {
+      "label": "吉林",
+      "url": "http://www.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江",
+      "url": "http://www.hlj.gov.cn/"
+    },
+    {
+      "label": "上海",
+      "url": "http://www.shanghai.gov.cn/"
+    },
+    {
+      "label": "江苏",
+      "url": "http://www.jiangsu.gov.cn/"
+    },
+    {
+      "label": "浙江",
+      "url": "http://www.zj.gov.cn/"
+    },
+    {
+      "label": "安徽",
+      "url": "http://www.ah.gov.cn/"
+    },
+    {
+      "label": "福建",
+      "url": "http://www.fujian.gov.cn/"
+    },
+    {
+      "label": "江西",
+      "url": "http://www.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东",
+      "url": "http://www.shandong.gov.cn/"
+    },
+    {
+      "label": "河南",
+      "url": "http://www.henan.gov.cn/"
+    },
+    {
+      "label": "湖北",
+      "url": "http://www.hubei.gov.cn/"
+    },
+    {
+      "label": "湖南",
+      "url": "http://www.hunan.gov.cn/"
+    },
+    {
+      "label": "广东",
+      "url": "http://www.gd.gov.cn/"
+    },
+    {
+      "label": "广西",
+      "url": "http://www.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南",
+      "url": "http://www.hainan.gov.cn/"
+    },
+    {
+      "label": "重庆",
+      "url": "http://www.cq.gov.cn/"
+    },
+    {
+      "label": "四川",
+      "url": "http://www.sc.gov.cn/"
+    },
+    {
+      "label": "贵州",
+      "url": "http://www.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南",
+      "url": "http://www.yn.gov.cn/"
+    },
+    {
+      "label": "西藏",
+      "url": "http://www.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西",
+      "url": "http://www.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃",
+      "url": "http://www.gansu.gov.cn/"
+    },
+    {
+      "label": "青海",
+      "url": "http://www.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏",
+      "url": "http://www.nx.gov.cn/"
+    },
+    {
+      "label": "新疆",
+      "url": "http://www.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团",
+      "url": "http://www.xjbt.gov.cn/"
+    },
+    {
+      "label": "北京局",
+      "url": "https://tjj.beijing.gov.cn/"
+    },
+    {
+      "label": "天津局",
+      "url": "http://stats.tj.gov.cn"
+    },
+    {
+      "label": "河北局",
+      "url": "http://tjj.hebei.gov.cn/"
+    },
+    {
+      "label": "山西局",
+      "url": "http://tjj.shanxi.gov.cn/"
+    },
+    {
+      "label": "内蒙古局",
+      "url": "http://tj.nmg.gov.cn/"
+    },
+    {
+      "label": "辽宁局",
+      "url": "http://tjj.ln.gov.cn/"
+    },
+    {
+      "label": "吉林局",
+      "url": "http://tjj.jl.gov.cn/"
+    },
+    {
+      "label": "黑龙江局",
+      "url": "http://tjj.hlj.gov.cn/"
+    },
+    {
+      "label": "上海局",
+      "url": "http://tjj.sh.gov.cn/"
+    },
+    {
+      "label": "江苏局",
+      "url": "http://tj.jiangsu.gov.cn/index.html"
+    },
+    {
+      "label": "浙江局",
+      "url": "http://tjj.zj.gov.cn/"
+    },
+    {
+      "label": "安徽局",
+      "url": "http://tjj.ah.gov.cn/"
+    },
+    {
+      "label": "福建局",
+      "url": "http://tjj.fujian.gov.cn/"
+    },
+    {
+      "label": "江西局",
+      "url": "http://tjj.jiangxi.gov.cn/"
+    },
+    {
+      "label": "山东局",
+      "url": "http://tjj.shandong.gov.cn/"
+    },
+    {
+      "label": "河南局",
+      "url": "http://tjj.henan.gov.cn/"
+    },
+    {
+      "label": "湖北局",
+      "url": "http://tjj.hubei.gov.cn"
+    },
+    {
+      "label": "湖南局",
+      "url": "http://tjj.hunan.gov.cn/"
+    },
+    {
+      "label": "广东局",
+      "url": "http://stats.gd.gov.cn/"
+    },
+    {
+      "label": "广西局",
+      "url": "http://tjj.gxzf.gov.cn/"
+    },
+    {
+      "label": "海南局",
+      "url": "http://stats.hainan.gov.cn"
+    },
+    {
+      "label": "重庆局",
+      "url": "http://tjj.cq.gov.cn/"
+    },
+    {
+      "label": "四川局",
+      "url": "http://tjj.sc.gov.cn/"
+    },
+    {
+      "label": "贵州局",
+      "url": "http://stjj.guizhou.gov.cn/"
+    },
+    {
+      "label": "云南局",
+      "url": "http://stats.yn.gov.cn/"
+    },
+    {
+      "label": "西藏局",
+      "url": "http://tjj.xizang.gov.cn/"
+    },
+    {
+      "label": "陕西局",
+      "url": "http://tjj.shaanxi.gov.cn/"
+    },
+    {
+      "label": "甘肃局",
+      "url": "http://tjj.gansu.gov.cn/"
+    },
+    {
+      "label": "青海局",
+      "url": "http://tjj.qinghai.gov.cn/"
+    },
+    {
+      "label": "宁夏局",
+      "url": "http://tj.nx.gov.cn/"
+    },
+    {
+      "label": "新疆局",
+      "url": "http://tjj.xinjiang.gov.cn/"
+    },
+    {
+      "label": "兵团局",
+      "url": "http://tjj.xjbt.gov.cn/"
+    },
+    {
+      "label": "天津总队",
+      "url": "http://tjzd.stats.gov.cn/"
+    },
+    {
+      "label": "山西总队",
+      "url": "http://sxzd.stats.gov.cn/"
+    },
+    {
+      "label": "江苏总队",
+      "url": "https://jszd.stats.gov.cn/"
+    },
+    {
+      "label": "浙江总队",
+      "url": "http://zjzd.stats.gov.cn/"
+    },
+    {
+      "label": "安徽总队",
+      "url": "http://ahzd.stats.gov.cn"
+    },
+    {
+      "label": "河南总队",
+      "url": "http://hazd.stats.gov.cn/"
+    },
+    {
+      "label": "湖南总队",
+      "url": "http://hnzd.stats.gov.cn/"
+    },
+    {
+      "label": "广东总队",
+      "url": "http://gdzd.stats.gov.cn/"
+    },
+    {
+      "label": "云南总队",
+      "url": "http://ynzd.stats.gov.cn/"
+    },
+    {
+      "label": "陕西总队",
+      "url": "http://snzd.stats.gov.cn"
+    },
+    {
+      "label": "新疆总队",
+      "url": "http://xjzd.stats.gov.cn/"
+    },
+    {
+      "label": "兵团总队",
+      "url": "http://dczd.xjbt.gov.cn/"
+    },
+    {
+      "label": "中国统计学会",
+      "url": "http://www.nssc.stats.gov.cn"
+    },
+    {
+      "label": "联合国",
+      "url": "https://www.un.org/zh/"
+    },
+    {
+      "label": "联合国经济和社会事务部",
+      "url": "https://www.un.org/zh/desa"
+    },
+    {
+      "label": "联合国统计司",
+      "url": "https://unstats.un.org/UNSDWebsite/"
+    },
+    {
+      "label": "世贸组织",
+      "url": "http://www.wto.org/"
+    },
+    {
+      "label": "粮农组织",
+      "url": "http://www.fao.org/"
+    },
+    {
+      "label": "劳工组织",
+      "url": "http://www.ilo.org/global/lang--en/index.htm"
+    },
+    {
+      "label": "基金组织",
+      "url": "http://www.imf.org/external/chinese/index.htm"
+    },
+    {
+      "label": "工发组织",
+      "url": "https://www.unido.org/"
+    },
+    {
+      "label": "教科文组织",
+      "url": "http://en.unesco.org/"
+    },
+    {
+      "label": "世卫组织",
+      "url": "https://www.who.int/"
+    },
+    {
+      "label": "世界银行",
+      "url": "https://www.worldbank.org/en/home"
+    },
+    {
+      "label": "欧盟",
+      "url": "http://europa.eu/index_en.htm"
+    },
+    {
+      "label": "经合组织",
+      "url": "https://www.oecd.org/"
+    },
+    {
+      "label": "联合国开发署",
+      "url": "http://www.undp.org/content/undp/en/home.html"
+    },
+    {
+      "label": "联合国人口基金",
+      "url": "http://www.unfpa.org/public/"
+    },
+    {
+      "label": "联合国环境署",
+      "url": "https://www.unenvironment.org/"
+    },
+    {
+      "label": "联合国儿童基金",
+      "url": "https://www.unicef.org/"
+    },
+    {
+      "label": "世界粮食计划署",
+      "url": "http://www.wfp.org/"
+    },
+    {
+      "label": "国际组织网站",
+      "url": "https://www.stats.gov.cn/xglj/gjzz/202302/t20230219_1913504.html"
+    }
+  ],
+  "text": "国家统计局新闻发言人就2021年前三季度国民经济运行情况答记者问 - 国家统计局\nEN\n搜索\n首页\n机构\n新闻\n时政要闻\n统计新闻\n数据\n公开\n服务\n互动\n知识\n专题\n国家统计局新闻发言人就2021年前三季度国民经济运行情况答记者问\n2021/10/18 14:26\n|\nAa\n字体：\n小\n中\n大\n|\n分享到：\n（2021年10月18日）\n中央广播电视总台央视记者:\n从刚刚发布的数据来看，三季度比二季度的经济增速有所回落，请问主要原因是什么？您如何评价三季度经济运行总体情况？谢谢。\n付凌晖:\n谢谢您的提问，这个问题很重要。今年上半年，我国经济保持了稳定恢复的态势。进入三季度以后，国内外风险挑战增多，全球疫情扩散蔓延，世界经济恢复势头有所放缓，国际大宗商品价格高位运行，国内部分地区受到疫情、汛情的多重冲击，经济转型调整压力有所显现。面对复杂局面，在党中央的坚强领导下，各地区各部门统筹疫情防控和经济社会发展，有力有效实施宏观政策，国民经济保持了恢复态势，主要宏观指标处于合理区间，就业基本稳定，民生继续改善，结构调整稳步推进，质量效益持续提升，为实现全年经济社会发展目标打下了良好基础。主要表现在：\n第一，主要宏观指标保持在合理区间，经济恢复态势持续。一是经济持续增长。受上年同期基数抬升影响，以及疫情汛情的冲击，前三季度经济同比增速比上半年有所回落，但环比延续扩张势头，两年平均增速仍保持较快增长。前三季度，国内生产总值同比增长9.8%，高于6%以上的预期目标。其中，三季度同比增长4.9%，环比增长0.2%，两年平均增长4.9%。 二是就业基本稳定。经济持续恢复，就业优先政策显效，就业规模扩大，重点群体就业得到保障。前三季度，城镇新增就业1045万人，完成全年目标任务的95%；城镇调查失业率均值为5.2%，低于全年5.5%左右的预期目标。三季度末，外出务工农村劳动力18303万人，同比增长2%，规模基本恢复至疫情前同期水平。三是消费价格涨势温和。农业生产形势较好，生猪产能恢复，工业服务业生产增加，重要民生产品供给充足，居民消费价格保持稳定。前三季度，居民消费价格同比上涨0.6%，低于3%左右的预期目标。四是国际收支继续改善。从货物贸易看，前三季度货物贸易进出口顺差同比扩大23.7%。从服务贸易看，我国旅行服务进口减少，现代服务出口增长。1-8月份服务进出口逆差同比收窄66.7%。9月末，我国外汇储备余额32006亿美元，连续5个月保持在3万亿美元以上。\n第二，经济结构调整优化，发展质量效益提升。一是产业结构不断优化。制造业占比提高，高技术制造业较快增长。前三季度，制造业增加值比重为27.4%，比上年同期提高1.1个百分点；规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业。服务业贡献率提升，前三季度，服务业增长对经济增长的贡献率为54.2%，比上半年提高1.2个百分点。二是需求结构继续改善。最终消费贡献率提高。前三季度，最终消费支出对经济增长贡献率为64.8%，比上半年提高3.1个百分点。升级类消费和高技术产业投资较快增长。前三季度，体育娱乐用品和文化办公用品零售额同比增长均超过20%，高技术产业投资同比增长了18.7%。三是绿色发展持续推进。单位GDP能耗继续下降。前三季度，单位GDP能耗同比下降2.3%，降幅比上半年扩大0.3个百分点。环境质量总体改善，人民群众享受更多的绿色福祉。1-8月份，全国339个地级及以上城市PM2.5平均浓度同比下降6.5%。四是企业利润较快增长。1-8月份，规模以上工业企业利润同比增长49.5%，规模以上服务业企业利润增长35.7%。\n第三，改革开放深入推进，发展动能持续增强。一是供给侧结构性改革成果继续巩固。三季度，工业产能利用率为77.1%，处于近年同期较好水平。企业资产负债率下降，8月末，规模以上工业企业资产负债率为56.4%，同比下降0.4个百分点，企业营收成本下降，1-8月份，规模以上工业企业每百元营业收入中的成本同比减少0.65元。补短板成效明显，前三季度，教育、卫生投资同比分别增长10.4%和31.4%，快于全部投资增长。二是对外开放进一步扩大。我国进出口贸易继续保持较快增长。前三季度，货物进出口总额同比增长22.7%。利用外资持续增加。1-8月份，我国实际利用外资同比增长22.3%。共建“一带一路”稳步推进。前三季度，我国对“一带一路”沿线国家进出口总额同比增长了23.4%；中欧班列累计开行超万列，同比增长29%。三是新动能快速成长。创新投入不断增加，绿色低碳智能产品不断涌现。前三季度，新能源汽车、工业机器人产量同比分别增长172.5%和57.8%。信息技术广泛渗透，网上直播带货、平台经济等新业态新模式快速兴起。前三季度，实物商品网上零售额同比增长15.2%，占社会消费品零售总额的比重为23.6%。\n第四，居民收入持续增长，民生保障有力有效。一是居民收入继续增加。经济持续恢复，企业效益改善，就业总体稳定，有利于居民增收。前三季度，全国居民人均可支配收入同比名义增长10.4%，扣除价格因素实际增长9.7%，与经济增长基本同步。分城乡看，农村居民收入增长快于城镇。前三季度，农村居民收入名义增速快于城镇居民2.1个百分点。二是居民生活相关商品价格稳中有降。农业生产总体较好，生猪生产持续恢复，食品等相关商品供应充足，居民生活得到较好保障。前三季度，食品价格同比下降1.6%，其中猪肉价格下降28%，粮食价格上涨1%。三是民生保障持续加强。政府公共服务继续改善，居民福利和转移性收入增加。1-8月份，全国一般公共预算支出当中，教育、住房保障支出增长较快。前三季度，全国居民人均转移性收入同比增长7.9%，两年平均增长8.4%。\n这些情况表明，中国经济长期向好的基本面持续显现，发展韧性强、潜力大、回旋空间广阔的特点明显。但也要看到，国际环境不稳定、不确定因素较多，国内经济恢复仍不稳固、不均衡，保持经济平稳运行挑战增多。下阶段，要按照党中央、国务院的决策部署，完整、准确、全面贯彻新发展理念，构建新发展格局，实施好宏观政策跨周期调节，推动经济稳定恢复，保持经济运行在合理区间。谢谢。\n南华早报记者:\n近期全国多地出现了限电限产情况，有企业和行业协会表示生产和出口都受到比较大的影响，许多机构也随之下调了今年的经济增速预期。请问，统计局对此如何看待？如何评估限电限产对经济增速的具体影响？谢谢。\n付凌晖:\n谢谢您的提问。今年以来，国际能源价格大幅上涨，煤炭、天然气、原油价格也屡创新高，国内电力和煤炭供应偏紧，多种因素导致近期部分地方出现了限电现象，对正常的生产造成了一定的影响。对此，中央高度重视，近期国务院常务会对进一步做好能源的生产供应工作作出了部署和安排，相关部门积极贯彻落实会议精神，迅速出台了一系列市场化改革和保供稳价措施。随着相关措施的逐步落地见效，煤炭、电力供应偏紧的状况将会得到缓解，对经济运行的制约也会降低。从9月份情况看，电力生产增速也有所加快。总的看，能源供应偏紧是阶段性的，对经济的影响是可控的。谢谢。\n封面新闻记者:\n我们注意到，今年以来就业形势总体稳定，9月失业率的指标进一步改善，请问是什么原因？在经济增长压力加大的情况下，下一阶段的就业形势预计将如何发展？谢谢。\n付凌晖:\n谢谢你的提问，这个问题也很重要。就业是民生之本，政府高度重视就业工作，持续稳定和扩大就业。今年以来，随着经济持续恢复，就业优先政策显效，城镇新增就业持续扩大，调查失业率稳中有降，就业形势基本稳定。前三季度，全国城镇新增就业达到1045万人，完成全年目标任务的95%。全国城镇调查失业率平均为5.2%，也低于全年5.5%左右的预期目标。其中9月份的城镇调查失业率为4.9%，比上个月回落0.2个百分点。\n从三季度情况看，就业呈现以下几个特点。一是就业总体状况有所改善，7、8、9月，全国城镇调查失业率分别为5.1%、5.1%和4.9%，走势稳中有降。其中，31个大城市调查失业率分别为5.2%、5.3%和5%，也趋于改善。二是主体人群就业大体稳定。7、8、9月，25-59岁就业主体人群的城镇调查失业率分别为4.2%、4.3%和4.2%，失业率水平比较低，保持基本稳定。三是重点群体就业改善。大学毕业生入职就业增加，带动青年人失业率下降。7、8、9月，16-24岁城镇人口失业率分别为16.2%、15.3%和14.6%，呈现逐月回落的态势。农民工就业帮扶持续，就业状况继续改善，三季度末，农村外出务工劳动力总量同比增长2%，基本恢复至疫情前2019年同期水平。7、8、9月，外来农业户籍人口主要是农民工的失业率也小幅回落。\n三季度就业形势基本稳定，主要是由于：一是经济持续恢复有利于增加就业岗位。前三季度，我国国内生产总值同比增长9.8%，两年平均增长5.2%，经济总量的扩大必然带来劳动力投入的增加，有利于就业扩大。二是服务业恢复改善有利于扩大就业容量。我国服务业占比不断提升，就业容量进一步扩大。9月份，服务业增长加快，有利于就业的改善。9月份，服务业生产指数同比增长5.2%，比上个月加快0.4个百分点。服务业采购经理指数中，服务业从业人员指数也比上个月上升了0.5个百分点。三是就业优先政策持续显效，大学生、农民工等重点群体的就业得到改善，带动城镇调查失业率稳中有降。三季度，青年人失业率总体回落。同时，强化创业带动就业，加强职业技能培训等举措不断发力，也有利于就业的改善。四是平台经济、灵活就业发展为劳动者提供了更多的就业选择。新业态新模式快速发展，带动新就业岗位增加。今年以来，直播带货、网络购物快速发展，也带动了相关行业从业人员的增加。\n但也要看到，就业的总量压力和结构性矛盾依然存在，部分群体失业率依然较高，沿海一些地区缺工现象犹存，保持就业稳定仍然要持续努力。要继续做好宏观政策跨周期调节，推动经济稳定恢复，为就业创造良好条件。落实好就业优先政策，加强大学生、农民工重点群体的就业服务，加大职业技能培训，促进劳动力市场供求有效衔接，推动就业形势稳定向好。谢谢。\nCNBC记者:\n最近房地产投资的一些数据在8月份和9月份有一些下降，想问一下最近的房地产情况对经济增速的影响是多少？对消费又有什么样的影响？谢谢。\n付凌晖:\n谢谢您的提问。房地产问题大家也比较关注。房地产行业是国民经济的重要组成部分，也与居民的生活息息相关。近年来，各地区、各部门按照中央的要求，坚持房住不炒，持续稳地价、稳房价、稳预期，有效防范化解潜在风险，推动房地产市场平稳健康发展。\n今年以来，通过完善房地产市场的长效机制，抑制不合理需求，推动刚性需求平稳释放，限制部分房地产企业依靠举债盲目扩张，房地产市场总体上趋于平稳，房地产投资、销售和房价逐步趋于稳定。前三季度，全国商品房销售面积同比增长11.3%，两年平均增长4.6%，比1-8月份回落1.3个百分点。房地产开发投资同比增长8.8%，两年平均增长7.2%，比1-8月份回落0.5个百分点。7、8月份，70个大中城市的房价涨幅也整体上趋于回落。\n下一阶段，随着多主体供应、多渠道保障，购租并举住房制度不断完善，市场主体趋于理性，房地产市场有望保持平稳发展。\n关于您提到的房地产对经济增速的影响，前三季度，房地产增加值两年平均增长4.8%，比上半年回落了1.3个百分点，总的看影响有限。谢谢。\n彭博新闻社记者:\n有两个问题。关于对经济增速的贡献，您能否就进出口、投资以及消费这三部分谈一下他们的贡献率分别是多少？第二个问题，最新的政策对于煤炭生产的影响。我们看到，10月份煤炭生产是否会比9月份有所增长？因为在前期，由于煤炭供应的紧张导致电价上涨，在10月份以及接下来，这种形势是否会有所好转？谢谢。\n付凌晖:\n谢谢您的提问。关于您关心的三大需求对增长的贡献，可以提供给您一组数据。前三季度，最终消费支出对经济增长的贡献率是64.8%，资本形成总额的贡献率是15.6%，货物和服务净出口的贡献率为19.5%。\n关于您提到的煤炭生产情况，应该看到，前期由于部分产能释放受到一定的影响，煤炭市场供应有所偏紧。对此，中央高度重视，近期相关部门也出台了一系列措施来稳定和增加煤炭的供应和生产，相信下一阶段煤炭供应偏紧的状况会得到逐步改善。谢谢。\n中央广播电视总台央广记者:\n我们知道粮价稳百价稳，但是近期山西省遭遇了严重的洪涝灾害，是否会对全国的秋粮生产带来影响？您怎么来看待今年以来的农业生产形势？谢谢。\n付凌晖:\n谢谢您的提问。农业确实大家也非常关注。农业是国民经济的基础产业，中央高度重视农业发展。今年以来，各方面采取了多种措施，支持农业稳产增产，保障粮食生产安全，成效不断显现。前三季度，我国农业经济整体形势比较好。\n一是农业生产规模持续扩大。在支持农业发展各项政策措施的作用下，前三季度，我国农林牧渔业增加值同比增长7.4%，两年平均增长4.9%，比上半年加快0.6个百分点。其中，三季度农林牧渔业增加值两年平均增长5.5%，对增长的贡献率超过10%。\n二是粮食生产形势总体较好。尽管部分地区遭受严重自然灾害，对农作物的生产造成一定的影响，但是从全国范围看，农业生产的气候条件总体上还是较为适宜的，田间管理和减灾措施也是有力的。今年夏粮和早稻实现了双增产，合计增产2.2%。随着粮食生产的扶持力度加大，种植效益也在提升，农民的种粮积极性有所增强。今年秋粮播种面积扩大，其中高产作物玉米增加较多。总体来看，秋粮有望实现较好的收成，有利于全年丰收。\n三是畜牧业生产保持较快增长。各方面采取有力措施，恢复生猪生产，促进畜牧业发展，效果也是持续显现。前三季度，猪牛羊禽肉的产量同比增长22.4%，其中猪肉产量增长38%。生猪出栏达到49193万头，同比增长35.9%，生猪存栏是43764万头，同比增长18.2%。生猪存栏和出栏基本恢复到正常年份的水平。\n农业生产稳定有利于国民经济的稳定，也有利于人民生活的改善，为全年经济社会平稳健康发展打下良好基础。但也要看到，我国农业生产仍然存在着薄弱环节，推动农业持续稳定发展仍需要继续努力。谢谢。\n路透社记者:\n您能不能展望一下四季度或者2022年经济的前景？另外，是不是有足够的政策储备应对经济进一步下行，怎么应对美联储政策调整带来的溢出效应？谢谢。\n付凌晖:\n谢谢您的提问。对于下阶段经济运行的变化，大家还是比较关心。今年以来，我国经济恢复取得了积极成效。尽管三季度经济增速受到疫情、汛情以及基数升高等多种因素的影响有所回落，但我国经济发展还是表现出了强大的韧性和活力。总的看，经济持续恢复、迈向高质量发展的态势不会改变，有能力有条件完成全年经济社会发展的预期目标任务。\n一是经济恢复有支撑。从消费来看，就业基本稳定，居民收入持续增加，有利于消费能力增强。国内疫情防控形势总体稳定，消费环境也有所改善。社会保障不断完善，也有助于提升居民的消费意愿。前三季度，全国居民人均消费支出同比名义增长15.8%，两年平均增长5.7%，比上半年有所加快。从投资看，企业效益保持较快增长，目前工业产能利用率处于较高水平，支持实体经济发展的政策也会持续显效，有助于制造业投资总体改善。前三季度，制造业投资两年平均增长3.3%，今年以来整体呈现改善的态势。基础设施投资增长有利因素也在增多。今年是“十四五”规划开局之年，一系列重大项目陆续开工建设，政府专项债发行进度加快，有利于基础设施投资的增长。前三季度，基础设施投资两年平均增长0.4%，比1-8月份加快0.2个百分点。从进出口看，世界经济总体复苏，我国产业体系完整，配套能力强，企业能够灵活适应国际市场需求的变化，出口仍有望保持较快增长。同时，国内经济恢复也会带动进口增加。前三季度，我国进出口总额同比增长22.7%。\n二是产业发展保持稳中有进。尽管受到疫情、汛情等不利因素的影响，但产业提质升级的态势没有发生改变。粮食生产总体稳定，夏粮和早稻均实现增产，秋粮播种面积增加，气候条件总体有利，也有望实现丰收。产业数字化智能化发展提速。前三季度，规上工业中，高技术制造业增加值同比增长20.1%；集成电路、工业机器人产量也是大幅增长。现代服务业增势较好，前三季度，信息传输、软件和信息技术服务业增加值同比增长19.3%。随着我国经济持续恢复，推动高质量发展稳步推进，我国产业将继续保持向好发展。\n三是创新驱动持续增强。放管服改革不断深化，供给侧结构性改革稳步推进，我国创新发展势头良好，为经济发展注入了强大动力。世界知识产权组织的报告显示，2021年全球创新指数中，中国的排名是第12位，比上年提高2位。创新投入持续增加。2020年，我国研发投入经费增长10.2%，与GDP之比达到了2.4%，接近OECD国家平均水平。随着我国创新环境优化，创新支持政策完善，将进一步促进以企业为主体的创新投入增加。创新成果不断涌现。载人航天、深海探测、量子科技等领域重大科技成果捷报频传，疫苗、创新药物等生物医药行业也快速增长，前三季度，医药制造业增加值同比增长29.2%。创新活力加快释放。前三季度，实物商品网上零售额同比增长15.2%，跨境电商进出口增长20.1%，新能源产品和智能产品产量大幅增长。\n关于您提到的政策方面，我国政府在长期实践中积累了丰富的调控经验。近年来，在区间调控的基础上，加强定向调控、精准调控，完全有能力保持经济运行在合理区间，推动经济持续健康发展。当前，我国财政实力不断增强，货币政策仍然有较大空间，能够及时根据形势变化推出有力措施，促进经济稳定运行。比如说，针对主要经济体可能的货币政策调整，今年以来，金融管理部门已经提前作出了一些政策安排，降低了发达经济体政策调整可能带来的外溢冲击。谢谢。\n第一财经记者:\n9月份PPI同比上涨了10.7%，创下了多年来新高。请问原因有哪些？您对四季度PPI走势以及大宗商品价格怎么看？谢谢。\n付凌晖:\n谢谢您的提问。价格变化也是大家比较关注的。今年以来，受国际大宗商品价格大幅上涨、国内经济恢复需求扩大以及部分产品供应偏紧等多重因素影响，PPI涨幅整体呈扩大趋势。\n前三季度，PPI同比上涨6.7%，比上半年扩大了1.5个百分点。从主要的特点看，生产资料价格上涨是推动PPI上涨的主要因素。前三季度，生产资料价格同比上涨了8.9%，比上半年扩大2.1个百分点。生活资料价格同比上涨0.2%，比上半年仅扩大0.1个百分点。从行业看，石化、煤炭、金属价格上涨的影响比较大。受国际原油价格上涨影响，国内石化相关行业涨幅较高。前三季度涨幅普遍在10%-30%左右，比上半年都有所扩大。煤炭、金属等相关行业供给偏紧，价格涨幅相对较高。前三季度，煤炭相关行业同比上涨幅度超过30%，钢铁、有色行业同比上涨幅度超过20%。\n从近期看，由于国际能源价格持续上涨，国内部分原材料供应偏紧，PPI有可能还会高位运行。但是从中长期看，随着全球能源供给和海运情况逐步改善，国内相关产品供给增加，PPI有望逐步回稳。还要看到，面对PPI涨幅扩大、企业生产经营困难增加等情况，相关部门积极采取措施保供稳价，效果也会逐步显现。从一些领域来看，三季度，钢铁和有色行业价格涨幅比二季度分别回落了3.3和3.8个百分点。谢谢。\n环球时报记者:\n最近IMF最新发布的世界经济展望预测2021年中国GDP增长8%，比上一次的预测下调了0.1个百分点。请问发言人对此有何回应？谢谢。\n付凌晖:\n谢谢您的提问。受到全球疫情反复、大宗商品价格上涨、国际海运紧张、劳动力短缺和关键零部件供应短缺等因素影响，全球经济复苏步伐三季度以来整体是放缓的。同时，主要经济体的通胀水平也是持续升高。比如，9月份美国CPI同比上涨5.4%，欧元区的CPI上涨3.4%，都为近年来较高水平，也加剧了这些经济体政策转向的可能性，可能会一定程度上制约全球经济复苏。在这种条件下，近期国际货币基金组织最新预计，将2021年全球经济增速由上一次预期的6%下调至5.9%。其中，发达国家的经济增速由原来预测的5.6%下调到5.2%，反映了对全球经济变化的担忧。\n在这样的背景下，由于中国是深度融入全球化进程的国家，国际货币基金组织作出一些预期调整，我觉得是正常的。但需要指出的是，我国是2020年在疫情冲击下，全球主要经济体当中唯一实现正增长的国家，与其他国家相比，基数比较高。主要国际组织预期2021年中国经济仍然能够保持在8%左右较高的增速，这个速度不仅高于全球平均增速，也高于主要经济体的增速，体现出国际社会对中国经济增长前景的看好，也说明中国经济具有强劲的韧性和巨大的潜力。谢谢。\n红星新闻记者:\n近几个月，中国制造业PMI持续下降，9月份PMI为49.6%，低于上月0.5个百分点，降至临界点以下。这是什么原因造成的？是否与工业原料价格和近期能源短缺有关？是否会给国民经济带来不利影响？未来预期如何？谢谢。\n付凌晖:\n谢谢您的提问。近期制造业PMI有所下滑，是国际国内因素共同作用的结果。从国际看，世界经济复苏步伐在放缓，国际大宗商品价格大幅上涨，国际海运紧张，不可避免地影响国内企业预期。从国内看，7、8月份受部分地区疫情和汛情的影响，一些长期积累的结构性矛盾有所显现，也会影响企业预期。\n尽管9月份制造业PMI有所回落，但是企业对发展前景的预期总体上仍然是稳定的。我们看到，在9月份的制造业PMI中，企业生产经营活动预期指数为56.4%，仍然处于较高水平。从未来看，中国经济长期向好的基本面没有变，统筹疫情防控和经济社会发展扎实推进，宏观政策跨周期调节有效实施，支持实体经济发展政策持续显效，企业预期有望趋于稳定。谢谢。\n新京报记者:\n今天公布的数据也显示出前三季度猪肉价格同比下降28%，近期猪肉价格持续下降，养殖户已经陷入亏损，尤其是国庆节期间，全国的猪价屡现新低，养殖户的恐慌持续加剧，这对下一步猪肉供应会带来哪些负面影响？您如何评价未来时间段的猪肉价格走势？谢谢。\n付凌晖:\n谢谢您的提问。今年以来，生猪生产持续恢复，产能持续扩大，相关价格出现了下降。下阶段，随着一些地区肉类腌制的需求持续增加，加上元旦、春节节日消费的提振作用，猪肉消费需求会有所增加。同时，年内中央第二轮的冻猪肉收储即将启动，这些都有利于猪肉价格稳定。\n从未来发展看，当前生猪生产的规模化养殖在不断提高。这些规模化的企业，对于把握市场的变化以及防范和应对市场波动风险能力较高。同时，在生猪生产领域，国家调控的机制在不断完善，这些都有利于生猪生产的稳定。谢谢。\n（2021年10月18日）\n中央广播电视总台央视记者:\n从刚刚发布的数据来看，三季度比二季度的经济增速有所回落，请问主要原因是什么？您如何评价三季度经济运行总体情况？谢谢。\n付凌晖:\n谢谢您的提问，这个问题很重要。今年上半年，我国经济保持了稳定恢复的态势。进入三季度以后，国内外风险挑战增多，全球疫情扩散蔓延，世界经济恢复势头有所放缓，国际大宗商品价格高位运行，国内部分地区受到疫情、汛情的多重冲击，经济转型调整压力有所显现。面对复杂局面，在党中央的坚强领导下，各地区各部门统筹疫情防控和经济社会发展，有力有效实施宏观政策，国民经济保持了恢复态势，主要宏观指标处于合理区间，就业基本稳定，民生继续改善，结构调整稳步推进，质量效益持续提升，为实现全年经济社会发展目标打下了良好基础。主要表现在：\n第一，主要宏观指标保持在合理区间，经济恢复态势持续。一是经济持续增长。受上年同期基数抬升影响，以及疫情汛情的冲击，前三季度经济同比增速比上半年有所回落，但环比延续扩张势头，两年平均增速仍保持较快增长。前三季度，国内生产总值同比增长9.8%，高于6%以上的预期目标。其中，三季度同比增长4.9%，环比增长0.2%，两年平均增长4.9%。 二是就业基本稳定。经济持续恢复，就业优先政策显效，就业规模扩大，重点群体就业得到保障。前三季度，城镇新增就业1045万人，完成全年目标任务的95%；城镇调查失业率均值为5.2%，低于全年5.5%左右的预期目标。三季度末，外出务工农村劳动力18303万人，同比增长2%，规模基本恢复至疫情前同期水平。三是消费价格涨势温和。农业生产形势较好，生猪产能恢复，工业服务业生产增加，重要民生产品供给充足，居民消费价格保持稳定。前三季度，居民消费价格同比上涨0.6%，低于3%左右的预期目标。四是国际收支继续改善。从货物贸易看，前三季度货物贸易进出口顺差同比扩大23.7%。从服务贸易看，我国旅行服务进口减少，现代服务出口增长。1-8月份服务进出口逆差同比收窄66.7%。9月末，我国外汇储备余额32006亿美元，连续5个月保持在3万亿美元以上。\n第二，经济结构调整优化，发展质量效益提升。一是产业结构不断优化。制造业占比提高，高技术制造业较快增长。前三季度，制造业增加值比重为27.4%，比上年同期提高1.1个百分点；规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业。服务业贡献率提升，前三季度，服务业增长对经济增长的贡献率为54.2%，比上半年提高1.2个百分点。二是需求结构继续改善。最终消费贡献率提高。前三季度，最终消费支出对经济增长贡献率为64.8%，比上半年提高3.1个百分点。升级类消费和高技术产业投资较快增长。前三季度，体育娱乐用品和文化办公用品零售额同比增长均超过20%，高技术产业投资同比增长了18.7%。三是绿色发展持续推进。单位GDP能耗继续下降。前三季度，单位GDP能耗同比下降2.3%，降幅比上半年扩大0.3个百分点。环境质量总体改善，人民群众享受更多的绿色福祉。1-8月份，全国339个地级及以上城市PM2.5平均浓度同比下降6.5%。四是企业利润较快增长。1-8月份，规模以上工业企业利润同比增长49.5%，规模以上服务业企业利润增长35.7%。\n第三，改革开放深入推进，发展动能持续增强。一是供给侧结构性改革成果继续巩固。三季度，工业产能利用率为77.1%，处于近年同期较好水平。企业资产负债率下降，8月末，规模以上工业企业资产负债率为56.4%，同比下降0.4个百分点，企业营收成本下降，1-8月份，规模以上工业企业每百元营业收入中的成本同比减少0.65元。补短板成效明显，前三季度，教育、卫生投资同比分别增长10.4%和31.4%，快于全部投资增长。二是对外开放进一步扩大。我国进出口贸易继续保持较快增长。前三季度，货物进出口总额同比增长22.7%。利用外资持续增加。1-8月份，我国实际利用外资同比增长22.3%。共建“一带一路”稳步推进。前三季度，我国对“一带一路”沿线国家进出口总额同比增长了23.4%；中欧班列累计开行超万列，同比增长29%。三是新动能快速成长。创新投入不断增加，绿色低碳智能产品不断涌现。前三季度，新能源汽车、工业机器人产量同比分别增长172.5%和57.8%。信息技术广泛渗透，网上直播带货、平台经济等新业态新模式快速兴起。前三季度，实物商品网上零售额同比增长15.2%，占社会消费品零售总额的比重为23.6%。\n第四，居民收入持续增长，民生保障有力有效。一是居民收入继续增加。经济持续恢复，企业效益改善，就业总体稳定，有利于居民增收。前三季度，全国居民人均可支配收入同比名义增长10.4%，扣除价格因素实际增长9.7%，与经济增长基本同步。分城乡看，农村居民收入增长快于城镇。前三季度，农村居民收入名义增速快于城镇居民2.1个百分点。二是居民生活相关商品价格稳中有降。农业生产总体较好，生猪生产持续恢复，食品等相关商品供应充足，居民生活得到较好保障。前三季度，食品价格同比下降1.6%，其中猪肉价格下降28%，粮食价格上涨1%。三是民生保障持续加强。政府公共服务继续改善，居民福利和转移性收入增加。1-8月份，全国一般公共预算支出当中，教育、住房保障支出增长较快。前三季度，全国居民人均转移性收入同比增长7.9%，两年平均增长8.4%。\n这些情况表明，中国经济长期向好的基本面持续显现，发展韧性强、潜力大、回旋空间广阔的特点明显。但也要看到，国际环境不稳定、不确定因素较多，国内经济恢复仍不稳固、不均衡，保持经济平稳运行挑战增多。下阶段，要按照党中央、国务院的决策部署，完整、准确、全面贯彻新发展理念，构建新发展格局，实施好宏观政策跨周期调节，推动经济稳定恢复，保持经济运行在合理区间。谢谢。\n南华早报记者:\n近期全国多地出现了限电限产情况，有企业和行业协会表示生产和出口都受到比较大的影响，许多机构也随之下调了今年的经济增速预期。请问，统计局对此如何看待？如何评估限电限产对经济增速的具体影响？谢谢。\n付凌晖:\n谢谢您的提问。今年以来，国际能源价格大幅上涨，煤炭、天然气、原油价格也屡创新高，国内电力和煤炭供应偏紧，多种因素导致近期部分地方出现了限电现象，对正常的生产造成了一定的影响。对此，中央高度重视，近期国务院常务会对进一步做好能源的生产供应工作作出了部署和安排，相关部门积极贯彻落实会议精神，迅速出台了一系列市场化改革和保供稳价措施。随着相关措施的逐步落地见效，煤炭、电力供应偏紧的状况将会得到缓解，对经济运行的制约也会降低。从9月份情况看，电力生产增速也有所加快。总的看，能源供应偏紧是阶段性的，对经济的影响是可控的。谢谢。\n封面新闻记者:\n我们注意到，今年以来就业形势总体稳定，9月失业率的指标进一步改善，请问是什么原因？在经济增长压力加大的情况下，下一阶段的就业形势预计将如何发展？谢谢。\n付凌晖:\n谢谢你的提问，这个问题也很重要。就业是民生之本，政府高度重视就业工作，持续稳定和扩大就业。今年以来，随着经济持续恢复，就业优先政策显效，城镇新增就业持续扩大，调查失业率稳中有降，就业形势基本稳定。前三季度，全国城镇新增就业达到1045万人，完成全年目标任务的95%。全国城镇调查失业率平均为5.2%，也低于全年5.5%左右的预期目标。其中9月份的城镇调查失业率为4.9%，比上个月回落0.2个百分点。\n从三季度情况看，就业呈现以下几个特点。一是就业总体状况有所改善，7、8、9月，全国城镇调查失业率分别为5.1%、5.1%和4.9%，走势稳中有降。其中，31个大城市调查失业率分别为5.2%、5.3%和5%，也趋于改善。二是主体人群就业大体稳定。7、8、9月，25-59岁就业主体人群的城镇调查失业率分别为4.2%、4.3%和4.2%，失业率水平比较低，保持基本稳定。三是重点群体就业改善。大学毕业生入职就业增加，带动青年人失业率下降。7、8、9月，16-24岁城镇人口失业率分别为16.2%、15.3%和14.6%，呈现逐月回落的态势。农民工就业帮扶持续，就业状况继续改善，三季度末，农村外出务工劳动力总量同比增长2%，基本恢复至疫情前2019年同期水平。7、8、9月，外来农业户籍人口主要是农民工的失业率也小幅回落。\n三季度就业形势基本稳定，主要是由于：一是经济持续恢复有利于增加就业岗位。前三季度，我国国内生产总值同比增长9.8%，两年平均增长5.2%，经济总量的扩大必然带来劳动力投入的增加，有利于就业扩大。二是服务业恢复改善有利于扩大就业容量。我国服务业占比不断提升，就业容量进一步扩大。9月份，服务业增长加快，有利于就业的改善。9月份，服务业生产指数同比增长5.2%，比上个月加快0.4个百分点。服务业采购经理指数中，服务业从业人员指数也比上个月上升了0.5个百分点。三是就业优先政策持续显效，大学生、农民工等重点群体的就业得到改善，带动城镇调查失业率稳中有降。三季度，青年人失业率总体回落。同时，强化创业带动就业，加强职业技能培训等举措不断发力，也有利于就业的改善。四是平台经济、灵活就业发展为劳动者提供了更多的就业选择。新业态新模式快速发展，带动新就业岗位增加。今年以来，直播带货、网络购物快速发展，也带动了相关行业从业人员的增加。\n但也要看到，就业的总量压力和结构性矛盾依然存在，部分群体失业率依然较高，沿海一些地区缺工现象犹存，保持就业稳定仍然要持续努力。要继续做好宏观政策跨周期调节，推动经济稳定恢复，为就业创造良好条件。落实好就业优先政策，加强大学生、农民工重点群体的就业服务，加大职业技能培训，促进劳动力市场供求有效衔接，推动就业形势稳定向好。谢谢。\nCNBC记者:\n最近房地产投资的一些数据在8月份和9月份有一些下降，想问一下最近的房地产情况对经济增速的影响是多少？对消费又有什么样的影响？谢谢。\n付凌晖:\n谢谢您的提问。房地产问题大家也比较关注。房地产行业是国民经济的重要组成部分，也与居民的生活息息相关。近年来，各地区、各部门按照中央的要求，坚持房住不炒，持续稳地价、稳房价、稳预期，有效防范化解潜在风险，推动房地产市场平稳健康发展。\n今年以来，通过完善房地产市场的长效机制，抑制不合理需求，推动刚性需求平稳释放，限制部分房地产企业依靠举债盲目扩张，房地产市场总体上趋于平稳，房地产投资、销售和房价逐步趋于稳定。前三季度，全国商品房销售面积同比增长11.3%，两年平均增长4.6%，比1-8月份回落1.3个百分点。房地产开发投资同比增长8.8%，两年平均增长7.2%，比1-8月份回落0.5个百分点。7、8月份，70个大中城市的房价涨幅也整体上趋于回落。\n下一阶段，随着多主体供应、多渠道保障，购租并举住房制度不断完善，市场主体趋于理性，房地产市场有望保持平稳发展。\n关于您提到的房地产对经济增速的影响，前三季度，房地产增加值两年平均增长4.8%，比上半年回落了1.3个百分点，总的看影响有限。谢谢。\n彭博新闻社记者:\n有两个问题。关于对经济增速的贡献，您能否就进出口、投资以及消费这三部分谈一下他们的贡献率分别是多少？第二个问题，最新的政策对于煤炭生产的影响。我们看到，10月份煤炭生产是否会比9月份有所增长？因为在前期，由于煤炭供应的紧张导致电价上涨，在10月份以及接下来，这种形势是否会有所好转？谢谢。\n付凌晖:\n谢谢您的提问。关于您关心的三大需求对增长的贡献，可以提供给您一组数据。前三季度，最终消费支出对经济增长的贡献率是64.8%，资本形成总额的贡献率是15.6%，货物和服务净出口的贡献率为19.5%。\n关于您提到的煤炭生产情况，应该看到，前期由于部分产能释放受到一定的影响，煤炭市场供应有所偏紧。对此，中央高度重视，近期相关部门也出台了一系列措施来稳定和增加煤炭的供应和生产，相信下一阶段煤炭供应偏紧的状况会得到逐步改善。谢谢。\n中央广播电视总台央广记者:\n我们知道粮价稳百价稳，但是近期山西省遭遇了严重的洪涝灾害，是否会对全国的秋粮生产带来影响？您怎么来看待今年以来的农业生产形势？谢谢。\n付凌晖:\n谢谢您的提问。农业确实大家也非常关注。农业是国民经济的基础产业，中央高度重视农业发展。今年以来，各方面采取了多种措施，支持农业稳产增产，保障粮食生产安全，成效不断显现。前三季度，我国农业经济整体形势比较好。\n一是农业生产规模持续扩大。在支持农业发展各项政策措施的作用下，前三季度，我国农林牧渔业增加值同比增长7.4%，两年平均增长4.9%，比上半年加快0.6个百分点。其中，三季度农林牧渔业增加值两年平均增长5.5%，对增长的贡献率超过10%。\n二是粮食生产形势总体较好。尽管部分地区遭受严重自然灾害，对农作物的生产造成一定的影响，但是从全国范围看，农业生产的气候条件总体上还是较为适宜的，田间管理和减灾措施也是有力的。今年夏粮和早稻实现了双增产，合计增产2.2%。随着粮食生产的扶持力度加大，种植效益也在提升，农民的种粮积极性有所增强。今年秋粮播种面积扩大，其中高产作物玉米增加较多。总体来看，秋粮有望实现较好的收成，有利于全年丰收。\n三是畜牧业生产保持较快增长。各方面采取有力措施，恢复生猪生产，促进畜牧业发展，效果也是持续显现。前三季度，猪牛羊禽肉的产量同比增长22.4%，其中猪肉产量增长38%。生猪出栏达到49193万头，同比增长35.9%，生猪存栏是43764万头，同比增长18.2%。生猪存栏和出栏基本恢复到正常年份的水平。\n农业生产稳定有利于国民经济的稳定，也有利于人民生活的改善，为全年经济社会平稳健康发展打下良好基础。但也要看到，我国农业生产仍然存在着薄弱环节，推动农业持续稳定发展仍需要继续努力。谢谢。\n路透社记者:\n您能不能展望一下四季度或者2022年经济的前景？另外，是不是有足够的政策储备应对经济进一步下行，怎么应对美联储政策调整带来的溢出效应？谢谢。\n付凌晖:\n谢谢您的提问。对于下阶段经济运行的变化，大家还是比较关心。今年以来，我国经济恢复取得了积极成效。尽管三季度经济增速受到疫情、汛情以及基数升高等多种因素的影响有所回落，但我国经济发展还是表现出了强大的韧性和活力。总的看，经济持续恢复、迈向高质量发展的态势不会改变，有能力有条件完成全年经济社会发展的预期目标任务。\n一是经济恢复有支撑。从消费来看，就业基本稳定，居民收入持续增加，有利于消费能力增强。国内疫情防控形势总体稳定，消费环境也有所改善。社会保障不断完善，也有助于提升居民的消费意愿。前三季度，全国居民人均消费支出同比名义增长15.8%，两年平均增长5.7%，比上半年有所加快。从投资看，企业效益保持较快增长，目前工业产能利用率处于较高水平，支持实体经济发展的政策也会持续显效，有助于制造业投资总体改善。前三季度，制造业投资两年平均增长3.3%，今年以来整体呈现改善的态势。基础设施投资增长有利因素也在增多。今年是“十四五”规划开局之年，一系列重大项目陆续开工建设，政府专项债发行进度加快，有利于基础设施投资的增长。前三季度，基础设施投资两年平均增长0.4%，比1-8月份加快0.2个百分点。从进出口看，世界经济总体复苏，我国产业体系完整，配套能力强，企业能够灵活适应国际市场需求的变化，出口仍有望保持较快增长。同时，国内经济恢复也会带动进口增加。前三季度，我国进出口总额同比增长22.7%。\n二是产业发展保持稳中有进。尽管受到疫情、汛情等不利因素的影响，但产业提质升级的态势没有发生改变。粮食生产总体稳定，夏粮和早稻均实现增产，秋粮播种面积增加，气候条件总体有利，也有望实现丰收。产业数字化智能化发展提速。前三季度，规上工业中，高技术制造业增加值同比增长20.1%；集成电路、工业机器人产量也是大幅增长。现代服务业增势较好，前三季度，信息传输、软件和信息技术服务业增加值同比增长19.3%。随着我国经济持续恢复，推动高质量发展稳步推进，我国产业将继续保持向好发展。\n三是创新驱动持续增强。放管服改革不断深化，供给侧结构性改革稳步推进，我国创新发展势头良好，为经济发展注入了强大动力。世界知识产权组织的报告显示，2021年全球创新指数中，中国的排名是第12位，比上年提高2位。创新投入持续增加。2020年，我国研发投入经费增长10.2%，与GDP之比达到了2.4%，接近OECD国家平均水平。随着我国创新环境优化，创新支持政策完善，将进一步促进以企业为主体的创新投入增加。创新成果不断涌现。载人航天、深海探测、量子科技等领域重大科技成果捷报频传，疫苗、创新药物等生物医药行业也快速增长，前三季度，医药制造业增加值同比增长29.2%。创新活力加快释放。前三季度，实物商品网上零售额同比增长15.2%，跨境电商进出口增长20.1%，新能源产品和智能产品产量大幅增长。\n关于您提到的政策方面，我国政府在长期实践中积累了丰富的调控经验。近年来，在区间调控的基础上，加强定向调控、精准调控，完全有能力保持经济运行在合理区间，推动经济持续健康发展。当前，我国财政实力不断增强，货币政策仍然有较大空间，能够及时根据形势变化推出有力措施，促进经济稳定运行。比如说，针对主要经济体可能的货币政策调整，今年以来，金融管理部门已经提前作出了一些政策安排，降低了发达经济体政策调整可能带来的外溢冲击。谢谢。\n第一财经记者:\n9月份PPI同比上涨了10.7%，创下了多年来新高。请问原因有哪些？您对四季度PPI走势以及大宗商品价格怎么看？谢谢。\n付凌晖:\n谢谢您的提问。价格变化也是大家比较关注的。今年以来，受国际大宗商品价格大幅上涨、国内经济恢复需求扩大以及部分产品供应偏紧等多重因素影响，PPI涨幅整体呈扩大趋势。\n前三季度，PPI同比上涨6.7%，比上半年扩大了1.5个百分点。从主要的特点看，生产资料价格上涨是推动PPI上涨的主要因素。前三季度，生产资料价格同比上涨了8.9%，比上半年扩大2.1个百分点。生活资料价格同比上涨0.2%，比上半年仅扩大0.1个百分点。从行业看，石化、煤炭、金属价格上涨的影响比较大。受国际原油价格上涨影响，国内石化相关行业涨幅较高。前三季度涨幅普遍在10%-30%左右，比上半年都有所扩大。煤炭、金属等相关行业供给偏紧，价格涨幅相对较高。前三季度，煤炭相关行业同比上涨幅度超过30%，钢铁、有色行业同比上涨幅度超过20%。\n从近期看，由于国际能源价格持续上涨，国内部分原材料供应偏紧，PPI有可能还会高位运行。但是从中长期看，随着全球能源供给和海运情况逐步改善，国内相关产品供给增加，PPI有望逐步回稳。还要看到，面对PPI涨幅扩大、企业生产经营困难增加等情况，相关部门积极采取措施保供稳价，效果也会逐步显现。从一些领域来看，三季度，钢铁和有色行业价格涨幅比二季度分别回落了3.3和3.8个百分点。谢谢。\n环球时报记者:\n最近IMF最新发布的世界经济展望预测2021年中国GDP增长8%，比上一次的预测下调了0.1个百分点。请问发言人对此有何回应？谢谢。\n付凌晖:\n谢谢您的提问。受到全球疫情反复、大宗商品价格上涨、国际海运紧张、劳动力短缺和关键零部件供应短缺等因素影响，全球经济复苏步伐三季度以来整体是放缓的。同时，主要经济体的通胀水平也是持续升高。比如，9月份美国CPI同比上涨5.4%，欧元区的CPI上涨3.4%，都为近年来较高水平，也加剧了这些经济体政策转向的可能性，可能会一定程度上制约全球经济复苏。在这种条件下，近期国际货币基金组织最新预计，将2021年全球经济增速由上一次预期的6%下调至5.9%。其中，发达国家的经济增速由原来预测的5.6%下调到5.2%，反映了对全球经济变化的担忧。\n在这样的背景下，由于中国是深度融入全球化进程的国家，国际货币基金组织作出一些预期调整，我觉得是正常的。但需要指出的是，我国是2020年在疫情冲击下，全球主要经济体当中唯一实现正增长的国家，与其他国家相比，基数比较高。主要国际组织预期2021年中国经济仍然能够保持在8%左右较高的增速，这个速度不仅高于全球平均增速，也高于主要经济体的增速，体现出国际社会对中国经济增长前景的看好，也说明中国经济具有强劲的韧性和巨大的潜力。谢谢。\n红星新闻记者:\n近几个月，中国制造业PMI持续下降，9月份PMI为49.6%，低于上月0.5个百分点，降至临界点以下。这是什么原因造成的？是否与工业原料价格和近期能源短缺有关？是否会给国民经济带来不利影响？未来预期如何？谢谢。\n付凌晖:\n谢谢您的提问。近期制造业PMI有所下滑，是国际国内因素共同作用的结果。从国际看，世界经济复苏步伐在放缓，国际大宗商品价格大幅上涨，国际海运紧张，不可避免地影响国内企业预期。从国内看，7、8月份受部分地区疫情和汛情的影响，一些长期积累的结构性矛盾有所显现，也会影响企业预期。\n尽管9月份制造业PMI有所回落，但是企业对发展前景的预期总体上仍然是稳定的。我们看到，在9月份的制造业PMI中，企业生产经营活动预期指数为56.4%，仍然处于较高水平。从未来看，中国经济长期向好的基本面没有变，统筹疫情防控和经济社会发展扎实推进，宏观政策跨周期调节有效实施，支持实体经济发展政策持续显效，企业预期有望趋于稳定。谢谢。\n新京报记者:\n今天公布的数据也显示出前三季度猪肉价格同比下降28%，近期猪肉价格持续下降，养殖户已经陷入亏损，尤其是国庆节期间，全国的猪价屡现新低，养殖户的恐慌持续加剧，这对下一步猪肉供应会带来哪些负面影响？您如何评价未来时间段的猪肉价格走势？谢谢。\n付凌晖:\n谢谢您的提问。今年以来，生猪生产持续恢复，产能持续扩大，相关价格出现了下降。下阶段，随着一些地区肉类腌制的需求持续增加，加上元旦、春节节日消费的提振作用，猪肉消费需求会有所增加。同时，年内中央第二轮的冻猪肉收储即将启动，这些都有利于猪肉价格稳定。\n从未来发展看，当前生猪生产的规模化养殖在不断提高。这些规模化的企业，对于把握市场的变化以及防范和应对市场波动风险能力较高。同时，在生猪生产领域，国家调控的机制在不断完善，这些都有利于生猪生产的稳定。谢谢。\n[责任编辑:]\n相关链接\n政府机构网站\n地方政府网站\n地方统计网站\n社会团体网站\n国际组织网站\n政府机构网站\n地方政府网站\n地方统计网站\n社会团体网站\n国际组织网站\n中央人民政府门户网站\n外交部\n国防部\n国家发展改革委\n教育部\n科技部\n工业和信息化部\n国家民委\n公安部\n国家安全部\n民政部\n司法部\n财政部\n人力资源社会保障部\n自然资源部\n生态环境部\n住房城乡建设部\n交通运输部\n水利部\n农业农村部\n商务部\n文化和旅游部\n国家卫生健康委\n退役军人事务部\n应急管理部\n中国人民银行\n审计署\n国务院国资委\n海关总署\n税务总局\n市场监管总局\n金融监管总局\n中国证监会\n广电总局\n体育总局\n国家信访局\n国家统计局\n国家知识产权局\n国家国际发展合作署\n国家医保局\n国务院参事室\n国管局\n国务院研究室\n国务院侨办\n国务院港澳办\n国务院台办\n国家网信办\n国务院新闻办\n新华社\n中国科学院\n中国社科院\n中国工程院\n国务院发展研究中心\n中央广电总台\n中国气象局\n国家粮食和物资储备局\n国家能源局\n国家国防科工局\n国家烟草局\n国家移民局\n国家林草局\n国家铁路局\n中国民航局\n国家邮政局\n国家文物局\n国家中医药局\n国家疾控局\n国家矿山安监局\n国家消防救援局\n国家外汇局\n国家药监局\n北京\n天津\n河北\n山西\n内蒙古\n辽宁\n吉林\n黑龙江\n上海\n江苏\n浙江\n安徽\n福建\n江西\n山东\n河南\n湖北\n湖南\n广东\n广西\n海南\n重庆\n四川\n贵州\n云南\n西藏\n陕西\n甘肃\n青海\n宁夏\n新疆\n兵团\n北京局\n天津局\n河北局\n山西局\n内蒙古局\n辽宁局\n吉林局\n黑龙江局\n上海局\n江苏局\n浙江局\n安徽局\n福建局\n江西局\n山东局\n河南局\n湖北局\n湖南局\n广东局\n广西局\n海南局\n重庆局\n四川局\n贵州局\n云南局\n西藏局\n陕西局\n甘肃局\n青海局\n宁夏局\n新疆局\n兵团局\n天津总队\n山西总队\n江苏总队\n浙江总队\n安徽总队\n河南总队\n湖南总队\n广东总队\n云南总队\n陕西总队\n新疆总队\n兵团总队\n中国统计学会\n联合国\n联合国经济和社会事务部\n联合国统计司\n世贸组织\n粮农组织\n劳工组织\n基金组织\n工发组织\n教科文组织\n世卫组织\n世界银行\n欧盟\n经合组织\n联合国开发署\n联合国人口基金\n联合国环境署\n联合国儿童基金\n世界粮食计划署\n国际组织网站\n版权所有: 国家统计局\n联系我们\n服务条款\n网站地图\n地址: 北京市西城区月坛南街57号 (100826)\n京ICP备05034670号-2\n京公网安备 11040102700142号\n网站标识码bm36000002\n中央人民政府门户网站\n外交部\n国防部\n国家发展改革委\n教育部\n科技部\n工业和信息化部\n国家民委\n公安部\n国家安全部\n民政部\n司法部\n财政部\n人力资源社会保障部\n自然资源部\n生态环境部\n住房城乡建设部\n交通运输部\n水利部\n农业农村部\n商务部\n文化和旅游部\n国家卫生健康委\n退役军人事务部\n应急管理部\n中国人民银行\n审计署\n国务院国资委\n海关总署\n税务总局\n市场监管总局\n金融监管总局\n中国证监会\n广电总局\n体育总局\n国家信访局\n国家统计局\n国家知识产权局\n国家国际发展合作署\n国家医保局\n国务院参事室\n国管局\n国务院研究室\n国务院侨办\n国务院港澳办\n国务院台办\n国家网信办\n国务院新闻办\n新华社\n中国科学院\n中国社科院\n中国工程院\n国务院发展研究中心\n中央广电总台\n中国气象局\n国家粮食和物资储备局\n国家能源局\n国家国防科工局\n国家烟草局\n国家移民局\n国家林草局\n国家铁路局\n中国民航局\n国家邮政局\n国家文物局\n国家中医药局\n国家疾控局\n国家矿山安监局\n国家消防救援局\n国家外汇局\n国家药监局\n北京\n天津\n河北\n山西\n内蒙古\n辽宁\n吉林\n黑龙江\n上海\n江苏\n浙江\n安徽\n福建\n江西\n山东\n河南\n湖北\n湖南\n广东\n广西\n海南\n重庆\n四川\n贵州\n云南\n西藏\n陕西\n甘肃\n青海\n宁夏\n新疆\n兵团\n北京局\n天津局\n河北局\n山西局\n内蒙古局\n辽宁局\n吉林局\n黑龙江局\n上海局\n江苏局\n浙江局\n安徽局\n福建局\n江西局\n山东局\n河南局\n湖北局\n湖南局\n广东局\n广西局\n海南局\n重庆局\n四川局\n贵州局\n云南局\n西藏局\n陕西局\n甘肃局\n青海局\n宁夏局\n新疆局\n兵团局\n天津总队\n山西总队\n江苏总队\n浙江总队\n安徽总队\n河南总队\n湖南总队\n广东总队\n云南总队\n陕西总队\n新疆总队\n兵团总队\n中国统计学会\n联合国\n联合国经济和社会事务部\n联合国统计司\n世贸组织\n粮农组织\n劳工组织\n基金组织\n工发组织\n教科文组织\n世卫组织\n世界银行\n欧盟\n经合组织\n联合国开发署\n联合国人口基金\n联合国环境署\n联合国儿童基金\n世界粮食计划署\n国际组织网站",
+  "paragraphs": [
+    {
+      "pid": 0,
+      "text": "国家统计局新闻发言人就2021年前三季度国民经济运行情况答记者问 - 国家统计局"
+    },
+    {
+      "pid": 14,
+      "text": "国家统计局新闻发言人就2021年前三季度国民经济运行情况答记者问"
+    },
+    {
+      "pid": 15,
+      "text": "2021/10/18 14:26"
+    },
+    {
+      "pid": 26,
+      "text": "从刚刚发布的数据来看，三季度比二季度的经济增速有所回落，请问主要原因是什么？您如何评价三季度经济运行总体情况？谢谢。"
+    },
+    {
+      "pid": 28,
+      "text": "谢谢您的提问，这个问题很重要。今年上半年，我国经济保持了稳定恢复的态势。进入三季度以后，国内外风险挑战增多，全球疫情扩散蔓延，世界经济恢复势头有所放缓，国际大宗商品价格高位运行，国内部分地区受到疫情、汛情的多重冲击，经济转型调整压力有所显现。面对复杂局面，在党中央的坚强领导下，各地区各部门统筹疫情防控和经济社会发展，有力有效实施宏观政策，国民经济保持了恢复态势，主要宏观指标处于合理区间，就业基本稳定，民生继续改善，结构调整稳步推进，质量效益持续提升，为实现全年经济社会发展目标打下了良好基础。主要表现在："
+    },
+    {
+      "pid": 29,
+      "text": "第一，主要宏观指标保持在合理区间，经济恢复态势持续。一是经济持续增长。受上年同期基数抬升影响，以及疫情汛情的冲击，前三季度经济同比增速比上半年有所回落，但环比延续扩张势头，两年平均增速仍保持较快增长。前三季度，国内生产总值同比增长9.8%，高于6%以上的预期目标。其中，三季度同比增长4.9%，环比增长0.2%，两年平均增长4.9%。 二是就业基本稳定。经济持续恢复，就业优先政策显效，就业规模扩大，重点群体就业得到保障。前三季度，城镇新增就业1045万人，完成全年目标任务的95%；城镇调查失业率均值为5.2%，低于全年5.5%左右的预期目标。三季度末，外出务工农村劳动力18303万人，同比增长2%，规模基本恢复至疫情前同期水平。三是消费价格涨势温和。农业生产形势较好，生猪产能恢复，工业服务业生产增加，重要民生产品供给充足，居民消费价格保持稳定。前三季度，居民消费价格同比上涨0.6%，低于3%左右的预期目标。四是国际收支继续改善。从货物贸易看，前三季度货物贸易进出口顺差同比扩大23.7%。从服务贸易看，我国旅行服务进口减少，现代服务出口增长。1-8月份服务进出口逆差同比收窄66.7%。9月末，我国外汇储备余额32006亿美元，连续5个月保持在3万亿美元以上。"
+    },
+    {
+      "pid": 30,
+      "text": "第二，经济结构调整优化，发展质量效益提升。一是产业结构不断优化。制造业占比提高，高技术制造业较快增长。前三季度，制造业增加值比重为27.4%，比上年同期提高1.1个百分点；规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业。服务业贡献率提升，前三季度，服务业增长对经济增长的贡献率为54.2%，比上半年提高1.2个百分点。二是需求结构继续改善。最终消费贡献率提高。前三季度，最终消费支出对经济增长贡献率为64.8%，比上半年提高3.1个百分点。升级类消费和高技术产业投资较快增长。前三季度，体育娱乐用品和文化办公用品零售额同比增长均超过20%，高技术产业投资同比增长了18.7%。三是绿色发展持续推进。单位GDP能耗继续下降。前三季度，单位GDP能耗同比下降2.3%，降幅比上半年扩大0.3个百分点。环境质量总体改善，人民群众享受更多的绿色福祉。1-8月份，全国339个地级及以上城市PM2.5平均浓度同比下降6.5%。四是企业利润较快增长。1-8月份，规模以上工业企业利润同比增长49.5%，规模以上服务业企业利润增长35.7%。"
+    },
+    {
+      "pid": 31,
+      "text": "第三，改革开放深入推进，发展动能持续增强。一是供给侧结构性改革成果继续巩固。三季度，工业产能利用率为77.1%，处于近年同期较好水平。企业资产负债率下降，8月末，规模以上工业企业资产负债率为56.4%，同比下降0.4个百分点，企业营收成本下降，1-8月份，规模以上工业企业每百元营业收入中的成本同比减少0.65元。补短板成效明显，前三季度，教育、卫生投资同比分别增长10.4%和31.4%，快于全部投资增长。二是对外开放进一步扩大。我国进出口贸易继续保持较快增长。前三季度，货物进出口总额同比增长22.7%。利用外资持续增加。1-8月份，我国实际利用外资同比增长22.3%。共建“一带一路”稳步推进。前三季度，我国对“一带一路”沿线国家进出口总额同比增长了23.4%；中欧班列累计开行超万列，同比增长29%。三是新动能快速成长。创新投入不断增加，绿色低碳智能产品不断涌现。前三季度，新能源汽车、工业机器人产量同比分别增长172.5%和57.8%。信息技术广泛渗透，网上直播带货、平台经济等新业态新模式快速兴起。前三季度，实物商品网上零售额同比增长15.2%，占社会消费品零售总额的比重为23.6%。"
+    },
+    {
+      "pid": 32,
+      "text": "第四，居民收入持续增长，民生保障有力有效。一是居民收入继续增加。经济持续恢复，企业效益改善，就业总体稳定，有利于居民增收。前三季度，全国居民人均可支配收入同比名义增长10.4%，扣除价格因素实际增长9.7%，与经济增长基本同步。分城乡看，农村居民收入增长快于城镇。前三季度，农村居民收入名义增速快于城镇居民2.1个百分点。二是居民生活相关商品价格稳中有降。农业生产总体较好，生猪生产持续恢复，食品等相关商品供应充足，居民生活得到较好保障。前三季度，食品价格同比下降1.6%，其中猪肉价格下降28%，粮食价格上涨1%。三是民生保障持续加强。政府公共服务继续改善，居民福利和转移性收入增加。1-8月份，全国一般公共预算支出当中，教育、住房保障支出增长较快。前三季度，全国居民人均转移性收入同比增长7.9%，两年平均增长8.4%。"
+    },
+    {
+      "pid": 33,
+      "text": "这些情况表明，中国经济长期向好的基本面持续显现，发展韧性强、潜力大、回旋空间广阔的特点明显。但也要看到，国际环境不稳定、不确定因素较多，国内经济恢复仍不稳固、不均衡，保持经济平稳运行挑战增多。下阶段，要按照党中央、国务院的决策部署，完整、准确、全面贯彻新发展理念，构建新发展格局，实施好宏观政策跨周期调节，推动经济稳定恢复，保持经济运行在合理区间。谢谢。"
+    },
+    {
+      "pid": 35,
+      "text": "近期全国多地出现了限电限产情况，有企业和行业协会表示生产和出口都受到比较大的影响，许多机构也随之下调了今年的经济增速预期。请问，统计局对此如何看待？如何评估限电限产对经济增速的具体影响？谢谢。"
+    },
+    {
+      "pid": 37,
+      "text": "谢谢您的提问。今年以来，国际能源价格大幅上涨，煤炭、天然气、原油价格也屡创新高，国内电力和煤炭供应偏紧，多种因素导致近期部分地方出现了限电现象，对正常的生产造成了一定的影响。对此，中央高度重视，近期国务院常务会对进一步做好能源的生产供应工作作出了部署和安排，相关部门积极贯彻落实会议精神，迅速出台了一系列市场化改革和保供稳价措施。随着相关措施的逐步落地见效，煤炭、电力供应偏紧的状况将会得到缓解，对经济运行的制约也会降低。从9月份情况看，电力生产增速也有所加快。总的看，能源供应偏紧是阶段性的，对经济的影响是可控的。谢谢。"
+    },
+    {
+      "pid": 39,
+      "text": "我们注意到，今年以来就业形势总体稳定，9月失业率的指标进一步改善，请问是什么原因？在经济增长压力加大的情况下，下一阶段的就业形势预计将如何发展？谢谢。"
+    },
+    {
+      "pid": 41,
+      "text": "谢谢你的提问，这个问题也很重要。就业是民生之本，政府高度重视就业工作，持续稳定和扩大就业。今年以来，随着经济持续恢复，就业优先政策显效，城镇新增就业持续扩大，调查失业率稳中有降，就业形势基本稳定。前三季度，全国城镇新增就业达到1045万人，完成全年目标任务的95%。全国城镇调查失业率平均为5.2%，也低于全年5.5%左右的预期目标。其中9月份的城镇调查失业率为4.9%，比上个月回落0.2个百分点。"
+    },
+    {
+      "pid": 42,
+      "text": "从三季度情况看，就业呈现以下几个特点。一是就业总体状况有所改善，7、8、9月，全国城镇调查失业率分别为5.1%、5.1%和4.9%，走势稳中有降。其中，31个大城市调查失业率分别为5.2%、5.3%和5%，也趋于改善。二是主体人群就业大体稳定。7、8、9月，25-59岁就业主体人群的城镇调查失业率分别为4.2%、4.3%和4.2%，失业率水平比较低，保持基本稳定。三是重点群体就业改善。大学毕业生入职就业增加，带动青年人失业率下降。7、8、9月，16-24岁城镇人口失业率分别为16.2%、15.3%和14.6%，呈现逐月回落的态势。农民工就业帮扶持续，就业状况继续改善，三季度末，农村外出务工劳动力总量同比增长2%，基本恢复至疫情前2019年同期水平。7、8、9月，外来农业户籍人口主要是农民工的失业率也小幅回落。"
+    },
+    {
+      "pid": 43,
+      "text": "三季度就业形势基本稳定，主要是由于：一是经济持续恢复有利于增加就业岗位。前三季度，我国国内生产总值同比增长9.8%，两年平均增长5.2%，经济总量的扩大必然带来劳动力投入的增加，有利于就业扩大。二是服务业恢复改善有利于扩大就业容量。我国服务业占比不断提升，就业容量进一步扩大。9月份，服务业增长加快，有利于就业的改善。9月份，服务业生产指数同比增长5.2%，比上个月加快0.4个百分点。服务业采购经理指数中，服务业从业人员指数也比上个月上升了0.5个百分点。三是就业优先政策持续显效，大学生、农民工等重点群体的就业得到改善，带动城镇调查失业率稳中有降。三季度，青年人失业率总体回落。同时，强化创业带动就业，加强职业技能培训等举措不断发力，也有利于就业的改善。四是平台经济、灵活就业发展为劳动者提供了更多的就业选择。新业态新模式快速发展，带动新就业岗位增加。今年以来，直播带货、网络购物快速发展，也带动了相关行业从业人员的增加。"
+    },
+    {
+      "pid": 44,
+      "text": "但也要看到，就业的总量压力和结构性矛盾依然存在，部分群体失业率依然较高，沿海一些地区缺工现象犹存，保持就业稳定仍然要持续努力。要继续做好宏观政策跨周期调节，推动经济稳定恢复，为就业创造良好条件。落实好就业优先政策，加强大学生、农民工重点群体的就业服务，加大职业技能培训，促进劳动力市场供求有效衔接，推动就业形势稳定向好。谢谢。"
+    },
+    {
+      "pid": 46,
+      "text": "最近房地产投资的一些数据在8月份和9月份有一些下降，想问一下最近的房地产情况对经济增速的影响是多少？对消费又有什么样的影响？谢谢。"
+    },
+    {
+      "pid": 48,
+      "text": "谢谢您的提问。房地产问题大家也比较关注。房地产行业是国民经济的重要组成部分，也与居民的生活息息相关。近年来，各地区、各部门按照中央的要求，坚持房住不炒，持续稳地价、稳房价、稳预期，有效防范化解潜在风险，推动房地产市场平稳健康发展。"
+    },
+    {
+      "pid": 49,
+      "text": "今年以来，通过完善房地产市场的长效机制，抑制不合理需求，推动刚性需求平稳释放，限制部分房地产企业依靠举债盲目扩张，房地产市场总体上趋于平稳，房地产投资、销售和房价逐步趋于稳定。前三季度，全国商品房销售面积同比增长11.3%，两年平均增长4.6%，比1-8月份回落1.3个百分点。房地产开发投资同比增长8.8%，两年平均增长7.2%，比1-8月份回落0.5个百分点。7、8月份，70个大中城市的房价涨幅也整体上趋于回落。"
+    },
+    {
+      "pid": 50,
+      "text": "下一阶段，随着多主体供应、多渠道保障，购租并举住房制度不断完善，市场主体趋于理性，房地产市场有望保持平稳发展。"
+    },
+    {
+      "pid": 51,
+      "text": "关于您提到的房地产对经济增速的影响，前三季度，房地产增加值两年平均增长4.8%，比上半年回落了1.3个百分点，总的看影响有限。谢谢。"
+    },
+    {
+      "pid": 53,
+      "text": "有两个问题。关于对经济增速的贡献，您能否就进出口、投资以及消费这三部分谈一下他们的贡献率分别是多少？第二个问题，最新的政策对于煤炭生产的影响。我们看到，10月份煤炭生产是否会比9月份有所增长？因为在前期，由于煤炭供应的紧张导致电价上涨，在10月份以及接下来，这种形势是否会有所好转？谢谢。"
+    },
+    {
+      "pid": 55,
+      "text": "谢谢您的提问。关于您关心的三大需求对增长的贡献，可以提供给您一组数据。前三季度，最终消费支出对经济增长的贡献率是64.8%，资本形成总额的贡献率是15.6%，货物和服务净出口的贡献率为19.5%。"
+    },
+    {
+      "pid": 56,
+      "text": "关于您提到的煤炭生产情况，应该看到，前期由于部分产能释放受到一定的影响，煤炭市场供应有所偏紧。对此，中央高度重视，近期相关部门也出台了一系列措施来稳定和增加煤炭的供应和生产，相信下一阶段煤炭供应偏紧的状况会得到逐步改善。谢谢。"
+    },
+    {
+      "pid": 58,
+      "text": "我们知道粮价稳百价稳，但是近期山西省遭遇了严重的洪涝灾害，是否会对全国的秋粮生产带来影响？您怎么来看待今年以来的农业生产形势？谢谢。"
+    },
+    {
+      "pid": 60,
+      "text": "谢谢您的提问。农业确实大家也非常关注。农业是国民经济的基础产业，中央高度重视农业发展。今年以来，各方面采取了多种措施，支持农业稳产增产，保障粮食生产安全，成效不断显现。前三季度，我国农业经济整体形势比较好。"
+    },
+    {
+      "pid": 61,
+      "text": "一是农业生产规模持续扩大。在支持农业发展各项政策措施的作用下，前三季度，我国农林牧渔业增加值同比增长7.4%，两年平均增长4.9%，比上半年加快0.6个百分点。其中，三季度农林牧渔业增加值两年平均增长5.5%，对增长的贡献率超过10%。"
+    },
+    {
+      "pid": 62,
+      "text": "二是粮食生产形势总体较好。尽管部分地区遭受严重自然灾害，对农作物的生产造成一定的影响，但是从全国范围看，农业生产的气候条件总体上还是较为适宜的，田间管理和减灾措施也是有力的。今年夏粮和早稻实现了双增产，合计增产2.2%。随着粮食生产的扶持力度加大，种植效益也在提升，农民的种粮积极性有所增强。今年秋粮播种面积扩大，其中高产作物玉米增加较多。总体来看，秋粮有望实现较好的收成，有利于全年丰收。"
+    },
+    {
+      "pid": 63,
+      "text": "三是畜牧业生产保持较快增长。各方面采取有力措施，恢复生猪生产，促进畜牧业发展，效果也是持续显现。前三季度，猪牛羊禽肉的产量同比增长22.4%，其中猪肉产量增长38%。生猪出栏达到49193万头，同比增长35.9%，生猪存栏是43764万头，同比增长18.2%。生猪存栏和出栏基本恢复到正常年份的水平。"
+    },
+    {
+      "pid": 64,
+      "text": "农业生产稳定有利于国民经济的稳定，也有利于人民生活的改善，为全年经济社会平稳健康发展打下良好基础。但也要看到，我国农业生产仍然存在着薄弱环节，推动农业持续稳定发展仍需要继续努力。谢谢。"
+    },
+    {
+      "pid": 66,
+      "text": "您能不能展望一下四季度或者2022年经济的前景？另外，是不是有足够的政策储备应对经济进一步下行，怎么应对美联储政策调整带来的溢出效应？谢谢。"
+    },
+    {
+      "pid": 68,
+      "text": "谢谢您的提问。对于下阶段经济运行的变化，大家还是比较关心。今年以来，我国经济恢复取得了积极成效。尽管三季度经济增速受到疫情、汛情以及基数升高等多种因素的影响有所回落，但我国经济发展还是表现出了强大的韧性和活力。总的看，经济持续恢复、迈向高质量发展的态势不会改变，有能力有条件完成全年经济社会发展的预期目标任务。"
+    },
+    {
+      "pid": 69,
+      "text": "一是经济恢复有支撑。从消费来看，就业基本稳定，居民收入持续增加，有利于消费能力增强。国内疫情防控形势总体稳定，消费环境也有所改善。社会保障不断完善，也有助于提升居民的消费意愿。前三季度，全国居民人均消费支出同比名义增长15.8%，两年平均增长5.7%，比上半年有所加快。从投资看，企业效益保持较快增长，目前工业产能利用率处于较高水平，支持实体经济发展的政策也会持续显效，有助于制造业投资总体改善。前三季度，制造业投资两年平均增长3.3%，今年以来整体呈现改善的态势。基础设施投资增长有利因素也在增多。今年是“十四五”规划开局之年，一系列重大项目陆续开工建设，政府专项债发行进度加快，有利于基础设施投资的增长。前三季度，基础设施投资两年平均增长0.4%，比1-8月份加快0.2个百分点。从进出口看，世界经济总体复苏，我国产业体系完整，配套能力强，企业能够灵活适应国际市场需求的变化，出口仍有望保持较快增长。同时，国内经济恢复也会带动进口增加。前三季度，我国进出口总额同比增长22.7%。"
+    },
+    {
+      "pid": 70,
+      "text": "二是产业发展保持稳中有进。尽管受到疫情、汛情等不利因素的影响，但产业提质升级的态势没有发生改变。粮食生产总体稳定，夏粮和早稻均实现增产，秋粮播种面积增加，气候条件总体有利，也有望实现丰收。产业数字化智能化发展提速。前三季度，规上工业中，高技术制造业增加值同比增长20.1%；集成电路、工业机器人产量也是大幅增长。现代服务业增势较好，前三季度，信息传输、软件和信息技术服务业增加值同比增长19.3%。随着我国经济持续恢复，推动高质量发展稳步推进，我国产业将继续保持向好发展。"
+    },
+    {
+      "pid": 71,
+      "text": "三是创新驱动持续增强。放管服改革不断深化，供给侧结构性改革稳步推进，我国创新发展势头良好，为经济发展注入了强大动力。世界知识产权组织的报告显示，2021年全球创新指数中，中国的排名是第12位，比上年提高2位。创新投入持续增加。2020年，我国研发投入经费增长10.2%，与GDP之比达到了2.4%，接近OECD国家平均水平。随着我国创新环境优化，创新支持政策完善，将进一步促进以企业为主体的创新投入增加。创新成果不断涌现。载人航天、深海探测、量子科技等领域重大科技成果捷报频传，疫苗、创新药物等生物医药行业也快速增长，前三季度，医药制造业增加值同比增长29.2%。创新活力加快释放。前三季度，实物商品网上零售额同比增长15.2%，跨境电商进出口增长20.1%，新能源产品和智能产品产量大幅增长。"
+    },
+    {
+      "pid": 72,
+      "text": "关于您提到的政策方面，我国政府在长期实践中积累了丰富的调控经验。近年来，在区间调控的基础上，加强定向调控、精准调控，完全有能力保持经济运行在合理区间，推动经济持续健康发展。当前，我国财政实力不断增强，货币政策仍然有较大空间，能够及时根据形势变化推出有力措施，促进经济稳定运行。比如说，针对主要经济体可能的货币政策调整，今年以来，金融管理部门已经提前作出了一些政策安排，降低了发达经济体政策调整可能带来的外溢冲击。谢谢。"
+    },
+    {
+      "pid": 74,
+      "text": "9月份PPI同比上涨了10.7%，创下了多年来新高。请问原因有哪些？您对四季度PPI走势以及大宗商品价格怎么看？谢谢。"
+    },
+    {
+      "pid": 76,
+      "text": "谢谢您的提问。价格变化也是大家比较关注的。今年以来，受国际大宗商品价格大幅上涨、国内经济恢复需求扩大以及部分产品供应偏紧等多重因素影响，PPI涨幅整体呈扩大趋势。"
+    },
+    {
+      "pid": 77,
+      "text": "前三季度，PPI同比上涨6.7%，比上半年扩大了1.5个百分点。从主要的特点看，生产资料价格上涨是推动PPI上涨的主要因素。前三季度，生产资料价格同比上涨了8.9%，比上半年扩大2.1个百分点。生活资料价格同比上涨0.2%，比上半年仅扩大0.1个百分点。从行业看，石化、煤炭、金属价格上涨的影响比较大。受国际原油价格上涨影响，国内石化相关行业涨幅较高。前三季度涨幅普遍在10%-30%左右，比上半年都有所扩大。煤炭、金属等相关行业供给偏紧，价格涨幅相对较高。前三季度，煤炭相关行业同比上涨幅度超过30%，钢铁、有色行业同比上涨幅度超过20%。"
+    },
+    {
+      "pid": 78,
+      "text": "从近期看，由于国际能源价格持续上涨，国内部分原材料供应偏紧，PPI有可能还会高位运行。但是从中长期看，随着全球能源供给和海运情况逐步改善，国内相关产品供给增加，PPI有望逐步回稳。还要看到，面对PPI涨幅扩大、企业生产经营困难增加等情况，相关部门积极采取措施保供稳价，效果也会逐步显现。从一些领域来看，三季度，钢铁和有色行业价格涨幅比二季度分别回落了3.3和3.8个百分点。谢谢。"
+    },
+    {
+      "pid": 80,
+      "text": "最近IMF最新发布的世界经济展望预测2021年中国GDP增长8%，比上一次的预测下调了0.1个百分点。请问发言人对此有何回应？谢谢。"
+    },
+    {
+      "pid": 82,
+      "text": "谢谢您的提问。受到全球疫情反复、大宗商品价格上涨、国际海运紧张、劳动力短缺和关键零部件供应短缺等因素影响，全球经济复苏步伐三季度以来整体是放缓的。同时，主要经济体的通胀水平也是持续升高。比如，9月份美国CPI同比上涨5.4%，欧元区的CPI上涨3.4%，都为近年来较高水平，也加剧了这些经济体政策转向的可能性，可能会一定程度上制约全球经济复苏。在这种条件下，近期国际货币基金组织最新预计，将2021年全球经济增速由上一次预期的6%下调至5.9%。其中，发达国家的经济增速由原来预测的5.6%下调到5.2%，反映了对全球经济变化的担忧。"
+    },
+    {
+      "pid": 83,
+      "text": "在这样的背景下，由于中国是深度融入全球化进程的国家，国际货币基金组织作出一些预期调整，我觉得是正常的。但需要指出的是，我国是2020年在疫情冲击下，全球主要经济体当中唯一实现正增长的国家，与其他国家相比，基数比较高。主要国际组织预期2021年中国经济仍然能够保持在8%左右较高的增速，这个速度不仅高于全球平均增速，也高于主要经济体的增速，体现出国际社会对中国经济增长前景的看好，也说明中国经济具有强劲的韧性和巨大的潜力。谢谢。"
+    },
+    {
+      "pid": 85,
+      "text": "近几个月，中国制造业PMI持续下降，9月份PMI为49.6%，低于上月0.5个百分点，降至临界点以下。这是什么原因造成的？是否与工业原料价格和近期能源短缺有关？是否会给国民经济带来不利影响？未来预期如何？谢谢。"
+    },
+    {
+      "pid": 87,
+      "text": "谢谢您的提问。近期制造业PMI有所下滑，是国际国内因素共同作用的结果。从国际看，世界经济复苏步伐在放缓，国际大宗商品价格大幅上涨，国际海运紧张，不可避免地影响国内企业预期。从国内看，7、8月份受部分地区疫情和汛情的影响，一些长期积累的结构性矛盾有所显现，也会影响企业预期。"
+    },
+    {
+      "pid": 88,
+      "text": "尽管9月份制造业PMI有所回落，但是企业对发展前景的预期总体上仍然是稳定的。我们看到，在9月份的制造业PMI中，企业生产经营活动预期指数为56.4%，仍然处于较高水平。从未来看，中国经济长期向好的基本面没有变，统筹疫情防控和经济社会发展扎实推进，宏观政策跨周期调节有效实施，支持实体经济发展政策持续显效，企业预期有望趋于稳定。谢谢。"
+    },
+    {
+      "pid": 90,
+      "text": "今天公布的数据也显示出前三季度猪肉价格同比下降28%，近期猪肉价格持续下降，养殖户已经陷入亏损，尤其是国庆节期间，全国的猪价屡现新低，养殖户的恐慌持续加剧，这对下一步猪肉供应会带来哪些负面影响？您如何评价未来时间段的猪肉价格走势？谢谢。"
+    },
+    {
+      "pid": 92,
+      "text": "谢谢您的提问。今年以来，生猪生产持续恢复，产能持续扩大，相关价格出现了下降。下阶段，随着一些地区肉类腌制的需求持续增加，加上元旦、春节节日消费的提振作用，猪肉消费需求会有所增加。同时，年内中央第二轮的冻猪肉收储即将启动，这些都有利于猪肉价格稳定。"
+    },
+    {
+      "pid": 93,
+      "text": "从未来发展看，当前生猪生产的规模化养殖在不断提高。这些规模化的企业，对于把握市场的变化以及防范和应对市场波动风险能力较高。同时，在生猪生产领域，国家调控的机制在不断完善，这些都有利于生猪生产的稳定。谢谢。"
+    },
+    {
+      "pid": 96,
+      "text": "从刚刚发布的数据来看，三季度比二季度的经济增速有所回落，请问主要原因是什么？您如何评价三季度经济运行总体情况？谢谢。"
+    },
+    {
+      "pid": 98,
+      "text": "谢谢您的提问，这个问题很重要。今年上半年，我国经济保持了稳定恢复的态势。进入三季度以后，国内外风险挑战增多，全球疫情扩散蔓延，世界经济恢复势头有所放缓，国际大宗商品价格高位运行，国内部分地区受到疫情、汛情的多重冲击，经济转型调整压力有所显现。面对复杂局面，在党中央的坚强领导下，各地区各部门统筹疫情防控和经济社会发展，有力有效实施宏观政策，国民经济保持了恢复态势，主要宏观指标处于合理区间，就业基本稳定，民生继续改善，结构调整稳步推进，质量效益持续提升，为实现全年经济社会发展目标打下了良好基础。主要表现在："
+    },
+    {
+      "pid": 99,
+      "text": "第一，主要宏观指标保持在合理区间，经济恢复态势持续。一是经济持续增长。受上年同期基数抬升影响，以及疫情汛情的冲击，前三季度经济同比增速比上半年有所回落，但环比延续扩张势头，两年平均增速仍保持较快增长。前三季度，国内生产总值同比增长9.8%，高于6%以上的预期目标。其中，三季度同比增长4.9%，环比增长0.2%，两年平均增长4.9%。 二是就业基本稳定。经济持续恢复，就业优先政策显效，就业规模扩大，重点群体就业得到保障。前三季度，城镇新增就业1045万人，完成全年目标任务的95%；城镇调查失业率均值为5.2%，低于全年5.5%左右的预期目标。三季度末，外出务工农村劳动力18303万人，同比增长2%，规模基本恢复至疫情前同期水平。三是消费价格涨势温和。农业生产形势较好，生猪产能恢复，工业服务业生产增加，重要民生产品供给充足，居民消费价格保持稳定。前三季度，居民消费价格同比上涨0.6%，低于3%左右的预期目标。四是国际收支继续改善。从货物贸易看，前三季度货物贸易进出口顺差同比扩大23.7%。从服务贸易看，我国旅行服务进口减少，现代服务出口增长。1-8月份服务进出口逆差同比收窄66.7%。9月末，我国外汇储备余额32006亿美元，连续5个月保持在3万亿美元以上。"
+    },
+    {
+      "pid": 100,
+      "text": "第二，经济结构调整优化，发展质量效益提升。一是产业结构不断优化。制造业占比提高，高技术制造业较快增长。前三季度，制造业增加值比重为27.4%，比上年同期提高1.1个百分点；规模以上高技术制造业增加值同比增长20.1%，快于全部规模以上工业。服务业贡献率提升，前三季度，服务业增长对经济增长的贡献率为54.2%，比上半年提高1.2个百分点。二是需求结构继续改善。最终消费贡献率提高。前三季度，最终消费支出对经济增长贡献率为64.8%，比上半年提高3.1个百分点。升级类消费和高技术产业投资较快增长。前三季度，体育娱乐用品和文化办公用品零售额同比增长均超过20%，高技术产业投资同比增长了18.7%。三是绿色发展持续推进。单位GDP能耗继续下降。前三季度，单位GDP能耗同比下降2.3%，降幅比上半年扩大0.3个百分点。环境质量总体改善，人民群众享受更多的绿色福祉。1-8月份，全国339个地级及以上城市PM2.5平均浓度同比下降6.5%。四是企业利润较快增长。1-8月份，规模以上工业企业利润同比增长49.5%，规模以上服务业企业利润增长35.7%。"
+    },
+    {
+      "pid": 101,
+      "text": "第三，改革开放深入推进，发展动能持续增强。一是供给侧结构性改革成果继续巩固。三季度，工业产能利用率为77.1%，处于近年同期较好水平。企业资产负债率下降，8月末，规模以上工业企业资产负债率为56.4%，同比下降0.4个百分点，企业营收成本下降，1-8月份，规模以上工业企业每百元营业收入中的成本同比减少0.65元。补短板成效明显，前三季度，教育、卫生投资同比分别增长10.4%和31.4%，快于全部投资增长。二是对外开放进一步扩大。我国进出口贸易继续保持较快增长。前三季度，货物进出口总额同比增长22.7%。利用外资持续增加。1-8月份，我国实际利用外资同比增长22.3%。共建“一带一路”稳步推进。前三季度，我国对“一带一路”沿线国家进出口总额同比增长了23.4%；中欧班列累计开行超万列，同比增长29%。三是新动能快速成长。创新投入不断增加，绿色低碳智能产品不断涌现。前三季度，新能源汽车、工业机器人产量同比分别增长172.5%和57.8%。信息技术广泛渗透，网上直播带货、平台经济等新业态新模式快速兴起。前三季度，实物商品网上零售额同比增长15.2%，占社会消费品零售总额的比重为23.6%。"
+    },
+    {
+      "pid": 102,
+      "text": "第四，居民收入持续增长，民生保障有力有效。一是居民收入继续增加。经济持续恢复，企业效益改善，就业总体稳定，有利于居民增收。前三季度，全国居民人均可支配收入同比名义增长10.4%，扣除价格因素实际增长9.7%，与经济增长基本同步。分城乡看，农村居民收入增长快于城镇。前三季度，农村居民收入名义增速快于城镇居民2.1个百分点。二是居民生活相关商品价格稳中有降。农业生产总体较好，生猪生产持续恢复，食品等相关商品供应充足，居民生活得到较好保障。前三季度，食品价格同比下降1.6%，其中猪肉价格下降28%，粮食价格上涨1%。三是民生保障持续加强。政府公共服务继续改善，居民福利和转移性收入增加。1-8月份，全国一般公共预算支出当中，教育、住房保障支出增长较快。前三季度，全国居民人均转移性收入同比增长7.9%，两年平均增长8.4%。"
+    },
+    {
+      "pid": 103,
+      "text": "这些情况表明，中国经济长期向好的基本面持续显现，发展韧性强、潜力大、回旋空间广阔的特点明显。但也要看到，国际环境不稳定、不确定因素较多，国内经济恢复仍不稳固、不均衡，保持经济平稳运行挑战增多。下阶段，要按照党中央、国务院的决策部署，完整、准确、全面贯彻新发展理念，构建新发展格局，实施好宏观政策跨周期调节，推动经济稳定恢复，保持经济运行在合理区间。谢谢。"
+    },
+    {
+      "pid": 105,
+      "text": "近期全国多地出现了限电限产情况，有企业和行业协会表示生产和出口都受到比较大的影响，许多机构也随之下调了今年的经济增速预期。请问，统计局对此如何看待？如何评估限电限产对经济增速的具体影响？谢谢。"
+    },
+    {
+      "pid": 107,
+      "text": "谢谢您的提问。今年以来，国际能源价格大幅上涨，煤炭、天然气、原油价格也屡创新高，国内电力和煤炭供应偏紧，多种因素导致近期部分地方出现了限电现象，对正常的生产造成了一定的影响。对此，中央高度重视，近期国务院常务会对进一步做好能源的生产供应工作作出了部署和安排，相关部门积极贯彻落实会议精神，迅速出台了一系列市场化改革和保供稳价措施。随着相关措施的逐步落地见效，煤炭、电力供应偏紧的状况将会得到缓解，对经济运行的制约也会降低。从9月份情况看，电力生产增速也有所加快。总的看，能源供应偏紧是阶段性的，对经济的影响是可控的。谢谢。"
+    },
+    {
+      "pid": 109,
+      "text": "我们注意到，今年以来就业形势总体稳定，9月失业率的指标进一步改善，请问是什么原因？在经济增长压力加大的情况下，下一阶段的就业形势预计将如何发展？谢谢。"
+    },
+    {
+      "pid": 111,
+      "text": "谢谢你的提问，这个问题也很重要。就业是民生之本，政府高度重视就业工作，持续稳定和扩大就业。今年以来，随着经济持续恢复，就业优先政策显效，城镇新增就业持续扩大，调查失业率稳中有降，就业形势基本稳定。前三季度，全国城镇新增就业达到1045万人，完成全年目标任务的95%。全国城镇调查失业率平均为5.2%，也低于全年5.5%左右的预期目标。其中9月份的城镇调查失业率为4.9%，比上个月回落0.2个百分点。"
+    },
+    {
+      "pid": 112,
+      "text": "从三季度情况看，就业呈现以下几个特点。一是就业总体状况有所改善，7、8、9月，全国城镇调查失业率分别为5.1%、5.1%和4.9%，走势稳中有降。其中，31个大城市调查失业率分别为5.2%、5.3%和5%，也趋于改善。二是主体人群就业大体稳定。7、8、9月，25-59岁就业主体人群的城镇调查失业率分别为4.2%、4.3%和4.2%，失业率水平比较低，保持基本稳定。三是重点群体就业改善。大学毕业生入职就业增加，带动青年人失业率下降。7、8、9月，16-24岁城镇人口失业率分别为16.2%、15.3%和14.6%，呈现逐月回落的态势。农民工就业帮扶持续，就业状况继续改善，三季度末，农村外出务工劳动力总量同比增长2%，基本恢复至疫情前2019年同期水平。7、8、9月，外来农业户籍人口主要是农民工的失业率也小幅回落。"
+    },
+    {
+      "pid": 113,
+      "text": "三季度就业形势基本稳定，主要是由于：一是经济持续恢复有利于增加就业岗位。前三季度，我国国内生产总值同比增长9.8%，两年平均增长5.2%，经济总量的扩大必然带来劳动力投入的增加，有利于就业扩大。二是服务业恢复改善有利于扩大就业容量。我国服务业占比不断提升，就业容量进一步扩大。9月份，服务业增长加快，有利于就业的改善。9月份，服务业生产指数同比增长5.2%，比上个月加快0.4个百分点。服务业采购经理指数中，服务业从业人员指数也比上个月上升了0.5个百分点。三是就业优先政策持续显效，大学生、农民工等重点群体的就业得到改善，带动城镇调查失业率稳中有降。三季度，青年人失业率总体回落。同时，强化创业带动就业，加强职业技能培训等举措不断发力，也有利于就业的改善。四是平台经济、灵活就业发展为劳动者提供了更多的就业选择。新业态新模式快速发展，带动新就业岗位增加。今年以来，直播带货、网络购物快速发展，也带动了相关行业从业人员的增加。"
+    },
+    {
+      "pid": 114,
+      "text": "但也要看到，就业的总量压力和结构性矛盾依然存在，部分群体失业率依然较高，沿海一些地区缺工现象犹存，保持就业稳定仍然要持续努力。要继续做好宏观政策跨周期调节，推动经济稳定恢复，为就业创造良好条件。落实好就业优先政策，加强大学生、农民工重点群体的就业服务，加大职业技能培训，促进劳动力市场供求有效衔接，推动就业形势稳定向好。谢谢。"
+    },
+    {
+      "pid": 116,
+      "text": "最近房地产投资的一些数据在8月份和9月份有一些下降，想问一下最近的房地产情况对经济增速的影响是多少？对消费又有什么样的影响？谢谢。"
+    },
+    {
+      "pid": 118,
+      "text": "谢谢您的提问。房地产问题大家也比较关注。房地产行业是国民经济的重要组成部分，也与居民的生活息息相关。近年来，各地区、各部门按照中央的要求，坚持房住不炒，持续稳地价、稳房价、稳预期，有效防范化解潜在风险，推动房地产市场平稳健康发展。"
+    },
+    {
+      "pid": 119,
+      "text": "今年以来，通过完善房地产市场的长效机制，抑制不合理需求，推动刚性需求平稳释放，限制部分房地产企业依靠举债盲目扩张，房地产市场总体上趋于平稳，房地产投资、销售和房价逐步趋于稳定。前三季度，全国商品房销售面积同比增长11.3%，两年平均增长4.6%，比1-8月份回落1.3个百分点。房地产开发投资同比增长8.8%，两年平均增长7.2%，比1-8月份回落0.5个百分点。7、8月份，70个大中城市的房价涨幅也整体上趋于回落。"
+    },
+    {
+      "pid": 120,
+      "text": "下一阶段，随着多主体供应、多渠道保障，购租并举住房制度不断完善，市场主体趋于理性，房地产市场有望保持平稳发展。"
+    },
+    {
+      "pid": 121,
+      "text": "关于您提到的房地产对经济增速的影响，前三季度，房地产增加值两年平均增长4.8%，比上半年回落了1.3个百分点，总的看影响有限。谢谢。"
+    },
+    {
+      "pid": 123,
+      "text": "有两个问题。关于对经济增速的贡献，您能否就进出口、投资以及消费这三部分谈一下他们的贡献率分别是多少？第二个问题，最新的政策对于煤炭生产的影响。我们看到，10月份煤炭生产是否会比9月份有所增长？因为在前期，由于煤炭供应的紧张导致电价上涨，在10月份以及接下来，这种形势是否会有所好转？谢谢。"
+    },
+    {
+      "pid": 125,
+      "text": "谢谢您的提问。关于您关心的三大需求对增长的贡献，可以提供给您一组数据。前三季度，最终消费支出对经济增长的贡献率是64.8%，资本形成总额的贡献率是15.6%，货物和服务净出口的贡献率为19.5%。"
+    },
+    {
+      "pid": 126,
+      "text": "关于您提到的煤炭生产情况，应该看到，前期由于部分产能释放受到一定的影响，煤炭市场供应有所偏紧。对此，中央高度重视，近期相关部门也出台了一系列措施来稳定和增加煤炭的供应和生产，相信下一阶段煤炭供应偏紧的状况会得到逐步改善。谢谢。"
+    },
+    {
+      "pid": 128,
+      "text": "我们知道粮价稳百价稳，但是近期山西省遭遇了严重的洪涝灾害，是否会对全国的秋粮生产带来影响？您怎么来看待今年以来的农业生产形势？谢谢。"
+    },
+    {
+      "pid": 130,
+      "text": "谢谢您的提问。农业确实大家也非常关注。农业是国民经济的基础产业，中央高度重视农业发展。今年以来，各方面采取了多种措施，支持农业稳产增产，保障粮食生产安全，成效不断显现。前三季度，我国农业经济整体形势比较好。"
+    },
+    {
+      "pid": 131,
+      "text": "一是农业生产规模持续扩大。在支持农业发展各项政策措施的作用下，前三季度，我国农林牧渔业增加值同比增长7.4%，两年平均增长4.9%，比上半年加快0.6个百分点。其中，三季度农林牧渔业增加值两年平均增长5.5%，对增长的贡献率超过10%。"
+    },
+    {
+      "pid": 132,
+      "text": "二是粮食生产形势总体较好。尽管部分地区遭受严重自然灾害，对农作物的生产造成一定的影响，但是从全国范围看，农业生产的气候条件总体上还是较为适宜的，田间管理和减灾措施也是有力的。今年夏粮和早稻实现了双增产，合计增产2.2%。随着粮食生产的扶持力度加大，种植效益也在提升，农民的种粮积极性有所增强。今年秋粮播种面积扩大，其中高产作物玉米增加较多。总体来看，秋粮有望实现较好的收成，有利于全年丰收。"
+    },
+    {
+      "pid": 133,
+      "text": "三是畜牧业生产保持较快增长。各方面采取有力措施，恢复生猪生产，促进畜牧业发展，效果也是持续显现。前三季度，猪牛羊禽肉的产量同比增长22.4%，其中猪肉产量增长38%。生猪出栏达到49193万头，同比增长35.9%，生猪存栏是43764万头，同比增长18.2%。生猪存栏和出栏基本恢复到正常年份的水平。"
+    },
+    {
+      "pid": 134,
+      "text": "农业生产稳定有利于国民经济的稳定，也有利于人民生活的改善，为全年经济社会平稳健康发展打下良好基础。但也要看到，我国农业生产仍然存在着薄弱环节，推动农业持续稳定发展仍需要继续努力。谢谢。"
+    },
+    {
+      "pid": 136,
+      "text": "您能不能展望一下四季度或者2022年经济的前景？另外，是不是有足够的政策储备应对经济进一步下行，怎么应对美联储政策调整带来的溢出效应？谢谢。"
+    },
+    {
+      "pid": 138,
+      "text": "谢谢您的提问。对于下阶段经济运行的变化，大家还是比较关心。今年以来，我国经济恢复取得了积极成效。尽管三季度经济增速受到疫情、汛情以及基数升高等多种因素的影响有所回落，但我国经济发展还是表现出了强大的韧性和活力。总的看，经济持续恢复、迈向高质量发展的态势不会改变，有能力有条件完成全年经济社会发展的预期目标任务。"
+    },
+    {
+      "pid": 139,
+      "text": "一是经济恢复有支撑。从消费来看，就业基本稳定，居民收入持续增加，有利于消费能力增强。国内疫情防控形势总体稳定，消费环境也有所改善。社会保障不断完善，也有助于提升居民的消费意愿。前三季度，全国居民人均消费支出同比名义增长15.8%，两年平均增长5.7%，比上半年有所加快。从投资看，企业效益保持较快增长，目前工业产能利用率处于较高水平，支持实体经济发展的政策也会持续显效，有助于制造业投资总体改善。前三季度，制造业投资两年平均增长3.3%，今年以来整体呈现改善的态势。基础设施投资增长有利因素也在增多。今年是“十四五”规划开局之年，一系列重大项目陆续开工建设，政府专项债发行进度加快，有利于基础设施投资的增长。前三季度，基础设施投资两年平均增长0.4%，比1-8月份加快0.2个百分点。从进出口看，世界经济总体复苏，我国产业体系完整，配套能力强，企业能够灵活适应国际市场需求的变化，出口仍有望保持较快增长。同时，国内经济恢复也会带动进口增加。前三季度，我国进出口总额同比增长22.7%。"
+    },
+    {
+      "pid": 140,
+      "text": "二是产业发展保持稳中有进。尽管受到疫情、汛情等不利因素的影响，但产业提质升级的态势没有发生改变。粮食生产总体稳定，夏粮和早稻均实现增产，秋粮播种面积增加，气候条件总体有利，也有望实现丰收。产业数字化智能化发展提速。前三季度，规上工业中，高技术制造业增加值同比增长20.1%；集成电路、工业机器人产量也是大幅增长。现代服务业增势较好，前三季度，信息传输、软件和信息技术服务业增加值同比增长19.3%。随着我国经济持续恢复，推动高质量发展稳步推进，我国产业将继续保持向好发展。"
+    },
+    {
+      "pid": 141,
+      "text": "三是创新驱动持续增强。放管服改革不断深化，供给侧结构性改革稳步推进，我国创新发展势头良好，为经济发展注入了强大动力。世界知识产权组织的报告显示，2021年全球创新指数中，中国的排名是第12位，比上年提高2位。创新投入持续增加。2020年，我国研发投入经费增长10.2%，与GDP之比达到了2.4%，接近OECD国家平均水平。随着我国创新环境优化，创新支持政策完善，将进一步促进以企业为主体的创新投入增加。创新成果不断涌现。载人航天、深海探测、量子科技等领域重大科技成果捷报频传，疫苗、创新药物等生物医药行业也快速增长，前三季度，医药制造业增加值同比增长29.2%。创新活力加快释放。前三季度，实物商品网上零售额同比增长15.2%，跨境电商进出口增长20.1%，新能源产品和智能产品产量大幅增长。"
+    },
+    {
+      "pid": 142,
+      "text": "关于您提到的政策方面，我国政府在长期实践中积累了丰富的调控经验。近年来，在区间调控的基础上，加强定向调控、精准调控，完全有能力保持经济运行在合理区间，推动经济持续健康发展。当前，我国财政实力不断增强，货币政策仍然有较大空间，能够及时根据形势变化推出有力措施，促进经济稳定运行。比如说，针对主要经济体可能的货币政策调整，今年以来，金融管理部门已经提前作出了一些政策安排，降低了发达经济体政策调整可能带来的外溢冲击。谢谢。"
+    },
+    {
+      "pid": 144,
+      "text": "9月份PPI同比上涨了10.7%，创下了多年来新高。请问原因有哪些？您对四季度PPI走势以及大宗商品价格怎么看？谢谢。"
+    },
+    {
+      "pid": 146,
+      "text": "谢谢您的提问。价格变化也是大家比较关注的。今年以来，受国际大宗商品价格大幅上涨、国内经济恢复需求扩大以及部分产品供应偏紧等多重因素影响，PPI涨幅整体呈扩大趋势。"
+    },
+    {
+      "pid": 147,
+      "text": "前三季度，PPI同比上涨6.7%，比上半年扩大了1.5个百分点。从主要的特点看，生产资料价格上涨是推动PPI上涨的主要因素。前三季度，生产资料价格同比上涨了8.9%，比上半年扩大2.1个百分点。生活资料价格同比上涨0.2%，比上半年仅扩大0.1个百分点。从行业看，石化、煤炭、金属价格上涨的影响比较大。受国际原油价格上涨影响，国内石化相关行业涨幅较高。前三季度涨幅普遍在10%-30%左右，比上半年都有所扩大。煤炭、金属等相关行业供给偏紧，价格涨幅相对较高。前三季度，煤炭相关行业同比上涨幅度超过30%，钢铁、有色行业同比上涨幅度超过20%。"
+    },
+    {
+      "pid": 148,
+      "text": "从近期看，由于国际能源价格持续上涨，国内部分原材料供应偏紧，PPI有可能还会高位运行。但是从中长期看，随着全球能源供给和海运情况逐步改善，国内相关产品供给增加，PPI有望逐步回稳。还要看到，面对PPI涨幅扩大、企业生产经营困难增加等情况，相关部门积极采取措施保供稳价，效果也会逐步显现。从一些领域来看，三季度，钢铁和有色行业价格涨幅比二季度分别回落了3.3和3.8个百分点。谢谢。"
+    },
+    {
+      "pid": 150,
+      "text": "最近IMF最新发布的世界经济展望预测2021年中国GDP增长8%，比上一次的预测下调了0.1个百分点。请问发言人对此有何回应？谢谢。"
+    },
+    {
+      "pid": 152,
+      "text": "谢谢您的提问。受到全球疫情反复、大宗商品价格上涨、国际海运紧张、劳动力短缺和关键零部件供应短缺等因素影响，全球经济复苏步伐三季度以来整体是放缓的。同时，主要经济体的通胀水平也是持续升高。比如，9月份美国CPI同比上涨5.4%，欧元区的CPI上涨3.4%，都为近年来较高水平，也加剧了这些经济体政策转向的可能性，可能会一定程度上制约全球经济复苏。在这种条件下，近期国际货币基金组织最新预计，将2021年全球经济增速由上一次预期的6%下调至5.9%。其中，发达国家的经济增速由原来预测的5.6%下调到5.2%，反映了对全球经济变化的担忧。"
+    },
+    {
+      "pid": 153,
+      "text": "在这样的背景下，由于中国是深度融入全球化进程的国家，国际货币基金组织作出一些预期调整，我觉得是正常的。但需要指出的是，我国是2020年在疫情冲击下，全球主要经济体当中唯一实现正增长的国家，与其他国家相比，基数比较高。主要国际组织预期2021年中国经济仍然能够保持在8%左右较高的增速，这个速度不仅高于全球平均增速，也高于主要经济体的增速，体现出国际社会对中国经济增长前景的看好，也说明中国经济具有强劲的韧性和巨大的潜力。谢谢。"
+    },
+    {
+      "pid": 155,
+      "text": "近几个月，中国制造业PMI持续下降，9月份PMI为49.6%，低于上月0.5个百分点，降至临界点以下。这是什么原因造成的？是否与工业原料价格和近期能源短缺有关？是否会给国民经济带来不利影响？未来预期如何？谢谢。"
+    },
+    {
+      "pid": 157,
+      "text": "谢谢您的提问。近期制造业PMI有所下滑，是国际国内因素共同作用的结果。从国际看，世界经济复苏步伐在放缓，国际大宗商品价格大幅上涨，国际海运紧张，不可避免地影响国内企业预期。从国内看，7、8月份受部分地区疫情和汛情的影响，一些长期积累的结构性矛盾有所显现，也会影响企业预期。"
+    },
+    {
+      "pid": 158,
+      "text": "尽管9月份制造业PMI有所回落，但是企业对发展前景的预期总体上仍然是稳定的。我们看到，在9月份的制造业PMI中，企业生产经营活动预期指数为56.4%，仍然处于较高水平。从未来看，中国经济长期向好的基本面没有变，统筹疫情防控和经济社会发展扎实推进，宏观政策跨周期调节有效实施，支持实体经济发展政策持续显效，企业预期有望趋于稳定。谢谢。"
+    },
+    {
+      "pid": 160,
+      "text": "今天公布的数据也显示出前三季度猪肉价格同比下降28%，近期猪肉价格持续下降，养殖户已经陷入亏损，尤其是国庆节期间，全国的猪价屡现新低，养殖户的恐慌持续加剧，这对下一步猪肉供应会带来哪些负面影响？您如何评价未来时间段的猪肉价格走势？谢谢。"
+    },
+    {
+      "pid": 162,
+      "text": "谢谢您的提问。今年以来，生猪生产持续恢复，产能持续扩大，相关价格出现了下降。下阶段，随着一些地区肉类腌制的需求持续增加，加上元旦、春节节日消费的提振作用，猪肉消费需求会有所增加。同时，年内中央第二轮的冻猪肉收储即将启动，这些都有利于猪肉价格稳定。"
+    },
+    {
+      "pid": 163,
+      "text": "从未来发展看，当前生猪生产的规模化养殖在不断提高。这些规模化的企业，对于把握市场的变化以及防范和应对市场波动风险能力较高。同时，在生猪生产领域，国家调控的机制在不断完善，这些都有利于生猪生产的稳定。谢谢。"
+    },
+    {
+      "pid": 347,
+      "text": "地址: 北京市西城区月坛南街57号 (100826)"
+    },
+    {
+      "pid": 348,
+      "text": "京ICP备05034670号-2"
+    },
+    {
+      "pid": 349,
+      "text": "京公网安备 11040102700142号"
+    },
+    {
+      "pid": 350,
+      "text": "网站标识码bm36000002"
+    }
+  ]
+}

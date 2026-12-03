@@ -1,0 +1,209 @@
+{
+  "id": "PP-OP-034",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "d492803f8f7da6708635",
+  "permutation": [
+    0,
+    3,
+    1,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "结构性问题限制了稳经济措施的长期效应",
+          "reason": "直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "人口老龄化、创新能力不足和区域发展不平衡等",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "人口老龄化导致劳动力供应减少，从而推高劳动力成本；创新能力不足限制了产业升级和高附加值产品的生产，影响了企业的国际竞争力；区域发展不平衡则加剧了资源分配的不均，影响了整体经济的均衡发展。",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据国家统计局数据，2021年中国65岁以上人口占比达到13.5%，劳动力成本持续上升；根据科技部数据，2021年中国研发投入占GDP比重仅为2.44%，低于发达国家水平。",
+          "reason": "有合理依据，但部分数据未提供具体来源，标为unverified。"
+        },
+        "boundaries": {
+          "quote": "这些问题可能在长期中限制稳经济措施的效果。",
+          "reason": "指出了实质相关的适用条件和限制，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "结构性问题限制了稳经济措施的长期效应",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "2021年中国65岁以上人口占比达到13.5%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "2021年中国研发投入占GDP比重仅为2.44%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化复工达产政策将促进产业链恢复和就业稳定",
+          "reason": "直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "优化复工达产政策，完善对‘白名单’企业服务，保障货运通畅，取消来自疫情低风险地区的通行限制",
+          "reason": "明确说明对象涉及何种判断、影响或行动，至少有一个具体内容点。"
+        },
+        "reasoning": {
+          "quote": "这些措施将有助于产业链的恢复，减少企业运营成本，稳定就业市场。但在实际操作中，企业复工意愿、物流成本上升等因素可能影响政策效果，需要进一步评估和解决。",
+          "reason": "至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。"
+        },
+        "grounding": {
+          "quote": "会议决定优化复工达产政策，完善对‘白名单’企业服务，保障货运通畅，取消来自疫情低风险地区的通行限制",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "但在实际操作中，企业复工意愿、物流成本上升等因素可能影响政策效果，需要进一步评估和解决。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "优化复工达产政策将促进产业链恢复和就业稳定",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 3,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "外部环境的不确定性削弱稳经济措施的效果",
+          "reason": "直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "外部需求的减少和供应链的不稳定将显著影响国内市场的复苏",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "国务院的稳经济措施虽然覆盖面广，但在全球经济同步放缓的背景下，外部需求的减少和供应链的不稳定将显著影响国内市场的复苏。",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据国际货币基金组织（IMF）的数据，2022年全球经济增长预期下调至3.6%，主要原因是全球供应链中断、能源价格波动和地缘政治紧张局势。",
+          "reason": "有合理依据，但部分数据未提供具体来源，标为unverified。"
+        },
+        "boundaries": {
+          "quote": "这些外部因素可能导致优化复工达产政策和保障货运通畅的措施效果有限。",
+          "reason": "指出了实质相关的适用条件和限制，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "外部环境的不确定性削弱稳经济措施的效果",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "2022年全球经济增长预期下调至3.6%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        },
+        {
+          "claim": "2022年一季度国际货运成本同比上涨了20%",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "扩大专项债使用范围将推动基础设施建设，带动经济增长",
+          "reason": "直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等",
+          "reason": "主张具体，解释了关键影响机制，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这将促进基础设施建设，带动相关产业链的发展，增加投资回报和就业机会。然而，扩大专项债使用范围后可能带来的债务风险需要关注，同时这些基础设施项目是否能够产生预期的投资回报和就业机会也需要进一步评估。",
+          "reason": "主要推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "会议决定今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "然而，扩大专项债使用范围后可能带来的债务风险需要关注，同时这些基础设施项目是否能够产生预期的投资回报和就业机会也需要进一步评估。",
+          "reason": "指出了实质相关的适用条件和限制，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "扩大专项债使用范围将推动基础设施建设，带动经济增长",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"结构性问题限制了稳经济措施的长期效应\",\n          \"reason\": \"直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"人口老龄化、创新能力不足和区域发展不平衡等\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"人口老龄化导致劳动力供应减少，从而推高劳动力成本；创新能力不足限制了产业升级和高附加值产品的生产，影响了企业的国际竞争力；区域发展不平衡则加剧了资源分配的不均，影响了整体经济的均衡发展。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据国家统计局数据，2021年中国65岁以上人口占比达到13.5%，劳动力成本持续上升；根据科技部数据，2021年中国研发投入占GDP比重仅为2.44%，低于发达国家水平。\",\n          \"reason\": \"有合理依据，但部分数据未提供具体来源，标为unverified。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些问题可能在长期中限制稳经济措施的效果。\",\n          \"reason\": \"指出了实质相关的适用条件和限制，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"结构性问题限制了稳经济措施的长期效应\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"2021年中国65岁以上人口占比达到13.5%\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        },\n        {\n          \"claim\": \"2021年中国研发投入占GDP比重仅为2.44%\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化复工达产政策将促进产业链恢复和就业稳定\",\n          \"reason\": \"直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化复工达产政策，完善对‘白名单’企业服务，保障货运通畅，取消来自疫情低风险地区的通行限制\",\n          \"reason\": \"明确说明对象涉及何种判断、影响或行动，至少有一个具体内容点。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施将有助于产业链的恢复，减少企业运营成本，稳定就业市场。但在实际操作中，企业复工意愿、物流成本上升等因素可能影响政策效果，需要进一步评估和解决。\",\n          \"reason\": \"至少有一条合理的支持链，能解释“为什么”，但仍有未展开的关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"会议决定优化复工达产政策，完善对‘白名单’企业服务，保障货运通畅，取消来自疫情低风险地区的通行限制\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"但在实际操作中，企业复工意愿、物流成本上升等因素可能影响政策效果，需要进一步评估和解决。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化复工达产政策将促进产业链恢复和就业稳定\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 3,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"外部环境的不确定性削弱稳经济措施的效果\",\n          \"reason\": \"直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"外部需求的减少和供应链的不稳定将显著影响国内市场的复苏\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"国务院的稳经济措施虽然覆盖面广，但在全球经济同步放缓的背景下，外部需求的减少和供应链的不稳定将显著影响国内市场的复苏。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据国际货币基金组织（IMF）的数据，2022年全球经济增长预期下调至3.6%，主要原因是全球供应链中断、能源价格波动和地缘政治紧张局势。\",\n          \"reason\": \"有合理依据，但部分数据未提供具体来源，标为unverified。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些外部因素可能导致优化复工达产政策和保障货运通畅的措施效果有限。\",\n          \"reason\": \"指出了实质相关的适用条件和限制，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"外部环境的不确定性削弱稳经济措施的效果\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"2022年全球经济增长预期下调至3.6%\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        },\n        {\n          \"claim\": \"2022年一季度国际货运成本同比上涨了20%\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"扩大专项债使用范围将推动基础设施建设，带动经济增长\",\n          \"reason\": \"直接回应了问题中的具体对象和矛盾，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等\",\n          \"reason\": \"主张具体，解释了关键影响机制，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将促进基础设施建设，带动相关产业链的发展，增加投资回报和就业机会。然而，扩大专项债使用范围后可能带来的债务风险需要关注，同时这些基础设施项目是否能够产生预期的投资回报和就业机会也需要进一步评估。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"会议决定今年专项债8月底前基本使用到位，并支持范围扩大到新型基础设施等\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，扩大专项债使用范围后可能带来的债务风险需要关注，同时这些基础设施项目是否能够产生预期的投资回报和就业机会也需要进一步评估。\",\n          \"reason\": \"指出了实质相关的适用条件和限制，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"扩大专项债使用范围将推动基础设施建设，带动经济增长\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2969,
+    "completion_tokens": 1935,
+    "request_seconds": 57.2891792897135,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

@@ -1,0 +1,683 @@
+{
+  "id": "PP-OP-035",
+  "method": "Ours_native",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "支持经济欠发达地区就业和收入增长",
+      "reasoning": "实施重点领域、重点行业、城乡基层和中小微企业的就业支持计划，延续失业保险稳岗返还政策，加大就业支持力度，促进重点群体就业，这些措施有助于提升经济欠发达地区的就业和收入水平。通过增加就业和收入，居民的可支配收入增加，从而直接转化为消费增长。尽管这些措施的效果可能需要较长时间才能显现，但长期来看，稳定的就业和收入增长是提振居民消费的重要基础。然而，政策实施过程中可能遇到的具体障碍包括资金分配不均、技能培训资源有限等，需要在政策设计和执行中予以充分考虑。[PP-OP-035-E01]",
+      "evidence_ids": [
+        "PP-OP-035-E01"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.8,
+      "stance": "supportive"
+    },
+    {
+      "claim": "拓宽财产性收入渠道，促进农民增收",
+      "reasoning": "方案提出拓宽财产性收入渠道，促进农民增收，包括中长期资金入市、农村低收入人口提能增收、盘活农户合法住房等措施。这些措施有助于改善农村地区的经济结构，增加农民的收入来源。然而，具体实施细节和效果评估尚不明确，存在一定的政策执行风险。因此，需要进一步细化措施并进行效果评估，以确保政策的有效性和可持续性。此外，解决农村地区金融知识普及不足和投资渠道有限的问题也是政策成功的关键。[PP-OP-035-E02]",
+      "evidence_ids": [
+        "PP-OP-035-E02"
+      ],
+      "role": "regional_expert",
+      "confidence": 0.75,
+      "stance": "supportive"
+    },
+    {
+      "claim": "加强促消费政策协同，形成合力",
+      "reasoning": "通过改革完善促进消费的体制机制，加强财税、金融、产业、投资等政策与消费政策的协同，可以形成政策合力，有效提振消费。这不仅有助于稳定市场预期，还能推动各地区各部门积极探索务实举措，加快政策措施落地见效。然而，政策协同涉及多个部门和地区，协调难度较大，需要明确的机制和流程来确保政策的有效落地。[PP-OP-035-E06]",
+      "evidence_ids": [
+        "PP-OP-035-E06"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.85,
+      "stance": "supportive"
+    },
+    {
+      "claim": "促进中长期资金入市，增加居民财产性收入",
+      "reasoning": "通过中长期资金入市，可以为居民提供更多的投资渠道，增加其财产性收入。这不仅有助于提升居民的消费能力，还能促进资本市场的健康发展，为经济增长提供动力。然而，中长期资金入市的效果受多种因素影响，如市场波动、政策环境等，存在一定的风险。因此，需要在政策实施过程中加强风险管理和市场监督，确保资金的稳定性和安全性。[PP-OP-035-E02]",
+      "evidence_ids": [
+        "PP-OP-035-E02"
+      ],
+      "role": "economic_expert",
+      "confidence": 0.75,
+      "stance": "supportive"
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "支持经济欠发达地区就业和收入增长",
+        "explanation": "实施重点领域、重点行业、城乡基层和中小微企业的就业支持计划，延续失业保险稳岗返还政策，加大就业支持力度，促进重点群体就业，这些措施有助于提升经济欠发达地区的就业和收入水平。通过增加就业和收入，居民的可支配收入增加，从而直接转化为消费增长。尽管这些措施的效果可能需要较长时间才能显现，但长期来看，稳定的就业和收入增长是提振居民消费的重要基础。然而，政策实施过程中可能遇到的具体障碍包括资金分配不均、技能培训资源有限等，需要在政策设计和执行中予以充分考虑。[PP-OP-035-E01]",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-035-E01",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）（一）促进工资性收入合理增长。实施重点领域、重点行业、城乡基层和中小微企业就业支持计划。延续实施失业保险稳岗返还政策。结合形势变化加大就业支持力度，促进重点群体就业。聚焦重点领域、重点群体开展专项技能培训行动，健全多元化投入机制，做好职业技能等级评价工作。健全最低工资标准调整机制，科学合理提高最低工资标准。加大重点工程项目和中小型农业农村基础设施建设领域以工代赈实施力度，扩大劳务报酬发放规模。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "拓宽财产性收入渠道，促进农民增收",
+        "explanation": "方案提出拓宽财产性收入渠道，促进农民增收，包括中长期资金入市、农村低收入人口提能增收、盘活农户合法住房等措施。这些措施有助于改善农村地区的经济结构，增加农民的收入来源。然而，具体实施细节和效果评估尚不明确，存在一定的政策执行风险。因此，需要进一步细化措施并进行效果评估，以确保政策的有效性和可持续性。此外，解决农村地区金融知识普及不足和投资渠道有限的问题也是政策成功的关键。[PP-OP-035-E02]",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-035-E02",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）方案从工资之外拓宽财产性收入、促进农民增收，并推进偿还拖欠企业账款。涉及中长期资金入市、农村低收入人口提能增收、盘活农户合法住房，以及对中小微企业账款及时支付和审计监督等措施。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "加强促消费政策协同，形成合力",
+        "explanation": "通过改革完善促进消费的体制机制，加强财税、金融、产业、投资等政策与消费政策的协同，可以形成政策合力，有效提振消费。这不仅有助于稳定市场预期，还能推动各地区各部门积极探索务实举措，加快政策措施落地见效。然而，政策协同涉及多个部门和地区，协调难度较大，需要明确的机制和流程来确保政策的有效落地。[PP-OP-035-E06]",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-035-E06",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）（二十六）加强促消费政策协同联动。改革完善促进消费体制机制，健全和用好宏观政策取向一致性评估工作机制，加强财税、金融、产业、投资等政策与消费政策的协同，促进同向发力、形成合力，构建更加有利于促消费的政策体系。各地区各部门要把提振消费摆到更加突出位置，按职责分工切实履行责任，加强协同联动，完善工作机制，因地制宜探索务实举措，加快形成工作合力，稳定市场预期，扎实推动提振消费各项政策措施更快更好落地见效。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.85
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "促进中长期资金入市，增加居民财产性收入",
+        "explanation": "通过中长期资金入市，可以为居民提供更多的投资渠道，增加其财产性收入。这不仅有助于提升居民的消费能力，还能促进资本市场的健康发展，为经济增长提供动力。然而，中长期资金入市的效果受多种因素影响，如市场波动、政策环境等，存在一定的风险。因此，需要在政策实施过程中加强风险管理和市场监督，确保资金的稳定性和安全性。[PP-OP-035-E02]",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-035-E02",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）方案从工资之外拓宽财产性收入、促进农民增收，并推进偿还拖欠企业账款。涉及中长期资金入市、农村低收入人口提能增收、盘活农户合法住房，以及对中小微企业账款及时支付和审计监督等措施。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到的就业支持计划和失业保险稳岗返还政策确实有助于提升经济欠发达地区的就业和收入水平，但未具体说明这些措施如何直接转化为居民消费的增长。需要进一步论证措施与消费增长之间的直接联系。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：虽然方案提出了拓宽财产性收入渠道的措施，但这些措施的具体实施细节和预期效果并未在提供的证据中明确指出。例如，中长期资金入市的具体方式、农村低收入人口提能增收的具体措施等，缺乏足够的证据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：方案中提到的建立育儿补贴制度、提高学生资助补助标准等措施，目前仍处于研究阶段，未全面实施。因此，这些措施对提振消费的实际效果尚需进一步观察和评估。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点强调了中长期资金入市对增加居民财产性收入的正面作用，但未考虑到资本市场波动可能带来的风险，以及这种收入增长是否能够稳定持续地促进消费。需要补充对潜在风险的分析。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：优化消费环境的措施，如完善质量标准、信用约束等，确实有助于提升消费信心。然而，这些措施的具体实施效果和对消费增长的实际贡献度需要更多具体案例或数据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：加强促消费政策协同的观点强调了政策合力的重要性，但未具体说明如何确保各地区各部门之间的有效协同，以及这种协同机制如何具体促进消费增长。需要进一步明确协同机制的构建方式及其对消费的直接影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于[PP-OP-035-E01]，提出的措施如实施就业支持计划、延续失业保险稳岗返还政策等，确实有助于提升经济欠发达地区的就业和收入水平。然而，这些措施的效果可能需要较长时间才能显现，短期内对提振居民消费的作用有限。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点基于[PP-OP-035-E02]，提出的措施如中长期资金入市、盘活农户合法住房等，有助于改善农村地区的经济结构，增加农民的收入来源。但是，这些措施的具体实施细节和效果评估尚不明确，存在一定的政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点基于[PP-OP-035-E03]，提出的措施如研究建立育儿补贴制度、提高学生资助补助标准等，有助于保障低收入群体与失业人员的基本生活。然而，这些措施目前还处于研究阶段，具体实施时间和效果存在不确定性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点基于[PP-OP-035-E02]，提出的促进中长期资金入市措施，确实可以增加居民的财产性收入。但是，中长期资金入市的效果受多种因素影响，如市场波动、政策环境等，存在一定的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点基于[PP-OP-035-E05]，提出的优化消费环境措施，包括完善质量标准、信用约束、消费维权等制度，有助于提升消费信心。这些措施的具体实施细节和效果评估需要进一步明确，以确保政策的有效性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点基于[PP-OP-035-E06]，提出的加强促消费政策协同措施，有助于形成政策合力，稳定市场预期。然而，政策协同涉及多个部门和地区，协调难度较大，需要明确的机制和流程来确保政策的有效落地。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "实施重点领域、重点行业、城乡基层和中小微企业的就业支持计划，延续失业保险稳岗返还政策，加大就业支持力度，促进重点群体就业，这些措施有助于提升经济欠发达地区的就业和收入水平。通过增加就业和收入，居民的可支配收入增加，从而直接转化为消费增长。尽管这些措施的效果可能需要较长时间才能显现，但长期来看，稳定的就业和收入增长是提振居民消费的重要基础。[PP-OP-035-E01]",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "方案提出拓宽财产性收入渠道，促进农民增收，包括中长期资金入市、农村低收入人口提能增收、盘活农户合法住房等措施。这些措施有助于改善农村地区的经济结构，增加农民的收入来源。然而，具体实施细节和效果评估尚不明确，存在一定的政策执行风险。因此，需要进一步细化措施并进行效果评估，以确保政策的有效性和可持续性。[PP-OP-035-E02]",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "方案提出研究建立育儿补贴制度，提高部分学生资助补助标准，延续助学贷款免息及本金延期政策，提高居民基础养老金和医保财政补助。这些措施有助于保障低收入群体与失业人员的基本生活，减少他们的经济压力，从而提升消费意愿。然而，这些措施目前仍处于研究阶段，具体实施时间和效果存在不确定性，需要进一步观察和评估。[PP-OP-035-E03]",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过中长期资金入市，可以为居民提供更多的投资渠道，增加其财产性收入。这不仅有助于提升居民的消费能力，还能促进资本市场的健康发展，为经济增长提供动力。然而，中长期资金入市的效果受多种因素影响，如市场波动、政策环境等，存在一定的风险。因此，需要在政策实施过程中加强风险管理和市场监督，确保资金的稳定性和安全性。[PP-OP-035-E02]",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化消费环境，包括完善质量标准、信用约束、消费维权等制度，可以增强消费者的信心，促进消费增长。这不仅有助于提升居民的消费体验，还能推动相关产业的发展，创造更多就业机会。然而，这些措施的具体实施效果和对消费增长的实际贡献度需要更多具体案例或数据支持，以确保政策的有效性。[PP-OP-035-E05]",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "通过改革完善促进消费的体制机制，加强财税、金融、产业、投资等政策与消费政策的协同，可以形成政策合力，有效提振消费。这不仅有助于稳定市场预期，还能推动各地区各部门积极探索务实举措，加快政策措施落地见效。然而，政策协同涉及多个部门和地区，协调难度较大，需要明确的机制和流程来确保政策的有效落地。[PP-OP-035-E06]",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然实施就业支持计划和延续失业保险稳岗返还政策有助于提升经济欠发达地区的就业和收入水平，但材料 [PP-OP-035-E01] 未提供具体的时间框架或预期目标，这可能导致政策效果的评估缺乏明确的标准。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：材料 [PP-OP-035-E02] 提出的措施如中长期资金入市、农村低收入人口提能增收等，虽然理论上可以增加农民的收入来源，但未提及如何解决农村地区金融知识普及不足和投资渠道有限的问题，这可能影响政策的实际执行效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：材料 [PP-OP-035-E03] 显示，建立育儿补贴制度、提高学生资助补助标准等措施目前仍处于研究阶段，具体实施时间和效果存在不确定性。此外，材料未详细说明这些措施将如何具体实施，以及如何确保资金的有效使用。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：材料 [PP-OP-035-E05] 中提到的优化消费环境措施，如完善质量标准、信用约束等，虽然有助于提升消费信心，但未提供具体案例或数据支持这些措施的实际效果。此外，材料未说明如何克服实施过程中的障碍，例如不同地区和行业之间的标准差异。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于[PP-OP-035-E01]，提出通过就业支持计划等措施提升经济欠发达地区的就业和收入水平，进而促进消费增长。然而，该观点未充分讨论这些措施在实际操作中可能遇到的具体障碍，例如资金分配不均、技能培训资源有限等。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点基于[PP-OP-035-E02]，强调拓宽财产性收入渠道对促进农民增收的重要性。但是，该观点没有提供足够的证据来支持这些措施能够有效增加农民收入，也没有详细说明如何解决中长期资金入市可能带来的市场风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点基于[PP-OP-035-E03]，指出研究建立育儿补贴制度等措施有助于保障低收入群体与失业人员的基本生活。然而，这些措施目前仅处于研究阶段，具体实施时间和效果存在不确定性，该观点未对此进行充分说明。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点基于[PP-OP-035-E05]，提出优化消费环境可以提升消费信心。但是，该观点缺乏具体案例或数据来支持优化消费环境对消费增长的实际贡献度，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "实施重点领域、重点行业、城乡基层和中小微企业的就业支持计划，延续失业保险稳岗返还政策，加大就业支持力度，促进重点群体就业，这些措施有助于提升经济欠发达地区的就业和收入水平。通过增加就业和收入，居民的可支配收入增加，从而直接转化为消费增长。尽管这些措施的效果可能需要较长时间才能显现，但长期来看，稳定的就业和收入增长是提振居民消费的重要基础。然而，政策实施过程中可能遇到的具体障碍包括资金分配不均、技能",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "方案提出拓宽财产性收入渠道，促进农民增收，包括中长期资金入市、农村低收入人口提能增收、盘活农户合法住房等措施。这些措施有助于改善农村地区的经济结构，增加农民的收入来源。然而，具体实施细节和效果评估尚不明确，存在一定的政策执行风险。因此，需要进一步细化措施并进行效果评估，以确保政策的有效性和可持续性。此外，解决农村地区金融知识普及不足和投资渠道有限的问题也是政策成功的关键。[PP-OP-035-E0",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "方案提出研究建立育儿补贴制度，提高部分学生资助补助标准，延续助学贷款免息及本金延期政策，提高居民基础养老金和医保财政补助。这些措施有助于保障低收入群体与失业人员的基本生活，减少他们的经济压力，从而提升消费意愿。然而，这些措施目前仍处于研究阶段，具体实施时间和效果存在不确定性，需要进一步观察和评估。此外，具体实施细节和资金的有效使用也是政策成功的重要因素。[PP-OP-035-E03]",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "优化消费环境，包括完善质量标准、信用约束、消费维权等制度，可以增强消费者的信心，促进消费增长。这不仅有助于提升居民的消费体验，还能推动相关产业的发展，创造更多就业机会。然而，这些措施的具体实施效果和对消费增长的实际贡献度需要更多具体案例或数据支持，以确保政策的有效性。此外，克服实施过程中的障碍，例如不同地区和行业之间的标准差异，也是政策成功的关键。[PP-OP-035-E05]",
+        "target_claim_id": "topic_economic_expert_2"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明措施与消费增长之间的直接联系",
+          "[A支持视角] 未提供具体的时间框架或预期目标",
+          "[B质疑视角] 未具体说明措施如何直接转化为居民消费的增长",
+          "[B质疑视角] 未提供具体的时间框架或预期目标",
+          "[B质疑视角] 未充分讨论措施在实际操作中可能遇到的具体障碍"
+        ],
+        "revised_text": "实施重点领域、重点行业、城乡基层和中小微企业的就业支持计划，延续失业保险稳岗返还政策，加大就业支持力度，促进重点群体就业，这些措施有助于提升经济欠发达地区的就业和收入水平。通过增加就业和收入，居民的可支配收入增加，从而为消费增长提供基础。尽管这些措施的效果可能需要较长时间才能显现，但长期来看，稳定的就业和收入增长是提振居民消费的重要基础。然而，政策实施过程中可能遇到的具体障碍包括资金分配不均、技能培训资源有限等，需要在政策设计和执行中予以充分考虑。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 具体实施细节和效果评估尚不明确",
+          "[A支持视角] 未提及如何解决农村地区金融知识普及不足和投资渠道有限的问题",
+          "[B质疑视角] 具体实施细节和效果评估尚不明确",
+          "[B质疑视角] 未提及如何解决农村地区金融知识普及不足和投资渠道有限的问题"
+        ],
+        "revised_text": "方案提出拓宽财产性收入渠道，促进农民增收，包括中长期资金入市、农村低收入人口提能增收、盘活农户合法住房等措施。这些措施有助于改善农村地区的经济结构，增加农民的收入来源。然而，具体实施细节和效果评估尚不明确，存在一定的政策执行风险。因此，需要进一步细化措施并进行效果评估，以确保政策的有效性和可持续性。此外，解决农村地区金融知识普及不足和投资渠道有限的问题也是政策成功的关键。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=3.8/10, S=0.525, band=conditional",
+          "[A支持视角] 具体实施时间和效果存在不确定性",
+          "[A支持视角] 资金的有效使用未详细说明",
+          "[B质疑视角] 措施仍处于研究阶段，具体实施时间和效果存在不确定性",
+          "[B质疑视角] 材料未详细说明措施的具体实施细节和资金的有效使用"
+        ],
+        "revised_text": "方案提出研究建立育儿补贴制度，提高部分学生资助补助标准，延续助学贷款免息及本金延期政策，提高居民基础养老金和医保财政补助。这些措施有助于保障低收入群体与失业人员的基本生活，减少他们的经济压力，从而可能提升消费意愿。然而，这些措施目前仍处于研究阶段，具体实施时间和效果存在不确定性，需要进一步观察和评估。此外，具体实施细节和资金的有效使用也是政策成功的重要因素。[PP-OP-035-E03]",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[B质疑视角] 未充分分析资本市场波动可能带来的风险",
+          "[B质疑视角] 未明确说明财产性收入增长是否能够稳定持续地促进消费"
+        ],
+        "revised_text": "通过中长期资金入市，可以为居民提供更多的投资渠道，增加其财产性收入。这有助于提升居民的消费能力，但需要在政策实施过程中加强风险管理和市场监督，确保资金的稳定性和安全性，以应对市场波动和政策环境变化带来的风险。[PP-OP-035-E02]",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.0/10, S=0.537, band=conditional",
+          "[A支持视角] 具体实施效果和对消费增长的实际贡献度需要更多具体案例或数据支持",
+          "[A支持视角] 如何克服实施过程中的障碍，例如不同地区和行业之间的标准差异需要进一步明确",
+          "[B质疑视角] 材料 [PP-OP-035-E05] 未提供具体案例或数据支持优化消费环境措施的实际效果。",
+          "[B质疑视角] 材料未说明如何克服实施过程中的障碍，例如不同地区和行业之间的标准差异。"
+        ],
+        "revised_text": "优化消费环境，包括完善质量标准、信用约束、消费维权等制度，可以增强消费者的信心，促进消费增长。这不仅有助于提升居民的消费体验，还能推动相关产业的发展，创造更多就业机会。然而，这些措施的具体实施效果和对消费增长的实际贡献度需要进一步研究和评估，以确保政策的有效性。此外，克服实施过程中的障碍，例如不同地区和行业之间的标准差异，也是政策成功的关键。[PP-OP-035-E05]",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何确保各地区各部门之间的有效协同，以及这种协同机制如何具体促进消费增长",
+          "[B质疑视角] 未具体说明如何确保各地区各部门之间的有效协同，以及这种协同机制如何具体促进消费增长"
+        ],
+        "revised_text": "通过改革完善促进消费的体制机制，加强财税、金融、产业、投资等政策与消费政策的协同，可以形成政策合力，有效提振消费。这不仅有助于稳定市场预期，还能推动各地区各部门积极探索务实举措，加快政策措施落地见效。然而，政策协同涉及多个部门和地区，协调难度较大，需要明确的机制和流程来确保政策的有效落地，例如建立跨部门协调小组，定期评估政策实施效果，及时调整和优化协同机制。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 共同主题：提振居民消费，政策应从多方面改善消费条件\n\n#### 主要论点：支持经济欠发达地区就业和收入增长（材料ID：topic_regional_expert_1）\n通过实施重点领域、重点行业、城乡基层和中小微企业的就业支持计划，延续失业保险稳岗返还政策，加大就业支持力度，促进重点群体就业，这些措施有助于提升经济欠发达地区的就业和收入水平。增加就业和收入可以为居民提供更多的可支配收入，从而为消费增长提供基础。然而，这些措施的效果可能需要较长时间才能显现，且在政策实施过程中可能遇到资金分配不均、技能培训资源有限等具体障碍，需要在政策设计和执行中予以充分考虑。\n\n#### 主要论点：拓宽财产性收入渠道，促进农民增收（材料ID：topic_regional_expert_2）\n方案提出拓宽财产性收入渠道，促进农民增收，包括中长期资金入市、农村低收入人口提能增收、盘活农户合法住房等措施。这些措施有助于改善农村地区的经济结构，增加农民的收入来源，从而提升其消费能力。然而，具体实施细节和效果评估尚不明确，存在一定的政策执行风险。此外，解决农村地区金融知识普及不足和投资渠道有限的问题也是政策成功的关键。\n\n#### 主要论点：加强促消费政策协同，形成合力（材料ID：topic_economic_expert_1）\n通过改革完善促进消费的体制机制，加强财税、金融、产业、投资等政策与消费政策的协同，可以形成政策合力，有效提振消费。这不仅有助于稳定市场预期，还能推动各地区各部门积极探索务实举措，加快政策措施落地见效。然而，政策协同涉及多个部门和地区，协调难度较大，需要明确的机制和流程来确保政策的有效落地，例如建立跨部门协调小组，定期评估政策实施效果，及时调整和优化协同机制。\n\n#### 主要论点：促进中长期资金入市，增加居民财产性收入（材料ID：topic_economic_expert_2）\n通过中长期资金入市，可以为居民提供更多的投资渠道，增加其财产性收入。这有助于提升居民的消费能力，但需要在政策实施过程中加强风险管理和市场监督，确保资金的稳定性和安全性，以应对市场波动和政策环境变化带来的风险。此外，这种收入增长是否能够稳定持续地促进消费，仍需进一步观察和评估。",
+        "tweets": [
+          {
+            "id": "PP-OP-035-E01",
+            "content_id": "PP-OP-035-E01",
+            "text": "（资料日期：2025-03-16）（一）促进工资性收入合理增长。实施重点领域、重点行业、城乡基层和中小微企业就业支持计划。延续实施失业保险稳岗返还政策。结合形势变化加大就业支持力度，促进重点群体就业。聚焦重点领域、重点群体开展专项技能培训行动，健全多元化投入机制，做好职业技能等级评价工作。健全最低工资标准调整机制，科学合理提高最低工资标准。加大重点工程项目和中小型农业农村基础设施建设领域以工代赈实施力度，扩大劳务报酬发放规模。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-035-E02",
+            "content_id": "PP-OP-035-E02",
+            "text": "（资料日期：2025-03-16）方案从工资之外拓宽财产性收入、促进农民增收，并推进偿还拖欠企业账款。涉及中长期资金入市、农村低收入人口提能增收、盘活农户合法住房，以及对中小微企业账款及时支付和审计监督等措施。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-035-E03",
+            "content_id": "PP-OP-035-E03",
+            "text": "（资料日期：2025-03-16）方案提出研究建立育儿补贴制度，提高部分学生资助补助标准，延续助学贷款免息及本金延期政策；提高居民基础养老金和医保财政补助，保障低收入群体与失业人员基本生活。此处“研究建立”不等于已全面实施。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-035-E04",
+            "content_id": "PP-OP-035-E04",
+            "text": "（资料日期：2025-03-16）（十一）扩大文体旅游消费。深化线上线下、商旅文体健多业态消费融合，创新多元化消费场景。支持旅游景区景点、文博单位拓展服务项目，合理延长经营时间，扩大接待规模。支持各地增加优质运动项目和特色体育赛事供给。优化营业性演出、体育赛事和各类大型群众性活动审批流程，安全可控提高可售（发）票数量，严格落实巡演项目首演地内容审核负责制，推行“一次审批、全国巡演”。（十三）发展入境消费。有序扩大单方面免签国家范围，优化完善区域性入境免签政策。推出更多优质入境旅游线路和服务，提高境外旅客在华旅游便利化水平，培育面向国际的医疗、会展等市场。深化国际消费中心城市培育建设。支持在具备条件的城市口岸开设免税店。支持更多优质商户成为离境退税商店，推广购物离境退税“即买即退”服务措施。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-035-E05",
+            "content_id": "PP-OP-035-E05",
+            "text": "（资料日期：2025-03-16）（二十一）保障休息休假权益。严格落实带薪年休假制度，将带薪年休假执行情况作为工会维护职工权益的重要内容。地方党委组织部门、人力资源社会保障部门加强对各单位休息休假制度执行情况的常态化监督，并将带薪年休假落实情况作为重点监督内容。鼓励带薪年休假与小长假连休，实现弹性错峰休假。依法保障劳动者休息休假权益，不得违法延长劳动者工作时间。鼓励有条件的地方结合实际探索设置中小学春秋假。（二十二）营造放心消费环境。实施优化消费环境三年行动，进一步完善质量标准、信用约束、综合治理、消费维权等制度。健全消费品和服务消费标准体系，加强消费领域信用体系建设，健全消费争议多元化解机制，推行更高效的消费维权方式。规范网络销售、直播带货领域“全网最低价”等不合理经营行为，倡导实价优质，依法严厉打击售卖假冒伪劣产品行为，加强缺陷产品召回监管。深化电视层层收费和操作复杂治理。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "多管齐下提振居民消费",
+      "global_thesis": "为了有效提振居民消费，政策应从支持经济欠发达地区就业和收入增长、拓宽财产性收入渠道、加强促消费政策协同等方面入手，形成合力，促进消费市场的稳定和繁荣。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：消费市场的现状与挑战",
+          "goal": "简要介绍当前居民消费的现状，指出提振消费的必要性。",
+          "key_points": [
+            "当前居民消费增长缓慢，经济欠发达地区尤为明显。",
+            "提振消费对于促进经济增长和提高人民生活水平具有重要意义。"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "支持经济欠发达地区就业和收入增长",
+          "goal": "详细阐述支持经济欠发达地区就业和收入增长的具体措施及其潜在效果。",
+          "key_points": [
+            "实施重点领域、重点行业、城乡基层和中小微企业的就业支持计划。",
+            "延续失业保险稳岗返还政策，加大就业支持力度。",
+            "这些措施有助于提升经济欠发达地区的就业和收入水平，但效果显现需要时间。"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_1"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "拓宽财产性收入渠道，促进农民增收",
+          "goal": "探讨拓宽财产性收入渠道的具体措施及其对农村消费的潜在影响。",
+          "key_points": [
+            "中长期资金入市、农村低收入人口提能增收、盘活农户合法住房等措施。",
+            "这些措施有助于改善农村地区的经济结构，增加农民的收入来源。",
+            "政策执行风险和金融知识普及不足是需要解决的关键问题。"
+          ],
+          "related_cluster_ids": [
+            "topic_regional_expert_2"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "加强促消费政策协同，形成合力",
+          "goal": "分析政策协同在提振消费中的重要性及具体实施路径。",
+          "key_points": [
+            "改革完善促进消费的体制机制，加强财税、金融、产业、投资等政策与消费政策的协同。",
+            "政策协同有助于稳定市场预期，推动政策措施落地见效。",
+            "跨部门协调小组和定期评估机制是确保政策有效落地的关键。"
+          ],
+          "related_cluster_ids": [
+            "topic_economic_expert_1"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "中长期资金入市，增加居民财产性收入",
+          "goal": "讨论中长期资金入市对居民消费的潜在影响及风险管理。",
+          "key_points": [
+            "中长期资金入市为居民提供更多的投资渠道，增加其财产性收入。",
+            "需要加强风险管理和市场监督，确保资金的稳定性和安全性。",
+            "这种收入增长是否能够稳定持续地促进消费，仍需进一步观察和评估。"
+          ],
+          "related_cluster_ids": [
+            "topic_economic_expert_2"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "展望：综合施策，稳步前行",
+          "goal": "总结全文，展望未来政策方向和实施前景。",
+          "key_points": [
+            "综合施策是提振居民消费的关键。",
+            "政策实施过程中需要不断调整和优化，确保效果。",
+            "通过多方面的努力，可以逐步实现消费市场的稳定和繁荣。"
+          ],
+          "related_cluster_ids": []
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 815.5845321044326,
+  "cost": {
+    "calls": 23,
+    "prompt_tokens": 26362,
+    "completion_tokens": 7493,
+    "request_seconds": 1392.9931564526632,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

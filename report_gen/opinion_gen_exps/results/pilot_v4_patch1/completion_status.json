@@ -1,0 +1,15 @@
+{
+  "generation_complete": true,
+  "progress": {
+    "completed": 200,
+    "planned": 200,
+    "failures": 0,
+    "elapsed_seconds": 2288.0088539123535,
+    "last_wave_offset": 192
+  },
+  "service_http_200": true,
+  "interim_judgments_transferred": true,
+  "external_full_evaluation_complete": true,
+  "updated_local": "2026-11-24T00:31:17.327723+08:00",
+  "external_judgments_completed": 800
+}

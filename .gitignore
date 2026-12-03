@@ -1,35 +1,27 @@
-# Local configuration and credentials
 .env
 .env.*
 !.env.example
+!.env.template
 .runtime/
 .claude/
 .cursor/
-# Python environments and caches
+.deps/
 .venv/
 venv/
 __pycache__/
-*.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-# Generated reports and expert review data
-/reports/*
-!/reports/validation/
-/reports/validation/*
-!/reports/validation/*.py
-/review_arguements/
-/review_sessions/
-*.sqlite
-*.sqlite3
-*.db
+node_modules/
+*.py[cod]
 *.log
-# Models, checkpoints and build outputs
+*.lock
 *.safetensors
 *.pt
 *.pth
-node_modules/
-dist/
-build/
-*.egg-info/
+*.bin
+*.so
+*.sqlite
+*.sqlite3
+*.db
 .DS_Store

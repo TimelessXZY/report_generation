@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-092",
+  "method": "P2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "075adac1c01d4dadbade",
+  "permutation": [
+    2,
+    1,
+    3,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化投资方向与要素配置，提升项目效益",
+          "reason": "直接回应了如何将支持民营经济的政策落实到企业的问题，特别是通过优化投资方向和要素配置来提升效益。"
+        },
+        "specificity": {
+          "quote": "政府将更加精准地选择投资方向，重点支持补短板、强弱项和培育新动能的项目。",
+          "reason": "明确了投资方向的具体内容，包括补短板、强弱项和培育新动能，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "通过提高用地、用能等要素的配置效率，确保这些关键资源能够优先支持优质项目，从而提升整体投资效益，降低投资成本。",
+          "reason": "提供了合理的支持链，解释了如何通过优化要素配置来提升效益。"
+        },
+        "grounding": {
+          "quote": "政府将更加精准地选择投资方向，重点支持补短板、强弱项和培育新动能的项目。",
+          "reason": "依据材料PP-OP-092-E03，内容与背景一致，有合理依据。"
+        },
+        "boundaries": {
+          "quote": "通过提高用地、用能等要素的配置效率，确保这些关键资源能够优先支持优质项目。",
+          "reason": "指出了优化要素配置的具体条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "优化投资方向与要素配置，提升项目效益",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "新合作机制为民营企业提供参与国家项目的机会",
+          "reason": "直接回应了如何支持民营企业参与国家项目的问题，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "政府指导地方实施政府和社会资本合作新机制，鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。",
+          "reason": "明确了新合作机制的具体内容和目标，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "通过持续推介优质项目和加强融资信用服务平台的使用，确保民营企业有更多机会和资源参与国家建设。",
+          "reason": "提供了合理的支持链，解释了如何通过推介项目和加强融资支持来确保民营企业参与。"
+        },
+        "grounding": {
+          "quote": "政府指导地方实施政府和社会资本合作新机制，鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。",
+          "reason": "依据材料PP-OP-092-E02，内容与背景一致，有合理依据。"
+        },
+        "boundaries": {
+          "quote": "通过持续推介优质项目和加强融资信用服务平台的使用，确保民营企业有更多机会和资源参与国家建设。",
+          "reason": "指出了推介项目和加强融资支持的具体条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "新合作机制为民营企业提供参与国家项目的机会",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "具体行动方案确保政策高质量落地",
+          "reason": "直接回应了如何确保支持民营经济的政策高质量落地的问题，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "国家发改委正会同相关部门制定具体行动方案，通过改革办法和市场化举措，统筹硬投资和软制度建设。",
+          "reason": "明确了行动方案的具体内容和目标，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "该方案将按程序报批后启动实施，确保政策的有效性和可操作性，高质量推动政策落地，同时强化项目和资金监管。",
+          "reason": "提供了合理的支持链，解释了如何通过制定和实施行动方案来确保政策落地。"
+        },
+        "grounding": {
+          "quote": "国家发改委正会同相关部门制定具体行动方案，通过改革办法和市场化举措，统筹硬投资和软制度建设。",
+          "reason": "依据材料PP-OP-092-E05，内容与背景一致，有合理依据。"
+        },
+        "boundaries": {
+          "quote": "该方案将按程序报批后启动实施，确保政策的有效性和可操作性，高质量推动政策落地。",
+          "reason": "指出了方案报批和实施的具体条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "具体行动方案确保政策高质量落地",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府与民间资本联动，形成投资合力",
+          "reason": "直接回应了如何通过政府与民间资本联动来支持民营经济的问题，与题目核心需求紧密相关。"
+        },
+        "specificity": {
+          "quote": "政府通过增加中央预算内投资和地方政府专项债券规模，显著提升了政府投资规模。",
+          "reason": "明确了政府投资规模的具体增加方式，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "通过投贷联动机制，引导金融机构加大对民间投资的支持，形成政府与民间资本的投资合力，共同推动经济发展。",
+          "reason": "提供了合理的支持链，解释了如何通过投贷联动机制来形成投资合力。"
+        },
+        "grounding": {
+          "quote": "政府通过增加中央预算内投资和地方政府专项债券规模，显著提升了政府投资规模。",
+          "reason": "依据材料PP-OP-092-E01，内容与背景一致，有合理依据。"
+        },
+        "boundaries": {
+          "quote": "通过投贷联动机制，引导金融机构加大对民间投资的支持。",
+          "reason": "指出了投贷联动机制的具体条件，但未深入讨论可能的限制或代价。"
+        },
+        "clarity": {
+          "quote": "政府与民间资本联动，形成投资合力",
+          "reason": "表达清楚，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化投资方向与要素配置，提升项目效益\",\n          \"reason\": \"直接回应了如何将支持民营经济的政策落实到企业的问题，特别是通过优化投资方向和要素配置来提升效益。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府将更加精准地选择投资方向，重点支持补短板、强弱项和培育新动能的项目。\",\n          \"reason\": \"明确了投资方向的具体内容，包括补短板、强弱项和培育新动能，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过提高用地、用能等要素的配置效率，确保这些关键资源能够优先支持优质项目，从而提升整体投资效益，降低投资成本。\",\n          \"reason\": \"提供了合理的支持链，解释了如何通过优化要素配置来提升效益。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府将更加精准地选择投资方向，重点支持补短板、强弱项和培育新动能的项目。\",\n          \"reason\": \"依据材料PP-OP-092-E03，内容与背景一致，有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"通过提高用地、用能等要素的配置效率，确保这些关键资源能够优先支持优质项目。\",\n          \"reason\": \"指出了优化要素配置的具体条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化投资方向与要素配置，提升项目效益\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"新合作机制为民营企业提供参与国家项目的机会\",\n          \"reason\": \"直接回应了如何支持民营企业参与国家项目的问题，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府指导地方实施政府和社会资本合作新机制，鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。\",\n          \"reason\": \"明确了新合作机制的具体内容和目标，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过持续推介优质项目和加强融资信用服务平台的使用，确保民营企业有更多机会和资源参与国家建设。\",\n          \"reason\": \"提供了合理的支持链，解释了如何通过推介项目和加强融资支持来确保民营企业参与。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府指导地方实施政府和社会资本合作新机制，鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。\",\n          \"reason\": \"依据材料PP-OP-092-E02，内容与背景一致，有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"通过持续推介优质项目和加强融资信用服务平台的使用，确保民营企业有更多机会和资源参与国家建设。\",\n          \"reason\": \"指出了推介项目和加强融资支持的具体条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"新合作机制为民营企业提供参与国家项目的机会\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"具体行动方案确保政策高质量落地\",\n          \"reason\": \"直接回应了如何确保支持民营经济的政策高质量落地的问题，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国家发改委正会同相关部门制定具体行动方案，通过改革办法和市场化举措，统筹硬投资和软制度建设。\",\n          \"reason\": \"明确了行动方案的具体内容和目标，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"该方案将按程序报批后启动实施，确保政策的有效性和可操作性，高质量推动政策落地，同时强化项目和资金监管。\",\n          \"reason\": \"提供了合理的支持链，解释了如何通过制定和实施行动方案来确保政策落地。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国家发改委正会同相关部门制定具体行动方案，通过改革办法和市场化举措，统筹硬投资和软制度建设。\",\n          \"reason\": \"依据材料PP-OP-092-E05，内容与背景一致，有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"该方案将按程序报批后启动实施，确保政策的有效性和可操作性，高质量推动政策落地。\",\n          \"reason\": \"指出了方案报批和实施的具体条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"具体行动方案确保政策高质量落地\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府与民间资本联动，形成投资合力\",\n          \"reason\": \"直接回应了如何通过政府与民间资本联动来支持民营经济的问题，与题目核心需求紧密相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府通过增加中央预算内投资和地方政府专项债券规模，显著提升了政府投资规模。\",\n          \"reason\": \"明确了政府投资规模的具体增加方式，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过投贷联动机制，引导金融机构加大对民间投资的支持，形成政府与民间资本的投资合力，共同推动经济发展。\",\n          \"reason\": \"提供了合理的支持链，解释了如何通过投贷联动机制来形成投资合力。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府通过增加中央预算内投资和地方政府专项债券规模，显著提升了政府投资规模。\",\n          \"reason\": \"依据材料PP-OP-092-E01，内容与背景一致，有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"通过投贷联动机制，引导金融机构加大对民间投资的支持。\",\n          \"reason\": \"指出了投贷联动机制的具体条件，但未深入讨论可能的限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府与民间资本联动，形成投资合力\",\n          \"reason\": \"表达清楚，主张和理由衔接自然，易于理解。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2611,
+    "completion_tokens": 1702,
+    "request_seconds": 61.348146739415824,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

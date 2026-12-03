@@ -1,0 +1,21 @@
+{
+  "verified_at": 1792249279.869735,
+  "all_100_fresh_gpu": true,
+  "all_100_articles_and_scores_per_system": true,
+  "input_and_frozen_policy_unchanged": true,
+  "score_arithmetic_recomputed": true,
+  "standard_summary_schema_matches": true,
+  "all_api_attempts_terminal": true,
+  "budget_passed": true,
+  "export_hashes": {
+    "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-fresh-greedy-20261017_generations.jsonl": "5e25f7ec6a213738238468e9079bb16f9e25c0bb3c5f9598096a96b202a082f2",
+    "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-fresh-greedy-20261017_judgments.jsonl": "10c24e8ef6a55c72088514a58969591d3f46a88c63ba31ddcd8964de5a8fc69c",
+    "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-fresh-greedy-20261017_baseline_summary.json": "db96107b6ab890b73d3fc2264608e1ae0a45c17d300ce0f7941be96085e7fbed",
+    "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-harness-fixed-v1-fresh-greedy-20261017_generations.jsonl": "0c9cdd9b14d6af134c38ce5105f7123e289c30d33351fd019b5be5d29eecd7de",
+    "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-harness-fixed-v1-fresh-greedy-20261017_judgments.jsonl": "ec01532e7a7e57f951eee82b9b20c72c554103c8f41fc6a495d022e36af17c17",
+    "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-harness-fixed-v1-fresh-greedy-20261017_baseline_summary.json": "ab92b1d883f5e21d399008df1197c571e8913c3b356c2e8604113576f8fc322b",
+    "/home/admin2024/repos/report_gen/benchmark/results/gpt-5.5-static-rejudged-qwen72-20261017_generations.jsonl": "13c1e9380d90ce7958a7435d0ecbe15ee9472b5eca71bad7dcfb4a38bcceff53",
+    "/home/admin2024/repos/report_gen/benchmark/results/gpt-5.5-static-rejudged-qwen72-20261017_judgments.jsonl": "71c8f56d070ee79797a6e9e0317df4de32f0a9552d08b5b65945efb90ecf35a1",
+    "/home/admin2024/repos/report_gen/benchmark/results/gpt-5.5-static-rejudged-qwen72-20261017_baseline_summary.json": "9af9bd9dfe0cb07ad2f6a4deba1d852c71b46331efab7ce1549f470167268620"
+  }
+}

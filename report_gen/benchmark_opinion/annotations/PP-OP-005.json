@@ -1,0 +1,87 @@
+{
+  "id": "PP-OP-005",
+  "question": "如何推进规范涉企行政执法，改善企业经营环境？",
+  "background": "有关部门开展规范涉企行政执法专项行动，部分领域仍有乱收费、违规异地执法等问题。",
+  "background_source_sids": [
+    0,
+    1,
+    6
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-005-C1",
+      "perspective": "市场预期",
+      "claim": "治理违规和趋利性执法是恢复企业信心、改善市场预期的必要条件。",
+      "evidence_spans": [
+        {
+          "sid": 7,
+          "text": "违规执法、违法执法、粗暴逾越边界，严重侵害企业家合法权益、影响民营企业发展信心。",
+          "start": 391,
+          "end": 431
+        },
+        {
+          "sid": 8,
+          "text": "不治理，就不能够恢复市场的积极预期；不解决，就不能够提升营商环境。",
+          "start": 431,
+          "end": 464
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-005-C2",
+      "perspective": "执法边界",
+      "claim": "明确典型问题清单可提高查处精准度，并划清权力边界、震慑寻租。",
+      "evidence_spans": [
+        {
+          "sid": 10,
+          "text": "司法部明确，专项行动主要聚焦纠治四类问题，包括“乱收费、乱罚款、乱检查、乱查封行为”、“违规异地执法和趋利性执法行为”、“执法标准不一致、要求不统一，加重企业负担的行为”、“滥用职权、徇私枉法、该罚不罚、‘吃拿卡要’、粗暴执法等违反执法规范要求行为”等。",
+          "start": 491,
+          "end": 618
+        },
+        {
+          "sid": 12,
+          "text": "对于职能部门，明确了专项行动的目标，也就竖起了公正文明执法的信标，在具体操作中，工作人员可以“按图索骥”，更加精准、高效地锁定和查处“乱收费、乱罚款、乱检查、乱查封”等问题。",
+          "start": 654,
+          "end": 741
+        },
+        {
+          "sid": 13,
+          "text": "而将各种典型问题归纳“集成”，划定了更加醒目的权力界线，既表明了纠正乱象、监管权力的决心态度，也震慑了“寻租者”，手莫伸、伸手必被捉。",
+          "start": 741,
+          "end": 808
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-005-C3",
+      "perspective": "制度源头",
+      "claim": "应修订相关法律和配套法规，防止不合理收费政策继续运行。",
+      "evidence_spans": [
+        {
+          "sid": 15,
+          "text": "从长远来看，还需要强化源头治理，加快立法进程，修订行政处罚法、价格法等法律，以及涉企收费违法违规行为处理办法等配套性法规，避免收费政策“带病运行”，真正用制度的笼子关住权力。",
+          "start": 829,
+          "end": 916
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-005-C4",
+      "perspective": "政府服务",
+      "claim": "部门除了规范执法，还应主动服务和帮助企业发展。",
+      "evidence_spans": [
+        {
+          "sid": 16,
+          "text": "不仅要规范涉企执法、持续优化营商环境，相关部门更要帮助企业发展，当好服务企业的“店小二”。",
+          "start": 916,
+          "end": 961
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

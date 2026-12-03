@@ -1,0 +1,9 @@
+{
+  "target": "generate",
+  "args": [
+    "--split",
+    "all"
+  ],
+  "transport": "serial model requests, >=2 seconds, 429 backoff30..120 seconds; unchanged scientific configuration",
+  "successful_caches": "reused"
+}

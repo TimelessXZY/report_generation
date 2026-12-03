@@ -1,0 +1,17 @@
+{
+  "lora": {
+    "generations": "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-fresh-greedy-20261017_generations.jsonl",
+    "judgments": "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-fresh-greedy-20261017_judgments.jsonl",
+    "summary": "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-fresh-greedy-20261017_baseline_summary.json"
+  },
+  "harness": {
+    "generations": "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-harness-fixed-v1-fresh-greedy-20261017_generations.jsonl",
+    "judgments": "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-harness-fixed-v1-fresh-greedy-20261017_judgments.jsonl",
+    "summary": "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-harness-fixed-v1-fresh-greedy-20261017_baseline_summary.json"
+  },
+  "gpt": {
+    "generations": "/home/admin2024/repos/report_gen/benchmark/results/gpt-5.5-static-rejudged-qwen72-20261017_generations.jsonl",
+    "judgments": "/home/admin2024/repos/report_gen/benchmark/results/gpt-5.5-static-rejudged-qwen72-20261017_judgments.jsonl",
+    "summary": "/home/admin2024/repos/report_gen/benchmark/results/gpt-5.5-static-rejudged-qwen72-20261017_baseline_summary.json"
+  }
+}

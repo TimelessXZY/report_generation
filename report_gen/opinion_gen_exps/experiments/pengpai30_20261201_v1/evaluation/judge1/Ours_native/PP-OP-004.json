@@ -1,0 +1,235 @@
+{
+  "id": "PP-OP-004",
+  "method": "Ours_native",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "821f1ef32fb3b65cc70d",
+  "permutation": [
+    2,
+    3,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者可能继续使用个人收款码",
+          "reason": "观点直接回应了小微经营者选择个人收款码的问题，与题目核心相关。"
+        },
+        "specificity": {
+          "quote": "小微经营者可能继续使用个人收款码",
+          "reason": "明确指出了小微经营者的选择倾向，但未具体说明是哪些类型的小微经营者或具体原因。"
+        },
+        "reasoning": {
+          "quote": "考虑到小微经营者对现有支付方式的熟悉度和使用习惯，他们可能会倾向于继续使用个人收款码",
+          "reason": "给出了合理的理由（熟悉度和使用习惯），但缺乏具体数据支持这一推断。"
+        },
+        "grounding": {
+          "quote": "根据中国支付清算协会的公告，原个人收款码继续保留，而支付宝和微信支付也明确表示个人收款码仍可使用",
+          "reason": "引用了材料中的事实依据，但关于调查数据的引用（survey_2021_12）未在材料中提供，标记为unverified。"
+        },
+        "boundaries": {
+          "quote": "尽管缺乏具体数据支持，但考虑到小微经营者对现有支付方式的熟悉度和使用习惯",
+          "reason": "提到了数据缺乏，但未具体说明这一选择的潜在风险或限制条件。"
+        },
+        "clarity": {
+          "quote": "小微经营者可能继续使用个人收款码",
+          "reason": "表达清晰，易于理解，没有歧义。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "原个人收款码继续保留",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E01"
+        },
+        {
+          "claim": "个人收款码仍可使用",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E02"
+        },
+        {
+          "claim": "超过70%的小微经营者表示对现有支付方式非常满意",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "监管政策应平衡风险防范与小微经营者便利",
+          "reason": "观点直接回应了监管政策如何平衡风险与便利的问题，与题目核心需求高度相关。"
+        },
+        "specificity": {
+          "quote": "监管政策应平衡风险防范与小微经营者便利",
+          "reason": "提出了具体的平衡原则，但未明确说明如何平衡或具体措施。"
+        },
+        "reasoning": {
+          "quote": "根据人民银行的通知，对有明显经营特征的个人收款码用户参照特约商户管理，以防范赌博支付等风险。然而，监管政策在防范风险的同时，也应考虑小微经营者的实际需求",
+          "reason": "给出了合理的理由（风险防范与实际需求），但未详细解释如何实现平衡。"
+        },
+        "grounding": {
+          "quote": "根据人民银行的通知，对有明显经营特征的个人收款码用户参照特约商户管理",
+          "reason": "引用了材料中的事实依据，支持了风险防范的必要性。"
+        },
+        "boundaries": {
+          "quote": "监管政策在防范风险的同时，也应考虑小微经营者的实际需求，避免过度严格的管理增加其运营成本",
+          "reason": "提到了避免过度严格管理，但未具体说明哪些限制或代价需要权衡。"
+        },
+        "clarity": {
+          "quote": "监管政策应平衡风险防范与小微经营者便利",
+          "reason": "表达清晰，易于理解，没有歧义。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "对有明显经营特征的个人收款码用户参照特约商户管理",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "监管政策需考虑小微经营者的路径依赖",
+          "reason": "观点直接回应了监管政策如何考虑小微经营者路径依赖的问题，与题目相关。"
+        },
+        "specificity": {
+          "quote": "监管政策需考虑小微经营者的路径依赖",
+          "reason": "提出了具体的路径依赖问题，但未明确说明如何考虑或具体措施。"
+        },
+        "reasoning": {
+          "quote": "人民银行2021年发布的通知要求对有明显经营特征的个人收款码用户参照特约商户管理，但同时保留了个人收款码的使用。这表明监管政策在制定时需要考虑小微经营者的路径依赖",
+          "reason": "给出了合理的理由（路径依赖），但未详细解释如何避免适应压力。"
+        },
+        "grounding": {
+          "quote": "人民银行2021年发布的通知要求对有明显经营特征的个人收款码用户参照特约商户管理",
+          "reason": "引用了材料中的事实依据，支持了路径依赖的必要性。"
+        },
+        "boundaries": {
+          "quote": "避免因政策变化导致小微经营者在短期内面临较大的适应压力",
+          "reason": "提到了适应压力，但未具体说明哪些限制或代价需要权衡。"
+        },
+        "clarity": {
+          "quote": "监管政策需考虑小微经营者的路径依赖",
+          "reason": "表达清晰，易于理解，没有歧义。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "对有明显经营特征的个人收款码用户参照特约商户管理",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        },
+        {
+          "claim": "‘明显的经营特征’可以定义为月交易额超过一定阈值、交易频次较高或有固定经营场所等",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "个人经营收款码的推广需警惕诈骗风险",
+          "reason": "观点直接回应了个人经营收款码推广中诈骗风险的问题，与题目相关。"
+        },
+        "specificity": {
+          "quote": "个人经营收款码的推广需警惕诈骗风险",
+          "reason": "提出了具体的诈骗风险问题，但未明确说明如何警惕或具体措施。"
+        },
+        "reasoning": {
+          "quote": "支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗。这表明在推广新的个人经营收款码时，小微经营者可能会因为不熟悉新码而更容易受到诈骗",
+          "reason": "给出了合理的理由（诈骗风险），但未详细解释如何警惕。"
+        },
+        "grounding": {
+          "quote": "支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗",
+          "reason": "引用了材料中的事实依据，支持了诈骗风险的必要性。"
+        },
+        "boundaries": {
+          "quote": "小微经营者可能会因为不熟悉新码而更容易受到诈骗",
+          "reason": "提到了不熟悉新码的风险，但未具体说明哪些限制或代价需要权衡。"
+        },
+        "clarity": {
+          "quote": "个人经营收款码的推广需警惕诈骗风险",
+          "reason": "表达清晰，易于理解，没有歧义。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E03"
+        },
+        {
+          "claim": "类似的防范措施在其他支付工具推广过程中已经证明有效，例如2019年微信支付在推广商户码时采取的措施显著降低了诈骗案件的发生率",
+          "status": "unverified",
+          "central": false,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者可能继续使用个人收款码\",\n          \"reason\": \"观点直接回应了小微经营者选择个人收款码的问题，与题目核心相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"小微经营者可能继续使用个人收款码\",\n          \"reason\": \"明确指出了小微经营者的选择倾向，但未具体说明是哪些类型的小微经营者或具体原因。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"考虑到小微经营者对现有支付方式的熟悉度和使用习惯，他们可能会倾向于继续使用个人收款码\",\n          \"reason\": \"给出了合理的理由（熟悉度和使用习惯），但缺乏具体数据支持这一推断。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据中国支付清算协会的公告，原个人收款码继续保留，而支付宝和微信支付也明确表示个人收款码仍可使用\",\n          \"reason\": \"引用了材料中的事实依据，但关于调查数据的引用（survey_2021_12）未在材料中提供，标记为unverified。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"尽管缺乏具体数据支持，但考虑到小微经营者对现有支付方式的熟悉度和使用习惯\",\n          \"reason\": \"提到了数据缺乏，但未具体说明这一选择的潜在风险或限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者可能继续使用个人收款码\",\n          \"reason\": \"表达清晰，易于理解，没有歧义。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"原个人收款码继续保留\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        },\n        {\n          \"claim\": \"个人收款码仍可使用\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E02\"\n        },\n        {\n          \"claim\": \"超过70%的小微经营者表示对现有支付方式非常满意\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"监管政策应平衡风险防范与小微经营者便利\",\n          \"reason\": \"观点直接回应了监管政策如何平衡风险与便利的问题，与题目核心需求高度相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"监管政策应平衡风险防范与小微经营者便利\",\n          \"reason\": \"提出了具体的平衡原则，但未明确说明如何平衡或具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据人民银行的通知，对有明显经营特征的个人收款码用户参照特约商户管理，以防范赌博支付等风险。然而，监管政策在防范风险的同时，也应考虑小微经营者的实际需求\",\n          \"reason\": \"给出了合理的理由（风险防范与实际需求），但未详细解释如何实现平衡。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据人民银行的通知，对有明显经营特征的个人收款码用户参照特约商户管理\",\n          \"reason\": \"引用了材料中的事实依据，支持了风险防范的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"监管政策在防范风险的同时，也应考虑小微经营者的实际需求，避免过度严格的管理增加其运营成本\",\n          \"reason\": \"提到了避免过度严格管理，但未具体说明哪些限制或代价需要权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"监管政策应平衡风险防范与小微经营者便利\",\n          \"reason\": \"表达清晰，易于理解，没有歧义。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"对有明显经营特征的个人收款码用户参照特约商户管理\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"监管政策需考虑小微经营者的路径依赖\",\n          \"reason\": \"观点直接回应了监管政策如何考虑小微经营者路径依赖的问题，与题目相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"监管政策需考虑小微经营者的路径依赖\",\n          \"reason\": \"提出了具体的路径依赖问题，但未明确说明如何考虑或具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"人民银行2021年发布的通知要求对有明显经营特征的个人收款码用户参照特约商户管理，但同时保留了个人收款码的使用。这表明监管政策在制定时需要考虑小微经营者的路径依赖\",\n          \"reason\": \"给出了合理的理由（路径依赖），但未详细解释如何避免适应压力。\"\n        },\n        \"grounding\": {\n          \"quote\": \"人民银行2021年发布的通知要求对有明显经营特征的个人收款码用户参照特约商户管理\",\n          \"reason\": \"引用了材料中的事实依据，支持了路径依赖的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"避免因政策变化导致小微经营者在短期内面临较大的适应压力\",\n          \"reason\": \"提到了适应压力，但未具体说明哪些限制或代价需要权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"监管政策需考虑小微经营者的路径依赖\",\n          \"reason\": \"表达清晰，易于理解，没有歧义。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"对有明显经营特征的个人收款码用户参照特约商户管理\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        },\n        {\n          \"claim\": \"‘明显的经营特征’可以定义为月交易额超过一定阈值、交易频次较高或有固定经营场所等\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"个人经营收款码的推广需警惕诈骗风险\",\n          \"reason\": \"观点直接回应了个人经营收款码推广中诈骗风险的问题，与题目相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"个人经营收款码的推广需警惕诈骗风险\",\n          \"reason\": \"提出了具体的诈骗风险问题，但未明确说明如何警惕或具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗。这表明在推广新的个人经营收款码时，小微经营者可能会因为不熟悉新码而更容易受到诈骗\",\n          \"reason\": \"给出了合理的理由（诈骗风险），但未详细解释如何警惕。\"\n        },\n        \"grounding\": {\n          \"quote\": \"支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗\",\n          \"reason\": \"引用了材料中的事实依据，支持了诈骗风险的必要性。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"小微经营者可能会因为不熟悉新码而更容易受到诈骗\",\n          \"reason\": \"提到了不熟悉新码的风险，但未具体说明哪些限制或代价需要权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"个人经营收款码的推广需警惕诈骗风险\",\n          \"reason\": \"表达清晰，易于理解，没有歧义。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"支付宝和微信支付提醒用户通过官方客服了解详情，警惕借上门推广进行诈骗\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E03\"\n        },\n        {\n          \"claim\": \"类似的防范措施在其他支付工具推广过程中已经证明有效，例如2019年微信支付在推广商户码时采取的措施显著降低了诈骗案件的发生率\",\n          \"status\": \"unverified\",\n          \"central\": false,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2638,
+    "completion_tokens": 2043,
+    "request_seconds": 45.48785656597465,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

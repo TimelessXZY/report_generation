@@ -1,0 +1,775 @@
+{
+  "id": "PP-OP-076",
+  "method": "Ours_v2",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "优化奖励发放流程的重要性",
+      "reasoning": "市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息。这不仅可以提高奖励发放的效率，减少员工的等待时间和不确定性，还可以增强员工对举报制度的信任感，降低因流程复杂而放弃举报的风险。",
+      "evidence_ids": [
+        "PP-OP-076-E04"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    },
+    {
+      "claim": "保护举报人信息是关键",
+      "reasoning": "市场监督管理部门应当加强对内部举报人个人信息的保护，不得泄露其身份信息、举报内容和举报奖励等相关情况。这种保护措施是确保员工愿意发声的重要条件，因为员工担心举报后可能遭受打击报复。明确的保护机制可以增强员工的安全感和信任感。",
+      "evidence_ids": [
+        "PP-OP-076-E05"
+      ],
+      "role": "regional_expert",
+      "stance": "supportive",
+      "confidence": 0.9
+    },
+    {
+      "claim": "举报奖励标准的灵活性",
+      "reasoning": "市场监督管理部门可以适当提高对提供重大食品质量安全违法行为线索的内部举报人的奖励标准。这种灵活性可以激励员工举报更隐蔽、危害更大的违法行为。然而，奖励标准的提高需要在透明和公正的基础上进行，以避免滥用和不公。透明和公正的奖励标准可以增强员工对举报制度的信任感。",
+      "evidence_ids": [
+        "PP-OP-076-E04"
+      ],
+      "role": "security_expert",
+      "stance": "cautious",
+      "confidence": 0.7
+    },
+    {
+      "claim": "加强宣传与明确法律框架，提高员工信任感",
+      "reasoning": "虽然法律框架已经存在，但根据[PP-OP-076-E02]，许多员工可能并不熟悉具体规定。市场监督管理部门应加强宣传，提高员工对举报制度的了解。同时，进一步明确具体的奖励条件、标准和程序，确保透明和可操作性，以增强员工的信任感。具体措施包括在企业显著位置公示举报奖励规定，定期举办培训和宣传活动，确保员工了解举报流程和保护措施。",
+      "evidence_ids": [
+        "PP-OP-076-E02",
+        "PP-OP-076-E03"
+      ],
+      "role": "regional_expert",
+      "stance": "supportive",
+      "confidence": 0.8
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "优化奖励发放流程的重要性",
+        "explanation": "市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息。这不仅可以提高奖励发放的效率，减少员工的等待时间和不确定性，还可以增强员工对举报制度的信任感，降低因流程复杂而放弃举报的风险。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-076-E04",
+            "article_id": "0262d1f795c2c60f",
+            "text": "（资料日期：2024-09-19）六、内部举报人向市场监督管理部门提供的食品质量安全违法行为线索，属于违法行为隐蔽性强、危害程度大、社会影响广的，或避免重大食品质量安全违法行为发生、消除重大食品质量安全隐患、协助查处重大食品质量安全违法犯罪案件的，负责调查处理的市场监督管理部门在征得本级人民政府财政部门同意的情况下，可适当提高奖励标准。每起案件的举报奖励金额上限按《办法》有关规定执行。七、市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息。内部举报人应当配合提供真实身份证件、有效联系方式、与企业存在雇佣关系证明材料等必要的个人信息。内部举报人对奖励发放方式有特殊要求的，可以酌情考虑。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "保护举报人信息是关键",
+        "explanation": "市场监督管理部门应当加强对内部举报人个人信息的保护，不得泄露其身份信息、举报内容和举报奖励等相关情况。这种保护措施是确保员工愿意发声的重要条件，因为员工担心举报后可能遭受打击报复。明确的保护机制可以增强员工的安全感和信任感。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-076-E05",
+            "article_id": "0262d1f795c2c60f",
+            "text": "（资料日期：2024-09-19）八、市场监督管理部门应当按照《办法》有关规定加强对内部举报人个人信息的保护。未经内部举报人同意，不得以任何方式泄露其身份信息、举报内容和举报奖励等相关情况。九、企业不得以解除、变更劳动合同或者其他方式对内部举报人进行打击报复。出现以上行为的，应依法承担相应责任；涉嫌犯罪的，应依法追究刑事责任。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.9
+      },
+      {
+        "id": "topic_security_expert_3",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "举报奖励标准的灵活性",
+        "explanation": "市场监督管理部门可以适当提高对提供重大食品质量安全违法行为线索的内部举报人的奖励标准。这种灵活性可以激励员工举报更隐蔽、危害更大的违法行为。然而，奖励标准的提高需要在透明和公正的基础上进行，以避免滥用和不公。透明和公正的奖励标准可以增强员工对举报制度的信任感。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-076-E04",
+            "article_id": "0262d1f795c2c60f",
+            "text": "（资料日期：2024-09-19）六、内部举报人向市场监督管理部门提供的食品质量安全违法行为线索，属于违法行为隐蔽性强、危害程度大、社会影响广的，或避免重大食品质量安全违法行为发生、消除重大食品质量安全隐患、协助查处重大食品质量安全违法犯罪案件的，负责调查处理的市场监督管理部门在征得本级人民政府财政部门同意的情况下，可适当提高奖励标准。每起案件的举报奖励金额上限按《办法》有关规定执行。七、市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息。内部举报人应当配合提供真实身份证件、有效联系方式、与企业存在雇佣关系证明材料等必要的个人信息。内部举报人对奖励发放方式有特殊要求的，可以酌情考虑。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "加强宣传与明确法律框架，提高员工信任感",
+        "explanation": "虽然法律框架已经存在，但根据[PP-OP-076-E02]，许多员工可能并不熟悉具体规定。市场监督管理部门应加强宣传，提高员工对举报制度的了解。同时，进一步明确具体的奖励条件、标准和程序，确保透明和可操作性，以增强员工的信任感。具体措施包括在企业显著位置公示举报奖励规定，定期举办培训和宣传活动，确保员工了解举报流程和保护措施。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-076-E02",
+            "article_id": "0262d1f795c2c60f",
+            "text": "（资料日期：2024-09-19）三、市场监督管理部门应向社会公开举报奖励有关规定，畅通举报渠道，并指导企业在其生产经营场所显著位置进行公示。内部举报人可以通过市场监督管理部门公布的接收举报的互联网、电话、传真、邮寄地址、窗口等渠道，向各级市场监督管理部门举报企业食品质量安全违法行为。四、市场监督管理部门收到内部举报人举报后，应按照《市场监督管理投诉举报处理暂行办法》有关规定，及时开展调查核实，并告知内部举报人是否立案。市场监督管理部门可根据案件调查工作需要，征得内部举报人同意后，邀请其协助调查。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-076-E03",
+            "article_id": "0262d1f795c2c60f",
+            "text": "（资料日期：2024-09-19）五、经查证属实，负责调查处理的市场监督管理部门作出最终处理决定后，对符合奖励条件的内部举报人应当予以奖励。奖励资金来源、奖励条件、奖励标准和奖励程序等按照《市场监管领域重大违法行为举报奖励暂行办法》（国市监稽规〔2021〕4号，以下简称《办法》）有关规定执行。除物质奖励外，在征得内部举报人同意的前提下，可实施通报表扬、发放荣誉证书、授予荣誉称号等精神奖励。同一内部举报人举报同一违法行为的，不予重复奖励。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然法律框架已经存在，但该观点假设员工对现有法律框架的了解程度较高，而实际上大多数员工可能并不熟悉具体规定。此外，该观点未提供具体措施来确保法律框架的透明度和可操作性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点强调了企业内部激励机制的补充作用，但未充分讨论如何确保企业奖励机制的公正性和透明性，以及如何防止企业内部奖励机制被滥用或成为形式主义。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点提出了物质奖励与精神激励相结合的必要性，但未具体说明如何在实践中平衡这两种激励方式，以及如何确保精神激励不会被企业或个人滥用。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点认为需要明确企业打击报复的法律后果，但未提供具体案例或数据来支持这一观点，也未讨论如何在实际操作中确保法律后果的有效执行。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了明确法律框架的重要性，但未具体说明当前法律框架存在的不足之处，也未提供具体案例或数据支持，难以评估其实际落地难度与效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点指出实际操作中仍可能存在信息泄露的风险，但未提供具体证据或案例说明当前保护措施的不足，也未详细阐述设立专门信息保护机构的具体方案和可行性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到法律后果的具体内容和执行力度需要进一步明确，但未具体说明当前法律后果的不足之处，也未提供具体案例或数据支持，难以评估其实际落地难度与效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点与 topic_regional_expert_3 重复，均强调了企业内部激励机制的补充作用，但 topic_economic_expert_3 进一步强调了透明性和公正性。然而，该观点未提供具体案例或数据支持，也未详细说明如何确保企业奖励的透明性和公正性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "虽然法律框架已经存在，但大多数员工可能并不熟悉具体规定。因此，市场监督管理部门应加强宣传，提高员工对举报制度的了解。同时，进一步明确具体的奖励条件、标准和程序，确保透明和可操作性，以增强员工的信任感。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "企业应当建立食品质量安全风险内部化解制度，鼓励内部人员主动发现、积极反映食品质量安全风险隐患。企业对查证属实的内部举报人给予一定奖励，可以作为政府奖励的补充，进一步提高员工的举报积极性。然而，企业奖励机制的公正性和透明性需要得到保障，防止其成为形式主义或被滥用。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "市场监督管理部门在给予物质奖励的同时，还可以实施通报表扬、发放荣誉证书、授予荣誉称号等精神奖励。这种双重激励机制可以更全面地满足员工的需求，但在实践中需要平衡这两种激励方式，确保精神激励不会被企业或个人滥用。例如，精神奖励的授予应有明确的标准和程序，避免形式主义。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "市场监督管理部门应保护内部举报人的个人信息，不得泄露其身份信息、举报内容和举报奖励等相关情况。然而，实际操作中仍可能存在信息泄露的风险，因此需要进一步强化保护措施，如设立专门的信息保护机构，确保举报人的信息安全。当前的保护措施可能在执行过程中存在不足，需要具体方案来增强其可行性。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "企业不得以解除、变更劳动合同或其他方式对内部举报人进行打击报复，否则应依法承担责任。然而，当前法律后果的具体内容和执行力度可能不足，需要进一步明确和强化，以增强威慑力。例如，可以增加罚款金额或明确刑事责任，确保法律后果的有效执行。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "企业应当建立食品质量安全风险内部化解制度，鼓励内部人员主动发现、积极反映食品质量安全风险隐患。企业对查证属实的内部举报人给予一定奖励，可以作为政府奖励的补充，进一步提高员工的举报积极性。然而，企业奖励机制的透明性和公正性需要得到保障，防止其成为形式主义或被滥用。例如，企业应定期公示奖励情况，确保透明度。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然强调了加强宣传和明确法律框架的重要性，但未具体说明当前宣传不足的具体表现和法律框架中存在的模糊地带，这可能导致建议缺乏针对性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：观点中提到企业内部激励机制的公正性和透明性需要保障，但没有提供具体措施或标准来确保这一点，可能会导致企业在执行时缺乏指导。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：虽然提出了平衡物质奖励与精神激励的观点，但未详细说明如何在实践中实现这种平衡，以及如何防止精神激励被滥用的具体措施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：虽然强调了明确和强化企业打击报复的法律后果，但未提供具体的数据或案例来支持当前法律后果不足的论点，这可能削弱观点的说服力。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然法律框架已经存在，但大多数员工可能并不熟悉具体规定。这一观点缺乏具体数据支持，无法证明大多数员工确实不熟悉规定。此外，观点中提到的‘进一步明确具体的奖励条件、标准和程序’已经在[PP-OP-076-E03]中有所规定，市场监督管理部门是否需要进一步明确，需要具体分析现有规定的实施效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：当前的保护措施可能在执行过程中存在不足，需要具体方案来增强其可行性。这一观点虽然指出了问题，但没有提供足够的证据来支持当前保护措施存在不足的具体表现，也没有详细说明设立专门的信息保护机构的具体方案和可行性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：企业应定期公示奖励情况，确保透明度。这一观点虽然合理，但[PP-OP-076-E06]中并未明确要求企业必须公示奖励情况，因此该建议的实施需要考虑与现有政策的衔接问题，以及公示的具体方式和内容，避免造成不必要的负面影响。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：当前法律后果的具体内容和执行力度可能不足，需要进一步明确和强化。这一观点指出了法律后果可能存在的问题，但没有提供具体的数据或案例来支持当前法律后果确实不足。此外，增加罚款金额或明确刑事责任的具体措施需要详细论证其合理性和可行性，避免对企业造成过度打击。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "虽然法律框架已经存在，但根据[PP-OP-076-E02]，许多员工可能并不熟悉具体规定。市场监督管理部门应加强宣传，提高员工对举报制度的了解。同时，进一步明确具体的奖励条件、标准和程序，确保透明和可操作性，以增强员工的信任感。具体措施包括在企业显著位置公示举报奖励规定，定期举办培训和宣传活动，确保员工了解举报流程和保护措施。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "企业应当建立食品质量安全风险内部化解制度，鼓励内部人员主动发现、积极反映食品质量安全风险隐患。企业对查证属实的内部举报人给予一定奖励，可以作为政府奖励的补充，进一步提高员工的举报积极性。然而，企业奖励机制的公正性和透明性需要得到保障，防止其成为形式主义或被滥用。具体措施包括：设立独立的举报审查委员会，确保奖励的公正性；定期公示奖励情况，接受内部和外部监督；建立明确的奖励标准和程序，防止滥用。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "市场监督管理部门在给予物质奖励的同时，还可以实施通报表扬、发放荣誉证书、授予荣誉称号等精神奖励。这种双重激励机制可以更全面地满足员工的需求，但在实践中需要平衡这两种激励方式，确保精神激励不会被企业或个人滥用。具体措施包括：制定明确的精神奖励标准和程序，确保奖励的公正性和透明性；建立举报人反馈机制，及时了解奖励实施效果，防止形式主义。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "市场监督管理部门应保护内部举报人的个人信息，不得泄露其身份信息、举报内容和举报奖励等相关情况。然而，根据[PP-OP-076-E05]，实际操作中仍可能存在信息泄露的风险，因此需要进一步强化保护措施。具体方案包括：设立专门的信息保护机构，负责举报信息的管理和保护；建立严格的信息保密制度，确保所有接触举报信息的人员签署保密协议；定期进行信息安全审计，确保保护措施的有效性。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "企业不得以解除、变更劳动合同或其他方式对内部举报人进行打击报复，否则应依法承担责任。然而，根据[PP-OP-076-E09]，当前法律后果的具体内容和执行力度可能不足，需要进一步明确和强化，以增强威慑力。具体措施包括：增加罚款金额，明确刑事责任，确保法律后果的有效执行；建立举报人保护机制，提供法律援助和心理支持，增强员工的安全感。",
+        "target_claim_id": "topic_security_expert_2"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 缺乏具体数据支持大多数员工不熟悉规定的假设",
+          "[A支持视角] 未详细说明当前法律框架的不足之处",
+          "[B质疑视角] 观点假设员工对现有法律框架的了解程度较高，但未提供具体数据支持。",
+          "[B质疑视角] 观点未具体说明当前法律框架存在的不足之处，也未提供具体案例或数据支持。"
+        ],
+        "revised_text": "虽然法律框架已经存在，但根据[PP-OP-076-E02]，许多员工可能并不熟悉具体规定。市场监督管理部门应加强宣传，提高员工对举报制度的了解。同时，进一步明确具体的奖励条件、标准和程序，确保透明和可操作性，以增强员工的信任感。具体措施包括在企业显著位置公示举报奖励规定，定期举办培训和宣传活动，确保员工了解举报流程和保护措施。此外，建议市场监督管理部门对现有法律框架的实施效果进行评估，找出不足之处并加以改进。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未具体讨论如何确保法律框架的透明度和可操作性"
+        ],
+        "revised_text": "市场监督管理部门应当加强对内部举报人个人信息的保护，不得泄露其身份信息、举报内容和举报奖励等相关情况。这种保护措施是确保员工愿意发声的重要条件，因为员工担心举报后可能遭受打击报复。明确的保护机制可以增强员工的安全感和信任感。同时，应通过培训和宣传提高员工对现有法律框架的了解，确保法律框架的透明度和可操作性。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 观点中提到企业内部激励机制的公正性和透明性需要保障，但没有提供具体措施或标准来确保这一点，可能会导致企业在执行时缺乏指导。",
+          "[B质疑视角] 未提供具体措施或标准来确保企业奖励的透明性和公正性",
+          "[B质疑视角] 未提供具体案例或数据支持"
+        ],
+        "revised_text": "企业应当建立食品质量安全风险内部化解制度，鼓励内部人员主动发现、积极反映食品质量安全风险隐患。企业对查证属实的内部举报人给予一定奖励，可以作为政府奖励的补充，进一步提高员工的举报积极性。然而，企业奖励机制的公正性和透明性需要得到保障，防止其成为形式主义或被滥用。具体措施包括：设立独立的举报审查委员会，确保奖励的公正性；定期公示奖励情况，接受内部和外部监督；建立明确的奖励标准和程序，防止滥用。这些措施可以参考《办法》第二十三条的相关规定，确保举报和奖励过程的合法性和规范性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未详细说明如何在实践中实现物质奖励与精神激励的平衡，以及如何防止精神激励被滥用的具体措施",
+          "[B质疑视角] 未具体说明如何在实践中平衡物质奖励与精神激励的具体措施",
+          "[B质疑视角] 未详细说明如何防止精神激励被滥用的具体措施"
+        ],
+        "revised_text": "市场监督管理部门在给予物质奖励的同时，还可以实施通报表扬、发放荣誉证书、授予荣誉称号等精神奖励。这种双重激励机制可以更全面地满足员工的需求，但在实践中需要平衡这两种激励方式，确保精神激励不会被企业或个人滥用。具体措施包括：制定明确的精神奖励标准和程序，确保奖励的公正性和透明性；建立举报人反馈机制，及时了解奖励实施效果，防止形式主义。例如，可以通过定期的内部调查和外部审计来监督奖励的实施情况，确保其有效性和公正性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass",
+          "[B质疑视角] 未具体说明如何减少获取不必要的个人信息，以及如何确保流程的透明度和可操作性"
+        ],
+        "revised_text": "市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息，如身份证件、有效联系方式等。同时，应确保流程的透明度和可操作性，提高奖励发放的效率，减少员工的等待时间和不确定性，增强员工对举报制度的信任感，降低因流程复杂而放弃举报的风险。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 未提供具体案例或数据支持",
+          "[A支持视角] 未详细说明如何确保企业奖励的透明性和公正性",
+          "[B质疑视角] 未提供具体案例或数据支持",
+          "[B质疑视角] 未详细说明如何确保企业奖励的透明性和公正性"
+        ],
+        "revised_text": "企业应当建立食品质量安全风险内部化解制度，鼓励内部人员主动发现、积极反映食品质量安全风险隐患。企业对查证属实的内部举报人给予一定奖励，可以作为政府奖励的补充，进一步提高员工的举报积极性。然而，企业奖励机制的透明性和公正性需要得到保障，防止其成为形式主义或被滥用。例如，企业应定期公示奖励情况，确保透明度。具体公示方式和内容应与现有政策衔接，避免造成不必要的负面影响。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": false,
+        "score": 0.5375,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=4.0/10, S=0.537, band=conditional",
+          "[A支持视角] 未提供具体证据或案例说明当前保护措施的不足",
+          "[A支持视角] 未详细阐述设立专门信息保护机构的具体方案和可行性",
+          "[B质疑视角] 未提供具体证据或案例说明当前保护措施的不足",
+          "[B质疑视角] 未详细阐述设立专门信息保护机构的具体方案和可行性"
+        ],
+        "revised_text": "市场监督管理部门应保护内部举报人的个人信息，不得泄露其身份信息、举报内容和举报奖励等相关情况。然而，实际操作中仍可能存在信息泄露的风险，因此需要进一步强化保护措施。具体方案包括：设立专门的信息保护机构，负责举报信息的管理和保护；建立严格的信息保密制度，确保所有接触举报信息的人员签署保密协议；定期进行信息安全审计，确保保护措施的有效性。建议市场监督管理部门对当前保护措施进行评估，找出潜在的漏洞，并借鉴其他成功案例来制定更具体的实施方案。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": false,
+        "score": 0.375,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=3.5/10, S=0.375, band=reject",
+          "[A支持视角] 未提供具体案例或数据支持当前法律后果不足的论点",
+          "[A支持视角] 未详细论证增加罚款金额或明确刑事责任的具体措施的合理性和可行性",
+          "[B质疑视角] 观点未提供具体案例或数据来支持当前法律后果不足的论点",
+          "[B质疑视角] 观点未详细说明当前法律后果的具体不足之处",
+          "[B质疑视角] 观点未具体论证增加罚款金额或明确刑事责任的合理性和可行性"
+        ],
+        "revised_text": "企业不得以解除、变更劳动合同或其他方式对内部举报人进行打击报复，否则应依法承担责任。然而，根据[PP-OP-076-E09]，当前法律后果的具体内容和执行力度可能不足，需要进一步明确和强化，以增强威慑力。具体措施包括：增加罚款金额，明确刑事责任，确保法律后果的有效执行；建立举报人保护机制，提供法律援助和心理支持，增强员工的安全感。为了确保这些措施的有效性，建议进行以下论证：1. 调查当前法律后果在实际操作中的执行情况，收集相关案例和数据；2. 评估增加罚款金额和明确刑事责任对企业的影响，确保措施的合理性和可行性；3. 设立专门的举报人保护机构，负责监督和执行保护措施。",
+        "band": "reject",
+        "judge_a_support": 4.0,
+        "judge_b_support": 3.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 2.5,
+            "evidence_challenge": 7.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 3.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未具体说明如何确保奖励标准的透明和公正性",
+          "[B质疑视角] 未讨论如何防止企业内部奖励机制被滥用或成为形式主义"
+        ],
+        "revised_text": "市场监督管理部门可以适当提高对提供重大食品质量安全违法行为线索的内部举报人的奖励标准，以激励员工举报更隐蔽、危害更大的违法行为。然而，奖励标准的提高需要在透明和公正的基础上进行，具体措施包括明确奖励标准的制定和审核流程，确保所有员工都能了解这些规定。此外，市场监督管理部门应加强对企业内部奖励机制的监督，防止其被滥用或成为形式主义。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 共同主题：食品安全内部举报奖励制度的优化与保护\n\n### 主要论点\n\n#### 优化奖励发放流程的重要性\n市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息，如身份证件、有效联系方式等（材料ID: [economic_expert]）。同时，应确保流程的透明度和可操作性，提高奖励发放的效率，减少员工的等待时间和不确定性，增强员工对举报制度的信任感，降低因流程复杂而放弃举报的风险。\n\n#### 保护举报人信息是关键\n市场监督管理部门应当加强对内部举报人个人信息的保护，不得泄露其身份信息、举报内容和举报奖励等相关情况（材料ID: [regional_expert]）。这种保护措施是确保员工愿意发声的重要条件，因为员工担心举报后可能遭受打击报复。明确的保护机制可以增强员工的安全感和信任感。同时，应通过培训和宣传提高员工对现有法律框架的了解，确保法律框架的透明度和可操作性。\n\n#### 举报奖励标准的灵活性\n市场监督管理部门可以适当提高对提供重大食品质量安全违法行为线索的内部举报人的奖励标准，以激励员工举报更隐蔽、危害更大的违法行为（材料ID: [security_expert]）。然而，奖励标准的提高需要在透明和公正的基础上进行，具体措施包括明确奖励标准的制定和审核流程，确保所有员工都能了解这些规定。此外，市场监督管理部门应加强对企业内部奖励机制的监督，防止其被滥用或成为形式主义。\n\n#### 加强宣传与明确法律框架，提高员工信任感\n虽然法律框架已经存在，但许多员工可能并不熟悉具体规定（材料ID: [regional_expert]）。市场监督管理部门应加强宣传，提高员工对举报制度的了解。同时，进一步明确具体的奖励条件、标准和程序，确保透明和可操作性，以增强员工的信任感。具体措施包括在企业显著位置公示举报奖励规定，定期举办培训和宣传活动，确保员工了解举报流程和保护措施。此外，建议市场监督管理部门对现有法律框架的实施效果进行评估，找出不足之处并加以改进。\n\n### 风险与限制\n\n- **流程复杂性**：优化奖励发放流程虽然有助于提高员工的信任感，但实际操作中可能面临流程复杂性和行政效率的挑战，需要市场监督管理部门在简化流程的同时确保审核的严谨性。\n- **信息保护难度**：保护举报人信息虽然重要，但在实际操作中可能难以完全避免信息泄露的风险，特别是在企业内部存在复杂人际关系的情况下。\n- **奖励标准的公正性**：提高举报奖励标准可以激励员工，但需要确保标准的透明和公正，防止企业内部奖励机制被滥用或成为形式主义，这需要市场监督管理部门的持续监督和评估。\n- **法律框架的实施效果**：加强宣传和明确法律框架虽然有助于提高员工的信任感，但现有法律框架的实施效果需要进一步评估，以确保其实际落地的可行性和有效性。",
+        "tweets": [
+          {
+            "id": "PP-OP-076-E01",
+            "content_id": "PP-OP-076-E01",
+            "text": "（资料日期：2024-09-19）一、市场监督管理部门对内部举报人实名举报企业食品质量安全违法行为实施奖励，适用本公告。二、本公告所称“内部举报人”包括食品生产经营企业及网络食品交易第三方平台提供者（以下统称企业）的内部人员及相关知情人。内部人员，是指与企业订立劳动合同的人员；相关知情人，是指在一年内与企业解除劳动合同、与企业存在业务联系以及企业临时聘用的人员等。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-076-E02",
+            "content_id": "PP-OP-076-E02",
+            "text": "（资料日期：2024-09-19）三、市场监督管理部门应向社会公开举报奖励有关规定，畅通举报渠道，并指导企业在其生产经营场所显著位置进行公示。内部举报人可以通过市场监督管理部门公布的接收举报的互联网、电话、传真、邮寄地址、窗口等渠道，向各级市场监督管理部门举报企业食品质量安全违法行为。四、市场监督管理部门收到内部举报人举报后，应按照《市场监督管理投诉举报处理暂行办法》有关规定，及时开展调查核实，并告知内部举报人是否立案。市场监督管理部门可根据案件调查工作需要，征得内部举报人同意后，邀请其协助调查。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-076-E03",
+            "content_id": "PP-OP-076-E03",
+            "text": "（资料日期：2024-09-19）五、经查证属实，负责调查处理的市场监督管理部门作出最终处理决定后，对符合奖励条件的内部举报人应当予以奖励。奖励资金来源、奖励条件、奖励标准和奖励程序等按照《市场监管领域重大违法行为举报奖励暂行办法》（国市监稽规〔2021〕4号，以下简称《办法》）有关规定执行。除物质奖励外，在征得内部举报人同意的前提下，可实施通报表扬、发放荣誉证书、授予荣誉称号等精神奖励。同一内部举报人举报同一违法行为的，不予重复奖励。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-076-E04",
+            "content_id": "PP-OP-076-E04",
+            "text": "（资料日期：2024-09-19）六、内部举报人向市场监督管理部门提供的食品质量安全违法行为线索，属于违法行为隐蔽性强、危害程度大、社会影响广的，或避免重大食品质量安全违法行为发生、消除重大食品质量安全隐患、协助查处重大食品质量安全违法犯罪案件的，负责调查处理的市场监督管理部门在征得本级人民政府财政部门同意的情况下，可适当提高奖励标准。每起案件的举报奖励金额上限按《办法》有关规定执行。七、市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息。内部举报人应当配合提供真实身份证件、有效联系方式、与企业存在雇佣关系证明材料等必要的个人信息。内部举报人对奖励发放方式有特殊要求的，可以酌情考虑。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-076-E05",
+            "content_id": "PP-OP-076-E05",
+            "text": "（资料日期：2024-09-19）八、市场监督管理部门应当按照《办法》有关规定加强对内部举报人个人信息的保护。未经内部举报人同意，不得以任何方式泄露其身份信息、举报内容和举报奖励等相关情况。九、企业不得以解除、变更劳动合同或者其他方式对内部举报人进行打击报复。出现以上行为的，应依法承担相应责任；涉嫌犯罪的，应依法追究刑事责任。",
+            "article_id": "0262d1f795c2c60f",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "优化食品安全内部举报奖励制度，增强员工信任感",
+      "global_thesis": "通过优化奖励发放流程、保护举报人信息、提高奖励标准的灵活性以及加强宣传与明确法律框架，可以有效激励知情员工举报食品安全问题，增强其信任感和安全感。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：食品安全举报的重要性",
+          "goal": "简要介绍食品安全内部举报制度的背景和重要性，引出本文主题。",
+          "key_points": [
+            "食品安全问题的严重性",
+            "内部举报在食品安全监管中的作用"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "现状与挑战",
+          "goal": "铺陈当前食品安全内部举报制度的现状，包括奖励发放流程、信息保护和法律框架等方面存在的问题。",
+          "key_points": [
+            "奖励发放流程复杂",
+            "举报人信息保护不足",
+            "法律框架透明度和可操作性不足"
+          ],
+          "related_cluster_ids": [
+            "economic_expert",
+            "regional_expert",
+            "security_expert"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "优化奖励发放流程",
+          "goal": "详细讨论优化奖励发放流程的必要性和具体措施，减少员工的等待时间和不确定性，增强信任感。",
+          "key_points": [
+            "简化审核流程",
+            "减少不必要的个人信息收集",
+            "提高流程透明度和可操作性"
+          ],
+          "related_cluster_ids": [
+            "economic_expert"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "保护举报人信息",
+          "goal": "探讨保护举报人信息的关键性，提出具体保护措施，确保员工的安全感和信任感。",
+          "key_points": [
+            "加强信息保护措施",
+            "防止身份信息泄露",
+            "提高法律框架的透明度和可操作性"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "提高奖励标准的灵活性",
+          "goal": "分析提高奖励标准的灵活性对激励员工举报的作用，强调透明和公正的重要性。",
+          "key_points": [
+            "适当提高重大违法行为的奖励标准",
+            "明确奖励标准的制定和审核流程",
+            "防止企业内部奖励机制被滥用"
+          ],
+          "related_cluster_ids": [
+            "security_expert"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "加强宣传与明确法律框架",
+          "goal": "提出加强宣传和明确法律框架的具体措施，提高员工对举报制度的了解和信任感，评估现有法律框架的实施效果。",
+          "key_points": [
+            "在企业显著位置公示举报奖励规定",
+            "定期举办培训和宣传活动",
+            "评估现有法律框架的实施效果并改进"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 36351,
+    "completion_tokens": 8876,
+    "request_seconds": 3175.800890491344,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 1878.0800435720012
+}

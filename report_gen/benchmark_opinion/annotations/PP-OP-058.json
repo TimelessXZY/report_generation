@@ -1,0 +1,81 @@
+{
+  "id": "PP-OP-058",
+  "question": "超龄劳动者的权益保障，制度应怎样补齐缺口？",
+  "background": "2026年5月，五部门发布超龄劳动者基本权益保障暂行规定，拟于7月1日施行。此前相关人员在工伤和用工关系上存在保障困难。",
+  "background_source_sids": [
+    0,
+    4,
+    5
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-058-C1",
+      "perspective": "身份规范",
+      "claim": "应突破传统劳动与劳务二分困境，对超龄用工提供明确的特殊制度安排。",
+      "evidence_spans": [
+        {
+          "sid": 11,
+          "text": "新规跳出传统劳动关系与劳务关系的二元框架，将超龄务工人员、退休返聘人员作为独立用工类型予以规范，精准回应现实需求，提供了特殊制度安排。",
+          "start": 509,
+          "end": 576
+        },
+        {
+          "sid": 17,
+          "text": "以专门规章填补制度缝隙，用法治兜底权益保障，不仅让“银发劳动者”摆脱身份模糊、保障缺失的尴尬处境，更能激活银发人力资源价值。",
+          "start": 880,
+          "end": 942
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-058-C2",
+      "perspective": "报酬权益",
+      "claim": "应通过书面协议和最低工资等规则保障劳动报酬，防止欠薪和不平等待遇。",
+      "evidence_spans": [
+        {
+          "sid": 12,
+          "text": "规章明确，用人单位招用超龄劳动者须签订书面协议，劳动报酬不得低于当地最低工资标准，杜绝欠薪、同工不同酬等乱象，让超龄劳动者享受一般劳动者应当享有的权利。",
+          "start": 576,
+          "end": 652
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-058-C3",
+      "perspective": "工伤保障",
+      "claim": "应建立单位缴纳工伤保险的通道，缓解劳动者和企业共同承担的事故风险。",
+      "evidence_spans": [
+        {
+          "sid": 13,
+          "text": "同时，还强制要求用人单位为其缴纳工伤保险，个人无需缴费，这打通了工伤认定、待遇申领通道，直击“工伤无保”这一核心制度痛点，卸下劳动者与企业的双重顾虑。",
+          "start": 652,
+          "end": 727
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-058-C4",
+      "perspective": "保障衔接",
+      "claim": "应打通养老医保衔接，守住既有待遇与保障底线，支持公平就业。",
+      "evidence_spans": [
+        {
+          "sid": 14,
+          "text": "与此同时，新规打通了社保、医保的衔接堵点，明确经协商，单位可继续缴纳职工养老保险；已享受退休医保待遇的劳动者，其相关权益保持不变，为超龄劳动者筑牢保障底线，吃下了安稳就业的定心丸。",
+          "start": 727,
+          "end": 817
+        },
+        {
+          "sid": 18,
+          "text": "在老龄化时代，补齐保障短板、弥合制度落差，帮助超龄劳动者获得公平的待遇和保障。",
+          "start": 942,
+          "end": 981
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

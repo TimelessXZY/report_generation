@@ -1,0 +1,305 @@
+{
+  "id": "PP-OP-083",
+  "method": "P3",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "131a60fffe29792b95dd",
+  "permutation": [
+    1,
+    5,
+    4,
+    0,
+    3,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提升就业市场透明度，增强求职者信心",
+          "reason": "直接回应了员工录用手续整合对就业市场透明度和求职者信心的影响，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "提升就业市场透明度，增强求职者信心",
+          "reason": "明确指出了透明度和求职者信心两个具体方面，并解释了办事指南的发布如何实现这些效果。"
+        },
+        "reasoning": {
+          "quote": "编制并公布‘一件事’办事指南，依托政府网站和政务新媒体等渠道，方便企业和群众查询办理，增加了就业市场的透明度，使求职者对录用流程有更清晰的了解，从而增强信心。",
+          "reason": "理由解释了办事指南的发布如何增加透明度，以及透明度如何增强求职者信心，推理链条基本完整。"
+        },
+        "grounding": {
+          "quote": "编制并公布‘一件事’办事指南，依托政府网站和政务新媒体等渠道",
+          "reason": "明确引用了材料ID PP-OP-083-E01，支持了办事指南的发布这一事实。"
+        },
+        "boundaries": {
+          "quote": "这需要定期更新和维护办事指南，确保信息的准确性和时效性。",
+          "reason": "指出了定期更新和维护办事指南这一条件，体现了对实施条件的考虑。"
+        },
+        "clarity": {
+          "quote": "提升就业市场透明度，增强求职者信心",
+          "reason": "表达简洁明了，主张和理由清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "编制并公布‘一件事’办事指南，依托政府网站和政务新媒体等渠道",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "推动标准化和自动化，提升整体服务水平",
+          "reason": "回应了员工录用手续整合对服务水平的提升作用，与题目相关。"
+        },
+        "specificity": {
+          "quote": "推动标准化和自动化，提升整体服务水平",
+          "reason": "具体指出了标准化和自动化两个方向，并解释了它们如何提升服务水平。"
+        },
+        "reasoning": {
+          "quote": "通过标准化和自动化处理流程，可以进一步提升员工录用手续的办理效率和服务质量。",
+          "reason": "理由解释了标准化和自动化如何提升效率和服务质量，但未详细说明具体机制。"
+        },
+        "grounding": {
+          "quote": "通过标准化和自动化处理流程",
+          "reason": "引用了材料ID PP-OP-083-E02和PP-OP-083-E03，支持了标准化和自动化的实施。"
+        },
+        "boundaries": {
+          "quote": "这不仅提高了工作效率，还确保了服务的一致性和可靠性。",
+          "reason": "未明确指出标准化和自动化的具体条件和限制，如技术要求、成本等。"
+        },
+        "clarity": {
+          "quote": "推动标准化和自动化，提升整体服务水平",
+          "reason": "表达清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "建立统一的申请表格和材料清单，使用自动化系统进行材料审核和流程跟踪",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化线上线下服务，提高办理便捷性",
+          "reason": "直接回应了员工录用手续整合对办理便捷性的影响，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "优化线上线下服务，提高办理便捷性",
+          "reason": "具体指出了线上和线下服务的优化，并解释了这些措施如何提高便捷性。"
+        },
+        "reasoning": {
+          "quote": "提供线上、线下一次办或分步办的选择，依托政务平台开展网上咨询、预约、申请、进度查询、结果反馈，并在服务大厅提供综合窗口和帮办代办服务，这些措施不仅方便了企业和员工，还提高了办理的便捷性和灵活性。",
+          "reason": "理由详细解释了线上和线下服务的具体措施及其对便捷性的影响，推理链条完整。"
+        },
+        "grounding": {
+          "quote": "提供线上、线下一次办或分步办的选择，依托政务平台开展网上咨询、预约、申请、进度查询、结果反馈，并在服务大厅提供综合窗口和帮办代办服务",
+          "reason": "明确引用了材料ID PP-OP-083-E03，支持了线上和线下服务的优化措施。"
+        },
+        "boundaries": {
+          "quote": "特别是在偏远地区，线下服务尤为重要。",
+          "reason": "指出了线下服务在偏远地区的重要性，体现了对适用条件的考虑。"
+        },
+        "clarity": {
+          "quote": "优化线上线下服务，提高办理便捷性",
+          "reason": "表达清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "提供线上、线下一次办或分步办的选择，依托政务平台开展网上咨询、预约、申请、进度查询、结果反馈，并在服务大厅提供综合窗口和帮办代办服务",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "简化流程提高效率，减少企业负担",
+          "reason": "直接回应了员工录用手续整合对企业负担的影响，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "简化流程提高效率，减少企业负担",
+          "reason": "具体指出了简化流程和提高效率两个方面，并解释了它们如何减少企业负担。"
+        },
+        "reasoning": {
+          "quote": "通过整合多个单项事为一件事办理，减少环节、材料、时限和跑动次数，企业可以更快速地完成员工录用手续，降低行政成本，提高工作效率。",
+          "reason": "理由详细解释了整合流程如何减少环节、材料、时限和跑动次数，以及这些如何降低行政成本和提高效率，推理链条完整。"
+        },
+        "grounding": {
+          "quote": "通过整合多个单项事为一件事办理，减少环节、材料、时限和跑动次数",
+          "reason": "明确引用了材料ID PP-OP-083-E02，支持了流程整合和优化的措施。"
+        },
+        "boundaries": {
+          "quote": "这需要各部门明确职责，确保流程优化后的实际效果。",
+          "reason": "指出了明确部门职责这一条件，体现了对实施条件的考虑。"
+        },
+        "clarity": {
+          "quote": "简化流程提高效率，减少企业负担",
+          "reason": "表达清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "通过整合多个单项事为一件事办理，减少环节、材料、时限和跑动次数",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 4,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化服务质量监督，提升群众满意度",
+          "reason": "直接回应了员工录用手续整合对服务质量监督和群众满意度的影响，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "强化服务质量监督，提升群众满意度",
+          "reason": "具体指出了服务质量监督和群众满意度两个方面，并解释了它们之间的关系。"
+        },
+        "reasoning": {
+          "quote": "建立健全服务评价机制，将服务经办列入政务服务‘好差评’系统，形成问题发现、成效验证、迭代优化的闭环管理机制，确保服务质量不断提升，增强群众的满意度和信任度。",
+          "reason": "理由详细解释了服务评价机制如何提升服务质量和群众满意度，推理链条完整。"
+        },
+        "grounding": {
+          "quote": "建立健全服务评价机制，将服务经办列入政务服务‘好差评’系统",
+          "reason": "明确引用了材料ID PP-OP-083-E06，支持了服务评价机制的实施。"
+        },
+        "boundaries": {
+          "quote": "定期的监督和反馈可以帮助及时发现并解决实际操作中的问题。",
+          "reason": "指出了定期监督和反馈的重要性，体现了对实施条件的考虑。"
+        },
+        "clarity": {
+          "quote": "强化服务质量监督，提升群众满意度",
+          "reason": "表达清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "建立健全服务评价机制，将服务经办列入政务服务‘好差评’系统",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 5,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 2,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "跨部门数据共享，促进信息流通",
+          "reason": "直接回应了员工录用手续整合对信息流通的影响，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "跨部门数据共享，促进信息流通",
+          "reason": "具体指出了跨部门数据共享和信息流通两个方面，并解释了它们之间的关系。"
+        },
+        "reasoning": {
+          "quote": "建立跨部门数据共享交换机制，实现一次采集、多方共用，不仅提高了数据利用效率，还减少了企业和个人的重复提交，促进了信息的高效流通。",
+          "reason": "理由解释了跨部门数据共享如何提高数据利用效率和减少重复提交，但未详细说明具体机制。"
+        },
+        "grounding": {
+          "quote": "建立跨部门数据共享交换机制，实现一次采集、多方共用",
+          "reason": "明确引用了材料ID PP-OP-083-E04，支持了跨部门数据共享的实施。"
+        },
+        "boundaries": {
+          "quote": "这需要各部门之间建立有效的数据交换标准和安全防护措施，确保数据的准确性和安全性。",
+          "reason": "未明确指出跨部门数据共享的具体条件和限制，如技术要求、成本等。"
+        },
+        "clarity": {
+          "quote": "跨部门数据共享，促进信息流通",
+          "reason": "表达清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "建立跨部门数据共享交换机制，实现一次采集、多方共用",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-083-E04"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提升就业市场透明度，增强求职者信心\",\n          \"reason\": \"直接回应了员工录用手续整合对就业市场透明度和求职者信心的影响，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"提升就业市场透明度，增强求职者信心\",\n          \"reason\": \"明确指出了透明度和求职者信心两个具体方面，并解释了办事指南的发布如何实现这些效果。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"编制并公布‘一件事’办事指南，依托政府网站和政务新媒体等渠道，方便企业和群众查询办理，增加了就业市场的透明度，使求职者对录用流程有更清晰的了解，从而增强信心。\",\n          \"reason\": \"理由解释了办事指南的发布如何增加透明度，以及透明度如何增强求职者信心，推理链条基本完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"编制并公布‘一件事’办事指南，依托政府网站和政务新媒体等渠道\",\n          \"reason\": \"明确引用了材料ID PP-OP-083-E01，支持了办事指南的发布这一事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这需要定期更新和维护办事指南，确保信息的准确性和时效性。\",\n          \"reason\": \"指出了定期更新和维护办事指南这一条件，体现了对实施条件的考虑。\"\n        },\n        \"clarity\": {\n          \"quote\": \"提升就业市场透明度，增强求职者信心\",\n          \"reason\": \"表达简洁明了，主张和理由清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"编制并公布‘一件事’办事指南，依托政府网站和政务新媒体等渠道\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"推动标准化和自动化，提升整体服务水平\",\n          \"reason\": \"回应了员工录用手续整合对服务水平的提升作用，与题目相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"推动标准化和自动化，提升整体服务水平\",\n          \"reason\": \"具体指出了标准化和自动化两个方向，并解释了它们如何提升服务水平。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过标准化和自动化处理流程，可以进一步提升员工录用手续的办理效率和服务质量。\",\n          \"reason\": \"理由解释了标准化和自动化如何提升效率和服务质量，但未详细说明具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通过标准化和自动化处理流程\",\n          \"reason\": \"引用了材料ID PP-OP-083-E02和PP-OP-083-E03，支持了标准化和自动化的实施。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这不仅提高了工作效率，还确保了服务的一致性和可靠性。\",\n          \"reason\": \"未明确指出标准化和自动化的具体条件和限制，如技术要求、成本等。\"\n        },\n        \"clarity\": {\n          \"quote\": \"推动标准化和自动化，提升整体服务水平\",\n          \"reason\": \"表达清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"建立统一的申请表格和材料清单，使用自动化系统进行材料审核和流程跟踪\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化线上线下服务，提高办理便捷性\",\n          \"reason\": \"直接回应了员工录用手续整合对办理便捷性的影响，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优化线上线下服务，提高办理便捷性\",\n          \"reason\": \"具体指出了线上和线下服务的优化，并解释了这些措施如何提高便捷性。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"提供线上、线下一次办或分步办的选择，依托政务平台开展网上咨询、预约、申请、进度查询、结果反馈，并在服务大厅提供综合窗口和帮办代办服务，这些措施不仅方便了企业和员工，还提高了办理的便捷性和灵活性。\",\n          \"reason\": \"理由详细解释了线上和线下服务的具体措施及其对便捷性的影响，推理链条完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"提供线上、线下一次办或分步办的选择，依托政务平台开展网上咨询、预约、申请、进度查询、结果反馈，并在服务大厅提供综合窗口和帮办代办服务\",\n          \"reason\": \"明确引用了材料ID PP-OP-083-E03，支持了线上和线下服务的优化措施。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"特别是在偏远地区，线下服务尤为重要。\",\n          \"reason\": \"指出了线下服务在偏远地区的重要性，体现了对适用条件的考虑。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化线上线下服务，提高办理便捷性\",\n          \"reason\": \"表达清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"提供线上、线下一次办或分步办的选择，依托政务平台开展网上咨询、预约、申请、进度查询、结果反馈，并在服务大厅提供综合窗口和帮办代办服务\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"简化流程提高效率，减少企业负担\",\n          \"reason\": \"直接回应了员工录用手续整合对企业负担的影响，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"简化流程提高效率，减少企业负担\",\n          \"reason\": \"具体指出了简化流程和提高效率两个方面，并解释了它们如何减少企业负担。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过整合多个单项事为一件事办理，减少环节、材料、时限和跑动次数，企业可以更快速地完成员工录用手续，降低行政成本，提高工作效率。\",\n          \"reason\": \"理由详细解释了整合流程如何减少环节、材料、时限和跑动次数，以及这些如何降低行政成本和提高效率，推理链条完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通过整合多个单项事为一件事办理，减少环节、材料、时限和跑动次数\",\n          \"reason\": \"明确引用了材料ID PP-OP-083-E02，支持了流程整合和优化的措施。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这需要各部门明确职责，确保流程优化后的实际效果。\",\n          \"reason\": \"指出了明确部门职责这一条件，体现了对实施条件的考虑。\"\n        },\n        \"clarity\": {\n          \"quote\": \"简化流程提高效率，减少企业负担\",\n          \"reason\": \"表达清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"通过整合多个单项事为一件事办理，减少环节、材料、时限和跑动次数\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 4,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化服务质量监督，提升群众满意度\",\n          \"reason\": \"直接回应了员工录用手续整合对服务质量监督和群众满意度的影响，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"强化服务质量监督，提升群众满意度\",\n          \"reason\": \"具体指出了服务质量监督和群众满意度两个方面，并解释了它们之间的关系。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"建立健全服务评价机制，将服务经办列入政务服务‘好差评’系统，形成问题发现、成效验证、迭代优化的闭环管理机制，确保服务质量不断提升，增强群众的满意度和信任度。\",\n          \"reason\": \"理由详细解释了服务评价机制如何提升服务质量和群众满意度，推理链条完整。\"\n        },\n        \"grounding\": {\n          \"quote\": \"建立健全服务评价机制，将服务经办列入政务服务‘好差评’系统\",\n          \"reason\": \"明确引用了材料ID PP-OP-083-E06，支持了服务评价机制的实施。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"定期的监督和反馈可以帮助及时发现并解决实际操作中的问题。\",\n          \"reason\": \"指出了定期监督和反馈的重要性，体现了对实施条件的考虑。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化服务质量监督，提升群众满意度\",\n          \"reason\": \"表达清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"建立健全服务评价机制，将服务经办列入政务服务‘好差评’系统\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 5,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 2,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"跨部门数据共享，促进信息流通\",\n          \"reason\": \"直接回应了员工录用手续整合对信息流通的影响，与题目核心需求紧密对应。\"\n        },\n        \"specificity\": {\n          \"quote\": \"跨部门数据共享，促进信息流通\",\n          \"reason\": \"具体指出了跨部门数据共享和信息流通两个方面，并解释了它们之间的关系。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"建立跨部门数据共享交换机制，实现一次采集、多方共用，不仅提高了数据利用效率，还减少了企业和个人的重复提交，促进了信息的高效流通。\",\n          \"reason\": \"理由解释了跨部门数据共享如何提高数据利用效率和减少重复提交，但未详细说明具体机制。\"\n        },\n        \"grounding\": {\n          \"quote\": \"建立跨部门数据共享交换机制，实现一次采集、多方共用\",\n          \"reason\": \"明确引用了材料ID PP-OP-083-E04，支持了跨部门数据共享的实施。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这需要各部门之间建立有效的数据交换标准和安全防护措施，确保数据的准确性和安全性。\",\n          \"reason\": \"未明确指出跨部门数据共享的具体条件和限制，如技术要求、成本等。\"\n        },\n        \"clarity\": {\n          \"quote\": \"跨部门数据共享，促进信息流通\",\n          \"reason\": \"表达清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"建立跨部门数据共享交换机制，实现一次采集、多方共用\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-083-E04\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3158,
+    "completion_tokens": 2835,
+    "request_seconds": 64.44615286495537,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "path": "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2-fresh-greedy-20261017_generations.jsonl",
+  "count": 100,
+  "sha256": "5e25f7ec6a213738238468e9079bb16f9e25c0bb3c5f9598096a96b202a082f2",
+  "metadata_note": "Internal writer model tag inherited CPU wording; exported model tag normalized. Actual device in every row and writer manifest is cuda:0. Article/input text unchanged."
+}

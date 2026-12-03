@@ -1,0 +1,18 @@
+{
+  "id": "PP-OP-003",
+  "method": "P4",
+  "run_id": "natural_r1",
+  "split": "dev",
+  "status": "failed",
+  "opinions": [],
+  "error": "KeyError: 'paragraphs'",
+  "cost": {
+    "calls": 9,
+    "prompt_tokens": 14038,
+    "completion_tokens": 4140,
+    "request_seconds": 370.6421870496124,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 370.6510635847226
+}

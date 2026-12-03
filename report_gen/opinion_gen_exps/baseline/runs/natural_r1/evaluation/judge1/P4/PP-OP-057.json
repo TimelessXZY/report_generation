@@ -1,0 +1,277 @@
+{
+  "id": "PP-OP-057",
+  "method": "P4",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "3ec63eaec508a63167b0",
+  "permutation": [
+    2,
+    1,
+    0,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善涉企诉求办理机制，提升问题解决效率",
+          "reason": "观点直接回应了从办事提速到企业实际体验改善的核心需求，聚焦涉企诉求办理机制优化，与题目高度相关。"
+        },
+        "specificity": {
+          "quote": "构建覆盖‘收集—响应—解决—提升’全过程的涉企诉求办理机制，优化12345市民服务热线涉企诉求分办机制",
+          "reason": "明确提出了具体机制（全过程覆盖、12345热线分办）和目标（提升效率、满意度），但未详细说明如何通过“好差评”闭环管理推动改进。"
+        },
+        "reasoning": {
+          "quote": "通过强化政务服务‘好差评’机制，形成以评促改的闭环管理，确保评价结果能够有效推动改进措施的实施",
+          "reason": "理由解释了机制如何支持结论（好差评闭环管理推动改进），但未展开说明如何确保评价结果有效转化为改进措施。"
+        },
+        "grounding": {
+          "quote": "构建覆盖‘收集—响应—解决—提升’全过程的涉企诉求办理机制",
+          "reason": "依据材料E03中提到的“构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制”，支持充分。"
+        },
+        "boundaries": {
+          "quote": "确保企业反馈的问题能够得到及时解决，进一步推动制度完善",
+          "reason": "指出了“及时解决”和“制度完善”的目标，但未讨论可能存在的限制（如资源约束）或权衡（如效率与公平）。"
+        },
+        "clarity": {
+          "quote": "构建覆盖‘收集—响应—解决—提升’全过程的涉企诉求办理机制，优化12345市民服务热线涉企诉求分办机制",
+          "reason": "表达清晰，逻辑连贯，术语使用准确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "构建覆盖‘收集—响应—解决—提升’全过程的涉企诉求办理机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        },
+        {
+          "claim": "优化12345市民服务热线涉企诉求分办机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        },
+        {
+          "claim": "强化政务服务‘好差评’机制，形成以评促改的闭环管理",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        },
+        {
+          "claim": "发挥市外商投资企业投诉中心等专业机构的作用",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化政策申请流程，实现政策红利快速直达",
+          "reason": "观点直接回应了从办事提速到企业实际体验改善的核心需求，聚焦政策申请流程优化，与题目高度相关。"
+        },
+        "specificity": {
+          "quote": "将市、区两级惠企政策全量上线“一网通办”“随申兑”专区，简化非必要的专家评审，探索批量审批模式",
+          "reason": "明确提出了具体措施（一网通办、随申兑、简化评审、批量审批）和目标（政策红利快速直达），但未详细说明如何通过政策解读确保企业理解和利用政策。"
+        },
+        "reasoning": {
+          "quote": "通过“政策公开讲”“处长（科长）讲政策”等机制开展惠企政策解读，帮助企业更好地理解和利用政策",
+          "reason": "理由解释了措施如何支持结论（政策解读帮助企业理解和利用政策），但未展开说明如何确保解读机制的有效性。"
+        },
+        "grounding": {
+          "quote": "将市、区两级惠企政策全量上线“一网通办”“随申兑”专区",
+          "reason": "依据材料E02中提到的“市、区两级惠企政策全量上线‘一网通办’‘随申兑’专区”，支持充分。"
+        },
+        "boundaries": {
+          "quote": "减少企业申请环节，提高政策兑现效率",
+          "reason": "指出了“减少申请环节”和“提高效率”的目标，但未讨论可能存在的限制（如政策复杂性）或权衡（如简化评审与政策精准性）。"
+        },
+        "clarity": {
+          "quote": "将市、区两级惠企政策全量上线“一网通办”“随申兑”专区，简化非必要的专家评审，探索批量审批模式",
+          "reason": "表达清晰，逻辑连贯，术语使用准确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "将市、区两级惠企政策全量上线“一网通办”“随申兑”专区",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E02"
+        },
+        {
+          "claim": "简化非必要的专家评审，探索批量审批模式",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E02"
+        },
+        {
+          "claim": "普惠性政策原则上全部纳入“免申即享”",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E02"
+        },
+        {
+          "claim": "通过“政策公开讲”“处长（科长）讲政策”等机制开展惠企政策解读",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化政务服务与企业服务融合，提供多元化增值服务",
+          "reason": "观点直接回应了从办事提速到企业实际体验改善的核心需求，聚焦政务服务与企业服务融合，与题目高度相关。"
+        },
+        "specificity": {
+          "quote": "通过融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务",
+          "reason": "明确提出了具体服务内容（融资、人才、法律、出海等）和目标（全面提升企业服务体验），但未详细说明如何通过移动端优化实现用户体验提升。"
+        },
+        "reasoning": {
+          "quote": "优化移动端高频事项操作流程和用户体验，特别是企业注册、税务申报、涉企报表审批等关键环节，推动更多政务服务实现全程网办",
+          "reason": "理由解释了措施如何支持结论（移动端优化和全程网办提升用户体验），但未展开说明如何确保增值服务的有效性和覆盖面。"
+        },
+        "grounding": {
+          "quote": "通过融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务",
+          "reason": "依据材料E03中提到的“鼓励各区融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务”，支持充分。"
+        },
+        "boundaries": {
+          "quote": "不仅提高了企业的办事效率，还为企业提供了更加便捷的融资、人才引进等服务",
+          "reason": "指出了“提高效率”和“提供便捷服务”的目标，但未讨论可能存在的限制（如服务资源不足）或权衡（如服务多样性与专业性）。"
+        },
+        "clarity": {
+          "quote": "通过融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务",
+          "reason": "表达清晰，逻辑连贯，术语使用准确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "通过融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        },
+        {
+          "claim": "优化移动端高频事项操作流程和用户体验",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        },
+        {
+          "claim": "推动更多政务服务实现全程网办",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强涉企侵权信息处理，保护企业合法权益",
+          "reason": "观点直接回应了从办事提速到企业实际体验改善的核心需求，聚焦涉企侵权信息处理，与题目高度相关。"
+        },
+        "specificity": {
+          "quote": "升级涉企侵权信息处理服务包，持续打击涉企网络谣言、舆情敲诈和‘网络水军’等违法行为",
+          "reason": "明确提出了具体措施（升级服务包、打击网络谣言等）和目标（保护企业合法权益），但未详细说明如何通过协同机制提升处置质效。"
+        },
+        "reasoning": {
+          "quote": "通过建立涉企侵权信息受理服务站、守沪e站、网络检察空间站等工作协同机制，提升涉企网络侵权处置质效",
+          "reason": "理由解释了措施如何支持结论（协同机制提升处置质效），但未展开说明如何确保协同机制的有效性和覆盖面。"
+        },
+        "grounding": {
+          "quote": "升级涉企侵权信息处理服务包",
+          "reason": "依据材料E05中提到的“升级涉企侵权信息处理服务包”，支持充分。"
+        },
+        "boundaries": {
+          "quote": "确保企业反馈的侵权问题能够得到及时解决，进一步推动制度完善",
+          "reason": "指出了“及时解决”和“制度完善”的目标，但未讨论可能存在的限制（如侵权行为隐蔽性）或权衡（如打击侵权与言论自由）。"
+        },
+        "clarity": {
+          "quote": "升级涉企侵权信息处理服务包，持续打击涉企网络谣言、舆情敲诈和‘网络水军’等违法行为",
+          "reason": "表达清晰，逻辑连贯，术语使用准确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "升级涉企侵权信息处理服务包",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E05"
+        },
+        {
+          "claim": "持续打击涉企网络谣言、舆情敲诈和‘网络水军’等违法行为",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E05"
+        },
+        {
+          "claim": "建立涉企侵权信息受理服务站、守沪e站、网络检察空间站等工作协同机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E05"
+        },
+        {
+          "claim": "优化12345市民服务热线涉企诉求分办机制",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-057-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善涉企诉求办理机制，提升问题解决效率\",\n          \"reason\": \"观点直接回应了从办事提速到企业实际体验改善的核心需求，聚焦涉企诉求办理机制优化，与题目高度相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"构建覆盖‘收集—响应—解决—提升’全过程的涉企诉求办理机制，优化12345市民服务热线涉企诉求分办机制\",\n          \"reason\": \"明确提出了具体机制（全过程覆盖、12345热线分办）和目标（提升效率、满意度），但未详细说明如何通过“好差评”闭环管理推动改进。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过强化政务服务‘好差评’机制，形成以评促改的闭环管理，确保评价结果能够有效推动改进措施的实施\",\n          \"reason\": \"理由解释了机制如何支持结论（好差评闭环管理推动改进），但未展开说明如何确保评价结果有效转化为改进措施。\"\n        },\n        \"grounding\": {\n          \"quote\": \"构建覆盖‘收集—响应—解决—提升’全过程的涉企诉求办理机制\",\n          \"reason\": \"依据材料E03中提到的“构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制”，支持充分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保企业反馈的问题能够得到及时解决，进一步推动制度完善\",\n          \"reason\": \"指出了“及时解决”和“制度完善”的目标，但未讨论可能存在的限制（如资源约束）或权衡（如效率与公平）。\"\n        },\n        \"clarity\": {\n          \"quote\": \"构建覆盖‘收集—响应—解决—提升’全过程的涉企诉求办理机制，优化12345市民服务热线涉企诉求分办机制\",\n          \"reason\": \"表达清晰，逻辑连贯，术语使用准确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"构建覆盖‘收集—响应—解决—提升’全过程的涉企诉求办理机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        },\n        {\n          \"claim\": \"优化12345市民服务热线涉企诉求分办机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        },\n        {\n          \"claim\": \"强化政务服务‘好差评’机制，形成以评促改的闭环管理\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        },\n        {\n          \"claim\": \"发挥市外商投资企业投诉中心等专业机构的作用\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化政策申请流程，实现政策红利快速直达\",\n          \"reason\": \"观点直接回应了从办事提速到企业实际体验改善的核心需求，聚焦政策申请流程优化，与题目高度相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"将市、区两级惠企政策全量上线“一网通办”“随申兑”专区，简化非必要的专家评审，探索批量审批模式\",\n          \"reason\": \"明确提出了具体措施（一网通办、随申兑、简化评审、批量审批）和目标（政策红利快速直达），但未详细说明如何通过政策解读确保企业理解和利用政策。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过“政策公开讲”“处长（科长）讲政策”等机制开展惠企政策解读，帮助企业更好地理解和利用政策\",\n          \"reason\": \"理由解释了措施如何支持结论（政策解读帮助企业理解和利用政策），但未展开说明如何确保解读机制的有效性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"将市、区两级惠企政策全量上线“一网通办”“随申兑”专区\",\n          \"reason\": \"依据材料E02中提到的“市、区两级惠企政策全量上线‘一网通办’‘随申兑’专区”，支持充分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"减少企业申请环节，提高政策兑现效率\",\n          \"reason\": \"指出了“减少申请环节”和“提高效率”的目标，但未讨论可能存在的限制（如政策复杂性）或权衡（如简化评审与政策精准性）。\"\n        },\n        \"clarity\": {\n          \"quote\": \"将市、区两级惠企政策全量上线“一网通办”“随申兑”专区，简化非必要的专家评审，探索批量审批模式\",\n          \"reason\": \"表达清晰，逻辑连贯，术语使用准确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"将市、区两级惠企政策全量上线“一网通办”“随申兑”专区\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E02\"\n        },\n        {\n          \"claim\": \"简化非必要的专家评审，探索批量审批模式\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E02\"\n        },\n        {\n          \"claim\": \"普惠性政策原则上全部纳入“免申即享”\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E02\"\n        },\n        {\n          \"claim\": \"通过“政策公开讲”“处长（科长）讲政策”等机制开展惠企政策解读\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化政务服务与企业服务融合，提供多元化增值服务\",\n          \"reason\": \"观点直接回应了从办事提速到企业实际体验改善的核心需求，聚焦政务服务与企业服务融合，与题目高度相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务\",\n          \"reason\": \"明确提出了具体服务内容（融资、人才、法律、出海等）和目标（全面提升企业服务体验），但未详细说明如何通过移动端优化实现用户体验提升。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"优化移动端高频事项操作流程和用户体验，特别是企业注册、税务申报、涉企报表审批等关键环节，推动更多政务服务实现全程网办\",\n          \"reason\": \"理由解释了措施如何支持结论（移动端优化和全程网办提升用户体验），但未展开说明如何确保增值服务的有效性和覆盖面。\"\n        },\n        \"grounding\": {\n          \"quote\": \"通过融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务\",\n          \"reason\": \"依据材料E03中提到的“鼓励各区融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务”，支持充分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"不仅提高了企业的办事效率，还为企业提供了更加便捷的融资、人才引进等服务\",\n          \"reason\": \"指出了“提高效率”和“提供便捷服务”的目标，但未讨论可能存在的限制（如服务资源不足）或权衡（如服务多样性与专业性）。\"\n        },\n        \"clarity\": {\n          \"quote\": \"通过融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务\",\n          \"reason\": \"表达清晰，逻辑连贯，术语使用准确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"通过融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        },\n        {\n          \"claim\": \"优化移动端高频事项操作流程和用户体验\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        },\n        {\n          \"claim\": \"推动更多政务服务实现全程网办\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强涉企侵权信息处理，保护企业合法权益\",\n          \"reason\": \"观点直接回应了从办事提速到企业实际体验改善的核心需求，聚焦涉企侵权信息处理，与题目高度相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"升级涉企侵权信息处理服务包，持续打击涉企网络谣言、舆情敲诈和‘网络水军’等违法行为\",\n          \"reason\": \"明确提出了具体措施（升级服务包、打击网络谣言等）和目标（保护企业合法权益），但未详细说明如何通过协同机制提升处置质效。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过建立涉企侵权信息受理服务站、守沪e站、网络检察空间站等工作协同机制，提升涉企网络侵权处置质效\",\n          \"reason\": \"理由解释了措施如何支持结论（协同机制提升处置质效），但未展开说明如何确保协同机制的有效性和覆盖面。\"\n        },\n        \"grounding\": {\n          \"quote\": \"升级涉企侵权信息处理服务包\",\n          \"reason\": \"依据材料E05中提到的“升级涉企侵权信息处理服务包”，支持充分。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保企业反馈的侵权问题能够得到及时解决，进一步推动制度完善\",\n          \"reason\": \"指出了“及时解决”和“制度完善”的目标，但未讨论可能存在的限制（如侵权行为隐蔽性）或权衡（如打击侵权与言论自由）。\"\n        },\n        \"clarity\": {\n          \"quote\": \"升级涉企侵权信息处理服务包，持续打击涉企网络谣言、舆情敲诈和‘网络水军’等违法行为\",\n          \"reason\": \"表达清晰，逻辑连贯，术语使用准确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"升级涉企侵权信息处理服务包\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E05\"\n        },\n        {\n          \"claim\": \"持续打击涉企网络谣言、舆情敲诈和‘网络水军’等违法行为\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E05\"\n        },\n        {\n          \"claim\": \"建立涉企侵权信息受理服务站、守沪e站、网络检察空间站等工作协同机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E05\"\n        },\n        {\n          \"claim\": \"优化12345市民服务热线涉企诉求分办机制\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-057-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3281,
+    "completion_tokens": 2797,
+    "request_seconds": 61.11332514230162,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

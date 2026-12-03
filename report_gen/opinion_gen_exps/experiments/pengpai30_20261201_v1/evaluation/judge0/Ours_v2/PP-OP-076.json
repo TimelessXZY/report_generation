@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-076",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "ee6fdf2dba22a4a5a361",
+  "permutation": [
+    3,
+    2,
+    0,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强宣传与明确法律框架，提高员工信任感",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "具体措施包括在企业显著位置公示举报奖励规定，定期举办培训和宣传活动，确保员工了解举报流程和保护措施。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "虽然法律框架已经存在，但根据[PP-OP-076-E02]，许多员工可能并不熟悉具体规定。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E02]，许多员工可能并不熟悉具体规定。",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "确保透明和可操作性，以增强员工的信任感。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "加强宣传与明确法律框架，提高员工信任感",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "举报奖励标准的灵活性",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "市场监督管理部门可以适当提高对提供重大食品质量安全违法行为线索的内部举报人的奖励标准。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这种灵活性可以激励员工举报更隐蔽、危害更大的违法行为。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E04]，市场监督管理部门可以适当提高奖励标准。",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "透明和公正的奖励标准可以增强员工对举报制度的信任感。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "举报奖励标准的灵活性",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化奖励发放流程的重要性",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这不仅可以提高奖励发放的效率，减少员工的等待时间和不确定性，还可以增强员工对举报制度的信任感，降低因流程复杂而放弃举报的风险。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E04]，市场监督管理部门应当优化、简化奖励资金审核发放流程。",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "降低因流程复杂而放弃举报的风险。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "优化奖励发放流程的重要性",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "保护举报人信息是关键",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，主张和理由都围绕题目。"
+        },
+        "specificity": {
+          "quote": "市场监督管理部门应当加强对内部举报人个人信息的保护，不得泄露其身份信息、举报内容和举报奖励等相关情况。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这种保护措施是确保员工愿意发声的重要条件，因为员工担心举报后可能遭受打击报复。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E05]，市场监督管理部门应当加强对内部举报人个人信息的保护。",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "明确的保护机制可以增强员工的安全感和信任感。",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "保护举报人信息是关键",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强宣传与明确法律框架，提高员工信任感\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体措施包括在企业显著位置公示举报奖励规定，定期举办培训和宣传活动，确保员工了解举报流程和保护措施。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"虽然法律框架已经存在，但根据[PP-OP-076-E02]，许多员工可能并不熟悉具体规定。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E02]，许多员工可能并不熟悉具体规定。\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"确保透明和可操作性，以增强员工的信任感。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强宣传与明确法律框架，提高员工信任感\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"举报奖励标准的灵活性\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"市场监督管理部门可以适当提高对提供重大食品质量安全违法行为线索的内部举报人的奖励标准。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种灵活性可以激励员工举报更隐蔽、危害更大的违法行为。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E04]，市场监督管理部门可以适当提高奖励标准。\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"透明和公正的奖励标准可以增强员工对举报制度的信任感。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"举报奖励标准的灵活性\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化奖励发放流程的重要性\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"市场监督管理部门应当优化、简化奖励资金审核发放流程，减少获取内部举报人不必要的个人信息。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这不仅可以提高奖励发放的效率，减少员工的等待时间和不确定性，还可以增强员工对举报制度的信任感，降低因流程复杂而放弃举报的风险。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E04]，市场监督管理部门应当优化、简化奖励资金审核发放流程。\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"降低因流程复杂而放弃举报的风险。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化奖励发放流程的重要性\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"保护举报人信息是关键\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，主张和理由都围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"市场监督管理部门应当加强对内部举报人个人信息的保护，不得泄露其身份信息、举报内容和举报奖励等相关情况。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这种保护措施是确保员工愿意发声的重要条件，因为员工担心举报后可能遭受打击报复。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E05]，市场监督管理部门应当加强对内部举报人个人信息的保护。\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"明确的保护机制可以增强员工的安全感和信任感。\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"保护举报人信息是关键\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2985,
+    "completion_tokens": 1581,
+    "request_seconds": 75.58312358800322,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

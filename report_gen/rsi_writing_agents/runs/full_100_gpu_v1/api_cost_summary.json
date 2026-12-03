@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "reserve": 503,
+    "complete": 456,
+    "failure": 47
+  },
+  "known_actual_tokens": 1902044,
+  "committed_tokens": 2374924,
+  "max_attempts": 600,
+  "max_tokens": 3500000
+}

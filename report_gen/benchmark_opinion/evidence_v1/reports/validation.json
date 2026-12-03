@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "questions": 30,
+  "paragraphs_checked": 165,
+  "screening_rows": 100,
+  "checks": [
+    "source snapshot SHA256",
+    "source line selection SHA256",
+    "reference claims unchanged",
+    "no gold fields/editorial URL/reference claims in native input",
+    "baseline/native evidence identical",
+    "real workflow signature bind",
+    "real project cluster selection",
+    "real EvidenceRef resolution without text truncation",
+    "real role context construction",
+    "day-level source cutoff"
+  ],
+  "not_tested": [
+    "LLM generation quality",
+    "end-to-end paid model calls",
+    "independent human fact verification",
+    "minute-level availability for date-only pages"
+  ],
+  "project_code_hashes": {
+    "workflow.py": "77b7e3dcc2b4b3fa193801cb667905fae27e5895d1b906e617448623f74d994c",
+    "debate.py": "faa75d530c82f246820d6fa2f1c544ce374ee6fe3300d8f5892fb85bbe3557c1",
+    "models.py": "ccdd574f3420d295e123f84b0e29abfcd3be0e5a969edd42b4c6023ac9dcd242",
+    "rag_context.py": "17e17555532e0b08e13e66ba3626e05a189d4cd74a85fd0ce3398e1714abb6d9"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-060",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "afabac27cd194e4c8a95",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "取消限购、限售、限价需谨慎，避免市场泡沫",
+          "reason": "直接回应了问题中的政策组合如何支持市场稳定和住房需求，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "建议参考历史数据和类似政策的效果，制定具体的‘谨慎’标准，如设定房价涨幅上限、加强市场监测等",
+          "reason": "主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "这些措施可能导致房价快速上涨，特别是在需求旺盛的城市，需谨慎实施以避免市场泡沫",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "城市政府被赋予了调控自主权，通过取消限购、限售、限价等措施，可以降低居民购房成本",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "需谨慎实施以避免市场泡沫",
+          "reason": "指出了实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "取消限购、限售、限价需谨慎，避免市场泡沫",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "城市政府被赋予了调控自主权，通过取消限购、限售、限价等措施，可以降低居民购房成本",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强‘白名单’项目贷款监管需明确审查机制",
+          "reason": "直接回应了问题中的政策组合如何支持市场稳定和住房需求，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "建议补充具体的审查机制，如定期审计、资金流向监控等，以降低政策执行风险",
+          "reason": "主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "符合标准条件的项目才能纳入‘白名单’，银行需按项目建设进度及时发放贷款",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "金融监管总局应加强对‘白名单’项目的贷款监管，确保资金按实际用途使用",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "建议补充具体的审查机制，如定期审计、资金流向监控等，以降低政策执行风险",
+          "reason": "指出了实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "加强‘白名单’项目贷款监管需明确审查机制",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "符合标准条件的项目才能纳入‘白名单’，银行需按项目建设进度及时发放贷款",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化存量项目需明确具体实施措施",
+          "reason": "直接回应了问题中的政策组合如何支持市场稳定和住房需求，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "建议补充具体的实施措施，如设定优化标准、建立项目评估机制等，以提高政策的可操作性",
+          "reason": "主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "通过优化存量项目，可以更好地利用现有资源，避免资金浪费，从而支持房地产市场的稳定发展",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "中央政治局会议部署强调优化存量、提高质量",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "建议补充具体的实施措施，如设定优化标准、建立项目评估机制等，以提高政策的可操作性",
+          "reason": "指出了实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "优化存量项目需明确具体实施措施",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "中央政治局会议部署强调优化存量、提高质量",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "金融政策调整需明确标准，避免过度放贷",
+          "reason": "直接回应了问题中的政策组合如何支持市场稳定和住房需求，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "建议补充具体标准，如设定贷款额度上限、明确审批流程和监管机制，以确保政策执行的有效性",
+          "reason": "主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "银行在发放贷款时仍需严格监管资金用途，以避免过度放贷带来的金融风险",
+          "reason": "推理环节完整，理由足以支持结论，区分了事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "金融政策调整需谨慎，适度下放审批权限，但需明确具体标准和操作流程",
+          "reason": "与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。"
+        },
+        "boundaries": {
+          "quote": "建议补充具体标准，如设定贷款额度上限、明确审批流程和监管机制，以确保政策执行的有效性",
+          "reason": "指出了实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "金融政策调整需明确标准，避免过度放贷",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "金融政策调整需谨慎，适度下放审批权限，但需明确具体标准和操作流程",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-060-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"取消限购、限售、限价需谨慎，避免市场泡沫\",\n          \"reason\": \"直接回应了问题中的政策组合如何支持市场稳定和住房需求，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议参考历史数据和类似政策的效果，制定具体的‘谨慎’标准，如设定房价涨幅上限、加强市场监测等\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施可能导致房价快速上涨，特别是在需求旺盛的城市，需谨慎实施以避免市场泡沫\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"城市政府被赋予了调控自主权，通过取消限购、限售、限价等措施，可以降低居民购房成本\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需谨慎实施以避免市场泡沫\",\n          \"reason\": \"指出了实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"取消限购、限售、限价需谨慎，避免市场泡沫\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"城市政府被赋予了调控自主权，通过取消限购、限售、限价等措施，可以降低居民购房成本\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强‘白名单’项目贷款监管需明确审查机制\",\n          \"reason\": \"直接回应了问题中的政策组合如何支持市场稳定和住房需求，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议补充具体的审查机制，如定期审计、资金流向监控等，以降低政策执行风险\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"符合标准条件的项目才能纳入‘白名单’，银行需按项目建设进度及时发放贷款\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"金融监管总局应加强对‘白名单’项目的贷款监管，确保资金按实际用途使用\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建议补充具体的审查机制，如定期审计、资金流向监控等，以降低政策执行风险\",\n          \"reason\": \"指出了实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强‘白名单’项目贷款监管需明确审查机制\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"符合标准条件的项目才能纳入‘白名单’，银行需按项目建设进度及时发放贷款\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化存量项目需明确具体实施措施\",\n          \"reason\": \"直接回应了问题中的政策组合如何支持市场稳定和住房需求，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议补充具体的实施措施，如设定优化标准、建立项目评估机制等，以提高政策的可操作性\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"通过优化存量项目，可以更好地利用现有资源，避免资金浪费，从而支持房地产市场的稳定发展\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"中央政治局会议部署强调优化存量、提高质量\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建议补充具体的实施措施，如设定优化标准、建立项目评估机制等，以提高政策的可操作性\",\n          \"reason\": \"指出了实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"优化存量项目需明确具体实施措施\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"中央政治局会议部署强调优化存量、提高质量\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"金融政策调整需明确标准，避免过度放贷\",\n          \"reason\": \"直接回应了问题中的政策组合如何支持市场稳定和住房需求，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建议补充具体标准，如设定贷款额度上限、明确审批流程和监管机制，以确保政策执行的有效性\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"银行在发放贷款时仍需严格监管资金用途，以避免过度放贷带来的金融风险\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分了事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"金融政策调整需谨慎，适度下放审批权限，但需明确具体标准和操作流程\",\n          \"reason\": \"与时间、背景一致；具体断言有可追溯支持或审慎限定，不把推测冒充事实。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建议补充具体标准，如设定贷款额度上限、明确审批流程和监管机制，以确保政策执行的有效性\",\n          \"reason\": \"指出了实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"金融政策调整需明确标准，避免过度放贷\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"金融政策调整需谨慎，适度下放审批权限，但需明确具体标准和操作流程\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-060-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2610,
+    "completion_tokens": 1941,
+    "request_seconds": 55.43705829791725,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

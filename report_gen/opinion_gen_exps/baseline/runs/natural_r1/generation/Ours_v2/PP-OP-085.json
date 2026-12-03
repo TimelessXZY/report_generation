@@ -1,0 +1,639 @@
+{
+  "id": "PP-OP-085",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "监督返还不当查扣冻财产有助于减轻企业经济负担",
+      "reasoning": "最高检通报称，2024年1—11月，通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。这表明监督返还不当查扣冻财产的行为确实能够减轻企业的经济负担，从而保护企业的合法权益。",
+      "evidence_ids": [
+        "PP-OP-085-E02"
+      ]
+    },
+    {
+      "claim": "治理趋利性执法需关注违法查扣冻企业财产的行为",
+      "reasoning": "最高检提出2025年整治重点包括违法查扣冻企业财产。这一举措表明，违法查扣冻企业财产的行为是趋利性执法的重要表现之一，对企业的正常运营和经济成本有显著影响。加强对这一行为的监督可以有效减少企业因不当执法而遭受的经济损失。",
+      "evidence_ids": [
+        "PP-OP-085-E03"
+      ]
+    },
+    {
+      "claim": "强化交办督办机制需明确具体措施",
+      "reasoning": "截至2024年底，最高检筛选的31件重点案件中，21件办结，另有2件取得重要实质进展。这说明交办督办机制在推动案件进展方面取得了一定成效。然而，材料中没有提及未办结案件的具体原因，也没有说明强化交办督办机制的具体措施。因此，进一步强化交办督办机制的必要性和具体措施需要进一步明确，以确保其在治理趋利性执法中的有效性。",
+      "evidence_ids": [
+        "PP-OP-085-E01"
+      ]
+    },
+    {
+      "claim": "健全线索管理机制需进一步观察评估",
+      "reasoning": "最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办，这表明线索管理机制在发现和处理问题中发挥了作用。然而，材料中并未提供健全这一机制后具体效果的数据支持，如识别和筛选出关键线索的数量增加、问题解决时间缩短等。因此，健全线索管理机制的具体效果需要进一步观察和评估，以确保其有效性和必要性。",
+      "evidence_ids": [
+        "PP-OP-085-E01"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "监督返还不当查扣冻财产有助于减轻企业经济负担",
+        "explanation": "最高检通报称，2024年1—11月，通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。这表明监督返还不当查扣冻财产的行为确实能够减轻企业的经济负担，从而保护企业的合法权益。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-085-E02",
+            "article_id": "399df086a4c2dda5",
+            "text": "（资料日期：2025-02-13）通报称同期对涉企刑事案件监督撤案400余件；湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "治理趋利性执法需关注违法查扣冻企业财产的行为",
+        "explanation": "最高检提出2025年整治重点包括违法查扣冻企业财产。这一举措表明，违法查扣冻企业财产的行为是趋利性执法的重要表现之一，对企业的正常运营和经济成本有显著影响。加强对这一行为的监督可以有效减少企业因不当执法而遭受的经济损失。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-085-E03",
+            "article_id": "399df086a4c2dda5",
+            "text": "（资料日期：2025-02-13）最高检提出2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产、违法异地执法、趋利性执法及涉企挂案。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "强化交办督办机制需明确具体措施",
+        "explanation": "截至2024年底，最高检筛选的31件重点案件中，21件办结，另有2件取得重要实质进展。这说明交办督办机制在推动案件进展方面取得了一定成效。然而，材料中没有提及未办结案件的具体原因，也没有说明强化交办督办机制的具体措施。因此，进一步强化交办督办机制的必要性和具体措施需要进一步明确，以确保其在治理趋利性执法中的有效性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-085-E01",
+            "article_id": "399df086a4c2dda5",
+            "text": "（资料日期：2025-02-13）最高检2月13日访谈介绍：2024年1—11月，收集1500余条趋利性执法司法线索，筛选31件重点案件分批交办；截至2024年底，21件办结，另有2件取得重要实质进展。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "健全线索管理机制需进一步观察评估",
+        "explanation": "最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办，这表明线索管理机制在发现和处理问题中发挥了作用。然而，材料中并未提供健全这一机制后具体效果的数据支持，如识别和筛选出关键线索的数量增加、问题解决时间缩短等。因此，健全线索管理机制的具体效果需要进一步观察和评估，以确保其有效性和必要性。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-085-E01",
+            "article_id": "399df086a4c2dda5",
+            "text": "（资料日期：2025-02-13）最高检2月13日访谈介绍：2024年1—11月，收集1500余条趋利性执法司法线索，筛选31件重点案件分批交办；截至2024年底，21件办结，另有2件取得重要实质进展。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.55
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办，但这仅能说明线索管理机制在一定程度上有助于发现和处理问题。材料并未提供健全这一机制后具体效果的数据支持，如识别和筛选出关键线索的数量增加、问题解决时间缩短等，因此关于健全线索管理机制能更有效地识别和筛选出关键线索的结论存在证据不足的问题。【材料ID：PP-OP-085-E01】",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：最高检筛选的31件重点案件中有21件办结，2件取得重要实质进展，这确实反映了交办督办机制在推动案件进展方面取得了一定成效。然而，材料中没有提及未办结案件的具体原因，也没有说明强化交办督办机制的具体措施，因此关于进一步强化交办督办机制可以提高案件处理效率和质量的推论存在逻辑跳跃。【材料ID：PP-OP-085-E01】",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：最高检提出2025年将进一步健全跨部门协作机制，这表明跨部门协作对于治理趋利性执法司法问题的重要性。但是，材料中没有提供跨部门协作机制在实际操作中的具体案例或成效，因此关于跨部门协作可以更有效地打击趋利性执法行为的结论缺乏事实支撑。【材料ID：PP-OP-085-E03, PP-OP-085-E04】",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办，这确实显示了线索管理机制的作用。但是，材料中并没有直接证据表明健全线索管理机制能够降低企业因趋利性执法而产生的成本，如减少企业陷入长时间法律纠纷的具体案例或数据。因此，该观点存在证据不足的问题。【材料ID：PP-OP-085-E01】",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：解释中提到的线索管理机制在发现和处理趋利性执法问题中发挥了重要作用，但未具体说明该机制如何运作，以及其在识别和筛选关键线索方面的具体方法和成效。这可能导致对机制实际效果的评估不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：虽然提到交办督办机制在推动案件进展方面取得了一定成效，但未提供具体数据或案例来支持进一步强化该机制的必要性。此外，未明确指出强化的具体措施，可能导致政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：跨部门协作机制的重要性被提及，但未详细说明不同部门之间的具体协作方式，以及如何整合资源和信息。这可能导致在实际操作中出现协调不力的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：虽然引用了最高检收集和筛选线索的数据，但未提供具体证据说明健全线索管理机制如何直接减少企业因趋利性执法而产生的成本。这可能导致观点的逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办，这表明线索管理机制在发现和处理问题中发挥了重要作用。然而，材料中并未提供健全这一机制后具体效果的数据支持，如识别和筛选出关键线索的数量增加、问题解决时间缩短等。因此，健全线索管理机制的具体效果需要进一步观察和评估。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "截至2024年底，最高检筛选的31件重点案件中，21件办结，另有2件取得重要实质进展。这说明交办督办机制在推动案件进展方面取得了一定成效。然而，材料中没有提及未办结案件的具体原因，也没有说明强化交办督办机制的具体措施。因此，进一步强化交办督办机制的必要性和具体措施需要进一步明确。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检提出2025年将进一步健全跨部门协作机制，这表明跨部门协作对于治理趋利性执法司法问题的重要性。然而，材料中没有提供跨部门协作机制在实际操作中的具体案例或成效，因此关于跨部门协作可以更有效地打击趋利性执法行为的结论需要更多事实支撑。具体协作方式和资源整合方法需进一步明确。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办。虽然健全线索管理机制可以更有效地识别和处理趋利性执法问题，但材料中并没有直接证据表明这一机制能够降低企业因趋利性执法而产生的成本，如减少企业陷入长时间法律纠纷的具体案例或数据。因此，该观点需要更多证据支持。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：材料 [PP-OP-085-E01] 仅提供了线索管理机制在2024年1—11月收集和筛选线索的数量，但缺乏健全机制后的具体效果数据，如识别和筛选出关键线索的数量增加、问题解决时间缩短等，因此该观点存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：材料 [PP-OP-085-E01] 提到了重点案件的办结情况，但未说明未办结案件的具体原因及强化交办督办机制的具体措施，导致该观点存在逻辑跳跃和证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：材料 [PP-OP-085-E04] 提出了2025年将进一步健全跨部门协作机制的计划，但缺乏实际操作中的具体案例或成效，以及具体协作方式和资源整合方法的说明，使得该观点缺乏事实支撑。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：尽管材料 [PP-OP-085-E01] 和 [PP-OP-085-E02] 提供了最高检在2024年1—11月收集线索和监督返还不当查扣冻财产的数据，但这些数据并未直接证明健全线索管理机制能够降低企业因趋利性执法而产生的成本，如减少企业陷入长时间法律纠纷的具体案例或数据，因此该观点存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：材料 [PP-OP-085-E01] 提供了线索管理机制在2024年1—11月收集和筛选线索的数据，但确实缺乏健全机制后具体效果的数据支持，如识别和筛选出关键线索的数量增加、问题解决时间缩短等，这导致健全线索管理机制的具体效果需要进一步观察和评估。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：材料 [PP-OP-085-E01] 显示了交办督办机制在推动案件进展方面取得了一定成效，但未提及未办结案件的具体原因，也未说明强化交办督办机制的具体措施，这使得进一步强化交办督办机制的必要性和具体措施需要进一步明确。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：材料 [PP-OP-085-E04] 提出了2025年将进一步健全跨部门协作机制，但没有提供跨部门协作机制在实际操作中的具体案例或成效，因此关于跨部门协作可以更有效地打击趋利性执法行为的结论需要更多事实支撑，具体协作方式和资源整合方法需进一步明确。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：材料 [PP-OP-085-E02] 提供了湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元的具体数据，这直接支持了监督返还不当查扣冻财产有助于减轻企业经济负担的观点。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：材料 [PP-OP-085-E03] 明确指出2025年整治重点包括违法查扣冻企业财产，这表明违法查扣冻企业财产的行为是趋利性执法的重要表现之一，对企业的正常运营和经济成本有显著影响，因此加强对这一行为的监督是合理的。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：材料 [PP-OP-085-E01] 和 [PP-OP-085-E04] 提供了线索管理机制的初步数据和未来规划，但确实没有直接证据表明这一机制能够降低企业因趋利性执法而产生的成本，如减少企业陷入长时间法律纠纷的具体案例或数据，因此该观点需要更多证据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办，这表明线索管理机制在发现和处理问题中发挥了重要作用。然而，材料中并未提供健全这一机制后具体效果的数据支持，如识别和筛选出关键线索的数量增加、问题解决时间缩短等。因此，健全线索管理机制的具体效果需要进一步观察和评估，以确保其有效性和必要性。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "截至2024年底，最高检筛选的31件重点案件中，21件办结，另有2件取得重要实质进展。这说明交办督办机制在推动案件进展方面取得了一定成效。然而，材料中没有提及未办结案件的具体原因，也没有说明强化交办督办机制的具体措施。因此，进一步强化交办督办机制的必要性和具体措施需要进一步明确，以确保其在治理趋利性执法中的有效性。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检提出2025年将进一步健全跨部门协作机制，这表明跨部门协作对于治理趋利性执法司法问题的重要性。然而，材料中没有提供跨部门协作机制在实际操作中的具体案例或成效，具体协作方式和资源整合方法也未明确。因此，关于跨部门协作可以更有效地打击趋利性执法行为的结论需要更多事实支撑，具体措施需进一步明确。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办。虽然健全线索管理机制可以更有效地识别和处理趋利性执法问题，但材料中并没有直接证据表明这一机制能够降低企业因趋利性执法而产生的成本，如减少企业陷入长时间法律纠纷的具体案例或数据。因此，该观点需要更多证据支持。",
+        "target_claim_id": "topic_economic_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=5.2/10, S=0.525, band=conditional",
+          "[A支持视角] 缺乏健全机制后的具体效果数据支持",
+          "[B质疑视角] 缺乏健全机制后的具体效果数据支持"
+        ],
+        "revised_text": "最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办，这表明线索管理机制在发现和处理问题中发挥了作用。然而，材料中并未提供健全这一机制后具体效果的数据支持，如识别和筛选出关键线索的数量增加、问题解决时间缩短等。因此，健全线索管理机制的具体效果需要进一步观察和评估，以确保其有效性和必要性。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 5.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.6125,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.5/10, S=0.613, band=pass",
+          "[A支持视角] 未提供未办结案件的具体原因",
+          "[A支持视角] 未明确强化的具体措施",
+          "[B质疑视角] 未办结案件的具体原因未提及",
+          "[B质疑视角] 强化交办督办机制的具体措施未明确"
+        ],
+        "revised_text": "截至2024年底，最高检筛选的31件重点案件中，21件办结，另有2件取得重要实质进展。这说明交办督办机制在推动案件进展方面取得了一定成效。然而，为了确保其在治理趋利性执法中的有效性，需要进一步明确未办结案件的具体原因，并提出具体的强化措施。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": false,
+        "score": 0.4,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=4.0/10, S=0.400, band=conditional",
+          "[A支持视角] 缺乏具体案例或成效支撑",
+          "[A支持视角] 未详细说明具体协作方式和资源整合方法",
+          "[B质疑视角] 缺乏具体案例或成效支撑",
+          "[B质疑视角] 具体协作方式和资源整合方法未明确"
+        ],
+        "revised_text": "最高检提出2025年将进一步健全跨部门协作机制，这表明跨部门协作对于治理趋利性执法司法问题的重要性。然而，材料中没有提供跨部门协作机制在实际操作中的具体案例或成效，具体协作方式和资源整合方法也未明确。因此，关于跨部门协作可以更有效地打击趋利性执法行为的结论需要更多事实支撑，具体措施需进一步明确。",
+        "band": "conditional",
+        "judge_a_support": 4.0,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.7875,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=8.0/10, S=0.787, band=pass",
+          "[B质疑视角] 材料仅提供了湖北一案的具体数据，缺乏全国范围内的广泛支持。"
+        ],
+        "revised_text": "最高检通报称，2024年1—11月，通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。这表明在某些案件中，监督返还不当查扣冻财产的行为确实能够减轻企业的经济负担，从而保护企业的合法权益。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 8.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 8.5,
+            "evidence_challenge": 1.5,
+            "reasoning_support": 7.5,
+            "reasoning_challenge": 2.5,
+            "support_strength": 8.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 质询方没有提出新的证据或观点，只是重复了主张方的内容。"
+        ],
+        "revised_text": null,
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": false,
+        "score": 0.375,
+        "issues": [
+          "[零和汇总] Sa=3.8/10, Sb=3.8/10, S=0.375, band=reject",
+          "[A支持视角] 缺乏具体案例或数据支持健全线索管理机制能够降低企业因趋利性执法而产生的成本",
+          "[B质疑视角] 缺乏具体案例或数据支持健全线索管理机制能够降低企业因趋利性执法而产生的成本"
+        ],
+        "revised_text": "最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办。虽然健全线索管理机制可以更有效地识别和处理趋利性执法问题，但目前材料中没有直接证据表明这一机制能够降低企业因趋利性执法而产生的成本，如减少企业陷入长时间法律纠纷的具体案例或数据。因此，该观点需要更多证据支持。",
+        "band": "reject",
+        "judge_a_support": 3.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 治理趋利性执法司法，为什么需要更强监督，重点应在哪里？\n\n#### 共同主题\n治理趋利性执法司法，需要更强的监督机制，以确保执法行为的合法性和公正性，保护企业和个人的合法权益。\n\n#### 主要论点\n1. **监督返还不当查扣冻财产有助于减轻企业经济负担**  \n   依据最高检通报，2024年1—11月，通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元（材料ID：PP-OP-085-E01）。这一举措表明，监督返还不当查扣冻财产的行为确实能够减轻企业的经济负担，保护企业的合法权益。然而，这一结论主要基于个案数据，需要进一步观察和评估其在更大范围内的效果。\n\n2. **治理趋利性执法需关注违法查扣冻企业财产的行为**  \n   最高检提出2025年整治重点包括违法查扣冻企业财产（材料ID：PP-OP-085-E01）。这一举措表明，违法查扣冻企业财产的行为是趋利性执法的重要表现之一，对企业的正常运营和经济成本有显著影响。加强对这一行为的监督可以有效减少企业因不当执法而遭受的经济损失。但需要注意的是，这一结论主要基于政策导向，实际效果需要通过具体案例来验证。\n\n3. **强化交办督办机制需明确具体措施**  \n   截至2024年底，最高检筛选的31件重点案件中，21件办结，另有2件取得重要实质进展（材料ID：PP-OP-085-E01）。这说明交办督办机制在推动案件进展方面取得了一定成效。然而，为了确保其在治理趋利性执法中的有效性，需要进一步明确未办结案件的具体原因，并提出具体的强化措施。否则，交办督办机制的改进可能难以达到预期效果。\n\n4. **健全线索管理机制需进一步观察评估**  \n   最高检2024年1—11月收集了1500余条趋利性执法司法线索，筛选31件重点案件分批交办（材料ID：PP-OP-085-E01）。这表明线索管理机制在发现和处理问题中发挥了作用。然而，材料中并未提供健全这一机制后具体效果的数据支持，如识别和筛选出关键线索的数量增加、问题解决时间缩短等。因此，健全线索管理机制的具体效果需要进一步观察和评估，以确保其有效性和必要性。\n\n#### 风险与限制\n- **证据不足**：部分观点主要基于政策导向和个案数据，缺乏大规模的实证支持，需要进一步的数据和案例来验证其有效性和普遍性。\n- **机制透明度**：线索管理机制和交办督办机制的具体运作方法和成效尚未充分公开，可能导致对机制实际效果的评估不足。\n- **跨部门协作**：虽然最高检提出将进一步健全跨部门协作机制，但实际操作中的具体案例和成效尚未提供，需要更多实际操作中的数据来支持这一观点。",
+        "tweets": [
+          {
+            "id": "PP-OP-085-E01",
+            "content_id": "PP-OP-085-E01",
+            "text": "（资料日期：2025-02-13）最高检2月13日访谈介绍：2024年1—11月，收集1500余条趋利性执法司法线索，筛选31件重点案件分批交办；截至2024年底，21件办结，另有2件取得重要实质进展。",
+            "article_id": "399df086a4c2dda5",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-085-E02",
+            "content_id": "PP-OP-085-E02",
+            "text": "（资料日期：2025-02-13）通报称同期对涉企刑事案件监督撤案400余件；湖北一案通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。",
+            "article_id": "399df086a4c2dda5",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-085-E03",
+            "content_id": "PP-OP-085-E03",
+            "text": "（资料日期：2025-02-13）最高检提出2025年整治重点包括以刑事手段插手民事纠纷、违法查扣冻企业财产、违法异地执法、趋利性执法及涉企挂案。",
+            "article_id": "399df086a4c2dda5",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-085-E04",
+            "content_id": "PP-OP-085-E04",
+            "text": "（资料日期：2025-02-13）下一步拟健全线索管理、重点案件交办督办、跨部门协作等机制，并研究起草规范跨区域涉企刑事案件办理的工作意见。",
+            "article_id": "399df086a4c2dda5",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "强化监督机制，治理趋利性执法司法",
+      "global_thesis": "治理趋利性执法司法需要更强的监督机制，以确保执法行为的合法性和公正性，保护企业和个人的合法权益。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：趋利性执法司法的现状",
+          "goal": "简要介绍趋利性执法司法的背景和现状，引出治理的必要性。",
+          "key_points": [
+            "趋利性执法司法现象普遍存在，对企业和个人造成负面影响。",
+            "最高检通报显示，2024年1—11月通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_1"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "事实铺陈：具体案例与数据",
+          "goal": "列举具体案例和数据，展示趋利性执法司法的严重性。",
+          "key_points": [
+            "2024年1—11月，最高检通过类案监督撤案128人，并监督返还不当查扣冻财产2500余万元。",
+            "截至2024年底，最高检筛选的31件重点案件中，21件办结，另有2件取得重要实质进展。"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_2"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "分析展开：趋利性执法司法的影响",
+          "goal": "分析趋利性执法司法对企业和个人的具体影响，强调其危害性。",
+          "key_points": [
+            "违法查扣冻企业财产的行为对企业正常运营和经济成本有显著影响。",
+            "趋利性执法司法不仅损害企业利益，还可能侵犯个人合法权益。"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_0"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "问题张力：现有监督机制的不足",
+          "goal": "指出现有监督机制的不足之处，强调需要进一步改进。",
+          "key_points": [
+            "部分观点主要基于政策导向和个案数据，缺乏大规模的实证支持。",
+            "线索管理机制和交办督办机制的具体运作方法和成效尚未充分公开。"
+          ],
+          "related_cluster_ids": [
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "路径回应：强化监督的具体措施",
+          "goal": "提出具体的改进措施，以增强监督机制的有效性。",
+          "key_points": [
+            "明确交办督办机制的具体措施，确保未办结案件的原因透明化。",
+            "进一步观察和评估线索管理机制的效果，确保其有效性和必要性。",
+            "健全跨部门协作机制，提高执法司法的透明度和公正性。"
+          ],
+          "related_cluster_ids": [
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束展望：未来治理的方向",
+          "goal": "总结全文，展望未来治理趋利性执法司法的方向。",
+          "key_points": [
+            "治理趋利性执法司法需要持续的监督和改进。",
+            "通过强化监督机制，可以有效保护企业和个人的合法权益，维护社会公平正义。"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 23,
+    "prompt_tokens": 24018,
+    "completion_tokens": 7334,
+    "request_seconds": 372.74390376452357,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 306.745721581392
+}

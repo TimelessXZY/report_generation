@@ -1,0 +1,30 @@
+{
+  "source_id": "3733bcdf0837e555",
+  "requested_url": "https://www.thepaper.cn/newsDetail_forward_26479580",
+  "fetched_at": "2026-11-30T20:53:25+0800",
+  "status": "unusable",
+  "final_url": "https://www.thepaper.cn/newsDetail_forward_26479580",
+  "http_status": 403,
+  "sha256": "66e08b914a5143209d1d8ed8824cdefd1706c37ce866362db9fc86640064f47c",
+  "title": "WAF拦截页面",
+  "body_links": [],
+  "text": "WAF拦截页面\n您的请求已中断\n您提交的请求可能对网站造成威胁，无法访问\n可能原因\nWeb应用防护服务检测您当前访问存在Web安全风险或访问不合规\nClient\n浏览器正常\n腾讯云WAF\n访问拦截\n源站服务器\n无法访问\n您可以做什么？\n如有疑问，请点击提交反馈或联系网站安全运维中心反馈请求UUID\n请求UUID：\n40d7c3e2a32b3d7367c5f70d9bbd7071-8d5e2c7d376e1a0afad3325cdd5aa1cb\n提交反馈",
+  "paragraphs": [
+    {
+      "pid": 2,
+      "text": "您提交的请求可能对网站造成威胁，无法访问"
+    },
+    {
+      "pid": 4,
+      "text": "Web应用防护服务检测您当前访问存在Web安全风险或访问不合规"
+    },
+    {
+      "pid": 12,
+      "text": "如有疑问，请点击提交反馈或联系网站安全运维中心反馈请求UUID"
+    },
+    {
+      "pid": 14,
+      "text": "40d7c3e2a32b3d7367c5f70d9bbd7071-8d5e2c7d376e1a0afad3325cdd5aa1cb"
+    }
+  ]
+}

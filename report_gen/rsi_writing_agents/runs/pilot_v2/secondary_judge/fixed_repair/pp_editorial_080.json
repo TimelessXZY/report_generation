@@ -1,0 +1,78 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "各章节核心事实、关系、问题与行动方向全部保留，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实均受草稿支持，仅增加连接语与合理判断，无幻觉。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以具体数据起笔，前段点明增长势头与新质生产力观察窗口"
+        ],
+        "reason": "事件型开篇，前20%清楚建立议题焦点，自然有吸引力。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "引入数据→背景问题→结构分析→案例举证→原因机制→建议→收束"
+        ],
+        "reason": "引入、问题、分析、深化、建议层层推进，事实判断交替，个案自然上升。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "分析新质生产力非孤立存在、新能源汽车产业协同、应对风险关键"
+        ],
+        "reason": "能解释机制、意味着什么、怎么办，证据有效支持推导，有深度。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、有立场且克制，句式有节奏，无公文或学术腔"
+        ],
+        "reason": "新闻评论语体鲜明，高度符合澎湃社论风格要求。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、力度、术语、立场和节奏协调一致。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "结尾在论证上推进半步，以建立短期与长期联系、增强韧性克制收束"
+        ],
+        "reason": "在论证上推进，以明确方向/条件/公共价值自然收束。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确、句法自然、衔接顺畅、节奏良好。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，结构清晰论证深入，语言精准克制，完美符合澎湃社论风格与所有评估标准。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_080"
+}

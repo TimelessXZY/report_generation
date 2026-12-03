@@ -1,0 +1,229 @@
+{
+  "id": "PP-OP-077",
+  "method": "B1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "52ca41f64f3ef6b39f43",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强新型成瘾物质的监管与宣传",
+          "reason": "直接回应了问题中关于如何应对新型成瘾物质风险的核心需求。"
+        },
+        "specificity": {
+          "quote": "具体建议包括加大对非法销售者的查处力度，完善相关法律法规，以及通过多渠道宣传提高公众特别是未成年人的警惕性。",
+          "reason": "主张具体，提出了明确的实施措施和责任主体。"
+        },
+        "reasoning": {
+          "quote": "鉴于新型成瘾物质如笑气等已经列入危险化学品目录，但仍然存在非法销售和使用的情况",
+          "reason": "提供了合理的支持链，解释了为什么需要加强监管和宣传。"
+        },
+        "grounding": {
+          "quote": "证据：PP-OP-077-E05, PP-OP-077-E04",
+          "reason": "依据使用准确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "通过学校教育、社区活动和媒体宣传，增强未成年人对新型成瘾物质的认识和防范意识。",
+          "reason": "指出了具体的适用条件和实施方式，但未提及可能的实施障碍或代价。"
+        },
+        "clarity": {
+          "quote": "禁毒工作需要加强对这些物质的监管。具体建议包括加大对非法销售者的查处力度，完善相关法律法规，以及通过多渠道宣传提高公众特别是未成年人的警惕性。",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "新型成瘾物质如笑气等已经列入危险化学品目录",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        },
+        {
+          "claim": "存在非法销售和使用的情况",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "未成年人因猎奇心理易受新型成瘾物质侵害",
+          "reason": "回应了问题中关于新型成瘾物质风险的核心需求，特别是对未成年人的影响。"
+        },
+        "specificity": {
+          "quote": "未成年人对这些伪装成日常产品的新型成瘾物质缺乏足够的警惕性和辨别能力，容易成为主要受害群体。",
+          "reason": "主张具体，明确了受害群体和原因。"
+        },
+        "reasoning": {
+          "quote": "典型案例中提到，部分未成年人因猎奇心理受到新型成瘾物质的侵害",
+          "reason": "提供了合理的支持链，解释了为什么未成年人易受侵害。"
+        },
+        "grounding": {
+          "quote": "证据：PP-OP-077-E05, PP-OP-077-E03",
+          "reason": "依据使用准确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "未成年人的生理和心理特点使得他们更容易受到成瘾物质的影响",
+          "reason": "指出了具体的适用条件，但未提及可能的缓解措施或权衡。"
+        },
+        "clarity": {
+          "quote": "未成年人对这些伪装成日常产品的新型成瘾物质缺乏足够的警惕性和辨别能力，容易成为主要受害群体。",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "部分未成年人因猎奇心理受到新型成瘾物质的侵害",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        },
+        {
+          "claim": "未成年人因猎奇心理易受新型成瘾物质侵害",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "非法销售新型成瘾物质应依法从重处罚",
+          "reason": "回应了问题中关于如何应对新型成瘾物质风险的核心需求。"
+        },
+        "specificity": {
+          "quote": "最高人民法院在典型案例中明确表示，对于利用、教唆未成年人实施毒品犯罪，以及向未成年人出售‘笑气’等情形，有关被告人依法从重处罚。",
+          "reason": "主张具体，明确了处罚对象和依据。"
+        },
+        "reasoning": {
+          "quote": "这表明法律对非法销售新型成瘾物质的行为持严厉态度，旨在保护未成年人免受侵害。",
+          "reason": "提供了合理的支持链，解释了为什么需要从重处罚。"
+        },
+        "grounding": {
+          "quote": "证据：PP-OP-077-E03, PP-OP-077-E04",
+          "reason": "依据使用准确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "最高人民法院在典型案例中明确表示，对于利用、教唆未成年人实施毒品犯罪，以及向未成年人出售‘笑气’等情形，有关被告人依法从重处罚。",
+          "reason": "指出了具体的适用条件，但未提及可能的实施障碍或代价。"
+        },
+        "clarity": {
+          "quote": "最高人民法院在典型案例中明确表示，对于利用、教唆未成年人实施毒品犯罪，以及向未成年人出售‘笑气’等情形，有关被告人依法从重处罚。",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "最高人民法院在典型案例中明确表示，对于利用、教唆未成年人实施毒品犯罪，以及向未成年人出售‘笑气’等情形，有关被告人依法从重处罚",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E03"
+        },
+        {
+          "claim": "被告人于某涛和贾某文因非法销售‘笑气’，分别被判处有期徒刑一年四个月和一年，并处罚金人民币六万元和三万五千元",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "新型成瘾物质伪装成日常产品，增加识别难度",
+          "reason": "回应了问题中关于新型成瘾物质风险的核心需求，特别是其伪装方式。"
+        },
+        "specificity": {
+          "quote": "一氧化二氮（俗称笑气）被包装成吸气球、奶油气弹等日常产品，这种伪装方式使得新型成瘾物质更难以被识别和监管。",
+          "reason": "主张具体，明确了伪装方式和影响。"
+        },
+        "reasoning": {
+          "quote": "这些伪装的产品在日常生活中更容易被忽视，导致成瘾物质的非法流通，增加了禁毒工作的难度。",
+          "reason": "提供了合理的支持链，解释了为什么伪装会增加识别难度。"
+        },
+        "grounding": {
+          "quote": "证据：PP-OP-077-E05",
+          "reason": "依据使用准确，与材料一致。"
+        },
+        "boundaries": {
+          "quote": "这种伪装方式使得新型成瘾物质更难以被识别和监管",
+          "reason": "指出了具体的适用条件，但未提及可能的缓解措施或权衡。"
+        },
+        "clarity": {
+          "quote": "一氧化二氮（俗称笑气）被包装成吸气球、奶油气弹等日常产品，这种伪装方式使得新型成瘾物质更难以被识别和监管。",
+          "reason": "表达清楚，结构紧凑，指代明确。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一氧化二氮（俗称笑气）被包装成吸气球、奶油气弹等日常产品",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强新型成瘾物质的监管与宣传\",\n          \"reason\": \"直接回应了问题中关于如何应对新型成瘾物质风险的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体建议包括加大对非法销售者的查处力度，完善相关法律法规，以及通过多渠道宣传提高公众特别是未成年人的警惕性。\",\n          \"reason\": \"主张具体，提出了明确的实施措施和责任主体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"鉴于新型成瘾物质如笑气等已经列入危险化学品目录，但仍然存在非法销售和使用的情况\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要加强监管和宣传。\"\n        },\n        \"grounding\": {\n          \"quote\": \"证据：PP-OP-077-E05, PP-OP-077-E04\",\n          \"reason\": \"依据使用准确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"通过学校教育、社区活动和媒体宣传，增强未成年人对新型成瘾物质的认识和防范意识。\",\n          \"reason\": \"指出了具体的适用条件和实施方式，但未提及可能的实施障碍或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"禁毒工作需要加强对这些物质的监管。具体建议包括加大对非法销售者的查处力度，完善相关法律法规，以及通过多渠道宣传提高公众特别是未成年人的警惕性。\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"新型成瘾物质如笑气等已经列入危险化学品目录\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        },\n        {\n          \"claim\": \"存在非法销售和使用的情况\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"未成年人因猎奇心理易受新型成瘾物质侵害\",\n          \"reason\": \"回应了问题中关于新型成瘾物质风险的核心需求，特别是对未成年人的影响。\"\n        },\n        \"specificity\": {\n          \"quote\": \"未成年人对这些伪装成日常产品的新型成瘾物质缺乏足够的警惕性和辨别能力，容易成为主要受害群体。\",\n          \"reason\": \"主张具体，明确了受害群体和原因。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例中提到，部分未成年人因猎奇心理受到新型成瘾物质的侵害\",\n          \"reason\": \"提供了合理的支持链，解释了为什么未成年人易受侵害。\"\n        },\n        \"grounding\": {\n          \"quote\": \"证据：PP-OP-077-E05, PP-OP-077-E03\",\n          \"reason\": \"依据使用准确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"未成年人的生理和心理特点使得他们更容易受到成瘾物质的影响\",\n          \"reason\": \"指出了具体的适用条件，但未提及可能的缓解措施或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"未成年人对这些伪装成日常产品的新型成瘾物质缺乏足够的警惕性和辨别能力，容易成为主要受害群体。\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"部分未成年人因猎奇心理受到新型成瘾物质的侵害\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        },\n        {\n          \"claim\": \"未成年人因猎奇心理易受新型成瘾物质侵害\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"非法销售新型成瘾物质应依法从重处罚\",\n          \"reason\": \"回应了问题中关于如何应对新型成瘾物质风险的核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"最高人民法院在典型案例中明确表示，对于利用、教唆未成年人实施毒品犯罪，以及向未成年人出售‘笑气’等情形，有关被告人依法从重处罚。\",\n          \"reason\": \"主张具体，明确了处罚对象和依据。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明法律对非法销售新型成瘾物质的行为持严厉态度，旨在保护未成年人免受侵害。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要从重处罚。\"\n        },\n        \"grounding\": {\n          \"quote\": \"证据：PP-OP-077-E03, PP-OP-077-E04\",\n          \"reason\": \"依据使用准确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"最高人民法院在典型案例中明确表示，对于利用、教唆未成年人实施毒品犯罪，以及向未成年人出售‘笑气’等情形，有关被告人依法从重处罚。\",\n          \"reason\": \"指出了具体的适用条件，但未提及可能的实施障碍或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"最高人民法院在典型案例中明确表示，对于利用、教唆未成年人实施毒品犯罪，以及向未成年人出售‘笑气’等情形，有关被告人依法从重处罚。\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"最高人民法院在典型案例中明确表示，对于利用、教唆未成年人实施毒品犯罪，以及向未成年人出售‘笑气’等情形，有关被告人依法从重处罚\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E03\"\n        },\n        {\n          \"claim\": \"被告人于某涛和贾某文因非法销售‘笑气’，分别被判处有期徒刑一年四个月和一年，并处罚金人民币六万元和三万五千元\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"新型成瘾物质伪装成日常产品，增加识别难度\",\n          \"reason\": \"回应了问题中关于新型成瘾物质风险的核心需求，特别是其伪装方式。\"\n        },\n        \"specificity\": {\n          \"quote\": \"一氧化二氮（俗称笑气）被包装成吸气球、奶油气弹等日常产品，这种伪装方式使得新型成瘾物质更难以被识别和监管。\",\n          \"reason\": \"主张具体，明确了伪装方式和影响。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些伪装的产品在日常生活中更容易被忽视，导致成瘾物质的非法流通，增加了禁毒工作的难度。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么伪装会增加识别难度。\"\n        },\n        \"grounding\": {\n          \"quote\": \"证据：PP-OP-077-E05\",\n          \"reason\": \"依据使用准确，与材料一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这种伪装方式使得新型成瘾物质更难以被识别和监管\",\n          \"reason\": \"指出了具体的适用条件，但未提及可能的缓解措施或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"一氧化二氮（俗称笑气）被包装成吸气球、奶油气弹等日常产品，这种伪装方式使得新型成瘾物质更难以被识别和监管。\",\n          \"reason\": \"表达清楚，结构紧凑，指代明确。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一氧化二氮（俗称笑气）被包装成吸气球、奶油气弹等日常产品\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2804,
+    "completion_tokens": 2053,
+    "request_seconds": 61.8751667290926,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

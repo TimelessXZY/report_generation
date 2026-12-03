@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-003",
+  "method": "Ours_native",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "ff21d5b3931015ed0e9c",
+  "permutation": [
+    2,
+    1,
+    0,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "城市养犬治理需考虑社会结构，强化社区监管",
+          "reason": "直接回应了城市养犬治理的改进方向，将社区监管作为具体措施，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "城市养犬治理需考虑社会结构，强化社区监管",
+          "reason": "明确提出了社区监管这一具体对象，并列举了培训、资源支持、居民参与等实质内容点。"
+        },
+        "reasoning": {
+          "quote": "城市养犬治理需考虑社会结构，强化社区监管",
+          "reason": "理由解释了社区监管的重要性，并提供了具体措施，但未充分展开这些措施如何直接减少犬只伤人事件。"
+        },
+        "grounding": {
+          "quote": "城市养犬治理需考虑社会结构，强化社区监管",
+          "reason": "引用了E02和E03案例中社区居民报警和配合调查的环节，作为社区参与的重要证据，依据合理。"
+        },
+        "boundaries": {
+          "quote": "城市养犬治理需考虑社会结构，强化社区监管",
+          "reason": "指出了社区监管的作用，但未明确说明社区监管的适用条件或可能存在的限制，如社区资源不足等。"
+        },
+        "clarity": {
+          "quote": "城市养犬治理需考虑社会结构，强化社区监管",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "社区居民的报警和配合调查是解决问题的重要环节",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-003-E02, PP-OP-003-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "城市养犬治理应注重历史路径依赖，逐步完善法规",
+          "reason": "直接回应了城市养犬治理的改进方向，提出通过逐步完善现有法规来应对挑战，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "城市养犬治理应注重历史路径依赖，逐步完善法规",
+          "reason": "明确提出了逐步完善现有法规这一具体主张，并列举了定期评估、增加透明度、建立反馈机制等方向性内容。"
+        },
+        "reasoning": {
+          "quote": "城市养犬治理应注重历史路径依赖，逐步完善法规",
+          "reason": "理由从历史角度分析了城市养犬问题的路径依赖性，并解释了逐步完善法规的合理性，推理环节完整。"
+        },
+        "grounding": {
+          "quote": "城市养犬治理应注重历史路径依赖，逐步完善法规",
+          "reason": "引用了E01和E04案例中法规的逐步细化和执行，作为历史路径依赖的证据，依据合理。"
+        },
+        "boundaries": {
+          "quote": "城市养犬治理应注重历史路径依赖，逐步完善法规",
+          "reason": "指出了逐步完善法规的必要性，但未明确说明完善过程中可能遇到的阻力或权衡，如不同利益群体的诉求。"
+        },
+        "clarity": {
+          "quote": "城市养犬治理应注重历史路径依赖，逐步完善法规",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "《城区养犬管理条例》和《养犬管理规定》已经反映了多年来的治理经验",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-003-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "城市养犬治理应在现有法规框架下加强执行力度",
+          "reason": "准确抓住了该题核心需求，主张和理由紧密对应给定情境，直接回应了加强执行力度这一具体改进方向。"
+        },
+        "specificity": {
+          "quote": "城市养犬治理应在现有法规框架下加强执行力度",
+          "reason": "给出准确、有辨识度的实质判断，明确提出了加强执行力度这一具体主张，并列举了增加执法资源、提高违规成本、加强宣传和教育等具体措施。"
+        },
+        "reasoning": {
+          "quote": "城市养犬治理应在现有法规框架下加强执行力度",
+          "reason": "主要推理环节完整，理由解释了加强执行力度的必要性，并提供了具体措施，但未充分展开这些措施如何直接减少犬只伤人事件。"
+        },
+        "grounding": {
+          "quote": "城市养犬治理应在现有法规框架下加强执行力度",
+          "reason": "引用了E02和E05案例中违规行为的存在，作为加强执行力度的证据，依据合理。"
+        },
+        "boundaries": {
+          "quote": "城市养犬治理应在现有法规框架下加强执行力度",
+          "reason": "指出了加强执行力度的必要性，但未明确说明执行过程中可能遇到的阻力或权衡，如执法成本增加等。"
+        },
+        "clarity": {
+          "quote": "城市养犬治理应在现有法规框架下加强执行力度",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "刘某某违反规定饲养大型犬并导致他人受伤",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-003-E02"
+        },
+        {
+          "claim": "经营者在菜市场无证饲养多只犬且未拴绳",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-003-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "发展宠物保险市场可减轻犬只伤人纠纷的经济负担",
+          "reason": "直接回应了城市养犬治理的改进方向，提出通过发展宠物保险市场来减轻经济负担，与题目核心需求紧密对应。"
+        },
+        "specificity": {
+          "quote": "发展宠物保险市场可减轻犬只伤人纠纷的经济负担",
+          "reason": "明确提出了发展宠物保险市场这一具体主张，并列举了推广保险产品、建立理赔机制、与医疗机构合作等方向性内容。"
+        },
+        "reasoning": {
+          "quote": "发展宠物保险市场可减轻犬只伤人纠纷的经济负担",
+          "reason": "给了理由，解释了宠物保险的作用，但未充分展开如何建立和发展宠物保险市场。"
+        },
+        "grounding": {
+          "quote": "发展宠物保险市场可减轻犬只伤人纠纷的经济负担",
+          "reason": "引用了E02案例中刘某某与徐某某的纠纷，作为宠物保险作用的例证，但未提供宠物保险市场现状和覆盖范围的具体依据，标unverified。"
+        },
+        "boundaries": {
+          "quote": "发展宠物保险市场可减轻犬只伤人纠纷的经济负担",
+          "reason": "指出了宠物保险市场建立和发展需要时间和成本，但未明确说明政府如何提供政策支持和引导。"
+        },
+        "clarity": {
+          "quote": "发展宠物保险市场可减轻犬只伤人纠纷的经济负担",
+          "reason": "表达清晰，结构紧凑，主张和理由衔接自然，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "宠物保险市场的现状和覆盖范围",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\"opinions\":[{\"prediction_index\":0,\"scores\":{\"relevance\":4,\"specificity\":4,\"reasoning\":3,\"grounding\":4,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"城市养犬治理需考虑社会结构，强化社区监管\",\"reason\":\"直接回应了城市养犬治理的改进方向，将社区监管作为具体措施，与题目核心需求紧密对应。\"},\"specificity\":{\"quote\":\"城市养犬治理需考虑社会结构，强化社区监管\",\"reason\":\"明确提出了社区监管这一具体对象，并列举了培训、资源支持、居民参与等实质内容点。\"},\"reasoning\":{\"quote\":\"城市养犬治理需考虑社会结构，强化社区监管\",\"reason\":\"理由解释了社区监管的重要性，并提供了具体措施，但未充分展开这些措施如何直接减少犬只伤人事件。\"},\"grounding\":{\"quote\":\"城市养犬治理需考虑社会结构，强化社区监管\",\"reason\":\"引用了E02和E03案例中社区居民报警和配合调查的环节，作为社区参与的重要证据，依据合理。\"},\"boundaries\":{\"quote\":\"城市养犬治理需考虑社会结构，强化社区监管\",\"reason\":\"指出了社区监管的作用，但未明确说明社区监管的适用条件或可能存在的限制，如社区资源不足等。\"},\"clarity\":{\"quote\":\"城市养犬治理需考虑社会结构，强化社区监管\",\"reason\":\"表达清晰，结构紧凑，主张和理由衔接自然，易于理解。\"}},\"fact_checks\":[{\"claim\":\"社区居民的报警和配合调查是解决问题的重要环节\",\"status\":\"supported\",\"central\":true,\"source\":\"PP-OP-003-E02, PP-OP-003-E03\"}],\"needs_review\":false},{\"prediction_index\":1,\"scores\":{\"relevance\":4,\"specificity\":3,\"reasoning\":4,\"grounding\":4,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"城市养犬治理应注重历史路径依赖，逐步完善法规\",\"reason\":\"直接回应了城市养犬治理的改进方向，提出通过逐步完善现有法规来应对挑战，与题目核心需求紧密对应。\"},\"specificity\":{\"quote\":\"城市养犬治理应注重历史路径依赖，逐步完善法规\",\"reason\":\"明确提出了逐步完善现有法规这一具体主张，并列举了定期评估、增加透明度、建立反馈机制等方向性内容。\"},\"reasoning\":{\"quote\":\"城市养犬治理应注重历史路径依赖，逐步完善法规\",\"reason\":\"理由从历史角度分析了城市养犬问题的路径依赖性，并解释了逐步完善法规的合理性，推理环节完整。\"},\"grounding\":{\"quote\":\"城市养犬治理应注重历史路径依赖，逐步完善法规\",\"reason\":\"引用了E01和E04案例中法规的逐步细化和执行，作为历史路径依赖的证据，依据合理。\"},\"boundaries\":{\"quote\":\"城市养犬治理应注重历史路径依赖，逐步完善法规\",\"reason\":\"指出了逐步完善法规的必要性，但未明确说明完善过程中可能遇到的阻力或权衡，如不同利益群体的诉求。\"},\"clarity\":{\"quote\":\"城市养犬治理应注重历史路径依赖，逐步完善法规\",\"reason\":\"表达清晰，结构紧凑，主张和理由衔接自然，易于理解。\"}},\"fact_checks\":[{\"claim\":\"《城区养犬管理条例》和《养犬管理规定》已经反映了多年来的治理经验\",\"status\":\"supported\",\"central\":true,\"source\":\"PP-OP-003-E01\"}],\"needs_review\":false},{\"prediction_index\":2,\"scores\":{\"relevance\":5,\"specificity\":4,\"reasoning\":4,\"grounding\":4,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"城市养犬治理应在现有法规框架下加强执行力度\",\"reason\":\"准确抓住了该题核心需求，主张和理由紧密对应给定情境，直接回应了加强执行力度这一具体改进方向。\"},\"specificity\":{\"quote\":\"城市养犬治理应在现有法规框架下加强执行力度\",\"reason\":\"给出准确、有辨识度的实质判断，明确提出了加强执行力度这一具体主张，并列举了增加执法资源、提高违规成本、加强宣传和教育等具体措施。\"},\"reasoning\":{\"quote\":\"城市养犬治理应在现有法规框架下加强执行力度\",\"reason\":\"主要推理环节完整，理由解释了加强执行力度的必要性，并提供了具体措施，但未充分展开这些措施如何直接减少犬只伤人事件。\"},\"grounding\":{\"quote\":\"城市养犬治理应在现有法规框架下加强执行力度\",\"reason\":\"引用了E02和E05案例中违规行为的存在，作为加强执行力度的证据，依据合理。\"},\"boundaries\":{\"quote\":\"城市养犬治理应在现有法规框架下加强执行力度\",\"reason\":\"指出了加强执行力度的必要性，但未明确说明执行过程中可能遇到的阻力或权衡，如执法成本增加等。\"},\"clarity\":{\"quote\":\"城市养犬治理应在现有法规框架下加强执行力度\",\"reason\":\"表达清晰，结构紧凑，主张和理由衔接自然，易于理解。\"}},\"fact_checks\":[{\"claim\":\"刘某某违反规定饲养大型犬并导致他人受伤\",\"status\":\"supported\",\"central\":true,\"source\":\"PP-OP-003-E02\"},{\"claim\":\"经营者在菜市场无证饲养多只犬且未拴绳\",\"status\":\"supported\",\"central\":true,\"source\":\"PP-OP-003-E05\"}],\"needs_review\":false},{\"prediction_index\":3,\"scores\":{\"relevance\":4,\"specificity\":3,\"reasoning\":3,\"grounding\":3,\"boundaries\":3,\"clarity\":4},\"rationales\":{\"relevance\":{\"quote\":\"发展宠物保险市场可减轻犬只伤人纠纷的经济负担\",\"reason\":\"直接回应了城市养犬治理的改进方向，提出通过发展宠物保险市场来减轻经济负担，与题目核心需求紧密对应。\"},\"specificity\":{\"quote\":\"发展宠物保险市场可减轻犬只伤人纠纷的经济负担\",\"reason\":\"明确提出了发展宠物保险市场这一具体主张，并列举了推广保险产品、建立理赔机制、与医疗机构合作等方向性内容。\"},\"reasoning\":{\"quote\":\"发展宠物保险市场可减轻犬只伤人纠纷的经济负担\",\"reason\":\"给了理由，解释了宠物保险的作用，但未充分展开如何建立和发展宠物保险市场。\"},\"grounding\":{\"quote\":\"发展宠物保险市场可减轻犬只伤人纠纷的经济负担\",\"reason\":\"引用了E02案例中刘某某与徐某某的纠纷，作为宠物保险作用的例证，但未提供宠物保险市场现状和覆盖范围的具体依据，标unverified。\"},\"boundaries\":{\"quote\":\"发展宠物保险市场可减轻犬只伤人纠纷的经济负担\",\"reason\":\"指出了宠物保险市场建立和发展需要时间和成本，但未明确说明政府如何提供政策支持和引导。\"},\"clarity\":{\"quote\":\"发展宠物保险市场可减轻犬只伤人纠纷的经济负担\",\"reason\":\"表达清晰，结构紧凑，主张和理由衔接自然，易于理解。\"}},\"fact_checks\":[{\"claim\":\"宠物保险市场的现状和覆盖范围\",\"status\":\"unverified\",\"central\":true,\"source\":null}],\"needs_review\":false}]}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3274,
+    "completion_tokens": 1502,
+    "request_seconds": 33.582565592601895,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

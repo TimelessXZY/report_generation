@@ -1,0 +1,12 @@
+{
+  "target": "evaluate",
+  "args": [
+    "--watch",
+    "--split",
+    "dev",
+    "--methods",
+    "Ours_v3"
+  ],
+  "transport": "generation: shared rolling token reservations, 45k target reduced on429, max8 inflight/model, additionally bounded by reserved tokens; evaluation: request spacing>=2s; payload unchanged; unchanged scientific configuration",
+  "successful_caches": "reused"
+}

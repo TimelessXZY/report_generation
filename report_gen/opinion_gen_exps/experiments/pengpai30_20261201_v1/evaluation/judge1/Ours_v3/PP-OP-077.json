@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-077",
+  "method": "Ours_v3",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "7218c214a9c281fed8ee",
+  "permutation": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "经济处罚应与销售规模和获利情况挂钩",
+          "reason": "直接回应了如何回应新型成瘾物质风险的问题，主张经济处罚与销售规模和获利挂钩，紧密对应题目情境。"
+        },
+        "specificity": {
+          "quote": "经济处罚应与销售规模和获利情况挂钩",
+          "reason": "明确提出了经济处罚与销售规模和获利挂钩的具体主张，并引用了具体案例中的销售金额和获利数据。"
+        },
+        "reasoning": {
+          "quote": "经济处罚与销售规模和获利情况挂钩，可以增加对违法者的威慑，减少市场上的非法供应。",
+          "reason": "给出了合理的支持链，解释了为什么经济处罚与销售规模和获利挂钩能够增加威慑和减少非法供应。"
+        },
+        "grounding": {
+          "quote": "被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元。",
+          "reason": "依据材料中的具体案例数据，支持了经济处罚与销售规模和获利挂钩的主张，表述准确且克制。"
+        },
+        "boundaries": {
+          "quote": "经济处罚应与销售规模和获利情况挂钩",
+          "reason": "指出了经济处罚与销售规模和获利挂钩的适用条件，但未详细讨论其他可能的边界条件和权衡。"
+        },
+        "clarity": {
+          "quote": "经济处罚应与销售规模和获利情况挂钩",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立快速反应机制应对市场变化",
+          "reason": "直接回应了如何回应新型成瘾物质风险的问题，主张建立快速反应机制，紧密对应题目情境。"
+        },
+        "specificity": {
+          "quote": "建立快速反应机制应对市场变化",
+          "reason": "明确提出了建立快速反应机制的主张，但未详细说明具体机制或实施安排。"
+        },
+        "reasoning": {
+          "quote": "建立快速反应机制，可以提高执法部门应对市场变化的能力，及时更新识别和打击手段。",
+          "reason": "给出了合理的支持链，解释了为什么建立快速反应机制能够提高应对市场变化的能力。"
+        },
+        "grounding": {
+          "quote": "典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速。",
+          "reason": "依据材料中的具体案例，支持了建立快速反应机制的主张，表述准确且克制。"
+        },
+        "boundaries": {
+          "quote": "建立快速反应机制应对市场变化",
+          "reason": "指出了建立快速反应机制的适用条件，但未详细讨论其他可能的边界条件和权衡。"
+        },
+        "clarity": {
+          "quote": "建立快速反应机制应对市场变化",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "加强跨部门协作，提高识别和打击效率",
+          "reason": "直接回应了如何回应新型成瘾物质风险的问题，主张加强跨部门协作，紧密对应题目情境。"
+        },
+        "specificity": {
+          "quote": "加强跨部门协作，提高识别和打击效率",
+          "reason": "明确提出了加强跨部门协作的主张，但未详细说明具体协作方式或实施安排。"
+        },
+        "reasoning": {
+          "quote": "加强执法部门与市场监管、教育、卫生等部门的协作，可以更有效地发现和处理这些伪装成日常产品的成瘾物质。",
+          "reason": "给出了合理的支持链，解释了为什么加强跨部门协作能够提高识别和打击效率。"
+        },
+        "grounding": {
+          "quote": "典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。",
+          "reason": "依据材料中的具体案例，支持了加强跨部门协作的主张，表述准确且克制。"
+        },
+        "boundaries": {
+          "quote": "加强跨部门协作，提高识别和打击效率",
+          "reason": "指出了加强跨部门协作的适用条件，但未详细讨论其他可能的边界条件和权衡。"
+        },
+        "clarity": {
+          "quote": "加强跨部门协作，提高识别和打击效率",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提高对新型成瘾物质的识别和监测能力",
+          "reason": "直接回应了如何回应新型成瘾物质风险的问题，主张提高识别和监测能力，紧密对应题目情境。"
+        },
+        "specificity": {
+          "quote": "提高对新型成瘾物质的识别和监测能力",
+          "reason": "明确提出了提高识别和监测能力的主张，但未详细说明具体措施或实施安排。"
+        },
+        "reasoning": {
+          "quote": "监管机构需要提高对这些伪装形式的识别和监测能力，以便更有效地发现和处理新型成瘾物质。",
+          "reason": "给出了合理的支持链，解释了为什么提高识别和监测能力能够更有效地发现和处理新型成瘾物质。"
+        },
+        "grounding": {
+          "quote": "典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了监管难度。",
+          "reason": "依据材料中的具体案例，支持了提高识别和监测能力的主张，表述准确且克制。"
+        },
+        "boundaries": {
+          "quote": "提高对新型成瘾物质的识别和监测能力",
+          "reason": "指出了提高识别和监测能力的适用条件，但未详细讨论其他可能的边界条件和权衡。"
+        },
+        "clarity": {
+          "quote": "提高对新型成瘾物质的识别和监测能力",
+          "reason": "表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了监管难度。",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"经济处罚应与销售规模和获利情况挂钩\",\n          \"reason\": \"直接回应了如何回应新型成瘾物质风险的问题，主张经济处罚与销售规模和获利挂钩，紧密对应题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"经济处罚应与销售规模和获利情况挂钩\",\n          \"reason\": \"明确提出了经济处罚与销售规模和获利挂钩的具体主张，并引用了具体案例中的销售金额和获利数据。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"经济处罚与销售规模和获利情况挂钩，可以增加对违法者的威慑，减少市场上的非法供应。\",\n          \"reason\": \"给出了合理的支持链，解释了为什么经济处罚与销售规模和获利挂钩能够增加威慑和减少非法供应。\"\n        },\n        \"grounding\": {\n          \"quote\": \"被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元。\",\n          \"reason\": \"依据材料中的具体案例数据，支持了经济处罚与销售规模和获利挂钩的主张，表述准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"经济处罚应与销售规模和获利情况挂钩\",\n          \"reason\": \"指出了经济处罚与销售规模和获利挂钩的适用条件，但未详细讨论其他可能的边界条件和权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"经济处罚应与销售规模和获利情况挂钩\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"被告人于某涛和贾某文的销售金额分别为16万余元和3万元，获利分别为5.7万元和3万元。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立快速反应机制应对市场变化\",\n          \"reason\": \"直接回应了如何回应新型成瘾物质风险的问题，主张建立快速反应机制，紧密对应题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立快速反应机制应对市场变化\",\n          \"reason\": \"明确提出了建立快速反应机制的主张，但未详细说明具体机制或实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"建立快速反应机制，可以提高执法部门应对市场变化的能力，及时更新识别和打击手段。\",\n          \"reason\": \"给出了合理的支持链，解释了为什么建立快速反应机制能够提高应对市场变化的能力。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中提到被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速。\",\n          \"reason\": \"依据材料中的具体案例，支持了建立快速反应机制的主张，表述准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建立快速反应机制应对市场变化\",\n          \"reason\": \"指出了建立快速反应机制的适用条件，但未详细讨论其他可能的边界条件和权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立快速反应机制应对市场变化\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"被告人于某涛、贾某文在未取得危险化学品经营许可证的情况下非法销售笑气，说明市场上的新型成瘾物质变化迅速。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"加强跨部门协作，提高识别和打击效率\",\n          \"reason\": \"直接回应了如何回应新型成瘾物质风险的问题，主张加强跨部门协作，紧密对应题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"加强跨部门协作，提高识别和打击效率\",\n          \"reason\": \"明确提出了加强跨部门协作的主张，但未详细说明具体协作方式或实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"加强执法部门与市场监管、教育、卫生等部门的协作，可以更有效地发现和处理这些伪装成日常产品的成瘾物质。\",\n          \"reason\": \"给出了合理的支持链，解释了为什么加强跨部门协作能够提高识别和打击效率。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。\",\n          \"reason\": \"依据材料中的具体案例，支持了加强跨部门协作的主张，表述准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"加强跨部门协作，提高识别和打击效率\",\n          \"reason\": \"指出了加强跨部门协作的适用条件，但未详细讨论其他可能的边界条件和权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"加强跨部门协作，提高识别和打击效率\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了识别和打击的难度。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提高对新型成瘾物质的识别和监测能力\",\n          \"reason\": \"直接回应了如何回应新型成瘾物质风险的问题，主张提高识别和监测能力，紧密对应题目情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"提高对新型成瘾物质的识别和监测能力\",\n          \"reason\": \"明确提出了提高识别和监测能力的主张，但未详细说明具体措施或实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"监管机构需要提高对这些伪装形式的识别和监测能力，以便更有效地发现和处理新型成瘾物质。\",\n          \"reason\": \"给出了合理的支持链，解释了为什么提高识别和监测能力能够更有效地发现和处理新型成瘾物质。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中提到笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了监管难度。\",\n          \"reason\": \"依据材料中的具体案例，支持了提高识别和监测能力的主张，表述准确且克制。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"提高对新型成瘾物质的识别和监测能力\",\n          \"reason\": \"指出了提高识别和监测能力的适用条件，但未详细讨论其他可能的边界条件和权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"提高对新型成瘾物质的识别和监测能力\",\n          \"reason\": \"表达清楚、结构紧凑，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气被包装成吸气球、奶油气弹，这表明新型成瘾物质的伪装形式多样，增加了监管难度。\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2677,
+    "completion_tokens": 1976,
+    "request_seconds": 56.28007415495813,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

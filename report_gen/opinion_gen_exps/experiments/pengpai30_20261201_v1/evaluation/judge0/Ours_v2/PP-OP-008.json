@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-008",
+  "method": "Ours_v2",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "6dc72befa4ca651a28f0",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "数字化管理可优化粮食加工流程",
+          "reason": "直接回应了粮食加工流程优化的问题，与题目核心需求相关。"
+        },
+        "specificity": {
+          "quote": "提升粮食加工行业数字化管理水平，推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备",
+          "reason": "具体说明了数字化管理的措施，有实质内容。"
+        },
+        "reasoning": {
+          "quote": "这些措施可以优化生产流程，减少不必要的浪费。尽管具体应用效果数据尚未公布，但数字化管理有望在长期中实现经济效益的提升。",
+          "reason": "提供了合理的支持链，解释了为什么数字化管理可以优化流程。"
+        },
+        "grounding": {
+          "quote": "提升粮食加工行业数字化管理水平，推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备",
+          "reason": "依据材料PP-OP-008-E04，内容有合理依据。"
+        },
+        "boundaries": {
+          "quote": "尽管具体应用效果数据尚未公布",
+          "reason": "指出了数字化管理的潜在限制，但未深入讨论具体条件或代价。"
+        },
+        "clarity": {
+          "quote": "数字化管理可优化粮食加工流程",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立评估机制，确保标准执行",
+          "reason": "准确抓住题目核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估",
+          "reason": "给出了准确、有辨识度的实质判断，关键对象和机制交代到位。"
+        },
+        "reasoning": {
+          "quote": "这些措施有助于确保适度加工标准的有效执行，及时发现和纠正过度加工现象，从而减少粮食浪费。",
+          "reason": "推理严密且简洁，关键假设合理，结论强度与理由匹配。"
+        },
+        "grounding": {
+          "quote": "国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估",
+          "reason": "依据材料PP-OP-008-E06，内容有合理依据。"
+        },
+        "boundaries": {
+          "quote": "评估机制的具体内容包括调查评估方法、评价标准和定期数据汇总分析，以确保评估结果的公正性和准确性。",
+          "reason": "指出了评估机制的具体内容，但未深入讨论可能面临的挑战。"
+        },
+        "clarity": {
+          "quote": "建立评估机制，确保标准执行",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "合理确定加工精度，平衡营养与成本",
+          "reason": "直接回应了粮食加工精度的问题，与题目核心需求相关。"
+        },
+        "specificity": {
+          "quote": "国家正在制定修订小麦粉等口粮、食用油加工标准，合理确定加工精度等指标",
+          "reason": "具体说明了加工精度的措施，有实质内容。"
+        },
+        "reasoning": {
+          "quote": "这表明在规范加工行业的同时，需要平衡粮食营养保留和加工成本，以确保标准的可行性和企业的参与积极性。",
+          "reason": "提供了合理的支持链，解释了为什么需要平衡营养与成本。"
+        },
+        "grounding": {
+          "quote": "国家正在制定修订小麦粉等口粮、食用油加工标准，合理确定加工精度等指标",
+          "reason": "依据材料PP-OP-008-E04，内容有合理依据。"
+        },
+        "boundaries": {
+          "quote": "尽管具体数据尚未公布",
+          "reason": "指出了加工精度的潜在限制，但未深入讨论具体条件或代价。"
+        },
+        "clarity": {
+          "quote": "合理确定加工精度，平衡营养与成本",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 5,
+        "grounding": 5,
+        "boundaries": 4,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善反食品浪费制度，加强社会监督",
+          "reason": "准确抓住题目核心需求，主张和理由紧密对应给定情境。"
+        },
+        "specificity": {
+          "quote": "国家正在完善餐饮行业反食品浪费制度，鼓励餐饮服务经营者提供适量服务，并通过媒体和消费者监督餐饮浪费行为",
+          "reason": "给出了准确、有辨识度的实质判断，关键对象和机制交代到位。"
+        },
+        "reasoning": {
+          "quote": "这些制度的具体操作方法包括制定行业标准、服务规范，提供适量服务提示，以及建立评估机制。",
+          "reason": "推理严密且简洁，关键假设合理，结论强度与理由匹配。"
+        },
+        "grounding": {
+          "quote": "国家正在完善餐饮行业反食品浪费制度，鼓励餐饮服务经营者提供适量服务，并通过媒体和消费者监督餐饮浪费行为",
+          "reason": "依据材料PP-OP-008-E05和PP-OP-008-E06，内容有合理依据。"
+        },
+        "boundaries": {
+          "quote": "然而，实际执行中可能面临监督机制的有效性和法规执行力度等问题。",
+          "reason": "指出了制度执行中的潜在挑战，但未深入讨论具体条件或代价。"
+        },
+        "clarity": {
+          "quote": "完善反食品浪费制度，加强社会监督",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"数字化管理可优化粮食加工流程\",\n          \"reason\": \"直接回应了粮食加工流程优化的问题，与题目核心需求相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"提升粮食加工行业数字化管理水平，推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备\",\n          \"reason\": \"具体说明了数字化管理的措施，有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施可以优化生产流程，减少不必要的浪费。尽管具体应用效果数据尚未公布，但数字化管理有望在长期中实现经济效益的提升。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么数字化管理可以优化流程。\"\n        },\n        \"grounding\": {\n          \"quote\": \"提升粮食加工行业数字化管理水平，推进面粉加工设备智能化改造，推广低温升碾米设备，鼓励应用柔性大米加工设备\",\n          \"reason\": \"依据材料PP-OP-008-E04，内容有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"尽管具体应用效果数据尚未公布\",\n          \"reason\": \"指出了数字化管理的潜在限制，但未深入讨论具体条件或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"数字化管理可优化粮食加工流程\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立评估机制，确保标准执行\",\n          \"reason\": \"准确抓住题目核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估\",\n          \"reason\": \"给出了准确、有辨识度的实质判断，关键对象和机制交代到位。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有助于确保适度加工标准的有效执行，及时发现和纠正过度加工现象，从而减少粮食浪费。\",\n          \"reason\": \"推理严密且简洁，关键假设合理，结论强度与理由匹配。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国家正在探索粮食损失浪费调查评估方法，建立粮食损失浪费评价标准，并定期开展数据汇总和分析评估\",\n          \"reason\": \"依据材料PP-OP-008-E06，内容有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"评估机制的具体内容包括调查评估方法、评价标准和定期数据汇总分析，以确保评估结果的公正性和准确性。\",\n          \"reason\": \"指出了评估机制的具体内容，但未深入讨论可能面临的挑战。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立评估机制，确保标准执行\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"合理确定加工精度，平衡营养与成本\",\n          \"reason\": \"直接回应了粮食加工精度的问题，与题目核心需求相关。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国家正在制定修订小麦粉等口粮、食用油加工标准，合理确定加工精度等指标\",\n          \"reason\": \"具体说明了加工精度的措施，有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明在规范加工行业的同时，需要平衡粮食营养保留和加工成本，以确保标准的可行性和企业的参与积极性。\",\n          \"reason\": \"提供了合理的支持链，解释了为什么需要平衡营养与成本。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国家正在制定修订小麦粉等口粮、食用油加工标准，合理确定加工精度等指标\",\n          \"reason\": \"依据材料PP-OP-008-E04，内容有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"尽管具体数据尚未公布\",\n          \"reason\": \"指出了加工精度的潜在限制，但未深入讨论具体条件或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"合理确定加工精度，平衡营养与成本\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 5,\n        \"grounding\": 5,\n        \"boundaries\": 4,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善反食品浪费制度，加强社会监督\",\n          \"reason\": \"准确抓住题目核心需求，主张和理由紧密对应给定情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"国家正在完善餐饮行业反食品浪费制度，鼓励餐饮服务经营者提供适量服务，并通过媒体和消费者监督餐饮浪费行为\",\n          \"reason\": \"给出了准确、有辨识度的实质判断，关键对象和机制交代到位。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些制度的具体操作方法包括制定行业标准、服务规范，提供适量服务提示，以及建立评估机制。\",\n          \"reason\": \"推理严密且简洁，关键假设合理，结论强度与理由匹配。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国家正在完善餐饮行业反食品浪费制度，鼓励餐饮服务经营者提供适量服务，并通过媒体和消费者监督餐饮浪费行为\",\n          \"reason\": \"依据材料PP-OP-008-E05和PP-OP-008-E06，内容有合理依据。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，实际执行中可能面临监督机制的有效性和法规执行力度等问题。\",\n          \"reason\": \"指出了制度执行中的潜在挑战，但未深入讨论具体条件或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"完善反食品浪费制度，加强社会监督\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2895,
+    "completion_tokens": 1603,
+    "request_seconds": 76.35502630937845,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

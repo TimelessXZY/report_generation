@@ -1,0 +1,258 @@
+{
+  "id": "PP-OP-076",
+  "method": "P3",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "9536826b0d42a7eba881",
+  "permutation": [
+    2,
+    3,
+    4,
+    1,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "企业内部培训，提升员工食品安全意识",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，主张围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "定期进行食品安全培训，提升员工的食品安全意识和识别风险的能力",
+          "reason": "主张具体，解释了培训内容和目的，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E06]，企业应建立食品质量安全风险内部化解制度",
+          "reason": "推理环节完整，理由足以支持结论，区分事实与建议。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E06]",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "培训内容应包括实际案例分析、举报流程和奖励政策",
+          "reason": "指出至少一个实质相关的适用条件，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "定期进行食品安全培训，提升员工的食品安全意识和识别风险的能力",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "企业应建立食品质量安全风险内部化解制度",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E06"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "设立举报反馈机制，增强透明度和信任",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，主张围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "设立举报反馈机制，定期向举报人通报举报处理进展和结果",
+          "reason": "主张具体，解释了反馈机制的内容和目的，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E02]，市场监督管理部门应向社会公开举报奖励有关规定",
+          "reason": "推理环节完整，理由足以支持结论，区分事实与建议。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E02]",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "设立专门的举报处理团队，负责与举报人沟通和反馈",
+          "reason": "指出至少一个实质相关的适用条件，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "设立举报反馈机制，定期向举报人通报举报处理进展和结果",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门应向社会公开举报奖励有关规定",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "提供法律和心理支持，增强员工安全感",
+          "reason": "回应了如何让知情员工愿意发声的问题，但偏离题目核心对象。"
+        },
+        "specificity": {
+          "quote": "企业可以设立专门的法律和心理支持团队",
+          "reason": "主张明确，但对象和具体判断含糊，读者难以知道主张是什么。"
+        },
+        "reasoning": {
+          "quote": "结合[PP-OP-076-E05]和[PP-OP-076-E06]",
+          "reason": "给了理由，但缺少关键联系，因果跳跃较明显。"
+        },
+        "grounding": {
+          "quote": "结合[PP-OP-076-E05]和[PP-OP-076-E06]",
+          "reason": "有若干无依据的确定性断言、夸大效果或不当事实推断。"
+        },
+        "boundaries": {
+          "quote": "法律支持可以包括法律顾问，帮助举报人应对可能的法律问题",
+          "reason": "指出至少一个实质相关的适用条件，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "企业可以设立专门的法律和心理支持团队",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "企业可以设立专门的法律和心理支持团队",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "实施分阶段奖励机制，提高即时激励效果",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，主张围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "在举报受理、初步核实、最终处理等不同阶段给予不同形式的奖励",
+          "reason": "主张具体，解释了奖励机制的内容和目的，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E03]，市场监督管理部门对查证属实的举报给予奖励",
+          "reason": "推理环节完整，理由足以支持结论，区分事实与建议。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E03]",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "在举报受理、初步核实、最终处理等不同阶段给予不同形式的奖励",
+          "reason": "指出至少一个实质相关的适用条件，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "实施分阶段奖励机制，提高即时激励效果",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门对查证属实的举报给予奖励",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 4,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立匿名举报渠道，确保举报人安全",
+          "reason": "直接回应了如何让知情员工愿意发声的问题，主张围绕题目核心需求。"
+        },
+        "specificity": {
+          "quote": "建立匿名举报渠道，如专用的匿名举报邮箱、电话热线和在线平台",
+          "reason": "主张具体，解释了匿名举报渠道的内容和目的，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-076-E05]，市场监督管理部门应保护内部举报人的个人信息",
+          "reason": "推理环节完整，理由足以支持结论，区分事实与建议。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-076-E05]",
+          "reason": "依据使用准确且克制，事实与建议区分清楚。"
+        },
+        "boundaries": {
+          "quote": "建立匿名举报渠道，如专用的匿名举报邮箱、电话热线和在线平台",
+          "reason": "指出至少一个实质相关的适用条件，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "建立匿名举报渠道，确保举报人安全",
+          "reason": "表达清楚、结构紧凑、指代明确，没有明显多余内容。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "市场监督管理部门应保护内部举报人的个人信息",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-076-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"企业内部培训，提升员工食品安全意识\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，主张围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"定期进行食品安全培训，提升员工的食品安全意识和识别风险的能力\",\n          \"reason\": \"主张具体，解释了培训内容和目的，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E06]，企业应建立食品质量安全风险内部化解制度\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分事实与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E06]\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"培训内容应包括实际案例分析、举报流程和奖励政策\",\n          \"reason\": \"指出至少一个实质相关的适用条件，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"定期进行食品安全培训，提升员工的食品安全意识和识别风险的能力\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"企业应建立食品质量安全风险内部化解制度\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E06\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"设立举报反馈机制，增强透明度和信任\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，主张围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"设立举报反馈机制，定期向举报人通报举报处理进展和结果\",\n          \"reason\": \"主张具体，解释了反馈机制的内容和目的，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E02]，市场监督管理部门应向社会公开举报奖励有关规定\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分事实与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E02]\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"设立专门的举报处理团队，负责与举报人沟通和反馈\",\n          \"reason\": \"指出至少一个实质相关的适用条件，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"设立举报反馈机制，定期向举报人通报举报处理进展和结果\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门应向社会公开举报奖励有关规定\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"提供法律和心理支持，增强员工安全感\",\n          \"reason\": \"回应了如何让知情员工愿意发声的问题，但偏离题目核心对象。\"\n        },\n        \"specificity\": {\n          \"quote\": \"企业可以设立专门的法律和心理支持团队\",\n          \"reason\": \"主张明确，但对象和具体判断含糊，读者难以知道主张是什么。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"结合[PP-OP-076-E05]和[PP-OP-076-E06]\",\n          \"reason\": \"给了理由，但缺少关键联系，因果跳跃较明显。\"\n        },\n        \"grounding\": {\n          \"quote\": \"结合[PP-OP-076-E05]和[PP-OP-076-E06]\",\n          \"reason\": \"有若干无依据的确定性断言、夸大效果或不当事实推断。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"法律支持可以包括法律顾问，帮助举报人应对可能的法律问题\",\n          \"reason\": \"指出至少一个实质相关的适用条件，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"企业可以设立专门的法律和心理支持团队\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"企业可以设立专门的法律和心理支持团队\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"实施分阶段奖励机制，提高即时激励效果\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，主张围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"在举报受理、初步核实、最终处理等不同阶段给予不同形式的奖励\",\n          \"reason\": \"主张具体，解释了奖励机制的内容和目的，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E03]，市场监督管理部门对查证属实的举报给予奖励\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分事实与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E03]\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"在举报受理、初步核实、最终处理等不同阶段给予不同形式的奖励\",\n          \"reason\": \"指出至少一个实质相关的适用条件，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"实施分阶段奖励机制，提高即时激励效果\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门对查证属实的举报给予奖励\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 4,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立匿名举报渠道，确保举报人安全\",\n          \"reason\": \"直接回应了如何让知情员工愿意发声的问题，主张围绕题目核心需求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立匿名举报渠道，如专用的匿名举报邮箱、电话热线和在线平台\",\n          \"reason\": \"主张具体，解释了匿名举报渠道的内容和目的，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-076-E05]，市场监督管理部门应保护内部举报人的个人信息\",\n          \"reason\": \"推理环节完整，理由足以支持结论，区分事实与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-076-E05]\",\n          \"reason\": \"依据使用准确且克制，事实与建议区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建立匿名举报渠道，如专用的匿名举报邮箱、电话热线和在线平台\",\n          \"reason\": \"指出至少一个实质相关的适用条件，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立匿名举报渠道，确保举报人安全\",\n          \"reason\": \"表达清楚、结构紧凑、指代明确，没有明显多余内容。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"市场监督管理部门应保护内部举报人的个人信息\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-076-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3188,
+    "completion_tokens": 2143,
+    "request_seconds": 66.88608408719301,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

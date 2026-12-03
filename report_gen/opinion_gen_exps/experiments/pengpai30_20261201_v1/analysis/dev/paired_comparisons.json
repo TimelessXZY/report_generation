@@ -1,0 +1,776 @@
+[
+  {
+    "ours": "Ours_native",
+    "baseline": "B0",
+    "subset": "all_available",
+    "metric": "Q",
+    "n": 6,
+    "mean_difference": -0.21643518518518498,
+    "ci95": [
+      -0.4398148148148145,
+      0.05902777777777805
+    ],
+    "win_rate": 0.16666666666666666,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B0",
+    "subset": "all_available",
+    "metric": "ASD",
+    "n": 6,
+    "mean_difference": 0.02089522442983502,
+    "ci95": [
+      -0.006359467620074523,
+      0.05054217759757207
+    ],
+    "win_rate": 0.6666666666666666,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B0",
+    "subset": "all_available",
+    "metric": "VYR",
+    "n": 6,
+    "mean_difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.3333333333333333,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B0",
+    "subset": "both_N4",
+    "metric": "Q",
+    "n": 5,
+    "mean_difference": -0.14166666666666644,
+    "ci95": [
+      -0.35833333333333306,
+      0.11666666666666688
+    ],
+    "win_rate": 0.2,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B0",
+    "subset": "both_N4",
+    "metric": "ASD",
+    "n": 5,
+    "mean_difference": 0.03231557230117804,
+    "ci95": [
+      0.008107427916463078,
+      0.05697903304039413
+    ],
+    "win_rate": 0.8,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B0",
+    "subset": "both_N4",
+    "metric": "VYR",
+    "n": 5,
+    "mean_difference": -0.2,
+    "ci95": [
+      -0.35,
+      -0.05
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.4,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B1",
+    "subset": "all_available",
+    "metric": "Q",
+    "n": 6,
+    "mean_difference": -0.2812499999999998,
+    "ci95": [
+      -0.454861111111111,
+      -0.1180555555555552
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B1",
+    "subset": "all_available",
+    "metric": "ASD",
+    "n": 6,
+    "mean_difference": 0.03380864228865451,
+    "ci95": [
+      0.005603634520260262,
+      0.062492102415433425
+    ],
+    "win_rate": 0.6666666666666666,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B1",
+    "subset": "all_available",
+    "metric": "VYR",
+    "n": 6,
+    "mean_difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.3333333333333333,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B1",
+    "subset": "both_N4",
+    "metric": "Q",
+    "n": 6,
+    "mean_difference": -0.2812499999999998,
+    "ci95": [
+      -0.4514756944444444,
+      -0.12847222222222202
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B1",
+    "subset": "both_N4",
+    "metric": "ASD",
+    "n": 6,
+    "mean_difference": 0.03380864228865451,
+    "ci95": [
+      0.005105948577202449,
+      0.06188261705827134
+    ],
+    "win_rate": 0.6666666666666666,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B1",
+    "subset": "both_N4",
+    "metric": "VYR",
+    "n": 6,
+    "mean_difference": -0.25,
+    "ci95": [
+      -0.4166666666666667,
+      -0.08333333333333333
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.3333333333333333,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B2",
+    "subset": "all_available",
+    "metric": "Q",
+    "n": 6,
+    "mean_difference": 0.10069444444444471,
+    "ci95": [
+      -0.1041666666666663,
+      0.3171296296296299
+    ],
+    "win_rate": 0.6666666666666666,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B2",
+    "subset": "all_available",
+    "metric": "ASD",
+    "n": 6,
+    "mean_difference": 0.018147532608308866,
+    "ci95": [
+      -0.013258046396970825,
+      0.05343748933268142
+    ],
+    "win_rate": 0.5,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B2",
+    "subset": "all_available",
+    "metric": "VYR",
+    "n": 6,
+    "mean_difference": -0.1111111111111111,
+    "ci95": [
+      -0.3333333333333333,
+      0.09722222222222222
+    ],
+    "win_rate": 0.3333333333333333,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B2",
+    "subset": "both_N4",
+    "metric": "Q",
+    "n": 4,
+    "mean_difference": 0.09375000000000033,
+    "ci95": [
+      -0.1197916666666663,
+      0.3385416666666671
+    ],
+    "win_rate": 0.75,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B2",
+    "subset": "both_N4",
+    "metric": "ASD",
+    "n": 4,
+    "mean_difference": 0.015184460100183813,
+    "ci95": [
+      -0.008296498811963898,
+      0.038665419012331524
+    ],
+    "win_rate": 0.5,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_native",
+    "baseline": "B2",
+    "subset": "both_N4",
+    "metric": "VYR",
+    "n": 4,
+    "mean_difference": -0.0625,
+    "ci95": [
+      -0.375,
+      0.25
+    ],
+    "win_rate": 0.5,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B0",
+    "subset": "all_available",
+    "metric": "Q",
+    "n": 6,
+    "mean_difference": -0.17129629629629628,
+    "ci95": [
+      -0.29050925925925924,
+      -0.048611111111111015
+    ],
+    "win_rate": 0.16666666666666666,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B0",
+    "subset": "all_available",
+    "metric": "ASD",
+    "n": 6,
+    "mean_difference": 0.02736051148668869,
+    "ci95": [
+      0.0063520904088207,
+      0.0516007321562623
+    ],
+    "win_rate": 0.8333333333333334,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B0",
+    "subset": "all_available",
+    "metric": "VYR",
+    "n": 6,
+    "mean_difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.8333333333333334,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B0",
+    "subset": "both_N4",
+    "metric": "Q",
+    "n": 5,
+    "mean_difference": -0.1333333333333333,
+    "ci95": [
+      -0.2583333333333333,
+      -0.012395833333333904
+    ],
+    "win_rate": 0.2,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B0",
+    "subset": "both_N4",
+    "metric": "ASD",
+    "n": 5,
+    "mean_difference": 0.03367424639699243,
+    "ci95": [
+      0.010963586024184185,
+      0.05753480570389049
+    ],
+    "win_rate": 1.0,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B0",
+    "subset": "both_N4",
+    "metric": "VYR",
+    "n": 5,
+    "mean_difference": -0.05,
+    "ci95": [
+      -0.15,
+      0.0
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.8,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B1",
+    "subset": "all_available",
+    "metric": "Q",
+    "n": 6,
+    "mean_difference": -0.23611111111111108,
+    "ci95": [
+      -0.37847222222222215,
+      -0.11111111111111101
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B1",
+    "subset": "all_available",
+    "metric": "ASD",
+    "n": 6,
+    "mean_difference": 0.04027392934550817,
+    "ci95": [
+      0.014102848540366347,
+      0.06593732242099189
+    ],
+    "win_rate": 0.8333333333333334,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B1",
+    "subset": "all_available",
+    "metric": "VYR",
+    "n": 6,
+    "mean_difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.8333333333333334,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B1",
+    "subset": "both_N4",
+    "metric": "Q",
+    "n": 6,
+    "mean_difference": -0.23611111111111108,
+    "ci95": [
+      -0.3819444444444445,
+      -0.10416666666666659
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B1",
+    "subset": "both_N4",
+    "metric": "ASD",
+    "n": 6,
+    "mean_difference": 0.04027392934550817,
+    "ci95": [
+      0.01358291578951582,
+      0.06593732242099189
+    ],
+    "win_rate": 0.8333333333333334,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B1",
+    "subset": "both_N4",
+    "metric": "VYR",
+    "n": 6,
+    "mean_difference": -0.041666666666666664,
+    "ci95": [
+      -0.125,
+      0.0
+    ],
+    "win_rate": 0.0,
+    "tie_rate": 0.8333333333333334,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B2",
+    "subset": "all_available",
+    "metric": "Q",
+    "n": 6,
+    "mean_difference": 0.1458333333333334,
+    "ci95": [
+      -0.020833333333333186,
+      0.30789930555555545
+    ],
+    "win_rate": 0.6666666666666666,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B2",
+    "subset": "all_available",
+    "metric": "ASD",
+    "n": 6,
+    "mean_difference": 0.024612819665162534,
+    "ci95": [
+      -0.007441725464930933,
+      0.0669959991930727
+    ],
+    "win_rate": 0.6666666666666666,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B2",
+    "subset": "all_available",
+    "metric": "VYR",
+    "n": 6,
+    "mean_difference": 0.09722222222222222,
+    "ci95": [
+      -0.06944444444444443,
+      0.23611111111111116
+    ],
+    "win_rate": 0.5,
+    "tie_rate": 0.3333333333333333,
+    "ids": [
+      "PP-OP-003",
+      "PP-OP-006",
+      "PP-OP-030",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B2",
+    "subset": "both_N4",
+    "metric": "Q",
+    "n": 4,
+    "mean_difference": 0.22916666666666674,
+    "ci95": [
+      -0.02083333333333315,
+      0.39583333333333326
+    ],
+    "win_rate": 0.75,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B2",
+    "subset": "both_N4",
+    "metric": "ASD",
+    "n": 4,
+    "mean_difference": 0.007531360626514563,
+    "ci95": [
+      -0.01391504910706768,
+      0.03285394915920662
+    ],
+    "win_rate": 0.75,
+    "tie_rate": 0.0,
+    "ids": [
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  },
+  {
+    "ours": "Ours_v2",
+    "baseline": "B2",
+    "subset": "both_N4",
+    "metric": "VYR",
+    "n": 4,
+    "mean_difference": 0.125,
+    "ci95": [
+      0.0,
+      0.25
+    ],
+    "win_rate": 0.5,
+    "tie_rate": 0.5,
+    "ids": [
+      "PP-OP-006",
+      "PP-OP-034",
+      "PP-OP-061",
+      "PP-OP-077"
+    ]
+  }
+]

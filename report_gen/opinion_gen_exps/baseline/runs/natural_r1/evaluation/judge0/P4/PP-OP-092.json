@@ -1,0 +1,183 @@
+{
+  "id": "PP-OP-092",
+  "method": "P4",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "ca8b1f8697ae6669afeb",
+  "permutation": [
+    2,
+    1,
+    0,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "优化投资方向、要素配置和投资环境",
+          "reason": "直接回应了如何将支持民营经济的政策落实到企业的问题，紧密围绕题目。"
+        },
+        "specificity": {
+          "quote": "具体措施包括取消某些审批环节、简化融资流程等，以降低企业的投资成本。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持力度。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "进一步优化投资环境，通过建设全国统一大市场和深化投融资体制改革，降低投资成本，提高投资效益，从而吸引更多民间资本。",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "优化投资方向、要素配置和投资环境",
+          "reason": "指出了实质相关的适用条件，但未深入讨论具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持力度。",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "鼓励和支持民营企业参与国家重大工程项目",
+          "reason": "直接回应了如何将支持民营经济的政策落实到企业的问题。"
+        },
+        "specificity": {
+          "quote": "政府将指导地方实施新的政府和社会资本合作（PPP）机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这将为民营企业提供更多的投资机会，提升项目的整体质量和效益，增强民营经济的竞争力。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "政府将指导地方实施新的政府和社会资本合作（PPP）机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "鼓励和支持民营企业参与国家重大工程项目",
+          "reason": "指出了实质相关的适用条件，但未深入讨论具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "政府将指导地方实施新的政府和社会资本合作（PPP）机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府投资规模增加，发挥引导与带动作用",
+          "reason": "直接回应了如何将支持民营经济的政策落实到企业的问题。"
+        },
+        "specificity": {
+          "quote": "政府将通过提供项目资本金支持，吸引金融机构为项目提供配套贷款，降低企业的融资成本。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "2024年，中央预算内投资和新增地方政府专项债券规模均有所增加，政府将通过投贷联动机制，引导金融机构加大融资支持力度，从而更好地发挥政府投资的引导与带动作用，促进民间投资的有效扩大。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "2024年，中央预算内投资和新增地方政府专项债券规模均有所增加，政府将通过投贷联动机制，引导金融机构加大融资支持力度。",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "政府投资规模增加，发挥引导与带动作用",
+          "reason": "指出了实质相关的适用条件，但未深入讨论具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "2024年，中央预算内投资和新增地方政府专项债券规模均有所增加，政府将通过投贷联动机制，引导金融机构加大融资支持力度。",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制定具体行动方案，推动政策落地见效",
+          "reason": "直接回应了如何将支持民营经济的政策落实到企业的问题。"
+        },
+        "specificity": {
+          "quote": "具体措施包括强化项目和资金监管，推动配套政策出台实施，以确保政策有序推进和有效实施。",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "这一方案将通过改革办法和市场化举措，统筹硬投资和软制度建设，确保政策的跟踪落实，高质量推动支持民营经济的政策落地见效。",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "国家发改委正在会同有关方面，抓紧制定具体行动方案，按程序报批后启动实施。",
+          "reason": "与材料一致，具体断言有可追溯支持。"
+        },
+        "boundaries": {
+          "quote": "制定具体行动方案，推动政策落地见效",
+          "reason": "指出了实质相关的适用条件，但未深入讨论具体限制或代价。"
+        },
+        "clarity": {
+          "quote": "国家发改委正在会同有关方面，抓紧制定具体行动方案，按程序报批后启动实施。",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"优化投资方向、要素配置和投资环境\",\n          \"reason\": \"直接回应了如何将支持民营经济的政策落实到企业的问题，紧密围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体措施包括取消某些审批环节、简化融资流程等，以降低企业的投资成本。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持力度。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"进一步优化投资环境，通过建设全国统一大市场和深化投融资体制改革，降低投资成本，提高投资效益，从而吸引更多民间资本。\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"优化投资方向、要素配置和投资环境\",\n          \"reason\": \"指出了实质相关的适用条件，但未深入讨论具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府将确保投资方向更加精准，加大对补短板、强弱项和培育新动能的支持力度。\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"鼓励和支持民营企业参与国家重大工程项目\",\n          \"reason\": \"直接回应了如何将支持民营经济的政策落实到企业的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府将指导地方实施新的政府和社会资本合作（PPP）机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这将为民营企业提供更多的投资机会，提升项目的整体质量和效益，增强民营经济的竞争力。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"政府将指导地方实施新的政府和社会资本合作（PPP）机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"鼓励和支持民营企业参与国家重大工程项目\",\n          \"reason\": \"指出了实质相关的适用条件，但未深入讨论具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府将指导地方实施新的政府和社会资本合作（PPP）机制，最大力度鼓励和支持民营企业参与国家重大工程项目和补短板项目建设。\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府投资规模增加，发挥引导与带动作用\",\n          \"reason\": \"直接回应了如何将支持民营经济的政策落实到企业的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府将通过提供项目资本金支持，吸引金融机构为项目提供配套贷款，降低企业的融资成本。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"2024年，中央预算内投资和新增地方政府专项债券规模均有所增加，政府将通过投贷联动机制，引导金融机构加大融资支持力度，从而更好地发挥政府投资的引导与带动作用，促进民间投资的有效扩大。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"2024年，中央预算内投资和新增地方政府专项债券规模均有所增加，政府将通过投贷联动机制，引导金融机构加大融资支持力度。\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"政府投资规模增加，发挥引导与带动作用\",\n          \"reason\": \"指出了实质相关的适用条件，但未深入讨论具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"2024年，中央预算内投资和新增地方政府专项债券规模均有所增加，政府将通过投贷联动机制，引导金融机构加大融资支持力度。\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制定具体行动方案，推动政策落地见效\",\n          \"reason\": \"直接回应了如何将支持民营经济的政策落实到企业的问题。\"\n        },\n        \"specificity\": {\n          \"quote\": \"具体措施包括强化项目和资金监管，推动配套政策出台实施，以确保政策有序推进和有效实施。\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这一方案将通过改革办法和市场化举措，统筹硬投资和软制度建设，确保政策的跟踪落实，高质量推动支持民营经济的政策落地见效。\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"国家发改委正在会同有关方面，抓紧制定具体行动方案，按程序报批后启动实施。\",\n          \"reason\": \"与材料一致，具体断言有可追溯支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"制定具体行动方案，推动政策落地见效\",\n          \"reason\": \"指出了实质相关的适用条件，但未深入讨论具体限制或代价。\"\n        },\n        \"clarity\": {\n          \"quote\": \"国家发改委正在会同有关方面，抓紧制定具体行动方案，按程序报批后启动实施。\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2707,
+    "completion_tokens": 1632,
+    "request_seconds": 49.67393826507032,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

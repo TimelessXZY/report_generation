@@ -1,0 +1,746 @@
+{
+  "id": "PP-OP-035",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "就业支持计划可增加居民收入",
+      "reasoning": "通过实施重点领域和行业的就业支持计划，以及城乡基层和中小微企业的就业支持，可以促进重点群体的就业，从而增加他们的工资性收入。这有助于提高居民的整体消费能力。然而，实际效果取决于政策的执行力度和市场的响应情况。",
+      "evidence_ids": [
+        "PP-OP-035-E01"
+      ]
+    },
+    {
+      "claim": "政策协同联动有助于实施就业支持计划",
+      "reasoning": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。这种协同有助于实施重点领域和行业的就业支持计划，从而增加居民的收入和消费能力。具体机制包括各部门按职责分工履行责任，加强协同联动，完善工作机制。",
+      "evidence_ids": [
+        "PP-OP-035-E06",
+        "PP-OP-035-E01"
+      ]
+    },
+    {
+      "claim": "政策协同联动可提升入境消费便利化",
+      "reasoning": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。具体措施包括优化入境消费政策，如扩大单方面免签国家范围，优化完善区域性入境免签政策，推广购物离境退税‘即买即退’服务措施。这些措施有助于提升入境消费的便利化，吸引更多境外旅客消费。政策协同联动的实际效果取决于各部门的执行力度和国际合作情况。",
+      "evidence_ids": [
+        "PP-OP-035-E06",
+        "PP-OP-035-E04"
+      ]
+    },
+    {
+      "claim": "优化消费环境有助于提高居民消费意愿",
+      "reasoning": "实施优化消费环境三年行动，完善质量标准、信用约束、综合治理和消费维权等制度，可以增强消费者的信心。健全消费品和服务消费标准体系，加强消费领域信用体系建设，健全消费争议多元化解机制，推行更高效的消费维权方式，这些措施将营造一个更加放心的消费环境，从而提高居民的消费意愿。",
+      "evidence_ids": [
+        "PP-OP-035-E05"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "就业支持计划可增加居民收入",
+        "explanation": "通过实施重点领域和行业的就业支持计划，以及城乡基层和中小微企业的就业支持，可以促进重点群体的就业，从而增加他们的工资性收入。这有助于提高居民的整体消费能力。然而，实际效果取决于政策的执行力度和市场的响应情况。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-035-E01",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）（一）促进工资性收入合理增长。实施重点领域、重点行业、城乡基层和中小微企业就业支持计划。延续实施失业保险稳岗返还政策。结合形势变化加大就业支持力度，促进重点群体就业。聚焦重点领域、重点群体开展专项技能培训行动，健全多元化投入机制，做好职业技能等级评价工作。健全最低工资标准调整机制，科学合理提高最低工资标准。加大重点工程项目和中小型农业农村基础设施建设领域以工代赈实施力度，扩大劳务报酬发放规模。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "政策协同联动有助于实施就业支持计划",
+        "explanation": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。这种协同有助于实施重点领域和行业的就业支持计划，从而增加居民的收入和消费能力。具体机制包括各部门按职责分工履行责任，加强协同联动，完善工作机制。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-035-E06",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）（二十六）加强促消费政策协同联动。改革完善促进消费体制机制，健全和用好宏观政策取向一致性评估工作机制，加强财税、金融、产业、投资等政策与消费政策的协同，促进同向发力、形成合力，构建更加有利于促消费的政策体系。各地区各部门要把提振消费摆到更加突出位置，按职责分工切实履行责任，加强协同联动，完善工作机制，因地制宜探索务实举措，加快形成工作合力，稳定市场预期，扎实推动提振消费各项政策措施更快更好落地见效。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-035-E01",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）（一）促进工资性收入合理增长。实施重点领域、重点行业、城乡基层和中小微企业就业支持计划。延续实施失业保险稳岗返还政策。结合形势变化加大就业支持力度，促进重点群体就业。聚焦重点领域、重点群体开展专项技能培训行动，健全多元化投入机制，做好职业技能等级评价工作。健全最低工资标准调整机制，科学合理提高最低工资标准。加大重点工程项目和中小型农业农村基础设施建设领域以工代赈实施力度，扩大劳务报酬发放规模。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_security_expert_3",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "政策协同联动可提升入境消费便利化",
+        "explanation": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。具体措施包括优化入境消费政策，如扩大单方面免签国家范围，优化完善区域性入境免签政策，推广购物离境退税‘即买即退’服务措施。这些措施有助于提升入境消费的便利化，吸引更多境外旅客消费。政策协同联动的实际效果取决于各部门的执行力度和国际合作情况。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-035-E06",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）（二十六）加强促消费政策协同联动。改革完善促进消费体制机制，健全和用好宏观政策取向一致性评估工作机制，加强财税、金融、产业、投资等政策与消费政策的协同，促进同向发力、形成合力，构建更加有利于促消费的政策体系。各地区各部门要把提振消费摆到更加突出位置，按职责分工切实履行责任，加强协同联动，完善工作机制，因地制宜探索务实举措，加快形成工作合力，稳定市场预期，扎实推动提振消费各项政策措施更快更好落地见效。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-035-E04",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）（十一）扩大文体旅游消费。深化线上线下、商旅文体健多业态消费融合，创新多元化消费场景。支持旅游景区景点、文博单位拓展服务项目，合理延长经营时间，扩大接待规模。支持各地增加优质运动项目和特色体育赛事供给。优化营业性演出、体育赛事和各类大型群众性活动审批流程，安全可控提高可售（发）票数量，严格落实巡演项目首演地内容审核负责制，推行“一次审批、全国巡演”。（十三）发展入境消费。有序扩大单方面免签国家范围，优化完善区域性入境免签政策。推出更多优质入境旅游线路和服务，提高境外旅客在华旅游便利化水平，培育面向国际的医疗、会展等市场。深化国际消费中心城市培育建设。支持在具备条件的城市口岸开设免税店。支持更多优质商户成为离境退税商店，推广购物离境退税“即买即退”服务措施。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_regional_expert_2",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "优化消费环境有助于提高居民消费意愿",
+        "explanation": "实施优化消费环境三年行动，完善质量标准、信用约束、综合治理和消费维权等制度，可以增强消费者的信心。健全消费品和服务消费标准体系，加强消费领域信用体系建设，健全消费争议多元化解机制，推行更高效的消费维权方式，这些措施将营造一个更加放心的消费环境，从而提高居民的消费意愿。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-035-E05",
+            "article_id": "5b835e47c64d0467",
+            "text": "（资料日期：2025-03-16）（二十一）保障休息休假权益。严格落实带薪年休假制度，将带薪年休假执行情况作为工会维护职工权益的重要内容。地方党委组织部门、人力资源社会保障部门加强对各单位休息休假制度执行情况的常态化监督，并将带薪年休假落实情况作为重点监督内容。鼓励带薪年休假与小长假连休，实现弹性错峰休假。依法保障劳动者休息休假权益，不得违法延长劳动者工作时间。鼓励有条件的地方结合实际探索设置中小学春秋假。（二十二）营造放心消费环境。实施优化消费环境三年行动，进一步完善质量标准、信用约束、综合治理、消费维权等制度。健全消费品和服务消费标准体系，加强消费领域信用体系建设，健全消费争议多元化解机制，推行更高效的消费维权方式。规范网络销售、直播带货领域“全网最低价”等不合理经营行为，倡导实价优质，依法严厉打击售卖假冒伪劣产品行为，加强缺陷产品召回监管。深化电视层层收费和操作复杂治理。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到带薪年休假与小长假连休的鼓励措施，可以实现弹性错峰休假，增加居民的休闲时间，从而刺激旅游和文化消费。然而，材料 [PP-OP-035-E05] 中并未提供具体数据或案例支持这一推论，即增加休闲时间是否能直接转化为消费增长。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：虽然材料 [PP-OP-035-E06] 提到了加强促消费政策协同联动的重要性，但该观点假设这种协同联动可以直接改善带薪年休假制度的执行效果，缺乏直接证据支持。政策协同联动更多是宏观层面的指导，具体到带薪年休假制度的执行，还需要更多具体措施和保障。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点认为政策协同联动有助于优化消费环境，提高消费者的信心和消费意愿。材料 [PP-OP-035-E06] 确实提到了政策协同联动的重要性，但没有具体说明这种协同如何直接影响信用约束、综合治理和消费维权等制度的完善。因此，这一推论存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点认为政策协同联动有助于实施就业支持计划，从而增加居民的收入和消费能力。材料 [PP-OP-035-E06] 提到了政策协同联动的重要性，但没有具体说明这种协同如何直接影响就业支持计划的实施。因此，这一推论也存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于带薪年休假制度的严格执行能增加居民休闲时间，但未提供具体数据或案例证明带薪年休假制度的严格执行与居民休闲时间增加之间的直接联系，存在一定的推论成分。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：虽然观点强调了政策协同联动对于带薪年休假制度执行效果的提升作用，但未明确指出如何通过政策协同具体实现这一目标，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：观点中提到的政策协同联动有助于优化消费环境，但优化消费环境的具体措施（如信用约束、综合治理、消费维权等）已经在topic_regional_expert_2中提及，此处缺乏新的论据或措施支持，存在观点重复。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：观点认为政策协同联动可以促进就业支持计划的实施，但未具体说明政策协同如何作用于就业支持计划，以及这种协同作用的具体机制，存在概念模糊和逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "严格落实带薪年休假制度，并将其作为工会维护职工权益的重要内容，有助于保障劳动者休息休假权益。地方党委和人力资源社会保障部门的常态化监督将进一步确保制度的执行。鼓励带薪年休假与小长假连休，实现弹性错峰休假，增加居民的休闲时间，从而可能间接刺激旅游和文化消费。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。各地区各部门按职责分工履行责任，加强协同联动，完善工作机制，有助于提升带薪年休假制度的执行效果，从而增加居民的休闲时间，可能间接刺激旅游和文化消费。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。这种协同有助于优化消费环境，但具体措施如信用约束、综合治理和消费维权等已在其他观点中提及，此处不再重复。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。这种协同有助于实施重点领域和行业的就业支持计划，从而增加居民的收入和消费能力。具体机制包括各部门按职责分工履行责任，加强协同联动，完善工作机制。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到的带薪年休假制度的落实，虽然有地方党委和人力资源社会保障部门的常态化监督作为保障，但未提供具体监督措施和成效评估机制，存在政策执行风险。同时，观点中提到的‘可能间接刺激旅游和文化消费’缺乏直接证据支持，属于推论。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：此观点与topic_regional_expert_1类似，均强调了政策协同联动对带薪年休假制度执行效果的提升作用，但同样缺乏具体措施和成效评估机制，存在政策执行风险。此外，观点中提到的‘可能间接刺激旅游和文化消费’同样缺乏直接证据支持，属于推论。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点虽然强调了政策协同联动对优化消费环境的重要性，但具体措施如信用约束、综合治理和消费维权等已在topic_regional_expert_2中提及，此处重复提及，缺乏新意。同时，观点中未明确指出政策协同联动的具体方式和预期效果，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：此观点提到的政策协同联动有助于提升入境消费便利化，但未具体说明如何通过政策协同联动实现这一目标，存在逻辑跳跃。此外，观点中提到的‘实际效果取决于各部门的执行力度和国际合作情况’，虽然合理，但未能提供具体评估标准或案例支持，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于带薪年休假制度的严格执行能够增加居民休闲时间，从而间接刺激旅游和文化消费。然而，观点中未提供具体数据或案例支持带薪年休假制度的执行与居民休闲时间增加之间的直接联系，存在一定的推论成分。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：该观点认为政策协同联动可以间接提升带薪年休假制度的执行效果，但未具体说明如何通过政策协同实现这一目标，以及这种协同对带薪年休假制度执行效果的具体影响，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：该观点提到政策协同联动有助于优化消费环境，但具体措施已在其他观点中提及，此处的重复性论述缺乏新的论据支持，且未明确指出政策协同如何具体优化消费环境。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点认为政策协同联动有助于实施就业支持计划，从而增加居民的收入和消费能力。虽然政策协同确实有助于就业支持计划的实施，但观点中未详细说明协同的具体方式及其对就业支持计划实施效果的影响，存在一定的推论成分。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "严格落实带薪年休假制度，并将其作为工会维护职工权益的重要内容，有助于保障劳动者休息休假权益。地方党委和人力资源社会保障部门的常态化监督将进一步确保制度的执行。具体监督措施包括定期检查和公开通报，以及将带薪年休假落实情况作为重点监督内容。鼓励带薪年休假与小长假连休，实现弹性错峰休假，增加居民的休闲时间，从而可能间接刺激旅游和文化消费。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。各地区各部门按职责分工履行责任，加强协同联动，完善工作机制，有助于提升带薪年休假制度的执行效果。具体措施包括建立跨部门协调机制，定期评估带薪年休假制度的执行情况，确保政策落实到位，从而增加居民的休闲时间，可能间接刺激旅游和文化消费。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。具体措施包括建立跨部门协调机制，定期评估消费环境的优化情况，确保政策落实到位。这种协同有助于优化消费环境，但具体措施如信用约束、综合治理和消费维权等已在其他观点中提及，此处不再重复。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。具体措施包括优化入境消费政策，如扩大单方面免签国家范围，优化完善区域性入境免签政策，推广购物离境退税‘即买即退’服务措施。这些措施有助于提升入境消费的便利化，吸引更多境外旅客消费。政策协同联动的实际效果取决于各部门的执行力度和国际合作情况。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 缺乏具体数据或案例支持带薪年休假制度的执行与居民休闲时间增加之间的直接联系",
+          "[A支持视角] ‘可能间接刺激旅游和文化消费’属于推论，缺乏直接证据支持",
+          "[B质疑视角] 缺乏具体数据或案例支持带薪年休假制度的执行与居民休闲时间增加之间的直接联系",
+          "[B质疑视角] ‘可能间接刺激旅游和文化消费’属于推论，缺乏直接证据支持"
+        ],
+        "revised_text": "严格落实带薪年休假制度，并将其作为工会维护职工权益的重要内容，有助于保障劳动者休息休假权益。地方党委和人力资源社会保障部门的常态化监督将进一步确保制度的执行。具体监督措施包括定期检查和公开通报，以及将带薪年休假落实情况作为重点监督内容。鼓励带薪年休假与小长假连休，实现弹性错峰休假，增加居民的休闲时间。虽然增加休闲时间可能间接刺激旅游和文化消费，但具体效果需要进一步的数据和案例支持。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 观点中提到的政策协同联动的具体方式和预期效果未明确指出，存在逻辑跳跃"
+        ],
+        "revised_text": "实施优化消费环境三年行动，进一步完善质量标准、信用约束、综合治理、消费维权等制度。健全消费品和服务消费标准体系，加强消费领域信用体系建设，健全消费争议多元化解机制，推行更高效的消费维权方式。这些措施将营造一个更加放心的消费环境，从而提高居民的消费意愿。同时，建议在政策协同联动方面，明确各部门的具体职责和合作机制，确保各项措施的有效实施。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.6125,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.5/10, S=0.613, band=pass",
+          "[A支持视角] 观点中提到的‘可能间接刺激旅游和文化消费’属于推论，缺乏直接证据支持。",
+          "[B质疑视角] 观点假设政策协同联动可以直接改善带薪年休假制度的执行效果，但缺乏直接证据支持。",
+          "[B质疑视角] 观点未明确指出如何通过政策协同具体实现带薪年休假制度执行效果的提升，存在逻辑跳跃。"
+        ],
+        "revised_text": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。各地区各部门按职责分工履行责任，加强协同联动，完善工作机制，有助于提升带薪年休假制度的执行效果。具体措施包括建立跨部门协调机制，定期评估带薪年休假制度的执行情况，确保政策落实到位，从而增加居民的休闲时间，可能间接刺激旅游和文化消费。然而，政策协同联动的具体机制和执行效果仍需进一步明确和评估。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.7875,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=8.0/10, S=0.787, band=pass"
+        ],
+        "revised_text": null,
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 8.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 8.5,
+            "evidence_challenge": 1.5,
+            "reasoning_support": 7.5,
+            "reasoning_challenge": 2.5,
+            "support_strength": 8.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 政策的实际效果需要考虑企业的参与度和经济形势的变化，这一点在材料中没有具体数据支持。"
+        ],
+        "revised_text": "延续实施失业保险稳岗返还政策，可以减轻企业在经济波动期间的负担，从而有助于稳定就业岗位。这有助于保障居民的收入来源，提高他们的消费信心。然而，政策的实际效果还需进一步观察企业的参与度和经济形势的变化。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 提高最低工资标准可能带来企业成本上升，但材料中未具体说明这种影响的程度和范围"
+        ],
+        "revised_text": "健全最低工资标准调整机制，科学合理提高最低工资标准，可以直接增加低收入群体的收入水平。这有助于提高他们的消费能力，尤其是基本生活消费。然而，提高最低工资标准可能对企业成本产生影响，需要进一步研究和平衡各方利益。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.575,
+        "issues": [
+          "[零和汇总] Sa=6.0/10, Sb=5.5/10, S=0.575, band=pass",
+          "[A支持视角] 观点中提到的政策协同联动的具体措施如信用约束、综合治理和消费维权等已在其他观点中提及，存在观点重复。",
+          "[A支持视角] 观点中未明确指出政策协同联动的具体方式和预期效果，存在逻辑跳跃。",
+          "[B质疑视角] 观点中提到的政策协同联动的具体措施如信用约束、综合治理和消费维权等已在其他观点中提及，存在观点重复。",
+          "[B质疑视角] 观点中未明确指出政策协同联动的具体方式和预期效果，存在逻辑跳跃。"
+        ],
+        "revised_text": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。具体措施包括建立跨部门协调机制，定期评估消费环境的优化情况，确保政策落实到位。这种协同有助于稳定市场预期，推动提振消费各项政策措施更快更好落地见效。",
+        "band": "pass",
+        "judge_a_support": 6.0,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 5.5,
+            "reasoning_challenge": 4.5,
+            "support_strength": 6.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 观点中未详细说明政策协同的具体方式及其对就业支持计划实施效果的影响",
+          "[B质疑视角] 材料 [PP-OP-035-E06] 虽然提到了政策协同联动的重要性，但没有具体说明这种协同如何直接影响就业支持计划的实施。",
+          "[B质疑视角] 观点中未详细说明政策协同的具体方式及其对就业支持计划实施效果的影响，存在一定的推论成分。"
+        ],
+        "revised_text": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。这种协同有助于各部门按职责分工履行责任，加强协同联动，完善工作机制，从而更好地支持重点领域和行业的就业计划，间接增加居民的收入和消费能力。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明如何通过政策协同联动实现入境消费便利化",
+          "[A支持视角] 实际效果评估标准或案例支持不足",
+          "[B质疑视角] 未具体说明如何通过政策协同联动实现入境消费便利化",
+          "[B质疑视角] 实际效果评估标准或案例支持不足"
+        ],
+        "revised_text": "加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。具体措施包括优化入境消费政策，如有序扩大单方面免签国家范围，优化完善区域性入境免签政策，推广购物离境退税‘即买即退’服务措施。这些措施有助于提升入境消费的便利化，吸引更多境外旅客消费。实际效果的评估将基于各部门的执行力度和国际合作情况，具体标准包括免签国家数量的增加、离境退税商店的数量增长以及境外旅客消费额的提升。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 共同主题：政策协同联动与消费环境优化\n\n#### 主要论点一：就业支持计划促进居民收入增长\n通过实施重点领域和行业的就业支持计划，以及城乡基层和中小微企业的就业支持，可以促进重点群体的就业，从而增加他们的工资性收入。这有助于提高居民的整体消费能力。然而，实际效果取决于政策的执行力度和市场的响应情况。[材料ID: PP-OP-035-E05]\n\n#### 主要论点二：政策协同联动优化消费环境\n加强促消费政策的协同联动，可以促进财税、金融、产业、投资等政策与消费政策的协同，形成合力。具体措施包括优化入境消费政策，如有序扩大单方面免签国家范围，优化完善区域性入境免签政策，推广购物离境退税“即买即退”服务措施。这些措施有助于提升入境消费的便利化，吸引更多境外旅客消费。实际效果的评估将基于各部门的执行力度和国际合作情况，具体标准包括免签国家数量的增加、离境退税商店的数量增长以及境外旅客消费额的提升。[材料ID: PP-OP-035-E06]\n\n#### 主要论点三：优化消费环境提高居民消费意愿\n实施优化消费环境三年行动，进一步完善质量标准、信用约束、综合治理、消费维权等制度。健全消费品和服务消费标准体系，加强消费领域信用体系建设，健全消费争议多元化解机制，推行更高效的消费维权方式。这些措施将营造一个更加放心的消费环境，从而提高居民的消费意愿。同时，建议在政策协同联动方面，明确各部门的具体职责和合作机制，确保各项措施的有效实施。[材料ID: PP-OP-035-E06]\n\n#### 风险与限制\n尽管上述观点在理论上具有合理性，但实际效果存在一定的不确定性和风险。首先，就业支持计划的实际效果受政策执行力度和市场响应情况的影响，可能无法达到预期的收入增长目标。其次，政策协同联动虽然有助于优化消费环境，但具体措施的实施和各部门的配合需要进一步明确和细化，否则可能流于形式。最后，优化入境消费政策的效果也依赖于国际合作和具体执行情况，如免签国家范围的扩大和离境退税服务的推广，需要持续评估和调整。[材料ID: PP-OP-035-E05, PP-OP-035-E06]",
+        "tweets": [
+          {
+            "id": "PP-OP-035-E01",
+            "content_id": "PP-OP-035-E01",
+            "text": "（资料日期：2025-03-16）（一）促进工资性收入合理增长。实施重点领域、重点行业、城乡基层和中小微企业就业支持计划。延续实施失业保险稳岗返还政策。结合形势变化加大就业支持力度，促进重点群体就业。聚焦重点领域、重点群体开展专项技能培训行动，健全多元化投入机制，做好职业技能等级评价工作。健全最低工资标准调整机制，科学合理提高最低工资标准。加大重点工程项目和中小型农业农村基础设施建设领域以工代赈实施力度，扩大劳务报酬发放规模。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-035-E02",
+            "content_id": "PP-OP-035-E02",
+            "text": "（资料日期：2025-03-16）方案从工资之外拓宽财产性收入、促进农民增收，并推进偿还拖欠企业账款。涉及中长期资金入市、农村低收入人口提能增收、盘活农户合法住房，以及对中小微企业账款及时支付和审计监督等措施。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-035-E03",
+            "content_id": "PP-OP-035-E03",
+            "text": "（资料日期：2025-03-16）方案提出研究建立育儿补贴制度，提高部分学生资助补助标准，延续助学贷款免息及本金延期政策；提高居民基础养老金和医保财政补助，保障低收入群体与失业人员基本生活。此处“研究建立”不等于已全面实施。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-035-E04",
+            "content_id": "PP-OP-035-E04",
+            "text": "（资料日期：2025-03-16）（十一）扩大文体旅游消费。深化线上线下、商旅文体健多业态消费融合，创新多元化消费场景。支持旅游景区景点、文博单位拓展服务项目，合理延长经营时间，扩大接待规模。支持各地增加优质运动项目和特色体育赛事供给。优化营业性演出、体育赛事和各类大型群众性活动审批流程，安全可控提高可售（发）票数量，严格落实巡演项目首演地内容审核负责制，推行“一次审批、全国巡演”。（十三）发展入境消费。有序扩大单方面免签国家范围，优化完善区域性入境免签政策。推出更多优质入境旅游线路和服务，提高境外旅客在华旅游便利化水平，培育面向国际的医疗、会展等市场。深化国际消费中心城市培育建设。支持在具备条件的城市口岸开设免税店。支持更多优质商户成为离境退税商店，推广购物离境退税“即买即退”服务措施。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-035-E05",
+            "content_id": "PP-OP-035-E05",
+            "text": "（资料日期：2025-03-16）（二十一）保障休息休假权益。严格落实带薪年休假制度，将带薪年休假执行情况作为工会维护职工权益的重要内容。地方党委组织部门、人力资源社会保障部门加强对各单位休息休假制度执行情况的常态化监督，并将带薪年休假落实情况作为重点监督内容。鼓励带薪年休假与小长假连休，实现弹性错峰休假。依法保障劳动者休息休假权益，不得违法延长劳动者工作时间。鼓励有条件的地方结合实际探索设置中小学春秋假。（二十二）营造放心消费环境。实施优化消费环境三年行动，进一步完善质量标准、信用约束、综合治理、消费维权等制度。健全消费品和服务消费标准体系，加强消费领域信用体系建设，健全消费争议多元化解机制，推行更高效的消费维权方式。规范网络销售、直播带货领域“全网最低价”等不合理经营行为，倡导实价优质，依法严厉打击售卖假冒伪劣产品行为，加强缺陷产品召回监管。深化电视层层收费和操作复杂治理。",
+            "article_id": "5b835e47c64d0467",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "提振居民消费：政策协同与环境优化",
+      "global_thesis": "通过就业支持计划、政策协同联动和优化消费环境，可以有效提升居民消费能力与意愿，但具体效果需依赖政策执行力度和市场响应情况。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景与重要性",
+          "goal": "介绍提振居民消费的背景和重要性，引出政策改善消费条件的必要性。",
+          "key_points": [
+            "居民消费是经济增长的重要驱动力",
+            "当前消费增长面临挑战，需要政策支持"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "就业支持计划促进收入增长",
+          "goal": "详细阐述通过就业支持计划增加居民收入的具体措施及其理论依据。",
+          "key_points": [
+            "实施重点领域和行业的就业支持计划",
+            "城乡基层和中小微企业的就业支持",
+            "增加重点群体的工资性收入"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-035-E05"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "政策协同联动优化消费环境",
+          "goal": "分析政策协同联动在优化消费环境中的作用，具体措施及其预期效果。",
+          "key_points": [
+            "加强促消费政策的协同联动",
+            "优化入境消费政策",
+            "有序扩大单方面免签国家范围",
+            "优化完善区域性入境免签政策",
+            "推广购物离境退税“即买即退”服务措施"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-035-E06"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "优化消费环境提高居民消费意愿",
+          "goal": "探讨优化消费环境的具体措施及其对居民消费意愿的影响。",
+          "key_points": [
+            "实施优化消费环境三年行动",
+            "完善质量标准、信用约束、综合治理、消费维权等制度",
+            "健全消费品和服务消费标准体系",
+            "加强消费领域信用体系建设",
+            "健全消费争议多元化解机制",
+            "推行更高效的消费维权方式"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-035-E06"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "风险与限制",
+          "goal": "指出上述政策在实施过程中可能面临的风险和限制，强调政策执行的不确定性。",
+          "key_points": [
+            "就业支持计划的实际效果受政策执行力度和市场响应情况的影响",
+            "政策协同联动的具体措施和部门配合需要进一步明确和细化",
+            "优化入境消费政策的效果依赖于国际合作和具体执行情况"
+          ],
+          "related_cluster_ids": [
+            "PP-OP-035-E05",
+            "PP-OP-035-E06"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "展望与建议",
+          "goal": "总结全文，提出未来政策实施的建议和展望。",
+          "key_points": [
+            "政策实施需持续评估和调整",
+            "加强各部门之间的协调与合作",
+            "关注市场响应情况，灵活调整政策"
+          ],
+          "related_cluster_ids": []
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 39075,
+    "completion_tokens": 8066,
+    "request_seconds": 668.53729641065,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 429.2431925320998
+}

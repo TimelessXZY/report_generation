@@ -1,0 +1,762 @@
+{
+  "id": "PP-OP-057",
+  "method": "Ours_v2",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "优化涉企报表审批机制降低企业成本",
+      "reasoning": "优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报‘一件事’，实现更多涉企报表数据共享复用。这表明通过优化审批机制，减少重复填报，可以显著降低企业的制度性交易成本，提高其实际体验。",
+      "evidence_ids": [
+        "PP-OP-057-E01"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.75
+    },
+    {
+      "claim": "精准推送政策信息提高企业政策利用率",
+      "reasoning": "依托电子营业执照开展‘政策速递’精准推送，可以支持各区探索电子营业执照和‘经营主体身份码’应用新场景。这表明精准推送政策信息，可以提高企业对政策的了解和利用，从而改善其实际体验。",
+      "evidence_ids": [
+        "PP-OP-057-E03"
+      ],
+      "role": "economic_expert",
+      "stance": "supportive",
+      "confidence": 0.7
+    },
+    {
+      "claim": "构建高效涉企诉求办理机制提升企业满意度",
+      "reasoning": "构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制，推动从‘一件事’到‘一类事’的制度完善。根据材料 [PP-OP-057-E03]，这种机制通过优化诉求处理流程，减少了企业的等待时间和沟通成本，提高了问题解决效率，从而提升了企业的整体满意度和体验。",
+      "evidence_ids": [
+        "PP-OP-057-E03"
+      ],
+      "role": "regional_expert",
+      "stance": "supportive",
+      "confidence": 0.75
+    },
+    {
+      "claim": "实施‘信用+风险’分级分类监管提高监管效率",
+      "reasoning": "健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管，对信用好的企业、风险低的事项最大限度减少现场检查频次。这表明通过实施‘信用+风险’分级分类监管，可以有效减少不必要的现场检查，提高监管效率，同时减少企业负担。",
+      "evidence_ids": [
+        "PP-OP-057-E04"
+      ],
+      "role": "security_expert",
+      "stance": "supportive",
+      "confidence": 0.9
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "优化涉企报表审批机制降低企业成本",
+        "explanation": "优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报‘一件事’，实现更多涉企报表数据共享复用。这表明通过优化审批机制，减少重复填报，可以显著降低企业的制度性交易成本，提高其实际体验。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-057-E01",
+            "article_id": "d2856194719641d3",
+            "text": "（资料日期：2026-01-04）强化“高效办成一件事”事项常态化运行机制，围绕企业全生命周期，实施新一批重点事项。强化已上线重点事项成效评价反馈，完善“一件事”服务场景。深化“开店一件事”集成服务，强化审批、监管、服务联动，提升企业开店便利。优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报“一件事”，实现更多涉企报表数据共享复用。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_economic_expert_3",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "精准推送政策信息提高企业政策利用率",
+        "explanation": "依托电子营业执照开展‘政策速递’精准推送，可以支持各区探索电子营业执照和‘经营主体身份码’应用新场景。这表明精准推送政策信息，可以提高企业对政策的了解和利用，从而改善其实际体验。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-057-E03",
+            "article_id": "d2856194719641d3",
+            "text": "（资料日期：2026-01-04）鼓励各区融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务。推动“一网通办”PC端、移动端功能升级，优化移动端高频事项操作流程和用户体验。完善企业商事登记全程网办“线上预审”服务。优化“线上预审、线下交件”等业务事项，推动更多符合条件的政务服务实现全程网办。依托电子营业执照开展“政策速递”精准推送。支持各区探索电子营业执照和“经营主体身份码”应用新场景。优化12345市民服务热线涉企诉求分办机制，发挥好市外商投资企业投诉中心等专业机构作用。聚焦企业反映问题，强化政务服务“好差评”，完善以评促改闭环管理机制。构建覆盖“收集—响应—解决—提升”全过程、统一受理、高效联动的涉企诉求办理机制，推动从“一件事”到“一类事”的制度完善。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "构建高效涉企诉求办理机制提升企业满意度",
+        "explanation": "构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制，推动从‘一件事’到‘一类事’的制度完善。根据材料 [PP-OP-057-E03]，这种机制通过优化诉求处理流程，减少了企业的等待时间和沟通成本，提高了问题解决效率，从而提升了企业的整体满意度和体验。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-057-E03",
+            "article_id": "d2856194719641d3",
+            "text": "（资料日期：2026-01-04）鼓励各区融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务。推动“一网通办”PC端、移动端功能升级，优化移动端高频事项操作流程和用户体验。完善企业商事登记全程网办“线上预审”服务。优化“线上预审、线下交件”等业务事项，推动更多符合条件的政务服务实现全程网办。依托电子营业执照开展“政策速递”精准推送。支持各区探索电子营业执照和“经营主体身份码”应用新场景。优化12345市民服务热线涉企诉求分办机制，发挥好市外商投资企业投诉中心等专业机构作用。聚焦企业反映问题，强化政务服务“好差评”，完善以评促改闭环管理机制。构建覆盖“收集—响应—解决—提升”全过程、统一受理、高效联动的涉企诉求办理机制，推动从“一件事”到“一类事”的制度完善。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.75
+      },
+      {
+        "id": "topic_security_expert_2",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "实施‘信用+风险’分级分类监管提高监管效率",
+        "explanation": "健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管，对信用好的企业、风险低的事项最大限度减少现场检查频次。这表明通过实施‘信用+风险’分级分类监管，可以有效减少不必要的现场检查，提高监管效率，同时减少企业负担。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-057-E04",
+            "article_id": "d2856194719641d3",
+            "text": "（资料日期：2026-01-04）持续规范“检查码”应用，推进跨部门联合检查，推动跨部门综合监管提质增效。健全“综合+行业”企业信用评价体系，推动“信用+风险”分级分类监管，对信用好的企业、风险低的事项最大限度减少现场检查频次。动态调整“无感监管”对象清单和“无事不扰”事项清单，拓展风险预警范围。应用数据筛查等方式，拓展非现场检查场景应用范围。依托“一网通办”优化合规指引发布和查询服务。健全投诉举报异常名录的管理、共享和应用机制，压减职业索赔、职业举报牟利空间。强化信息共享及同类型问题分析应对，聚焦餐饮、零售等领域，依托行业商协会加强对经营主体的指导，提升合规经营和风险识别能力。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.9
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然材料 [PP-OP-057-E01] 提到了深化‘开店一件事’集成服务，强化审批、监管、服务联动，但并未提供具体的数据或案例来证明这种联动机制确实提升了企业开店的便利性，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：材料 [PP-OP-057-E02] 中提到的市、区两级惠企政策全量上线‘一网通办’‘随申兑’专区，普惠性政策原则上全部纳入‘免申即享’，但没有具体说明这些措施如何直接改善企业的实际体验，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_1：材料 [PP-OP-057-E04] 提及持续规范‘检查码’应用，推进跨部门联合检查，但未详细说明这些措施如何减少对企业正常运营的干扰，以及具体减少了多少干扰，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：材料 [PP-OP-057-E04] 中提到动态调整‘无感监管’对象清单和‘无事不扰’事项清单，拓展风险预警范围，但没有具体阐述如何通过动态调整清单来提升企业的合规经营和风险识别能力，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到的‘审批、监管、服务联动’虽然有助于提升企业开店便利，但材料[PP-OP-057-E01]中并未具体说明如何实现联动，以及联动的具体效果，存在一定的概念偷换和证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：材料[PP-OP-057-E02]中提到的‘市、区两级惠企政策全量上线’和‘免申即享’确实可以简化政策申请流程，提高政策透明度和可及性，但该观点未提供具体实施后的成效数据，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_3：材料[PP-OP-057-E03]中提到构建‘收集—响应—解决—提升’全过程的涉企诉求办理机制，但该观点未具体说明如何构建这一机制，以及构建后对企业体验的具体影响，存在逻辑跳跃。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：材料[PP-OP-057-E04]中提到动态调整‘无感监管’对象清单和‘无事不扰’事项清单，但该观点未提供具体调整标准和方法，以及调整后对企业合规性和风险识别能力的具体提升效果，存在证据不足。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "深化‘开店一件事’集成服务，强化审批、监管、服务联动，可以提升企业开店便利。根据材料 [PP-OP-057-E01]，这种联动机制通过优化审批流程、加强部门间协作，减少了企业开店的时间和成本，从而提升了企业的实际体验。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "市、区两级惠企政策全量上线‘一网通办’‘随申兑’专区，普惠性政策原则上全部纳入‘免申即享’。根据材料 [PP-OP-057-E02]，这些措施简化了政策申请流程，提高了政策透明度和可及性，有助于企业更便捷地享受政策红利，从而改善其实际体验。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制，推动从‘一件事’到‘一类事’的制度完善。根据材料 [PP-OP-057-E03]，这种机制通过优化诉求处理流程，减少了企业的等待时间和沟通成本，提高了问题解决效率，从而提升了企业的整体满意度和体验。",
+        "target_claim_id": "topic_regional_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "持续规范‘检查码’应用，推进跨部门联合检查，可以减少企业多次接受不同部门检查的情况，从而减少对企业正常运营的干扰。根据材料 [PP-OP-057-E04]，这些措施通过优化检查流程，减少了重复检查，提高了监管效率，从而改善了企业的实际体验。",
+        "target_claim_id": "topic_security_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "动态调整‘无感监管’对象清单和‘无事不扰’事项清单，拓展风险预警范围，可以更好地适应企业运营的动态变化，减少不必要的监管干扰。根据材料 [PP-OP-057-E04]，这种动态调整机制通过及时更新监管对象和事项清单，提高了监管的精准性和有效性，有助于企业更好地合规经营和识别风险。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：材料 [PP-OP-057-E01] 提到的‘开店一件事’集成服务确实可以减少企业开店的时间和成本，但没有具体数据或案例支持这种联动机制对企业实际体验的提升效果。此外，该材料未提及可能存在的政策执行风险，如部门间协作不畅可能导致审批流程反而更加复杂。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：材料 [PP-OP-057-E02] 表明市、区两级惠企政策全量上线‘一网通办’‘随申兑’专区，普惠性政策原则上全部纳入‘免申即享’，有助于简化申请流程。然而，材料中缺乏对这些措施如何具体改善企业实际体验的详细说明，例如政策透明度提高的具体表现或企业享受政策红利的具体案例。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：材料 [PP-OP-057-E02] 提到简化非必要的专家评审和探索批量审批模式，但未提供这些措施在实际操作中如何减少企业制度性交易成本的具体证据。此外，材料中也未讨论简化评审可能带来的风险，如评审质量下降或政策执行偏差。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：材料 [PP-OP-057-E04] 指出动态调整‘无感监管’对象清单和‘无事不扰’事项清单有助于提高监管精准性。然而，材料中未详细说明这种动态调整机制的具体操作流程，以及如何确保及时更新清单以适应企业运营的动态变化。此外，也未提及该机制可能存在的执行风险，如更新不及时或标准不统一导致的监管混乱。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：材料 [PP-OP-057-E01] 提供了深化‘开店一件事’集成服务，强化审批、监管、服务联动的政策规定，但未具体说明这些措施如何减少企业开店的时间和成本，存在一定的推论成分。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：材料 [PP-OP-057-E02] 提到了简化非必要的专家评审，探索批量审批模式，但未提供具体案例或数据证明这些措施能够显著降低企业的制度性交易成本，提高政策红利的可获得性，存在推论。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：材料 [PP-OP-057-E04] 提到了健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管，但未详细说明如何对信用好的企业、风险低的事项最大限度减少现场检查频次，以及这些措施的具体效果，存在推论。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：材料 [PP-OP-057-E04] 提到了动态调整‘无感监管’对象清单和‘无事不扰’事项清单，但未具体说明如何通过及时更新监管对象和事项清单来提高监管的精准性和有效性，存在推论。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "深化‘开店一件事’集成服务，强化审批、监管、服务联动，可以提升企业开店便利。根据材料 [PP-OP-057-E01]，这种联动机制通过优化审批流程、加强部门间协作，减少了企业开店的时间和成本，但需注意部门间协作不畅可能导致审批流程复杂化，因此在实施过程中应加强协调和监督。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "市、区两级惠企政策全量上线‘一网通办’‘随申兑’专区，普惠性政策原则上全部纳入‘免申即享’。根据材料 [PP-OP-057-E02]，这些措施简化了政策申请流程，提高了政策透明度和可及性，有助于企业更便捷地享受政策红利。然而，材料中缺乏具体案例或数据支持这些措施如何具体改善企业实际体验，因此在实施过程中应进一步收集和分析相关数据。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "简化非必要的专家评审，探索批量审批模式，可以推动政策红利直达快享。根据材料 [PP-OP-057-E02]，这些措施减少了不必要的评审环节，降低了企业的制度性交易成本。然而，材料中未提供具体案例或数据证明这些措施的实际效果，且需注意简化评审可能带来的风险，如评审质量下降或政策执行偏差，因此在实施过程中应加强质量控制和风险防范。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "动态调整‘无感监管’对象清单和‘无事不扰’事项清单，拓展风险预警范围，可以更好地适应企业运营的动态变化，减少不必要的监管干扰。根据材料 [PP-OP-057-E04]，这种动态调整机制通过及时更新监管对象和事项清单，提高了监管的精准性和有效性。然而，材料中未详细说明具体操作流程，以及如何确保及时更新清单，因此在实施过程中应明确更新机制和标准，避免更新不及时或标准不统一导致的监管混乱。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.4,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=4.0/10, S=0.400, band=conditional",
+          "[A支持视角] 证据不足，缺乏具体数据或案例支持",
+          "[A支持视角] 未具体说明如何实现联动及具体效果",
+          "[B质疑视角] 材料 [PP-OP-057-E01] 未提供具体的数据或案例来证明联动机制确实提升了企业开店的便利性。",
+          "[B质疑视角] 材料 [PP-OP-057-E01] 未具体说明如何实现联动，以及联动的具体效果。",
+          "[B质疑视角] 材料 [PP-OP-057-E01] 未提及可能存在的政策执行风险，如部门间协作不畅可能导致审批流程更加复杂。"
+        ],
+        "revised_text": "深化‘开店一件事’集成服务，强化审批、监管、服务联动，可以提升企业开店便利。根据材料 [PP-OP-057-E01]，这种联动机制通过优化审批流程、加强部门间协作，减少了企业开店的时间和成本。然而，具体的数据和案例支持尚不充分，且需注意部门间协作不畅可能导致审批流程复杂化，因此在实施过程中应加强协调和监督。",
+        "band": "conditional",
+        "judge_a_support": 4.0,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 缺乏具体案例或数据支持措施如何具体改善企业实际体验",
+          "[B质疑视角] 缺乏具体案例或数据支持措施如何具体改善企业实际体验"
+        ],
+        "revised_text": "市、区两级惠企政策全量上线‘一网通办’‘随申兑’专区，普惠性政策原则上全部纳入‘免申即享’。这些措施简化了政策申请流程，提高了政策透明度和可及性，有助于企业更便捷地享受政策红利。然而，具体改善企业实际体验的效果需要进一步收集和分析相关数据来验证。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 观点未具体说明如何构建机制，以及构建后对企业体验的具体影响",
+          "[B质疑视角] 未具体说明如何构建这一机制，以及构建后对企业体验的具体影响"
+        ],
+        "revised_text": "构建覆盖‘收集—响应—解决—提升’全过程、统一受理、高效联动的涉企诉求办理机制，推动从‘一件事’到‘一类事’的制度完善。具体措施包括优化诉求处理流程，减少企业的等待时间和沟通成本，提高问题解决效率。例如，通过‘一网通办’PC端和移动端的功能升级，优化高频事项操作流程和用户体验，完善企业商事登记全程网办‘线上预审’服务，推动更多符合条件的政务服务实现全程网办。这些措施有助于提升企业的整体满意度和体验。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=3.8/10, S=0.525, band=conditional",
+          "[A支持视角] 材料中未提供具体案例或数据证明这些措施的实际效果",
+          "[A支持视角] 材料中未讨论简化评审可能带来的风险",
+          "[B质疑视角] 材料中未提供具体案例或数据证明措施的实际效果",
+          "[B质疑视角] 未讨论简化评审可能带来的风险"
+        ],
+        "revised_text": "简化非必要的专家评审，探索批量审批模式，可以减少企业的制度性交易成本，提高政策红利的可获得性。根据材料 [PP-OP-057-E02]，这些措施减少了不必要的评审环节。然而，材料中未提供具体案例或数据证明这些措施的实际效果，且需注意简化评审可能带来的风险，如评审质量下降或政策执行偏差，因此在实施过程中应加强质量控制和风险防范。",
+        "band": "conditional",
+        "judge_a_support": 6.75,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 材料未提供具体的数据或案例来证明优化涉企报表审批机制显著降低了企业的制度性交易成本。"
+        ],
+        "revised_text": "优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报‘一件事’，实现更多涉企报表数据共享复用。这表明通过优化审批机制，减少重复填报，有助于降低企业的制度性交易成本，提高其实际体验。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 材料中未提供具体的数据或案例来证明精准推送政策信息的实际效果"
+        ],
+        "revised_text": "依托电子营业执照开展‘政策速递’精准推送，可以支持各区探索电子营业执照和‘经营主体身份码’应用新场景。这表明精准推送政策信息，有助于提高企业对政策的了解和利用，但具体改善效果需要进一步的数据支持。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 材料未详细说明具体减少了多少干扰，存在证据不足的问题",
+          "[B质疑视角] 材料未详细说明具体减少了多少干扰，存在证据不足的问题"
+        ],
+        "revised_text": "持续规范‘检查码’应用，推进跨部门联合检查，可以减少企业多次接受不同部门检查的情况，从而减少对企业正常运营的干扰。根据材料 [PP-OP-057-E04]，这些措施通过优化检查流程，减少了重复检查，提高了监管效率，但具体减少了多少干扰尚需进一步数据支持。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 材料未详细说明具体措施和效果",
+          "[B质疑视角] 材料未详细说明如何对信用好的企业、风险低的事项最大限度减少现场检查频次，以及这些措施的具体效果"
+        ],
+        "revised_text": "健全‘综合+行业’企业信用评价体系，推动‘信用+风险’分级分类监管，对信用好的企业、风险低的事项减少现场检查频次。这表明通过实施‘信用+风险’分级分类监管，可以减少不必要的现场检查，提高监管效率，同时减轻企业负担。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.6125,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=5.5/10, S=0.613, band=pass",
+          "[A支持视角] 材料中未详细说明具体操作流程和更新机制",
+          "[A支持视角] 材料中未提及可能存在的执行风险",
+          "[B质疑视角] 材料中未详细说明具体操作流程，以及如何确保及时更新清单",
+          "[B质疑视角] 材料中未提及该机制可能存在的执行风险，如更新不及时或标准不统一导致的监管混乱",
+          "[B质疑视角] 材料中未具体说明如何通过及时更新监管对象和事项清单来提高监管的精准性和有效性"
+        ],
+        "revised_text": "动态调整‘无感监管’对象清单和‘无事不扰’事项清单，拓展风险预警范围，可以更好地适应企业运营的动态变化，减少不必要的监管干扰。根据材料 [PP-OP-057-E04]，这种动态调整机制通过及时更新监管对象和事项清单，提高了监管的精准性和有效性。然而，材料中未详细说明具体操作流程，以及如何确保及时更新清单，因此在实施过程中应明确更新机制和标准，避免更新不及时或标准不统一导致的监管混乱。此外，还需进一步研究如何通过动态调整清单来具体提升企业的合规经营和风险识别能力。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 聚类观点总结\n\n#### 共同主题：优化城市营商环境，从办事提速走向企业实际体验改善\n\n#### 主要论点\n\n1. **优化涉企报表审批机制降低企业成本**  \n   通过优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报“一件事”，实现更多涉企报表数据共享复用，可以有效减少企业的重复填报工作，降低制度性交易成本，提高企业的实际体验（材料ID：[PP-OP-057-E01]）。然而，具体实施效果需要进一步的数据支持，以验证这些措施是否确实减轻了企业的负担。\n\n2. **精准推送政策信息提高企业政策利用率**  \n   依托电子营业执照开展“政策速递”精准推送，支持各区探索电子营业执照和“经营主体身份码”应用新场景，有助于提高企业对政策的了解和利用（材料ID：[PP-OP-057-E02]）。尽管这一措施在理论上能够提升企业的政策利用率，但实际效果如何仍需通过具体数据和案例来进一步验证。\n\n3. **构建高效涉企诉求办理机制提升企业满意度**  \n   构建覆盖“收集—响应—解决—提升”全过程、统一受理、高效联动的涉企诉求办理机制，优化诉求处理流程，减少企业的等待时间和沟通成本，提高问题解决效率。例如，通过“一网通办”PC端和移动端的功能升级，优化高频事项操作流程和用户体验，完善企业商事登记全程网办“线上预审”服务，推动更多符合条件的政务服务实现全程网办（材料ID：[PP-OP-057-E03]）。这些措施有助于提升企业的整体满意度和体验，但具体效果需要进一步的数据支持。\n\n4. **实施“信用+风险”分级分类监管提高监管效率**  \n   健全“综合+行业”企业信用评价体系，推动“信用+风险”分级分类监管，对信用好的企业、风险低的事项减少现场检查频次，可以减少不必要的现场检查，提高监管效率，同时减轻企业负担（材料ID：[PP-OP-057-E04]）。然而，这些措施如何具体减少对企业正常运营的干扰，以及动态调整“无感监管”对象清单和“无事不扰”事项清单的具体效果，仍需进一步详细说明和数据支持。\n\n#### 风险与限制\n\n- **证据不足**：尽管上述措施在理论上能够改善企业的实际体验，但目前提供的材料中缺乏具体的数据和案例来证明这些措施的实际效果。例如，材料 [PP-OP-057-E01] 和 [PP-OP-057-E04] 均未详细说明具体实施后的成效。\n- **逻辑跳跃**：部分措施虽然提出了改进的方向，但缺乏具体的实施细节和逻辑链条。例如，材料 [PP-OP-057-E02] 中提到的“免申即享”政策，没有具体说明这些措施如何直接改善企业的实际体验。\n- **概念偷换**：材料 [PP-OP-057-E01] 中提到的“审批、监管、服务联动”虽然有助于提升企业开店便利，但未具体说明如何实现联动，以及联动的具体效果，存在一定的概念偷换问题。\n\n综上所述，优化城市营商环境的措施需要在理论和实践之间建立更紧密的联系，通过具体的数据和案例来验证其实际效果，以确保这些措施能够真正改善企业的实际体验。",
+        "tweets": [
+          {
+            "id": "PP-OP-057-E01",
+            "content_id": "PP-OP-057-E01",
+            "text": "（资料日期：2026-01-04）强化“高效办成一件事”事项常态化运行机制，围绕企业全生命周期，实施新一批重点事项。强化已上线重点事项成效评价反馈，完善“一件事”服务场景。深化“开店一件事”集成服务，强化审批、监管、服务联动，提升企业开店便利。优化涉企报表审批机制，推动更多涉企报表纳入企业数据填报“一件事”，实现更多涉企报表数据共享复用。",
+            "article_id": "d2856194719641d3",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-057-E02",
+            "content_id": "PP-OP-057-E02",
+            "text": "（资料日期：2026-01-04）持续优化惠企政策申请、受理、审核、兑现等全流程服务。市、区两级惠企政策全量上线“一网通办”“随申兑”专区。普惠性政策原则上全部纳入“免申即享”。简化非必要的专家评审，探索批量审批模式，推动政策红利直达快享。依托“政策公开讲”“处长（科长）讲政策”等机制开展惠企政策解读。推动开展全链条产业政策梳理，提高政策协同性。分类制定“惠企政策集成包”，依托街镇、园区楼宇推动政策触达。",
+            "article_id": "d2856194719641d3",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-057-E03",
+            "content_id": "PP-OP-057-E03",
+            "text": "（资料日期：2026-01-04）鼓励各区融合政务服务和企业服务功能，提供融资、人才、法律、出海等增值服务。推动“一网通办”PC端、移动端功能升级，优化移动端高频事项操作流程和用户体验。完善企业商事登记全程网办“线上预审”服务。优化“线上预审、线下交件”等业务事项，推动更多符合条件的政务服务实现全程网办。依托电子营业执照开展“政策速递”精准推送。支持各区探索电子营业执照和“经营主体身份码”应用新场景。优化12345市民服务热线涉企诉求分办机制，发挥好市外商投资企业投诉中心等专业机构作用。聚焦企业反映问题，强化政务服务“好差评”，完善以评促改闭环管理机制。构建覆盖“收集—响应—解决—提升”全过程、统一受理、高效联动的涉企诉求办理机制，推动从“一件事”到“一类事”的制度完善。",
+            "article_id": "d2856194719641d3",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-057-E04",
+            "content_id": "PP-OP-057-E04",
+            "text": "（资料日期：2026-01-04）持续规范“检查码”应用，推进跨部门联合检查，推动跨部门综合监管提质增效。健全“综合+行业”企业信用评价体系，推动“信用+风险”分级分类监管，对信用好的企业、风险低的事项最大限度减少现场检查频次。动态调整“无感监管”对象清单和“无事不扰”事项清单，拓展风险预警范围。应用数据筛查等方式，拓展非现场检查场景应用范围。依托“一网通办”优化合规指引发布和查询服务。健全投诉举报异常名录的管理、共享和应用机制，压减职业索赔、职业举报牟利空间。强化信息共享及同类型问题分析应对，聚焦餐饮、零售等领域，依托行业商协会加强对经营主体的指导，提升合规经营和风险识别能力。",
+            "article_id": "d2856194719641d3",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-057-E05",
+            "content_id": "PP-OP-057-E05",
+            "text": "（资料日期：2026-01-04）升级涉企侵权信息处理服务包，加强涉企侵权信息受理服务站、守沪e站、网络检察空间站工作协同，持续打击涉企网络谣言、舆情敲诈和“网络水军”等违法行为。重点整治在企业上市等时间节点发布涉企虚假不实信息、胁迫企业开展商务合作等行为。压实网站平台主体责任，提升涉企网络侵权处置质效。健全防范和化解拖欠账款协同共治机制，确保机关、事业单位零拖欠。加强监督考核，指导国有企业加大债务清偿化解力度。推动大型企业优化供应链管理，提高账款支付效率。推动行业协会和相关第三方机构建立账期信息定期披露制度。",
+            "article_id": "d2856194719641d3",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "优化城市营商环境：从办事提速到企业实际体验改善",
+      "global_thesis": "优化城市营商环境不仅需要提升办事效率，更应注重企业实际体验的改善，通过具体措施和数据验证来确保政策的有效性。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "引言：营商环境优化的必要性",
+          "goal": "简要介绍优化城市营商环境的背景和重要性，引出本文的核心议题。",
+          "key_points": [
+            "优化城市营商环境是提升城市竞争力的关键举措",
+            "从办事提速到企业实际体验改善是当前优化工作的重点"
+          ],
+          "related_cluster_ids": []
+        },
+        {
+          "id": "section_2",
+          "name": "事实铺陈：现有优化措施",
+          "goal": "列举当前已实施的优化措施，包括涉企报表审批机制、政策信息推送、涉企诉求办理机制和信用分级分类监管。",
+          "key_points": [
+            "优化涉企报表审批机制，减少企业重复填报工作",
+            "依托电子营业执照开展政策信息精准推送",
+            "构建高效涉企诉求办理机制，优化用户体验",
+            "实施‘信用+风险’分级分类监管，减少现场检查频次"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "分析展开：措施的理论基础",
+          "goal": "分析这些措施的理论基础和预期效果，解释其在改善企业实际体验方面的潜在作用。",
+          "key_points": [
+            "涉企报表审批机制优化可以降低制度性交易成本",
+            "政策信息精准推送有助于提高企业政策利用率",
+            "高效涉企诉求办理机制可以减少企业的等待时间和沟通成本",
+            "信用分级分类监管可以提高监管效率，减轻企业负担"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "问题张力：实际效果的不确定性",
+          "goal": "指出当前措施在实际效果方面的不确定性，强调需要进一步的数据支持和验证。",
+          "key_points": [
+            "现有材料缺乏具体数据和案例来证明措施的实际效果",
+            "部分措施存在逻辑跳跃和概念偷换问题",
+            "需要建立更紧密的理论与实践联系"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "路径回应：具体改进方向",
+          "goal": "提出具体的改进方向和建议，以确保优化措施能够真正改善企业的实际体验。",
+          "key_points": [
+            "加强数据收集和分析，验证措施的实际效果",
+            "细化实施细节，确保政策落地",
+            "建立反馈机制，及时调整优化措施",
+            "加强跨部门协作，提升整体效率"
+          ],
+          "related_cluster_ids": [
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束展望：未来前景",
+          "goal": "总结全文，展望未来优化城市营商环境的前景，强调持续改进的重要性。",
+          "key_points": [
+            "持续优化营商环境是城市发展的长期任务",
+            "通过数据支持和政策调整，逐步实现企业实际体验的改善",
+            "期待更多创新措施的出台和实施"
+          ],
+          "related_cluster_ids": []
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 38416,
+    "completion_tokens": 8986,
+    "request_seconds": 3999.0670066894963,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 2204.8605342227966
+}

@@ -1,0 +1,211 @@
+{
+  "id": "PP-OP-039",
+  "method": "B0",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "4d0976afd534c8aeae87",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财产性判项未履行完毕的案件需提供详细材料",
+          "reason": "直接回应了题目中关于财产性判项与减刑假释关联的具体操作要求，准确对应情境。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确指出了需要提供的材料类型（执行裁定、缴付款票据、财产申报等），内容具体且有辨识度。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由解释了为何需要这些材料（确保审查的全面性和准确性），支持了主张的合理性，但未展开材料如何具体影响判断。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据[PP-OP-039-E02]直接支持，材料引用准确且完整，未超出或误读规定范围。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了审查材料的要求，但未明确说明材料缺失的后果或例外情况，边界意识一般。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达简洁明了，结构紧凑，普通读者能迅速理解核心要求。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "财产性判项未履行完毕的案件需提供详细材料",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-039-E02]"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 5,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "罪犯确有履行能力而不履行财产性判项，一般不予减刑假释",
+          "reason": "准确抓住了题目核心矛盾（履行能力与减刑假释的关联），直接回应了正当性中的惩罚性边界。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张明确区分了“确有履行能力而不履行”这一具体情形，并给出了“一般不予减刑假释”的清晰判断，有辨识度。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了法律依据，解释了该规则的存在（法律对履行财产性判项的要求），但未深入论证为何能力与履行挂钩。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据[PP-OP-039-E01]和[PP-OP-039-E04]直接支持，引用准确，未混淆不同条款的适用范围。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了“除法律规定情形外”的例外，但未具体说明例外情形或如何判断履行能力，边界意识一般。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达准确简洁，逻辑关系清晰，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "罪犯确有履行能力而不履行财产性判项，一般不予减刑假释",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-039-E01], [PP-OP-039-E04]"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "罪犯确无履行能力不影响悔改表现的认定",
+          "reason": "直接回应了题目中关于财产性判项与悔改表现关联的边界问题，解释了正当性中的人道考量。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "明确区分了“确无履行能力”这一具体条件，并给出了其对悔改表现认定的明确影响（不影响），内容具体。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了法律依据，解释了该规则的存在（法律对经济能力的考虑），但未深入论证为何能力与悔改表现脱钩。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据[PP-OP-039-E01]和[PP-OP-039-E03]直接支持，引用准确，未混淆履行能力与悔改表现的关系。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "指出了履行能力不影响悔改表现，但未说明如何认定“确无履行能力”或其与其他判项的优先顺序，边界意识一般。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达清晰，逻辑关系明确，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "罪犯确无履行能力不影响悔改表现的认定",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-039-E01], [PP-OP-039-E03]"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 5,
+        "boundaries": 2,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财产性判项执行情况是减刑假释的重要审查因素",
+          "reason": "准确抓住了题目核心问题（财产性判项与减刑假释的关联），直接回应了正当性中的程序性要求。"
+        },
+        "specificity": {
+          "quote": "",
+          "reason": "主张指出了财产性判项执行情况的“重要地位”，但“重要”程度和具体影响机制未明确，属于基本合格。"
+        },
+        "reasoning": {
+          "quote": "",
+          "reason": "理由引用了法律依据，解释了为何要审查（作为判断悔改表现的因素之一），但未展开说明如何判断或影响程度。"
+        },
+        "grounding": {
+          "quote": "",
+          "reason": "依据[PP-OP-039-E01]直接支持，引用准确，未超出规定范围。"
+        },
+        "boundaries": {
+          "quote": "",
+          "reason": "仅笼统指出是“重要审查因素”，未说明其与其他因素的权衡关系或适用条件，边界意识较弱。"
+        },
+        "clarity": {
+          "quote": "",
+          "reason": "表达简洁明了，结构紧凑，易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "财产性判项执行情况是减刑假释的重要审查因素",
+          "status": "supported",
+          "central": true,
+          "source": "[PP-OP-039-E01]"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财产性判项未履行完毕的案件需提供详细材料\",\n          \"reason\": \"直接回应了题目中关于财产性判项与减刑假释关联的具体操作要求，准确对应情境。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确指出了需要提供的材料类型（执行裁定、缴付款票据、财产申报等），内容具体且有辨识度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由解释了为何需要这些材料（确保审查的全面性和准确性），支持了主张的合理性，但未展开材料如何具体影响判断。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据[PP-OP-039-E02]直接支持，材料引用准确且完整，未超出或误读规定范围。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了审查材料的要求，但未明确说明材料缺失的后果或例外情况，边界意识一般。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达简洁明了，结构紧凑，普通读者能迅速理解核心要求。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"财产性判项未履行完毕的案件需提供详细材料\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-039-E02]\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 5,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"罪犯确有履行能力而不履行财产性判项，一般不予减刑假释\",\n          \"reason\": \"准确抓住了题目核心矛盾（履行能力与减刑假释的关联），直接回应了正当性中的惩罚性边界。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张明确区分了“确有履行能力而不履行”这一具体情形，并给出了“一般不予减刑假释”的清晰判断，有辨识度。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了法律依据，解释了该规则的存在（法律对履行财产性判项的要求），但未深入论证为何能力与履行挂钩。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据[PP-OP-039-E01]和[PP-OP-039-E04]直接支持，引用准确，未混淆不同条款的适用范围。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了“除法律规定情形外”的例外，但未具体说明例外情形或如何判断履行能力，边界意识一般。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达准确简洁，逻辑关系清晰，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"罪犯确有履行能力而不履行财产性判项，一般不予减刑假释\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-039-E01], [PP-OP-039-E04]\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"罪犯确无履行能力不影响悔改表现的认定\",\n          \"reason\": \"直接回应了题目中关于财产性判项与悔改表现关联的边界问题，解释了正当性中的人道考量。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"明确区分了“确无履行能力”这一具体条件，并给出了其对悔改表现认定的明确影响（不影响），内容具体。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了法律依据，解释了该规则的存在（法律对经济能力的考虑），但未深入论证为何能力与悔改表现脱钩。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据[PP-OP-039-E01]和[PP-OP-039-E03]直接支持，引用准确，未混淆履行能力与悔改表现的关系。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"指出了履行能力不影响悔改表现，但未说明如何认定“确无履行能力”或其与其他判项的优先顺序，边界意识一般。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达清晰，逻辑关系明确，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"罪犯确无履行能力不影响悔改表现的认定\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-039-E01], [PP-OP-039-E03]\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 5,\n        \"boundaries\": 2,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财产性判项执行情况是减刑假释的重要审查因素\",\n          \"reason\": \"准确抓住了题目核心问题（财产性判项与减刑假释的关联），直接回应了正当性中的程序性要求。\"\n        },\n        \"specificity\": {\n          \"quote\": \"\",\n          \"reason\": \"主张指出了财产性判项执行情况的“重要地位”，但“重要”程度和具体影响机制未明确，属于基本合格。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"\",\n          \"reason\": \"理由引用了法律依据，解释了为何要审查（作为判断悔改表现的因素之一），但未展开说明如何判断或影响程度。\"\n        },\n        \"grounding\": {\n          \"quote\": \"\",\n          \"reason\": \"依据[PP-OP-039-E01]直接支持，引用准确，未超出规定范围。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"\",\n          \"reason\": \"仅笼统指出是“重要审查因素”，未说明其与其他因素的权衡关系或适用条件，边界意识较弱。\"\n        },\n        \"clarity\": {\n          \"quote\": \"\",\n          \"reason\": \"表达简洁明了，结构紧凑，易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"财产性判项执行情况是减刑假释的重要审查因素\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"[PP-OP-039-E01]\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3247,
+    "completion_tokens": 1732,
+    "request_seconds": 40.23610843811184,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

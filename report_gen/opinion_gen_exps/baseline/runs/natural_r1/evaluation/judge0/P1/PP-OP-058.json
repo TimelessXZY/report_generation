@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-058",
+  "method": "P1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "430a33f43e32375ddd01",
+  "permutation": [
+    0,
+    3,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者应享有与普通劳动者相同的权益保障",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "超龄劳动者应享有与普通劳动者相同的权益保障",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-058-E01]，超龄劳动者在受用人单位劳动管理、从事有报酬劳动的情况下，应享有劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益，这表明超龄劳动者与普通劳动者在权益保障方面应享有同等对待。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-058-E01]",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "超龄劳动者应享有与普通劳动者相同的权益保障",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "超龄劳动者应享有与普通劳动者相同的权益保障",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "超龄劳动者应享有劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者应享有工伤保险和基本养老保险待遇",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "超龄劳动者应享有工伤保险和基本养老保险待遇",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-058-E04]和[PP-OP-058-E05]，用人单位应为超龄劳动者参加工伤保险并缴纳工伤保险费，同时超龄劳动者可以选择继续参加职工基本养老保险和医疗保险，这有助于保障超龄劳动者的社会保障权益。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-058-E04]和[PP-OP-058-E05]",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "超龄劳动者应享有工伤保险和基本养老保险待遇",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "超龄劳动者应享有工伤保险和基本养老保险待遇",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "用人单位应为超龄劳动者参加工伤保险并缴纳工伤保险费",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E04"
+        },
+        {
+          "claim": "超龄劳动者可以选择继续参加职工基本养老保险和医疗保险",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者的劳动报酬应不低于当地最低工资标准",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "超龄劳动者的劳动报酬应不低于当地最低工资标准",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-058-E03]，用人单位支付给超龄劳动者的劳动报酬不得低于当地最低工资标准，且应以货币形式按约定及时足额支付，这有助于保障超龄劳动者的经济权益。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-058-E03]",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "超龄劳动者的劳动报酬应不低于当地最低工资标准",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "超龄劳动者的劳动报酬应不低于当地最低工资标准",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "用人单位支付给超龄劳动者的劳动报酬不得低于当地最低工资标准",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E03"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "超龄劳动者的工作时间和休息休假应合理安排",
+          "reason": "直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "超龄劳动者的工作时间和休息休假应合理安排",
+          "reason": "主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。"
+        },
+        "reasoning": {
+          "quote": "根据[PP-OP-058-E02]，用人单位应合理安排超龄劳动者的工作时间和休息休假，一般不安排超龄劳动者加班，这有助于保护超龄劳动者的身体健康和工作质量。",
+          "reason": "主要推理环节完整，理由足以支持结论，区分事实、推断与建议。"
+        },
+        "grounding": {
+          "quote": "根据[PP-OP-058-E02]",
+          "reason": "依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。"
+        },
+        "boundaries": {
+          "quote": "超龄劳动者的工作时间和休息休假应合理安排",
+          "reason": "指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。"
+        },
+        "clarity": {
+          "quote": "超龄劳动者的工作时间和休息休假应合理安排",
+          "reason": "准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "用人单位应合理安排超龄劳动者的工作时间和休息休假，一般不安排超龄劳动者加班",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-058-E02"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者应享有与普通劳动者相同的权益保障\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"超龄劳动者应享有与普通劳动者相同的权益保障\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-058-E01]，超龄劳动者在受用人单位劳动管理、从事有报酬劳动的情况下，应享有劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益，这表明超龄劳动者与普通劳动者在权益保障方面应享有同等对待。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-058-E01]\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"超龄劳动者应享有与普通劳动者相同的权益保障\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"超龄劳动者应享有与普通劳动者相同的权益保障\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"超龄劳动者应享有劳动报酬、休息休假、劳动安全卫生、工伤保障等基本权益\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者应享有工伤保险和基本养老保险待遇\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"超龄劳动者应享有工伤保险和基本养老保险待遇\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-058-E04]和[PP-OP-058-E05]，用人单位应为超龄劳动者参加工伤保险并缴纳工伤保险费，同时超龄劳动者可以选择继续参加职工基本养老保险和医疗保险，这有助于保障超龄劳动者的社会保障权益。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-058-E04]和[PP-OP-058-E05]\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"超龄劳动者应享有工伤保险和基本养老保险待遇\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"超龄劳动者应享有工伤保险和基本养老保险待遇\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"用人单位应为超龄劳动者参加工伤保险并缴纳工伤保险费\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E04\"\n        },\n        {\n          \"claim\": \"超龄劳动者可以选择继续参加职工基本养老保险和医疗保险\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者的劳动报酬应不低于当地最低工资标准\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"超龄劳动者的劳动报酬应不低于当地最低工资标准\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-058-E03]，用人单位支付给超龄劳动者的劳动报酬不得低于当地最低工资标准，且应以货币形式按约定及时足额支付，这有助于保障超龄劳动者的经济权益。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-058-E03]\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"超龄劳动者的劳动报酬应不低于当地最低工资标准\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"超龄劳动者的劳动报酬应不低于当地最低工资标准\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"用人单位支付给超龄劳动者的劳动报酬不得低于当地最低工资标准\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E03\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"超龄劳动者的工作时间和休息休假应合理安排\",\n          \"reason\": \"直接回应问题中的具体对象或矛盾，主张和理由都基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"超龄劳动者的工作时间和休息休假应合理安排\",\n          \"reason\": \"主张具体，解释关键影响机制或实施安排，能与泛泛表态区分。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"根据[PP-OP-058-E02]，用人单位应合理安排超龄劳动者的工作时间和休息休假，一般不安排超龄劳动者加班，这有助于保护超龄劳动者的身体健康和工作质量。\",\n          \"reason\": \"主要推理环节完整，理由足以支持结论，区分事实、推断与建议。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据[PP-OP-058-E02]\",\n          \"reason\": \"依据使用准确且克制，事实、假设、预测、建议区分清楚，支持程度与表述强度充分匹配。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"超龄劳动者的工作时间和休息休假应合理安排\",\n          \"reason\": \"指出至少一个实质相关的适用条件、限制、权衡或受影响群体，整体不过度绝对化。\"\n        },\n        \"clarity\": {\n          \"quote\": \"超龄劳动者的工作时间和休息休假应合理安排\",\n          \"reason\": \"准确简洁，主张和理由衔接自然，普通读者能迅速抓住要点。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"用人单位应合理安排超龄劳动者的工作时间和休息休假，一般不安排超龄劳动者加班\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-058-E02\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2951,
+    "completion_tokens": 1985,
+    "request_seconds": 64.23241062182933,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

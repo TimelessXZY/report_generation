@@ -1,0 +1,20 @@
+{
+  "path": "/home/admin2024/repos/xzy_ReportGenerate/.runtime/bge-large-zh-v1.5",
+  "files_sha256": {
+    "tokenizer_config.json": "0b29c7bfc889e53b36d9dd3e686dd4300f6525110eaa98c76a5dafceb2029f53",
+    "README.md": "5f4b73469fc5e2076f75ef6d380d48c6fd84bd99ae01631db4732e58f70e28a6",
+    "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "model.safetensors": "7dbcea21e143a9730e5ed21151bf68c02b6855397840b4f8a98f8246f233b219",
+    "config_sentence_transformers.json": "58ebb58633547c3c63ce54f3e66699aa8fdf0120291592117f58c6100f64d805",
+    "sentence_bert_config.json": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+    "tokenizer.json": "7dfbf1966ebf99d471c3796e9b457329d2b2182b817e144f1e904b957745c839",
+    "config.json": "e9dbe0f7dde69f9781f2cccf6fd4e5d4093050645417fd16afc128e086bb7252",
+    "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+    "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+    "1_Pooling/config.json": "13e69897522ee8255104483ed9f219465d1be3936654a54a318758738052789e"
+  },
+  "normalized": true,
+  "max_seq_length": 512,
+  "text": "claim + newline + reasoning; no query prefix",
+  "ASD": "mean((1-cosine)/2)"
+}

@@ -1,0 +1,750 @@
+{
+  "id": "PP-OP-027",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "确保全员培训与政策宣传",
+      "reasoning": "医护人员、导医、助医、志愿者等的全员培训是政策顺利实施的关键。确保所有相关人员了解政策内容和执行流程。此外，通过多种渠道宣传政策，可以提高群众的知晓度和满意度，减少因信息不对称导致的误解和争议。",
+      "evidence_ids": [
+        "PP-OP-027-E04",
+        "PP-OP-027-E06"
+      ]
+    },
+    {
+      "claim": "确保信息系统改造升级的安全性与稳定性",
+      "reasoning": "医疗机构需完成信息系统改造升级，并进行稳定性、安全性测试。这是为了防止技术问题导致的服务中断，确保患者在三日内回（复）诊时能够顺利享受免缴普通门诊诊察费的政策。信息系统改造升级的安全性和稳定性是政策顺利实施的基础。",
+      "evidence_ids": [
+        "PP-OP-027-E02"
+      ]
+    },
+    {
+      "claim": "政策实施需监测回（复）诊号源使用情况",
+      "reasoning": "各医疗机构需重点关注回（复）诊预约率和回（复）诊患者预就诊占比等指标。监测这些指标有助于评估政策对挂号资源的影响，确保号源合理分配，避免资源浪费。",
+      "evidence_ids": [
+        "PP-OP-027-E03"
+      ]
+    },
+    {
+      "claim": "明确适用范围与细化宣传，确保信息一致",
+      "reasoning": "一次挂号多日有效政策需明确适用范围，如普通门诊，以及例外情况，如急诊、多学科诊疗门诊等。此外，需细化政策内容，如挂号流程、号源管理等，并通过电子显示屏、官方网站、官微等渠道进行宣传，确保患者和医护人员充分理解。同时，应建立宣传效果评估机制，定期检查宣传内容的一致性和准确性，及时纠正偏差，避免执行过程中的混淆和争议。",
+      "evidence_ids": [
+        "PP-OP-027-E06"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "确保全员培训与政策宣传",
+        "explanation": "医护人员、导医、助医、志愿者等的全员培训是政策顺利实施的关键。确保所有相关人员了解政策内容和执行流程。此外，通过多种渠道宣传政策，可以提高群众的知晓度和满意度，减少因信息不对称导致的误解和争议。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-027-E04",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）各医疗机构要加强对医护人员、导医、助医、志愿者等的全员培训，讲清项目适用对象、内容、免费政策及就诊流程，做到“人人知晓”。要教育引导接诊医师根据患者实际就诊情况，积极主动为有回（复）诊需求的患者做好诊间预约服务。要严格落实首诊负责制，做好首诊、回（复）诊的环节衔接，引导患者分时分流分段有序就诊，保障诊疗质量。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-027-E06",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）各地各单位要及时做好实事项目政策解读，提高群众知晓度。各医疗机构要做好门诊流程、分诊人员、挂号系统的准备，充分利用电子显示屏、官方网站、官微等媒体开展大力宣传，告知群众挂号途径和回（复）诊流程，不断增强人民群众看病就医的获得感。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "确保信息系统改造升级的安全性与稳定性",
+        "explanation": "医疗机构需完成信息系统改造升级，并进行稳定性、安全性测试。这是为了防止技术问题导致的服务中断，确保患者在三日内回（复）诊时能够顺利享受免缴普通门诊诊察费的政策。信息系统改造升级的安全性和稳定性是政策顺利实施的基础。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-027-E02",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）医疗机构完善院内“一次挂号管三天”就医流程，完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行。（三）全面实施（5月7日以后）。各医疗机构安排人员开展导医指引、“一站式”服务，确保实事项目落实到位。各地卫生健康部门开展现场调研、督促指导，了解群众反响，不断完善政策措施。我委将加强对附属市属医院督促指导，定期调度全市工作开展情况，做好省级督导迎检工作，总结面上经验，组织效果评估，选树典型事例，推广群众反映好、社会影响好的经验做法。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.9
+      },
+      {
+        "id": "topic_economic_expert_2",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "政策实施需监测回（复）诊号源使用情况",
+        "explanation": "各医疗机构需重点关注回（复）诊预约率和回（复）诊患者预就诊占比等指标。监测这些指标有助于评估政策对挂号资源的影响，确保号源合理分配，避免资源浪费。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-027-E03",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）各地、各单位要提高政治站位，切实履行责任，督促医疗机构落实工作举措；各医疗机构要根据自身实际情况设计流程，在不影响医疗服务效率的基础上，充分预留足够的回（复）诊号；要重点关注门诊分时段预约诊疗率、回（复）诊预约率、回（复）诊患者预就诊占比、患者门诊满意度等监测指标，及时优化工作流程。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.7
+      },
+      {
+        "id": "topic_regional_expert_1",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "明确适用范围与细化宣传，确保信息一致",
+        "explanation": "一次挂号多日有效政策需明确适用范围，如普通门诊，以及例外情况，如急诊、多学科诊疗门诊等。此外，需细化政策内容，如挂号流程、号源管理等，并通过电子显示屏、官方网站、官微等渠道进行宣传，确保患者和医护人员充分理解。同时，应建立宣传效果评估机制，定期检查宣传内容的一致性和准确性，及时纠正偏差，避免执行过程中的混淆和争议。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-027-E06",
+            "article_id": "eb5b24dab2c975a1",
+            "text": "（资料日期：2024-04-28）各地各单位要及时做好实事项目政策解读，提高群众知晓度。各医疗机构要做好门诊流程、分诊人员、挂号系统的准备，充分利用电子显示屏、官方网站、官微等媒体开展大力宣传，告知群众挂号途径和回（复）诊流程，不断增强人民群众看病就医的获得感。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：观点中提到的‘需要进一步细化和宣传’，但未具体说明哪些方面需要细化，以及宣传的具体方式和目标群体。这可能导致政策在实际执行中出现模糊地带，影响政策效果。[PP-OP-027-E01]、[PP-OP-027-E06]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点强调了流程设计应灵活适应不同医疗机构的实际情况，但未提供具体如何实现这一灵活性的建议。此外，虽然提到了减少患者等待时间和提高医疗服务效率，但未明确这些目标的具体衡量标准。[PP-OP-027-E02]、[PP-OP-027-E03]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：观点中提到的挂号收入减少，但未提供具体的数据支持这一论点。此外，虽然提到了制定合理的补偿机制，但未明确补偿机制的具体形式和实施方法。[PP-OP-027-E01]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：观点中提到的监测指标，但未具体说明如何利用这些指标来优化工作流程，以及优化的具体目标是什么。这可能导致监测工作流于形式，无法真正提高政策执行效率。[PP-OP-027-E03]",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到需要进一步细化和宣传，但未具体说明细化的内容和宣传的方式。根据[PP-OP-027-E06]，可以明确宣传的具体渠道和内容，如利用电子显示屏、官方网站、官微等媒体进行政策解读和流程说明。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点认为政策可能导致医院挂号收入减少，但没有提供具体的数据支持。根据[PP-OP-027-E01]，虽然政策规定三日内回（复）诊免缴普通门诊诊察费，但具体收入损失的评估需要进一步的数据分析。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到需要加强监督与指导，但未具体说明监督与指导的具体措施。根据[PP-OP-027-E02]，可以明确卫生健康部门的现场调研、督促指导的具体内容，如定期检查信息系统运行情况、收集患者反馈等。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提到需要监测信息系统运行，但未具体说明监测的频率和方式。根据[PP-OP-027-E03]，可以明确监测的具体指标和频率，如每日监测门诊分时段预约诊疗率、回（复）诊预约率等，确保及时发现问题并优化流程。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "一次挂号多日有效政策需明确适用范围，如普通门诊，以及例外情况，如急诊、多学科诊疗门诊等。此外，需细化政策内容，如挂号流程、号源管理等，并通过电子显示屏、官方网站、官微等渠道进行宣传，确保患者和医护人员充分理解，避免执行过程中的混淆和争议。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政策的成功推广需要医疗机构在流程设计和信息系统支持方面进行充分准备。流程设计应灵活适应不同医疗机构的实际情况，如根据患者流量调整号源分配。同时，需设定具体衡量标准，如减少患者等待时间、提高医疗服务效率等，确保政策的高效执行。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "患者在三日内回（复）诊时免缴普通门诊诊察费，可能导致医院挂号收入减少。虽然具体损失金额需进一步数据分析，但各医疗机构应评估挂号收入损失，并制定合理的补偿机制，如政府补贴或内部调整，确保医院运营不受影响。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "卫生健康部门需加强监督与指导，定期检查信息系统运行情况，收集患者反馈，并不断完善政策措施。具体措施包括现场调研、督促指导，确保政策的顺利实施和患者服务的连续性。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各医疗机构需重点关注门诊分时段预约诊疗率、回（复）诊预约率等监测指标，每日监测并分析数据，及时发现信息系统运行中的问题。优化的具体目标包括提高号源利用率、减少患者等待时间、提升患者满意度等，确保政策的高效执行和患者服务的稳定性。",
+        "target_claim_id": "topic_security_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：观点中提到的通过电子显示屏、官方网站、官微等渠道进行宣传，确保患者和医护人员充分理解，避免执行过程中的混淆和争议。然而，材料 [PP-OP-027-E06] 中虽然提到了利用多种媒体进行宣传，但并未具体说明如何确保宣传效果，以及如何评估患者和医护人员的理解程度，可能存在执行效果不佳的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：观点中提到的设定具体衡量标准，如减少患者等待时间、提高医疗服务效率等，确保政策的高效执行。然而，材料 [PP-OP-027-E03] 中虽然提到了监测指标，但并未详细说明这些指标的具体衡量标准和评估方法，可能存在衡量标准不明确、评估方法不科学的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：观点中提到的患者在三日内回（复）诊时免缴普通门诊诊察费，可能导致医院挂号收入减少。虽然材料 [PP-OP-027-E01] 中提到了免缴普通门诊诊察费的政策，但并未提供具体的数据支持挂号收入减少的推论，也未明确说明政府补贴或内部调整的具体方式，存在证据不足和政策执行风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：观点中提到的卫生健康部门需加强监督与指导，定期检查信息系统运行情况，收集患者反馈，并不断完善政策措施。然而，材料 [PP-OP-027-E02] 中虽然提到了卫生健康部门的监督与指导，但并未具体说明监督与指导的频率、方式和标准，以及如何确保患者反馈的有效性和及时性，可能存在监督与指导不足的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点强调了政策宣传的重要性，但未具体说明如何处理宣传过程中可能出现的患者对政策理解的偏差，特别是在不同渠道宣传内容的一致性问题。材料 [PP-OP-027-E06] 提到了利用多种媒体进行宣传，但没有提及如何确保信息的一致性和准确性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：该观点提出了挂号收入减少的问题，但没有提供具体的证据或数据支持这一推论。材料 [PP-OP-027-E01] 提到了免缴普通门诊诊察费，但没有具体说明挂号收入减少的幅度和影响。此外，补偿机制的具体形式和可行性也未详细说明。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到了卫生健康部门的监督与指导，但没有具体说明监督与指导的频率和方式，以及如何确保这些措施的有效性。材料 [PP-OP-027-E02] 提到了现场调研和督促指导，但没有详细说明这些措施的具体实施步骤和效果评估方法。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_3：该观点提到了监测指标和优化目标，但没有具体说明如何在日常运营中实现这些目标，特别是在资源有限的情况下。材料 [PP-OP-027-E03] 提到了监测指标，但没有详细说明如何通过这些指标进行具体的优化措施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "一次挂号多日有效政策需明确适用范围，如普通门诊，以及例外情况，如急诊、多学科诊疗门诊等。此外，需细化政策内容，如挂号流程、号源管理等，并通过电子显示屏、官方网站、官微等渠道进行宣传，确保患者和医护人员充分理解。同时，应建立宣传效果评估机制，定期检查宣传内容的一致性和准确性，及时纠正偏差，避免执行过程中的混淆和争议。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "政策的成功推广需要医疗机构在流程设计和信息系统支持方面进行充分准备。流程设计应灵活适应不同医疗机构的实际情况，如根据患者流量调整号源分配。同时，需设定具体衡量标准，如减少患者等待时间、提高医疗服务效率等，并明确评估方法，确保政策的高效执行。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "患者在三日内回（复）诊时免缴普通门诊诊察费，可能导致医院挂号收入减少。虽然具体损失金额需进一步数据分析，但各医疗机构应评估挂号收入损失，并制定合理的补偿机制，如政府补贴或内部调整，确保医院运营不受影响。建议卫生健康部门提供具体的数据支持和补偿机制的指导，以增强政策的可行性。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "卫生健康部门需加强监督与指导，定期检查信息系统运行情况，收集患者反馈，并不断完善政策措施。具体措施包括每月进行一次现场调研，每周进行一次信息系统运行情况检查，并建立患者反馈机制，确保反馈的有效性和及时性，及时调整政策。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各医疗机构需重点关注门诊分时段预约诊疗率、回（复）诊预约率等监测指标，每日监测并分析数据，及时发现信息系统运行中的问题。优化的具体目标包括提高号源利用率、减少患者等待时间、提升患者满意度等。建议在资源有限的情况下，通过数据分析和流程优化，逐步实现这些目标，确保政策的高效执行和患者服务的稳定性。",
+        "target_claim_id": "topic_security_expert_3"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[A支持视角] 未具体说明细化的内容和宣传的方式",
+          "[A支持视角] 未具体说明如何确保宣传效果和信息的一致性",
+          "[B质疑视角] 未具体说明哪些方面需要细化",
+          "[B质疑视角] 未具体说明如何确保宣传效果和信息一致性"
+        ],
+        "revised_text": "一次挂号多日有效政策需明确适用范围，如普通门诊，以及例外情况，如急诊、多学科诊疗门诊等。此外，需细化挂号流程、号源管理等具体方面，并通过电子显示屏、官方网站、官微等渠道进行宣传，确保患者和医护人员充分理解。同时，应建立宣传效果评估机制，定期检查宣传内容的一致性和准确性，及时纠正偏差，避免执行过程中的混淆和争议。具体细化内容包括：挂号流程的优化、号源管理的透明化、患者回诊流程的简化等。宣传效果评估机制应包括定期的问卷调查和反馈收集，确保信息的一致性和准确性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 具体衡量标准和评估方法的详细说明不足",
+          "[B质疑视角] 未提供具体如何实现流程灵活性的建议",
+          "[B质疑视角] 未详细说明衡量标准和评估方法"
+        ],
+        "revised_text": "政策的成功推广需要医疗机构在流程设计和信息系统支持方面进行充分准备。流程设计应灵活适应不同医疗机构的实际情况，例如根据患者流量调整号源分配，具体措施包括但不限于动态调整号源数量、优化预约系统等。同时，需设定具体衡量标准，如减少患者等待时间、提高医疗服务效率等，并明确评估方法，如通过患者满意度调查、门诊预约率和复诊率等指标进行定期评估，确保政策的高效执行。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass",
+          "[B质疑视角] 未具体说明宣传的具体方式和目标群体"
+        ],
+        "revised_text": "此外，通过多种渠道宣传政策，如电子显示屏、官方网站、官微等，可以提高群众的知晓度和满意度，减少因信息不对称导致的误解和争议。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": false,
+        "score": 0.4625,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=4.0/10, S=0.463, band=conditional",
+          "[A支持视角] 未提供具体的数据支持挂号收入减少的推论",
+          "[A支持视角] 补偿机制的具体形式和实施方法未明确",
+          "[B质疑视角] 未提供具体的数据支持挂号收入减少的推论",
+          "[B质疑视角] 未明确说明政府补贴或内部调整的具体方式"
+        ],
+        "revised_text": "患者在三日内回（复）诊时免缴普通门诊诊察费，可能对医院挂号收入产生影响。各医疗机构应评估挂号收入变化，并探讨合理的补偿机制，如政府补贴或内部调整，确保医院运营不受影响。建议卫生健康部门提供具体的数据支持和补偿机制的指导，以增强政策的可行性。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 4.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": true,
+        "score": 0.7375,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.0/10, S=0.738, band=pass",
+          "[B质疑视角] 未具体说明如何实现监测指标的具体方法和标准"
+        ],
+        "revised_text": "各医疗机构需重点关注回（复）诊预约率和回（复）诊患者预就诊占比等指标。监测这些指标有助于评估政策对挂号资源的影响，确保号源合理分配，避免资源浪费。建议医疗机构制定具体的监测方法和标准，定期评估并优化工作流程。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[B质疑视角] 未提供具体的数据支持挂号收入减少的论点",
+          "[B质疑视角] 未明确补偿机制的具体形式和实施方法"
+        ],
+        "revised_text": "各医疗机构需加强患者流量监测，统筹调配人力资源，实行弹性排班。这些措施虽然有助于提高效率，但也可能增加医院的运营成本，需在实施过程中进行经济成本评估，确保成本效益平衡。具体而言，可以通过分析历史患者流量数据，预测未来需求，合理安排医护人员的工作时间，以减少不必要的加班和人员闲置。同时，医院应探索合理的补偿机制，如通过政府补贴或调整医疗服务价格，来平衡挂号收入减少带来的经济压力。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass",
+          "[B质疑视角] 未具体说明如何进行稳定性、安全性测试的具体标准和方法"
+        ],
+        "revised_text": "医疗机构需完成信息系统改造升级，并进行详细记录的稳定性、安全性测试，确保测试结果符合国家和行业标准，防止技术问题导致的服务中断，确保患者在三日内回（复）诊时能够顺利享受免缴普通门诊诊察费的政策。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 监督与指导的具体频率和方式未详细说明",
+          "[A支持视角] 如何确保患者反馈的有效性和及时性未详细说明",
+          "[B质疑视角] 材料 [PP-OP-027-E02] 中虽然提到了监督与指导的具体内容，但未详细说明频率、方式和标准，以及如何确保患者反馈的有效性和及时性。"
+        ],
+        "revised_text": "卫生健康部门需加强监督与指导，定期检查信息系统运行情况，收集患者反馈，并不断完善政策措施。具体措施包括每月进行一次现场调研，每周进行一次信息系统运行情况检查，并建立患者反馈机制，确保反馈的有效性和及时性，及时调整政策。建议进一步明确监督与指导的频率、方式和标准，以及患者反馈的具体实施步骤和效果评估方法。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.6875,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=6.8/10, S=0.688, band=pass",
+          "[A支持视角] 未具体说明如何利用监测指标进行优化",
+          "[A支持视角] 未具体说明监测的频率和方式",
+          "[A支持视角] 未详细说明如何在资源有限的情况下实现优化目标",
+          "[B质疑视角] 未具体说明如何利用监测指标来优化工作流程",
+          "[B质疑视角] 未具体说明监测的频率和方式",
+          "[B质疑视角] 未详细说明如何在资源有限的情况下实现优化目标"
+        ],
+        "revised_text": "各医疗机构需重点关注门诊分时段预约诊疗率、回（复）诊预约率等监测指标，建议每日监测并分析数据，及时发现信息系统运行中的问题。优化的具体目标包括提高号源利用率、减少患者等待时间、提升患者满意度等。在资源有限的情况下，可以通过数据分析和流程优化，逐步实现这些目标，确保政策的高效执行和患者服务的稳定性。具体措施包括：1) 定期培训医护人员，提高其对监测指标的理解和应用能力；2) 建立反馈机制，收集患者意见和建议，及时调整优化措施；3) 制定详细的监测计划，明确监测频率和方式，确保数据的准确性和及时性。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 一次挂号多日有效政策推广的考虑因素\n\n#### 共同主题\n一次挂号多日有效政策的推广需要在确保医疗服务质量和患者满意度的同时，兼顾资源合理分配和技术安全稳定。政策的实施应通过多渠道宣传，确保患者和医护人员充分理解，减少执行过程中的误解和争议。\n\n#### 主要论点\n1. **确保全员培训与政策宣传**（[regional_expert] 综合分 0.76）\n   - **事实依据**：通过电子显示屏、官方网站、官微等渠道宣传政策，可以提高群众的知晓度和满意度，减少因信息不对称导致的误解和争议。\n   - **风险与限制**：需要明确宣传的具体内容和渠道，确保信息的一致性和准确性。定期进行宣传效果评估，及时纠正偏差，避免执行过程中的混淆和争议（[PP-OP-027-E06]）。\n\n2. **确保信息系统改造升级的安全性与稳定性**（[security_expert] 综合分 0.71）\n   - **事实依据**：医疗机构需完成信息系统改造升级，并进行详细记录的稳定性、安全性测试，确保测试结果符合国家和行业标准，防止技术问题导致的服务中断。\n   - **风险与限制**：需要具体说明如何利用监测指标来优化工作流程，确保技术改造的实际效果，避免监测工作流于形式（[PP-OP-027-E03]）。\n\n3. **监测回（复）诊号源使用情况**（[economic_expert] 综合分 0.68）\n   - **事实依据**：各医疗机构需重点关注回（复）诊预约率和回（复）诊患者预就诊占比等指标，监测这些指标有助于评估政策对挂号资源的影响，确保号源合理分配。\n   - **风险与限制**：需要制定具体的监测方法和标准，定期评估并优化工作流程，避免资源浪费。建议提供具体的数据支持和补偿机制的实施方法（[PP-OP-027-E01]）。\n\n4. **明确适用范围与细化宣传**（[regional_expert] 综合分 0.65）\n   - **事实依据**：一次挂号多日有效政策需明确适用范围，如普通门诊，以及例外情况，如急诊、多学科诊疗门诊等。细化挂号流程、号源管理等具体方面，并通过多种渠道进行宣传，确保患者和医护人员充分理解。\n   - **风险与限制**：需要建立宣传效果评估机制，定期检查宣传内容的一致性和准确性，及时纠正偏差。具体细化内容包括挂号流程的优化、号源管理的透明化、患者回诊流程的简化等（[PP-OP-027-E06]）。\n\n#### 总结\n一次挂号多日有效政策的推广需要在培训、宣传、技术改造和资源监测等方面进行全面考虑。确保信息的一致性和准确性、技术的安全性和稳定性、号源的合理分配以及政策适用范围的明确，是政策成功实施的关键。同时，建立有效的评估机制，定期检查和优化工作流程，可以进一步提高政策的执行效果。",
+        "tweets": [
+          {
+            "id": "PP-OP-027-E01",
+            "content_id": "PP-OP-027-E01",
+            "text": "（资料日期：2024-04-28）全市二级以上公立医疗机构（包括中医医院、妇幼保健院）。鼓励民营医疗机构参与。全市二级以上公立医疗机构普通门诊（不包括急诊、多学科诊疗门诊、特需门诊、跨科室跨专业就诊等）患者同一疾病在同一院区、同一科室，就诊当日因检验、检查不能完成或不能获取报告的，在三日内（含首次就诊当日），携检查、检验结果到相应院区、相应科室回（复）诊时，享受免缴普通门诊诊察费（挂号费）。患者可通过各医疗机构提供的诊间、“一站式”服务中心、互联网诊疗等多种预约方式，获取回（复）诊号，得到连续有效诊治。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-027-E02",
+            "content_id": "PP-OP-027-E02",
+            "text": "（资料日期：2024-04-28）医疗机构完善院内“一次挂号管三天”就医流程，完成信息系统改造升级，进行稳定性、安全性测试，并开展试运行。（三）全面实施（5月7日以后）。各医疗机构安排人员开展导医指引、“一站式”服务，确保实事项目落实到位。各地卫生健康部门开展现场调研、督促指导，了解群众反响，不断完善政策措施。我委将加强对附属市属医院督促指导，定期调度全市工作开展情况，做好省级督导迎检工作，总结面上经验，组织效果评估，选树典型事例，推广群众反映好、社会影响好的经验做法。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-027-E03",
+            "content_id": "PP-OP-027-E03",
+            "text": "（资料日期：2024-04-28）各地、各单位要提高政治站位，切实履行责任，督促医疗机构落实工作举措；各医疗机构要根据自身实际情况设计流程，在不影响医疗服务效率的基础上，充分预留足够的回（复）诊号；要重点关注门诊分时段预约诊疗率、回（复）诊预约率、回（复）诊患者预就诊占比、患者门诊满意度等监测指标，及时优化工作流程。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-027-E04",
+            "content_id": "PP-OP-027-E04",
+            "text": "（资料日期：2024-04-28）各医疗机构要加强对医护人员、导医、助医、志愿者等的全员培训，讲清项目适用对象、内容、免费政策及就诊流程，做到“人人知晓”。要教育引导接诊医师根据患者实际就诊情况，积极主动为有回（复）诊需求的患者做好诊间预约服务。要严格落实首诊负责制，做好首诊、回（复）诊的环节衔接，引导患者分时分流分段有序就诊，保障诊疗质量。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-027-E05",
+            "content_id": "PP-OP-027-E05",
+            "text": "（资料日期：2024-04-28）“智慧医院”“互联网医院”等信息化平台，探索人工智能分诊，加强“预约挂号、在线分诊、择时复诊、门诊及住院缴费、查看检查检验报告”等就医环节的信息化支撑。对于诊断明确且因相同疾病就诊的复诊患者，探索通过互联网医院或预约诊疗平台，预约回（复）诊所需的检查检验，并根据检查检验报告时间，匹配回（复）诊号源，提供预约诊疗服务。各医疗机构要加强患者流量监测，统筹调配人力资源，实行弹性排班，合理安排各类检验检查项目，提高检验检查效率，尽可能缩短患者等候时间。首诊患者就诊尽量前置，便于首诊患者进行下一步检查。",
+            "article_id": "eb5b24dab2c975a1",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "一次挂号多日有效政策推广需全面考虑",
+      "global_thesis": "一次挂号多日有效政策的推广需要在培训、宣传、技术改造和资源监测等方面进行全面考虑，确保医疗服务质量和患者满意度。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "政策背景与意义",
+          "goal": "介绍一次挂号多日有效政策的背景和意义，为后续讨论铺垫。",
+          "key_points": [
+            "一次挂号多日有效政策旨在提高医疗服务效率和患者满意度",
+            "政策的推广需要综合考虑多个方面"
+          ],
+          "related_cluster_ids": [
+            "topic"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "确保全员培训与政策宣传",
+          "goal": "强调培训和宣传的重要性，确保政策的顺利实施。",
+          "key_points": [
+            "通过电子显示屏、官方网站、官微等渠道宣传政策",
+            "需要明确宣传的具体内容和渠道，确保信息的一致性和准确性"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "信息系统改造升级的安全性与稳定性",
+          "goal": "讨论信息系统改造升级的必要性和技术要求，确保服务的连续性。",
+          "key_points": [
+            "医疗机构需完成信息系统改造升级，并进行详细记录的稳定性、安全性测试",
+            "需要具体说明如何利用监测指标来优化工作流程，确保技术改造的实际效果"
+          ],
+          "related_cluster_ids": [
+            "security_expert"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "监测回（复）诊号源使用情况",
+          "goal": "分析监测号源使用情况的重要性，确保资源合理分配。",
+          "key_points": [
+            "各医疗机构需重点关注回（复）诊预约率和回（复）诊患者预就诊占比等指标",
+            "需要制定具体的监测方法和标准，定期评估并优化工作流程"
+          ],
+          "related_cluster_ids": [
+            "economic_expert"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "明确适用范围与细化宣传",
+          "goal": "探讨政策适用范围的明确性和宣传的细化，减少执行过程中的误解。",
+          "key_points": [
+            "一次挂号多日有效政策需明确适用范围，如普通门诊，以及例外情况，如急诊、多学科诊疗门诊等",
+            "细化挂号流程、号源管理等具体方面，并通过多种渠道进行宣传"
+          ],
+          "related_cluster_ids": [
+            "regional_expert"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "总结与展望",
+          "goal": "总结全文观点，展望政策实施的前景和进一步优化的方向。",
+          "key_points": [
+            "一次挂号多日有效政策的推广需要在培训、宣传、技术改造和资源监测等方面进行全面考虑",
+            "建立有效的评估机制，定期检查和优化工作流程，可以进一步提高政策的执行效果"
+          ],
+          "related_cluster_ids": [
+            "topic"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 36011,
+    "completion_tokens": 8397,
+    "request_seconds": 861.3884206488729,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 540.4902672171593
+}

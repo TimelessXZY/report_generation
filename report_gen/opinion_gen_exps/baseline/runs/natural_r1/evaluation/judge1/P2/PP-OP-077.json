@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-077",
+  "method": "P2",
+  "judge": 1,
+  "model": "THUDM/GLM-4-32B-0414",
+  "anonymous_id": "e2ea88ab630ca4addb59",
+  "permutation": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "强化对成瘾性物质销售商的资质审查和日常监管",
+          "reason": "直接回应题目中伪装为日常产品的新型成瘾物质风险，提出具体监管措施。"
+        },
+        "specificity": {
+          "quote": "强化对成瘾性物质销售商的资质审查和日常监管",
+          "reason": "明确指出对销售商的资质审查和日常监管，但未具体说明如何审查和监管。"
+        },
+        "reasoning": {
+          "quote": "案例中，被告人于某涛和贾某文因无证经营笑气而被判处非法经营罪，说明市场监管存在漏洞。",
+          "reason": "通过案例说明市场监管漏洞，但未详细阐述资质审查和日常监管如何直接减少非法流通。"
+        },
+        "grounding": {
+          "quote": "案例中，被告人于某涛和贾某文因无证经营笑气而被判处非法经营罪，说明市场监管存在漏洞。",
+          "reason": "引用具体案例[PP-OP-077-E04, PP-OP-077-E05]支持观点，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "强化对成瘾性物质销售商的资质审查和日常监管",
+          "reason": "未明确说明资质审查和日常监管的具体范围和限制条件。"
+        },
+        "clarity": {
+          "quote": "强化对成瘾性物质销售商的资质审查和日常监管",
+          "reason": "表达清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "被告人于某涛和贾某文因无证经营笑气而被判处非法经营罪",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E04"
+        },
+        {
+          "claim": "一氧化二氮俗称笑气，2015年已列入危险化学品目录，经营须取得许可",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 5,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "建立跨部门联合监管机制，确保市场安全",
+          "reason": "直接回应题目中伪装为日常产品的新型成瘾物质风险，提出跨部门联合监管机制。"
+        },
+        "specificity": {
+          "quote": "建立跨部门联合监管机制，确保市场安全",
+          "reason": "提出跨部门联合监管机制，但未具体说明哪些部门如何协作。"
+        },
+        "reasoning": {
+          "quote": "典型案例中，笑气被伪装成日常用品销售，给未成年人带来严重危害。",
+          "reason": "通过案例说明伪装销售的危害，但未详细阐述跨部门联合监管如何有效识别和打击。"
+        },
+        "grounding": {
+          "quote": "典型案例中，笑气被伪装成日常用品销售，给未成年人带来严重危害。",
+          "reason": "引用具体案例[PP-OP-077-E05]支持观点，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "建立跨部门联合监管机制，确保市场安全",
+          "reason": "未明确说明跨部门联合监管的具体范围和限制条件。"
+        },
+        "clarity": {
+          "quote": "建立跨部门联合监管机制，确保市场安全",
+          "reason": "表达清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气被伪装成日常用品销售，给未成年人带来严重危害",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "完善法律法规，明确新型成瘾物质的法律地位和处罚标准",
+          "reason": "直接回应题目中伪装为日常产品的新型成瘾物质风险，提出完善法律法规。"
+        },
+        "specificity": {
+          "quote": "完善法律法规，明确新型成瘾物质的法律地位和处罚标准",
+          "reason": "明确指出完善法律法规，但未具体说明如何完善。"
+        },
+        "reasoning": {
+          "quote": "典型案例显示，尽管一氧化二氮在2015年被列入危险化学品目录，但其非法销售仍对未成年人造成严重侵害。",
+          "reason": "通过案例说明现有法律不足，但未详细阐述如何完善法律法规。"
+        },
+        "grounding": {
+          "quote": "典型案例显示，尽管一氧化二氮在2015年被列入危险化学品目录，但其非法销售仍对未成年人造成严重侵害。",
+          "reason": "引用具体案例[PP-OP-077-E05]支持观点，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "完善法律法规，明确新型成瘾物质的法律地位和处罚标准",
+          "reason": "未明确说明完善法律法规的具体范围和限制条件。"
+        },
+        "clarity": {
+          "quote": "完善法律法规，明确新型成瘾物质的法律地位和处罚标准",
+          "reason": "表达清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "一氧化二氮在2015年被列入危险化学品目录",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 5,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "构建多渠道教育体系，提高公众对新型成瘾物质的警觉",
+          "reason": "直接回应题目中伪装为日常产品的新型成瘾物质风险，提出构建多渠道教育体系。"
+        },
+        "specificity": {
+          "quote": "构建多渠道教育体系，提高公众对新型成瘾物质的警觉",
+          "reason": "明确指出构建多渠道教育体系，但未具体说明如何构建。"
+        },
+        "reasoning": {
+          "quote": "典型案例显示，笑气等新型成瘾物质因包装成日常产品而对未成年人造成严重侵害。",
+          "reason": "通过案例说明伪装销售的危害，但未详细阐述多渠道教育体系如何提高警觉。"
+        },
+        "grounding": {
+          "quote": "典型案例显示，笑气等新型成瘾物质因包装成日常产品而对未成年人造成严重侵害。",
+          "reason": "引用具体案例[PP-OP-077-E05]支持观点，依据可靠。"
+        },
+        "boundaries": {
+          "quote": "构建多渠道教育体系，提高公众对新型成瘾物质的警觉",
+          "reason": "未明确说明多渠道教育体系的具体范围和限制条件。"
+        },
+        "clarity": {
+          "quote": "构建多渠道教育体系，提高公众对新型成瘾物质的警觉",
+          "reason": "表达清晰，主张和理由易于理解。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "笑气等新型成瘾物质因包装成日常产品而对未成年人造成严重侵害",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-077-E05"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "\n```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"强化对成瘾性物质销售商的资质审查和日常监管\",\n          \"reason\": \"直接回应题目中伪装为日常产品的新型成瘾物质风险，提出具体监管措施。\"\n        },\n        \"specificity\": {\n          \"quote\": \"强化对成瘾性物质销售商的资质审查和日常监管\",\n          \"reason\": \"明确指出对销售商的资质审查和日常监管，但未具体说明如何审查和监管。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"案例中，被告人于某涛和贾某文因无证经营笑气而被判处非法经营罪，说明市场监管存在漏洞。\",\n          \"reason\": \"通过案例说明市场监管漏洞，但未详细阐述资质审查和日常监管如何直接减少非法流通。\"\n        },\n        \"grounding\": {\n          \"quote\": \"案例中，被告人于某涛和贾某文因无证经营笑气而被判处非法经营罪，说明市场监管存在漏洞。\",\n          \"reason\": \"引用具体案例[PP-OP-077-E04, PP-OP-077-E05]支持观点，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"强化对成瘾性物质销售商的资质审查和日常监管\",\n          \"reason\": \"未明确说明资质审查和日常监管的具体范围和限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"强化对成瘾性物质销售商的资质审查和日常监管\",\n          \"reason\": \"表达清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"被告人于某涛和贾某文因无证经营笑气而被判处非法经营罪\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E04\"\n        },\n        {\n          \"claim\": \"一氧化二氮俗称笑气，2015年已列入危险化学品目录，经营须取得许可\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"建立跨部门联合监管机制，确保市场安全\",\n          \"reason\": \"直接回应题目中伪装为日常产品的新型成瘾物质风险，提出跨部门联合监管机制。\"\n        },\n        \"specificity\": {\n          \"quote\": \"建立跨部门联合监管机制，确保市场安全\",\n          \"reason\": \"提出跨部门联合监管机制，但未具体说明哪些部门如何协作。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例中，笑气被伪装成日常用品销售，给未成年人带来严重危害。\",\n          \"reason\": \"通过案例说明伪装销售的危害，但未详细阐述跨部门联合监管如何有效识别和打击。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例中，笑气被伪装成日常用品销售，给未成年人带来严重危害。\",\n          \"reason\": \"引用具体案例[PP-OP-077-E05]支持观点，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"建立跨部门联合监管机制，确保市场安全\",\n          \"reason\": \"未明确说明跨部门联合监管的具体范围和限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"建立跨部门联合监管机制，确保市场安全\",\n          \"reason\": \"表达清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气被伪装成日常用品销售，给未成年人带来严重危害\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"完善法律法规，明确新型成瘾物质的法律地位和处罚标准\",\n          \"reason\": \"直接回应题目中伪装为日常产品的新型成瘾物质风险，提出完善法律法规。\"\n        },\n        \"specificity\": {\n          \"quote\": \"完善法律法规，明确新型成瘾物质的法律地位和处罚标准\",\n          \"reason\": \"明确指出完善法律法规，但未具体说明如何完善。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例显示，尽管一氧化二氮在2015年被列入危险化学品目录，但其非法销售仍对未成年人造成严重侵害。\",\n          \"reason\": \"通过案例说明现有法律不足，但未详细阐述如何完善法律法规。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例显示，尽管一氧化二氮在2015年被列入危险化学品目录，但其非法销售仍对未成年人造成严重侵害。\",\n          \"reason\": \"引用具体案例[PP-OP-077-E05]支持观点，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"完善法律法规，明确新型成瘾物质的法律地位和处罚标准\",\n          \"reason\": \"未明确说明完善法律法规的具体范围和限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"完善法律法规，明确新型成瘾物质的法律地位和处罚标准\",\n          \"reason\": \"表达清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"一氧化二氮在2015年被列入危险化学品目录\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 5,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"构建多渠道教育体系，提高公众对新型成瘾物质的警觉\",\n          \"reason\": \"直接回应题目中伪装为日常产品的新型成瘾物质风险，提出构建多渠道教育体系。\"\n        },\n        \"specificity\": {\n          \"quote\": \"构建多渠道教育体系，提高公众对新型成瘾物质的警觉\",\n          \"reason\": \"明确指出构建多渠道教育体系，但未具体说明如何构建。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"典型案例显示，笑气等新型成瘾物质因包装成日常产品而对未成年人造成严重侵害。\",\n          \"reason\": \"通过案例说明伪装销售的危害，但未详细阐述多渠道教育体系如何提高警觉。\"\n        },\n        \"grounding\": {\n          \"quote\": \"典型案例显示，笑气等新型成瘾物质因包装成日常产品而对未成年人造成严重侵害。\",\n          \"reason\": \"引用具体案例[PP-OP-077-E05]支持观点，依据可靠。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"构建多渠道教育体系，提高公众对新型成瘾物质的警觉\",\n          \"reason\": \"未明确说明多渠道教育体系的具体范围和限制条件。\"\n        },\n        \"clarity\": {\n          \"quote\": \"构建多渠道教育体系，提高公众对新型成瘾物质的警觉\",\n          \"reason\": \"表达清晰，主张和理由易于理解。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"笑气等新型成瘾物质因包装成日常产品而对未成年人造成严重侵害\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-077-E05\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2726,
+    "completion_tokens": 1899,
+    "request_seconds": 47.26651320885867,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

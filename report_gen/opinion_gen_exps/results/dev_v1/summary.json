@@ -1,0 +1,111 @@
+{
+  "methods": {
+    "B0": {
+      "n": 2,
+      "planned": 2,
+      "failures": 0,
+      "LF": 0.0,
+      "ROUGE_L": null,
+      "mean_completion_tokens": 144.5,
+      "mean_prompt_tokens": 129.0,
+      "mean_calls": 1.0,
+      "mean_inference_seconds": 2.944722669199109,
+      "IF": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Quality": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Overall": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      }
+    },
+    "B1": {
+      "n": 2,
+      "planned": 2,
+      "failures": 0,
+      "LF": 0.5,
+      "ROUGE_L": null,
+      "mean_completion_tokens": 2424.0,
+      "mean_prompt_tokens": 4461.0,
+      "mean_calls": 11.0,
+      "mean_inference_seconds": 46.28634421899915,
+      "IF": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Quality": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Overall": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      }
+    },
+    "B2": {
+      "n": 2,
+      "planned": 2,
+      "failures": 0,
+      "LF": 0.0,
+      "ROUGE_L": null,
+      "mean_completion_tokens": 596.0,
+      "mean_prompt_tokens": 1352.0,
+      "mean_calls": 6.0,
+      "mean_inference_seconds": 6.534628625726327,
+      "IF": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Quality": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Overall": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      }
+    },
+    "Ours": {
+      "n": 2,
+      "planned": 2,
+      "failures": 0,
+      "LF": 0.0,
+      "ROUGE_L": null,
+      "mean_completion_tokens": 3671.0,
+      "mean_prompt_tokens": 21727.5,
+      "mean_calls": 30.0,
+      "mean_inference_seconds": 30.33642668370157,
+      "IF": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Quality": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      },
+      "Overall": {
+        "n": 0,
+        "counts": {},
+        "score": null
+      }
+    }
+  },
+  "external_judgments_received": 0,
+  "external_judgments_expected": 0,
+  "external_complete": false
+}

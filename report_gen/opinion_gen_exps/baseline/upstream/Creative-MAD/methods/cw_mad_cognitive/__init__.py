@@ -1,0 +1,1 @@
+from .cw_mad_cognitive_main import CW_MAD_Cognitive

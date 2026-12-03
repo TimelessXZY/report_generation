@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-01T19:19:36.089998+08:00",
+  "moves": [
+    {
+      "from": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/baseline",
+      "to": "/home/admin2024/repos/report_gen/opinion_gen_exps/baseline"
+    },
+    {
+      "from": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/experiments",
+      "to": "/home/admin2024/repos/report_gen/opinion_gen_exps/experiments"
+    },
+    {
+      "from": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/optimization",
+      "to": "/home/admin2024/repos/report_gen/opinion_gen_exps/optimization"
+    },
+    {
+      "from": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/多视角观点生成_30题对比实验报告_20261201.md",
+      "to": "/home/admin2024/repos/report_gen/opinion_gen_exps/多视角观点生成_30题对比实验报告_20261201.md"
+    },
+    {
+      "from": "/home/admin2024/repos/report_gen/opinion_gen_exps/ArgGenBench_简明介绍.md",
+      "to": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/ArgGenBench_简明介绍.md"
+    },
+    {
+      "from": "/home/admin2024/repos/report_gen/opinion_gen_exps/ArgGenBench_多视角观点生成实验方案.md",
+      "to": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/ArgGenBench_多视角观点生成实验方案.md"
+    },
+    {
+      "from": "/home/admin2024/repos/report_gen/opinion_gen_exps/docs/IMPLEMENTATION.md",
+      "to": "/home/admin2024/repos/report_gen/research/docs/opinion_gen/ArgGenBench_实验实现说明.md"
+    }
+  ],
+  "markdown_link_updates": [
+    {
+      "path": "research/docs/opinion_gen/ArgGenBench_简明介绍.md",
+      "before_sha256": "d9a0a6f1bee365162362194856ad6256b990ad3cb3b61c882fb754f34705d6a8",
+      "after_sha256": "f6fa711cb29b5a9ac749587c1711b84a3f3800ae8d14fe4ba3f016f95604cb56"
+    },
+    {
+      "path": "opinion_gen_exps/README.md",
+      "before_sha256": "92c5ef472088940f96515276536865b208733506d060e9e8f5a35ac87d4ba8e9",
+      "after_sha256": "949c9efebe021eb7c212da42b4166a892519b747d3fbe9d009655fa128a01b21"
+    },
+    {
+      "path": "opinion_gen_exps/baseline/README.md",
+      "before_sha256": "0fc063f4f1d717c0b77dc1909a623ae20d0596769144aac20eed557fd7858fc2",
+      "after_sha256": "8381a9d9c0744ae6954ba8feb02d45c7059caf6cf95f5dac1d47995f0d6cb9a8"
+    },
+    {
+      "path": "opinion_gen_exps/experiments/方法实现与实验结果汇总.md",
+      "before_sha256": "3f33ffbafe287e64b4929a56c29c43360ced74274424c77cc063dc7ce337316a",
+      "after_sha256": "3088c4dae9fdc6009c6bfa4fa572ced027eeb36252a0a76f283823168f3b53ce"
+    },
+    {
+      "path": "opinion_gen_exps/experiments/pengpai30_20261201_v1/README.md",
+      "before_sha256": "1b37727c5944980c60dd9859f94b8446d566ef42be083fabce10692e2c80eefb",
+      "after_sha256": "77eccdc72bb7a5d90b71452047e69c61ae2b0c0fa9871311b6b2a0271ae4e216"
+    }
+  ],
+  "moved_files_verified": 8747,
+  "non_markdown_files_changed": [],
+  "missing_files": [],
+  "historical_paths": "Raw traces, logs, source/config/data snapshots and historical hash manifests retained byte-for-byte. Old absolute paths in historical records describe their original location; use this relocation map. Markdown links and navigation updated only.",
+  "frozen_generation_hashes_match": true,
+  "critical_document_links_valid": true,
+  "index_files": [
+    "/home/admin2024/repos/report_gen/opinion_gen_exps/README.md",
+    "/home/admin2024/repos/report_gen/research/docs/opinion_gen/README.md"
+  ]
+}

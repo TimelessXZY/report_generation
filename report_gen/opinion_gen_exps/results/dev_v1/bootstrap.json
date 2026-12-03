@@ -1,0 +1,29 @@
+{
+  "Ours-B0:LF": {
+    "paired_n": 2,
+    "topics": 2,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "Ours-B1:LF": {
+    "paired_n": 2,
+    "topics": 2,
+    "difference": -0.5,
+    "ci95": [
+      -1.0,
+      0.0
+    ]
+  },
+  "Ours-B2:LF": {
+    "paired_n": 2,
+    "topics": 2,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  }
+}

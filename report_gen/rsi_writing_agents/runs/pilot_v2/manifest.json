@@ -1,0 +1,54 @@
+{
+  "started_at": 1792226210.464629,
+  "source_fingerprints": {
+    "/home/admin2024/repos/report_gen/benchmark/results/Qwen2.5-7B-Instruct-pengpai-lora-v2_generations.jsonl": "400e0f14e349105040f037719ff5ff2b399d5c5bb1c8cf8a7bf010c182c107e4",
+    "/home/admin2024/repos/report_gen/benchmark/results/gpt-5.5_generations.jsonl": "f03b067c749e1f7805917c15ac51790394404e8a2e96d29eb295b533d17df8e5",
+    "/home/admin2024/repos/report_gen/benchmark/judge_prompt.txt": "9e02e7c4c81a1bfd4abd98a89a68bdae5c86e0b0b07e2adf7b1f6fe0cdf9a779",
+    "rsi/__init__.py": "f2e9aeefcef7be09db304625370090c1d423d954c351cd7458c2320c723e6244",
+    "rsi/meta.py": "2283f6eef25f00cf5e8a66f967ffb7ccc87ddfe171d5450b8dc7339c9f277681",
+    "rsi/task.py": "cc6bb1df20f63189ddfd08b34e99daf0fde502fb93c04c4e720205db6d26453a",
+    "rsi/experiment.py": "594f242fd55bd3c496f183563449a231a2c4353c9c6a63584b2efe4c779d71a8",
+    "rsi/core.py": "1e0faafbe3fa4363085d92015acd118476b672fcfaffbe5151f1986081f79434",
+    "rsi/evaluation.py": "202df9f87897bd6cfd15cba61e3dc6830f8b36b64deade3f02128a74c2cca835",
+    "rsi/api.py": "9a6783c94a7eb8c302c0c949e9e3162a766699ee4fcb890f9d33c019861ae470"
+  },
+  "writer_mode": "historical frozen BF16 LoRA-v2 outputs; not fresh generation",
+  "internal_model": "Qwen/Qwen2.5-72B-Instruct",
+  "judge_model": "Qwen/Qwen2.5-72B-Instruct",
+  "api_host": "api.siliconflow.cn",
+  "max_calls": 260,
+  "max_reserved_tokens": 1800000,
+  "workers": 3,
+  "hyperagents_commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+  "limits": "configuration-level meta evolution, not unrestricted code or weight evolution",
+  "amendments": [
+    {
+      "time": 1792226309.9680974,
+      "component": "rsi/api.py",
+      "old_sha256": "d73614640f1b05e86bcf4a4952c86e860bbbbba7d5294c0231d655a4bffe33dc",
+      "new_sha256": "b9bebd2a74c7220ed24562d59d8a4cd9f68be306c300d22b49c4cfaa04418871",
+      "reason": "Infrastructure token accounting: release unused reservation only after known usage; preserve full unknown/failed/in-flight reservation. No task/evaluation/split change. Before first candidate proposal."
+    },
+    {
+      "time": 1792226772.3827846,
+      "component": "rsi/meta.py",
+      "old_sha256": "3270477357458feb26e477fa3dbe500aade9d796e16b33e0afa5b71b557de8d9",
+      "new_sha256": "2283f6eef25f00cf5e8a66f967ffb7ccc87ddfe171d5450b8dc7339c9f277681",
+      "reason": "Fixed-meta parser inherits omitted, non-editable meta field before validation. Existing task proposal unchanged; cached original response used. No evaluator/split change."
+    },
+    {
+      "time": 1792227653.0608194,
+      "component": "rsi/api.py",
+      "old_sha256": "b9bebd2a74c7220ed24562d59d8a4cd9f68be306c300d22b49c4cfaa04418871",
+      "new_sha256": "9a6783c94a7eb8c302c0c949e9e3162a766699ee4fcb890f9d33c019861ae470",
+      "reason": "HTTP 429 cooldown and two-failure circuit breaker; no model/prompt/budget change."
+    },
+    {
+      "time": 1792227653.0609193,
+      "component": "rsi/experiment.py",
+      "old_sha256": "ea1fed4e27744216d9eb91a07f72b578852b15eaf1eb3779e69abac3a38ff5da",
+      "new_sha256": "594f242fd55bd3c496f183563449a231a2c4353c9c6a63584b2efe4c779d71a8",
+      "reason": "Preserve original frozen candidate and timestamp on resume; reject any changed selection. Holdout retry uses already frozen configuration."
+    }
+  ]
+}

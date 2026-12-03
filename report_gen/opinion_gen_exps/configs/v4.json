@@ -1,0 +1,26 @@
+{
+  "experiment": "A",
+  "version": "v4",
+  "model": "/home/admin2024/repos/models/Qwen2.5-7B-Instruct",
+  "seed": 42,
+  "temperature": 0.3,
+  "top_p": 0.9,
+  "final_tokens": 600,
+  "claim_tokens": 160,
+  "review_tokens": 300,
+  "judge_tokens": 160,
+  "self_revision_rounds": 5,
+  "context_limit": 8192,
+  "length_hint": true,
+  "methods": [
+    "B0",
+    "B1",
+    "B2",
+    "Ours"
+  ],
+  "top_k": 20,
+  "repetition_penalty": 1.05,
+  "system_length": true,
+  "parallel_tasks": 8,
+  "max_batch": 10
+}

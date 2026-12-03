@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "reserve": 230,
+    "failure": 33,
+    "complete": 197
+  },
+  "known_actual_tokens": 799887,
+  "committed_budget_tokens": 1173458,
+  "by_role": {
+    "audit_edit": {
+      "reserve": 48,
+      "tokens": 196653,
+      "failure": 2,
+      "complete": 46
+    },
+    "verify": {
+      "reserve": 33,
+      "tokens": 66766,
+      "complete": 33
+    },
+    "meta_proposal": {
+      "reserve": 7,
+      "tokens": 11461,
+      "complete": 6,
+      "failure": 1
+    },
+    "judge_calibration": {
+      "reserve": 12,
+      "tokens": 28631,
+      "complete": 6,
+      "failure": 6
+    },
+    "grounding_calibration": {
+      "reserve": 1,
+      "tokens": 4852,
+      "complete": 1
+    },
+    "external_judge": {
+      "reserve": 129,
+      "tokens": 491524,
+      "complete": 105,
+      "failure": 24
+    }
+  },
+  "unledgered_successful_connectivity_tokens": 79
+}

@@ -1,0 +1,98 @@
+{
+  "id": "PP-OP-013",
+  "question": "城市为何要发展慢行交通，怎样兼顾出行效率？",
+  "background": "上海交通白皮书提出优先发展慢行交通，并设定未来通勤时间目标。",
+  "background_source_sids": [
+    0,
+    1
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-013-C1",
+      "perspective": "身心与环境",
+      "claim": "慢行不仅有环保和健身价值，还能缓解压力、增进城市体验。",
+      "evidence_spans": [
+        {
+          "sid": 3,
+          "text": "这种出行方式不仅有利于环保，有益于增强市民体质，同时也能让市民在“慢”的过程中放松身心，释放紧张生活带来的压力，让出行不再只是从A到B的目的性位移，而是有一个欣赏城市风景百态、感受城市多彩魅力的过程。",
+          "start": 152,
+          "end": 252
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-013-C2",
+      "perspective": "交通衔接",
+      "claim": "慢行不必牺牲效率，关键是完善公共交通并实现快慢衔接。",
+      "evidence_spans": [
+        {
+          "sid": 4,
+          "text": "需要指出的是，只要有发达的公共交通配套，发展慢行交通并不意味着降低出行效率。",
+          "start": 252,
+          "end": 290
+        },
+        {
+          "sid": 5,
+          "text": "因此白皮书提到，坚持公共交通优先发展战略，“新建轨道交通线路，使主城区内轨道交通站点600米范围的覆盖率超过40%”。",
+          "start": 290,
+          "end": 349
+        },
+        {
+          "sid": 6,
+          "text": "公共交通发达，快慢结合、能快能慢，市民才更愿意步行、骑车而不影响出行效率。",
+          "start": 349,
+          "end": 386
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-013-C3",
+      "perspective": "空间路权",
+      "claim": "应增加步行和骑行路权，改善断头路等问题，满足市民需求。",
+      "evidence_spans": [
+        {
+          "sid": 10,
+          "text": "然而，当下的慢行交通系统，仍然呈现出一副“供不应求”的状态。",
+          "start": 520,
+          "end": 550
+        },
+        {
+          "sid": 11,
+          "text": "很多骑行者都遇到过这样的尴尬：一段路骑着骑着就并入了机动车道，或者干脆成了断头路，这常常让一些骑行爱好者望而却步。",
+          "start": 550,
+          "end": 607
+        },
+        {
+          "sid": 16,
+          "text": "在这样的背景下，赋予慢行交通更多的路权，打造布局更合理、更丰富的城市步行道和骑行道，既是广大市民的需求所指，也是“人民城市为人民”的初衷所在。",
+          "start": 822,
+          "end": 893
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-013-C4",
+      "perspective": "人本治理",
+      "claim": "交通规划应兼顾效率与舒适，服务不同人群而非只追求速度。",
+      "evidence_spans": [
+        {
+          "sid": 17,
+          "text": "城市的核心是人，城市发展的目的是让人的生活更安全、更便捷、更舒适。",
+          "start": 893,
+          "end": 926
+        },
+        {
+          "sid": 18,
+          "text": "让城市交通该快的快起来，该慢的慢下去，兼顾效率与舒适度，满足不同需求，是交通的科学化，也是城市生活的人本化。",
+          "start": 926,
+          "end": 980
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

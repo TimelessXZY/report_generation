@@ -1,0 +1,466 @@
+[
+  {
+    "method": "P2",
+    "id": "PP-OP-061",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "claim": "构建多级审批与反馈机制，确保活动必要性和实效性"
+  },
+  {
+    "method": "P4",
+    "id": "PP-OP-003",
+    "opinion_index": 3,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "完善犬只管理设施和服务"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-003",
+    "opinion_index": 0,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "城市养犬治理应在现有法规框架下加强执行力度"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-003",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "发展宠物保险市场可减轻犬只伤人纠纷的经济负担"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-006",
+    "opinion_index": 0,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      [
+        5.0,
+        5.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ]
+    ],
+    "claim": "应确保个人在充分知情的前提下自愿同意处理人脸信息"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-030",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "社区组织能力是三区管理措施成功的关键因素"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-030",
+    "opinion_index": 1,
+    "reasons": [
+      "dimension_difference_at_least_2",
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        5.0
+      ],
+      [
+        5.0,
+        3.0,
+        2.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "居民配合度对三区管理措施的实施效果至关重要"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-030",
+    "opinion_index": 2,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "三区管理有助于减少企业运营中断"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-030",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "claim": "三区管理有助于就业市场的逐步恢复"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-034",
+    "opinion_index": 0,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "结构性问题限制了稳经济措施的长期效应"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-034",
+    "opinion_index": 1,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "外部环境的不确定性削弱稳经济措施的效果"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-061",
+    "opinion_index": 3,
+    "reasons": [
+      "dimension_difference_at_least_2",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      [
+        2.0,
+        3.0,
+        2.0,
+        2.0,
+        1.0,
+        4.0
+      ]
+    ],
+    "claim": "规范社会事务进校园有助于优化教育投资环境"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-077",
+    "opinion_index": 0,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        4.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "制度约束需强化以应对新型成瘾物质"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-077",
+    "opinion_index": 1,
+    "reasons": [
+      "qualification_disagreement",
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "路径依赖导致监管滞后需打破"
+  },
+  {
+    "method": "Ours_native",
+    "id": "PP-OP-077",
+    "opinion_index": 3,
+    "reasons": [
+      "central_fact_unverified_or_contradicted"
+    ],
+    "scores": [
+      [
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      [
+        4.0,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "跨国犯罪网络的适应性需国际合作应对"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-003",
+    "opinion_index": 1,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        4.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "加强烈性犬和大型犬的禁养区域管理"
+  },
+  {
+    "method": "Ours_v2",
+    "id": "PP-OP-030",
+    "opinion_index": 1,
+    "reasons": [
+      "dimension_difference_at_least_2"
+    ],
+    "scores": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      [
+        5.0,
+        4.0,
+        4.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    ],
+    "claim": "三区划分有助于精准防控疫情，但需观察实施效果"
+  }
+]

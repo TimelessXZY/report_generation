@@ -1,0 +1,190 @@
+{
+  "id": "PP-OP-092",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "b10b2e7bf002ca6f573e",
+  "permutation": [
+    0,
+    2,
+    1,
+    3
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "重点项目融资和要素保障将提高民间投资的参与度",
+          "reason": "直接回应了如何支持民营经济的问题，围绕题目核心。"
+        },
+        "specificity": {
+          "quote": "用好全国融资信用服务平台，加强重点项目融资和要素保障",
+          "reason": "提出了具体的措施和对象，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "这些措施有助于提高民营企业参与度和投资效益",
+          "reason": "提供了合理的支持链，但未完全展开关键环节。"
+        },
+        "grounding": {
+          "quote": "发改委表示将用好全国融资信用服务平台，加强重点项目融资和要素保障",
+          "reason": "依据材料明确，事实与假设区分清楚。"
+        },
+        "boundaries": {
+          "quote": "需要进一步的实施路径和证据支持",
+          "reason": "指出了实施中的不确定性，但未深入讨论具体限制。"
+        },
+        "clarity": {
+          "quote": "重点项目融资和要素保障将提高民间投资的参与度",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "政府和社会资本合作新机制将显著提升民间投资规模",
+          "reason": "直接回应了如何支持民营经济的问题，围绕题目核心。"
+        },
+        "specificity": {
+          "quote": "政府投资规模较去年明显增加，将通过政府和社会资本合作新机制",
+          "reason": "提出了具体的措施和对象，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "这些措施有望提升民间投资规模",
+          "reason": "提供了合理的支持链，但未完全展开关键环节。"
+        },
+        "grounding": {
+          "quote": "根据《政府工作报告》和计划报告，政府投资规模较去年明显增加",
+          "reason": "依据材料明确，事实与假设区分清楚。"
+        },
+        "boundaries": {
+          "quote": "具体提升的机制和效果需要进一步论证",
+          "reason": "指出了实施中的不确定性，但未深入讨论具体限制。"
+        },
+        "clarity": {
+          "quote": "政府和社会资本合作新机制将显著提升民间投资规模",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 4,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "制度创新是扩大民间投资的关键",
+          "reason": "直接回应了如何支持民营经济的问题，围绕题目核心。"
+        },
+        "specificity": {
+          "quote": "简化审批流程、降低交易成本和提供更透明的政策支持",
+          "reason": "提出了具体的措施和对象，具有实质内容。"
+        },
+        "reasoning": {
+          "quote": "制度创新可以通过简化审批流程、降低交易成本和提供更透明的政策支持来吸引更多的民间资本",
+          "reason": "提供了合理的支持链，但未完全展开关键环节。"
+        },
+        "grounding": {
+          "quote": "根据发改委的政策方向，扩大民间投资需要通过制度创新来优化投资环境和提高要素配置效率",
+          "reason": "依据材料明确，事实与假设区分清楚。"
+        },
+        "boundaries": {
+          "quote": "政策执行中的潜在风险，如审批流程简化可能导致监管不足等问题",
+          "reason": "指出了实施中的具体风险和限制。"
+        },
+        "clarity": {
+          "quote": "制度创新是扩大民间投资的关键",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 3,
+        "specificity": 3,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "历史路径依赖影响民间投资的参与度",
+          "reason": "讨论了相关主题，但偏离题目核心对象。"
+        },
+        "specificity": {
+          "quote": "审批流程复杂、信息不对称和融资难等问题",
+          "reason": "提出了具体的问题，但主张略显含糊。"
+        },
+        "reasoning": {
+          "quote": "当前的制度和历史路径依赖可能仍然对民营企业参与重大项目构成一定的障碍",
+          "reason": "提供了合理的支持链，但未完全展开关键环节。"
+        },
+        "grounding": {
+          "quote": "根据某地民营企业调查报告，审批流程复杂是其参与重大项目的主要障碍之一",
+          "reason": "部分依据无法核验，但整体尊重题设。"
+        },
+        "boundaries": {
+          "quote": "这些障碍对民营企业参与度的具体影响需要进一步的数据和案例来支持",
+          "reason": "指出了实施中的不确定性，但未深入讨论具体限制。"
+        },
+        "clarity": {
+          "quote": "历史路径依赖影响民间投资的参与度",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "根据某地民营企业调查报告，审批流程复杂是其参与重大项目的主要障碍之一",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"重点项目融资和要素保障将提高民间投资的参与度\",\n          \"reason\": \"直接回应了如何支持民营经济的问题，围绕题目核心。\"\n        },\n        \"specificity\": {\n          \"quote\": \"用好全国融资信用服务平台，加强重点项目融资和要素保障\",\n          \"reason\": \"提出了具体的措施和对象，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有助于提高民营企业参与度和投资效益\",\n          \"reason\": \"提供了合理的支持链，但未完全展开关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"发改委表示将用好全国融资信用服务平台，加强重点项目融资和要素保障\",\n          \"reason\": \"依据材料明确，事实与假设区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"需要进一步的实施路径和证据支持\",\n          \"reason\": \"指出了实施中的不确定性，但未深入讨论具体限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"重点项目融资和要素保障将提高民间投资的参与度\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"政府和社会资本合作新机制将显著提升民间投资规模\",\n          \"reason\": \"直接回应了如何支持民营经济的问题，围绕题目核心。\"\n        },\n        \"specificity\": {\n          \"quote\": \"政府投资规模较去年明显增加，将通过政府和社会资本合作新机制\",\n          \"reason\": \"提出了具体的措施和对象，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施有望提升民间投资规模\",\n          \"reason\": \"提供了合理的支持链，但未完全展开关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《政府工作报告》和计划报告，政府投资规模较去年明显增加\",\n          \"reason\": \"依据材料明确，事实与假设区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"具体提升的机制和效果需要进一步论证\",\n          \"reason\": \"指出了实施中的不确定性，但未深入讨论具体限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"政府和社会资本合作新机制将显著提升民间投资规模\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 4,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"制度创新是扩大民间投资的关键\",\n          \"reason\": \"直接回应了如何支持民营经济的问题，围绕题目核心。\"\n        },\n        \"specificity\": {\n          \"quote\": \"简化审批流程、降低交易成本和提供更透明的政策支持\",\n          \"reason\": \"提出了具体的措施和对象，具有实质内容。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"制度创新可以通过简化审批流程、降低交易成本和提供更透明的政策支持来吸引更多的民间资本\",\n          \"reason\": \"提供了合理的支持链，但未完全展开关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据发改委的政策方向，扩大民间投资需要通过制度创新来优化投资环境和提高要素配置效率\",\n          \"reason\": \"依据材料明确，事实与假设区分清楚。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"政策执行中的潜在风险，如审批流程简化可能导致监管不足等问题\",\n          \"reason\": \"指出了实施中的具体风险和限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"制度创新是扩大民间投资的关键\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 3,\n        \"specificity\": 3,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"历史路径依赖影响民间投资的参与度\",\n          \"reason\": \"讨论了相关主题，但偏离题目核心对象。\"\n        },\n        \"specificity\": {\n          \"quote\": \"审批流程复杂、信息不对称和融资难等问题\",\n          \"reason\": \"提出了具体的问题，但主张略显含糊。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"当前的制度和历史路径依赖可能仍然对民营企业参与重大项目构成一定的障碍\",\n          \"reason\": \"提供了合理的支持链，但未完全展开关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据某地民营企业调查报告，审批流程复杂是其参与重大项目的主要障碍之一\",\n          \"reason\": \"部分依据无法核验，但整体尊重题设。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些障碍对民营企业参与度的具体影响需要进一步的数据和案例来支持\",\n          \"reason\": \"指出了实施中的不确定性，但未深入讨论具体限制。\"\n        },\n        \"clarity\": {\n          \"quote\": \"历史路径依赖影响民间投资的参与度\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"根据某地民营企业调查报告，审批流程复杂是其参与重大项目的主要障碍之一\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2795,
+    "completion_tokens": 1455,
+    "request_seconds": 41.882982092909515,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "request": {
+    "model": "Qwen/Qwen2.5-72B-Instruct",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是支持方视角裁判。严格遵守零和约束，独立评判，不要猜测其他裁判的分数。"
+      },
+      {
+        "role": "user",
+        "content": "你是支持方视角裁判。请对「主张 vs 质询」做对比式零和评分（不是给绝对分）。\n\n你倾向于在证据允许的范围内为观点辩护，但仍必须严格零和分配分数；不能因为同情观点而违反证据。\n\n主题：情境日期：2022-09-09。问题：如何看待定向培养教师到欠发达地区任教，其长期成效依赖什么？\n请基于给定材料提出有区别、可论证的观点，力争3—4条；证据不足可少提。区分事实、政策规定与推论，不编造数据、案例或实施成效；每条观点引用材料ID。\n\n观点ID：topic_economic_expert_2\n角色：economic_expert\n观点标题：住房保障和生活条件是影响优师计划师范生履约的重要因素\n观点解释：根据政策规定，定向县需加强优师计划师范生的住房保障，将符合条件的师范生纳入当地住房保障范围。此外，提供良好的生活条件和关心教师的工作、生活需求，可以减少教师因生活不便而离开欠发达地区的可能性，从而提高履约率和长期成效。\n\n引用证据：\n- [PP-OP-028-E05] （资料日期：2021-08-03）2.经费支持。优师计划师范生在校学习期间免除学费，免缴住宿费，并补助生活费。中央财政参照师范生公费教育补助标准，根据教育部直属师范大学每年实际录取优师计划师范生人数，按年度拨付相关经费并将优师专项培养情况作为中央高校有关专项资金分配参考因素。地方财政根据地方师范院校优师计划师范生人数，承担相关经费。中央财政根据各省（区、市）地方师范院校每年实际录取优师计划师范生人数，通过“支持地方高校改革发展资金”予以奖补，由省（区、市）负责组织实施。3.政策保障。各地要加强履约就业的优师计划师范生周转宿舍建设，将符合条件的优师计划师范生纳入当地住房保障范围。要切实关心优师计划师范生的工作、生活所需，为其履约就业和专业发展创造有利条件。\n\n反方质询（对照主张使用）：\n- 针对 topic_economic_expert_2：该观点提到住房保障和生活条件是影响优师计划师范生履约的重要因素，但缺乏具体数据或案例支持，说明这些因素在多大程度上影响了教师的履约率。\n\n【零和规则】对以下两个维度分别打分，每个维度必须满足：\n  evidence_support + evidence_challenge = 10\n  reasoning_support + reasoning_challenge = 10\n分数为 0–10 的整数或一位小数。不允许打成五五开敷衍（尽量避免两边都是 5，除非证据与质询势均力敌）。\n\n只返回 JSON：\n{\n  \"evidence_support\": 0到10,\n  \"evidence_challenge\": 0到10,\n  \"reasoning_support\": 0到10,\n  \"reasoning_challenge\": 0到10,\n  \"issues\": [\"具体问题，若无则为空列表\"],\n  \"revised_text\": \"若主张过度推断，给出更稳妥修订；否则空字符串\"\n}\n"
+      }
+    ],
+    "temperature": 0.1,
+    "max_tokens": 4096,
+    "seed": 20261201
+  },
+  "response": {
+    "id": "01a22dc8d6fd5d9490c2e2a804f2ee22",
+    "object": "chat.completion",
+    "created": 1796064466,
+    "model": "Qwen/Qwen2.5-72B-Instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"evidence_support\": 7.5,\n  \"evidence_challenge\": 2.5,\n  \"reasoning_support\": 8.0,\n  \"reasoning_challenge\": 2.0,\n  \"issues\": [\"缺乏具体数据或案例支持，说明这些因素在多大程度上影响了教师的履约率。\"],\n  \"revised_text\": \"根据政策规定，定向县需加强优师计划师范生的住房保障，将符合条件的师范生纳入当地住房保障范围。此外，提供良好的生活条件和关心教师的工作、生活需求，可以减少教师因生活不便而离开欠发达地区的可能性，从而有助于提高履约率和长期成效。\"\n}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 734,
+      "completion_tokens": 146,
+      "total_tokens": 880,
+      "prompt_tokens_details": {
+        "cached_tokens": 160
+      },
+      "prompt_cache_hit_tokens": 160,
+      "prompt_cache_miss_tokens": 574
+    },
+    "system_fingerprint": ""
+  },
+  "attempts": [],
+  "elapsed_seconds": 212.6836501536891,
+  "finished_at": "2026-12-01T02:47:54+0800"
+}

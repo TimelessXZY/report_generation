@@ -1,0 +1,123 @@
+{
+  "id": "PP-OP-025",
+  "question": "社交平台、算法和自动写作发展后，专业新闻工作应如何定位与转型？",
+  "background": "2021年记者节的一篇献词讨论了社交账号普及、机器人写稿以及新闻生产方式变化带来的职业问题。",
+  "background_source_sids": [
+    0,
+    2,
+    15
+  ],
+  "claims": [
+    {
+      "claim_id": "PP-OP-025-C1",
+      "perspective": "专业价值",
+      "claim": "信息充裕不等于可靠信息充足，核实、专业权威和理性建设仍是记者的核心价值。",
+      "evidence_spans": [
+        {
+          "sid": 4,
+          "text": "这个时代最不缺的是信息，但最缺的，是真实、全面、及时、深入的信息。",
+          "start": 99,
+          "end": 132
+        },
+        {
+          "sid": 5,
+          "text": "尤其是疫情之下，谣言、流言泛滥，更让全社会感受到，专业权威的信息是多么重要，多么宝贵。",
+          "start": 132,
+          "end": 175
+        },
+        {
+          "sid": 7,
+          "text": "在人人都能爆料的时代，调查核实的能力才是核心价值；在人人都能诉说的时代，专业权威才是核心价值；在人人都能评论的时代，理性建设才是核心价值。",
+          "start": 214,
+          "end": 283
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-025-C2",
+      "perspective": "人的价值",
+      "claim": "新闻应关注真实立体的人，不能让迎合数据的算法替代情感与价值判断。",
+      "evidence_spans": [
+        {
+          "sid": 12,
+          "text": "算法的逻辑是数据、是迎合，而新闻的核心是立体、真实的人。",
+          "start": 391,
+          "end": 419
+        },
+        {
+          "sid": 13,
+          "text": "算法，终究是人的发明，只能为人所用。",
+          "start": 419,
+          "end": 437
+        },
+        {
+          "sid": 14,
+          "text": "无论是AI、区块链还是元宇宙，都不可能替代情感、替代价值观。",
+          "start": 437,
+          "end": 467
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-025-C3",
+      "perspective": "生产转型",
+      "claim": "坚持新闻核心逻辑的同时，应通过跨部门协作和图集、视频、直播更新生产方式。",
+      "evidence_spans": [
+        {
+          "sid": 15,
+          "text": "当然，新闻的生产逻辑不变，并不意味着新闻的生产方式不变。",
+          "start": 467,
+          "end": 495
+        },
+        {
+          "sid": 16,
+          "text": "所以我们看到，跨部门、跨中心的联动成为基本操作，文字记者和视频记者相互配合，内容与运营达成立体传播。",
+          "start": 495,
+          "end": 545
+        },
+        {
+          "sid": 17,
+          "text": "我们看到，记者不再只有一支妙笔，还可以使用图集、短视频或直播。",
+          "start": 545,
+          "end": 576
+        }
+      ],
+      "stance": "article_author_position"
+    },
+    {
+      "claim_id": "PP-OP-025-C4",
+      "perspective": "现场实践",
+      "claim": "记者应回到现场、持续追问，以真实的人和调查实践接近真相。",
+      "evidence_spans": [
+        {
+          "sid": 8,
+          "text": "没有什么比现场更能抵达真相，没有什么比追问更能启发思考。",
+          "start": 283,
+          "end": 311
+        },
+        {
+          "sid": 26,
+          "text": "让我们回到现场吧！",
+          "start": 899,
+          "end": 908
+        },
+        {
+          "sid": 27,
+          "text": "走出被键盘声笼罩的嘈杂。",
+          "start": 908,
+          "end": 920
+        },
+        {
+          "sid": 28,
+          "text": "现场才有新闻的灵魂、时代的使命，才能讲述一个个鲜活的人。",
+          "start": 920,
+          "end": 948
+        }
+      ],
+      "stance": "article_author_position"
+    }
+  ],
+  "annotation_provenance": "current assistant full-text close reading; not independently human-verified"
+}

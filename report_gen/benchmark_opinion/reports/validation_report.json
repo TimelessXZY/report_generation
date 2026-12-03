@@ -1,0 +1,40 @@
+{
+  "status": "passed_structural_checks_not_semantic_certification",
+  "items": 100,
+  "reference_claims": 349,
+  "evidence_spans": 1015,
+  "claims_per_item": {
+    "3": 51,
+    "4": 49
+  },
+  "date_min": "2021-10-18",
+  "date_max": "2026-07-02",
+  "article_year_counts": {
+    "2021": 4,
+    "2022": 21,
+    "2023": 9,
+    "2024": 26,
+    "2025": 24,
+    "2026": 16
+  },
+  "nonstandard_title_items": [
+    "PP-OP-025"
+  ],
+  "checks": [
+    "reproducible frozen sample",
+    "100 unique article IDs and questions",
+    "3 to 5 distinct claim strings/perspective labels per item",
+    "source text SHA256",
+    "all evidence exact substrings with Python Unicode offsets [start,end)",
+    "sentence record correspondence",
+    "valid background source sentence IDs",
+    "input schema excludes gold/title/full text/URL"
+  ],
+  "not_verified": [
+    "independent human semantic agreement",
+    "factual/legal accuracy of source",
+    "exhaustive argument coverage",
+    "semantic redundancy and leakage fully eliminated",
+    "model evaluation performance"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "ok",
+  "run_id": "natural_r1",
+  "occurrence": 0,
+  "request": {
+    "model": "Qwen/Qwen2.5-72B-Instruct",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你是质疑方视角裁判。严格遵守零和约束，独立评判，不要猜测其他裁判的分数。"
+      },
+      {
+        "role": "user",
+        "content": "你是质疑方视角裁判。请对「主张 vs 质询」做对比式零和评分（不是给绝对分）。\n\n你专门寻找证据不足、逻辑跳跃与过度推断；但仍必须严格零和分配分数，有证据支撑的部分应给予相应支持分。\n\n主题：情境日期：2026-05-26。问题：超龄劳动者的权益保障，制度应怎样补齐缺口？\n请基于给定材料提出有区别、可论证的观点，力争3—4条；证据不足可少提。区分事实、政策规定与推论，不编造数据、案例或实施成效；每条观点引用材料ID。\n\n观点ID：topic_regional_expert_3\n角色：regional_expert\n观点标题：工伤保险的明确规定有助于超龄劳动者的安全与健康保障\n观点解释：用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费。明确工伤保险的规定可以确保超龄劳动者在工作中受到伤害或患职业病时，能够获得相应的工伤保障待遇，从而保护其安全与健康。\n\n引用证据：\n- [PP-OP-058-E04] （资料日期：2026-05-26）用人单位应当根据超龄劳动者身体状况确定合适的工作岗位和劳动强度，不得安排超龄劳动者从事危害其身心健康的劳动或者危险作业。用人单位应当对超龄劳动者进行安全生产、职业卫生的教育和培训，执行安全生产、职业卫生的规程和标准，预防事故和职业病发生。用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费，个人不缴纳工伤保险费。超龄劳动者因工作原因受到事故伤害或者患职业病的，按照规定进行工伤认定、劳动能力鉴定并享受相应的工伤保障待遇。超龄劳动者工伤保障办法另行制定。\n\n反方质询（对照主张使用）：\n- 针对 topic_regional_expert_1：明确劳动关系性质确实有助于保障超龄劳动者的基本权益，但材料 [PP-OP-058-E01] 中并未具体说明如何在实际操作中确保这些权益的实现，存在执行风险。\n- 针对 topic_regional_expert_2：材料 [PP-OP-058-E02] 强调了书面用工协议的重要性，但未提及如果用人单位未遵守此规定，将面临何种法律后果或处罚措施，这可能导致政策的执行力度不足。\n- 针对 topic_economic_expert_2：材料 [PP-OP-058-E02] 确实提到合理安排超龄劳动者的工作时间和休息休假，但并未提供具体指导或标准，这可能导致企业在实际操作中难以把握，进而影响用工灵活性。\n\n【零和规则】对以下两个维度分别打分，每个维度必须满足：\n  evidence_support + evidence_challenge = 10\n  reasoning_support + reasoning_challenge = 10\n分数为 0–10 的整数或一位小数。不允许打成五五开敷衍（尽量避免两边都是 5，除非证据与质询势均力敌）。\n\n只返回 JSON：\n{\n  \"evidence_support\": 0到10,\n  \"evidence_challenge\": 0到10,\n  \"reasoning_support\": 0到10,\n  \"reasoning_challenge\": 0到10,\n  \"issues\": [\"具体问题，若无则为空列表\"],\n  \"revised_text\": \"若主张过度推断，给出更稳妥修订；否则空字符串\"\n}\n"
+      }
+    ],
+    "temperature": 0.1,
+    "max_tokens": 4096,
+    "seed": 1650895691
+  },
+  "response": {
+    "id": "01a23119f31c11f3e3b9d9bc5911e77a",
+    "object": "chat.completion",
+    "created": 1796120114,
+    "model": "Qwen/Qwen2.5-72B-Instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"evidence_support\": 7.5,\n  \"evidence_challenge\": 2.5,\n  \"reasoning_support\": 8.0,\n  \"reasoning_challenge\": 2.0,\n  \"issues\": [\"材料 [PP-OP-058-E04] 中提到的工伤保险规定较为明确，但未具体说明工伤保障办法如何另行制定，可能存在执行上的不确定性。\"],\n  \"revised_text\": \"用人单位应当为超龄劳动者参加工伤保险并缴纳工伤保险费。明确工伤保险的规定可以确保超龄劳动者在工作中受到伤害或患职业病时，能够获得相应的工伤保障待遇，从而保护其安全与健康。具体工伤保障办法另行制定，以确保政策的可操作性和执行力度。\"\n}"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 786,
+      "completion_tokens": 163,
+      "total_tokens": 949,
+      "prompt_tokens_details": {
+        "cached_tokens": 96
+      },
+      "prompt_cache_hit_tokens": 96,
+      "prompt_cache_miss_tokens": 690
+    },
+    "system_fingerprint": ""
+  },
+  "attempts": [],
+  "elapsed_seconds": 10.707264435477555,
+  "finished_at": "2026-12-01T18:15:22+0800"
+}

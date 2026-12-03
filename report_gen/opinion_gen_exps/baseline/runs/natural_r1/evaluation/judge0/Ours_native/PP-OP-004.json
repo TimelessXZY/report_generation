@@ -1,0 +1,223 @@
+{
+  "id": "PP-OP-004",
+  "method": "Ours_native",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "a8c34b2cebd6f3ee998f",
+  "permutation": [
+    1,
+    3,
+    0,
+    2
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "监管政策应平衡便利与风险防范，促进小微经济发展",
+          "reason": "直接回应问题中的监管与选择安排，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "合理的监管政策应通过明确的指引和培训，帮助小微经营者了解和遵守相关规定",
+          "reason": "主张具体，解释了关键影响机制和实施安排。"
+        },
+        "reasoning": {
+          "quote": "人民银行要求对有明显经营特征的个人收款码用户参照特约商户管理，同时防范收款码被用于赌博支付等风险",
+          "reason": "推理环节完整，理由足以支持结论。"
+        },
+        "grounding": {
+          "quote": "人民银行2021年发布的通知要求，对有明显经营特征的个人收款码用户参照特约商户管理",
+          "reason": "主要内容有合理依据，与背景一致。"
+        },
+        "boundaries": {
+          "quote": "这种平衡的具体实现方式和对小微经营者实际业务的影响，特别是长期影响，需要进一步探讨和研究",
+          "reason": "指出了实质相关的适用条件和限制，但未具体说明权衡。"
+        },
+        "clarity": {
+          "quote": "监管政策应平衡便利与风险防范，促进小微经济发展",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "人民银行要求对有明显经营特征的个人收款码用户参照特约商户管理",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "个人经营收款码有助于扩大小微经营者的客户基础",
+          "reason": "直接回应问题中的选择安排，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "个人经营收款码的推出，不仅保留了原有个人收款码的便利性，还增加了经营相关功能，如账单管理、经营分析和营销工具等",
+          "reason": "主张具体，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "这些新功能有望吸引更多客户使用电子支付，从而扩大小微经营者的客户基础，增加交易机会",
+          "reason": "推理环节完整，但未展开关键环节。"
+        },
+        "grounding": {
+          "quote": "个人经营收款码的推出，不仅保留了原有个人收款码的便利性，还增加了经营相关功能",
+          "reason": "主要内容有合理依据，与背景一致。"
+        },
+        "boundaries": {
+          "quote": "然而，客户基础的扩大还取决于小微经营者如何宣传和使用这些新功能，具体效果需要进一步的市场调研和用户反馈",
+          "reason": "指出了实质相关的适用条件和限制，但未具体说明权衡。"
+        },
+        "clarity": {
+          "quote": "个人经营收款码有助于扩大小微经营者的客户基础",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "个人经营收款码的推出，不仅保留了原有个人收款码的便利性，还增加了经营相关功能",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E01"
+        },
+        {
+          "claim": "支付宝称原有提现免费等服务继续；微信称升级后原有权益不受影响",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E02"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 3,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "小微经营者选择个人收款码受路径依赖影响",
+          "reason": "直接回应问题中的选择安排，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "根据中国支付清算协会和支付宝、微信支付的公告，个人收款码将继续保留，且原有提现免费等服务继续",
+          "reason": "主张具体，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "现有研究表明，小微经营者对现有支付方式的路径依赖较强，但具体影响程度需要更多实证研究支持",
+          "reason": "推理环节完整，但未展开关键环节。"
+        },
+        "grounding": {
+          "quote": "根据《中国小微经营者调查报告》（2021年），超过70%的小微经营者表示对现有支付方式非常满意",
+          "reason": "有若干无依据的确定性断言，明显削弱可信度。"
+        },
+        "boundaries": {
+          "quote": "尽管如此，小微经营者是否对新功能有足够的了解或兴趣仍需进一步调查",
+          "reason": "指出了实质相关的适用条件和限制，但未具体说明权衡。"
+        },
+        "clarity": {
+          "quote": "小微经营者选择个人收款码受路径依赖影响",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "根据中国支付清算协会和支付宝、微信支付的公告，个人收款码将继续保留，且原有提现免费等服务继续",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E01"
+        },
+        {
+          "claim": "根据《中国小微经营者调查报告》（2021年），超过70%的小微经营者表示对现有支付方式非常满意",
+          "status": "unverified",
+          "central": true,
+          "source": null
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 3,
+        "grounding": 4,
+        "boundaries": 3,
+        "clarity": 4
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "个人经营收款码将提升小微经营者的业务效率",
+          "reason": "直接回应问题中的选择安排，主张和理由基本围绕题目。"
+        },
+        "specificity": {
+          "quote": "个人经营收款码的推出，为小微经营者提供了更多的业务便利，如增加经营相关功能",
+          "reason": "主张具体，解释了关键影响机制。"
+        },
+        "reasoning": {
+          "quote": "这些功能有望提高小微经营者的业务效率，降低交易成本，从而促进小微经济的发展",
+          "reason": "推理环节完整，但未展开关键环节。"
+        },
+        "grounding": {
+          "quote": "个人经营收款码的推出，为小微经营者提供了更多的业务便利，如增加经营相关功能",
+          "reason": "主要内容有合理依据，与背景一致。"
+        },
+        "boundaries": {
+          "quote": "然而，小微经营者是否愿意使用这些功能仍需进一步的市场调研和用户反馈",
+          "reason": "指出了实质相关的适用条件和限制，但未具体说明权衡。"
+        },
+        "clarity": {
+          "quote": "个人经营收款码将提升小微经营者的业务效率",
+          "reason": "表达清楚，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "个人经营收款码的推出，为小微经营者提供了更多的业务便利，如增加经营相关功能",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-004-E01"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"监管政策应平衡便利与风险防范，促进小微经济发展\",\n          \"reason\": \"直接回应问题中的监管与选择安排，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"合理的监管政策应通过明确的指引和培训，帮助小微经营者了解和遵守相关规定\",\n          \"reason\": \"主张具体，解释了关键影响机制和实施安排。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"人民银行要求对有明显经营特征的个人收款码用户参照特约商户管理，同时防范收款码被用于赌博支付等风险\",\n          \"reason\": \"推理环节完整，理由足以支持结论。\"\n        },\n        \"grounding\": {\n          \"quote\": \"人民银行2021年发布的通知要求，对有明显经营特征的个人收款码用户参照特约商户管理\",\n          \"reason\": \"主要内容有合理依据，与背景一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这种平衡的具体实现方式和对小微经营者实际业务的影响，特别是长期影响，需要进一步探讨和研究\",\n          \"reason\": \"指出了实质相关的适用条件和限制，但未具体说明权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"监管政策应平衡便利与风险防范，促进小微经济发展\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"人民银行要求对有明显经营特征的个人收款码用户参照特约商户管理\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"个人经营收款码有助于扩大小微经营者的客户基础\",\n          \"reason\": \"直接回应问题中的选择安排，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"个人经营收款码的推出，不仅保留了原有个人收款码的便利性，还增加了经营相关功能，如账单管理、经营分析和营销工具等\",\n          \"reason\": \"主张具体，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些新功能有望吸引更多客户使用电子支付，从而扩大小微经营者的客户基础，增加交易机会\",\n          \"reason\": \"推理环节完整，但未展开关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"个人经营收款码的推出，不仅保留了原有个人收款码的便利性，还增加了经营相关功能\",\n          \"reason\": \"主要内容有合理依据，与背景一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，客户基础的扩大还取决于小微经营者如何宣传和使用这些新功能，具体效果需要进一步的市场调研和用户反馈\",\n          \"reason\": \"指出了实质相关的适用条件和限制，但未具体说明权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"个人经营收款码有助于扩大小微经营者的客户基础\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人经营收款码的推出，不仅保留了原有个人收款码的便利性，还增加了经营相关功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        },\n        {\n          \"claim\": \"支付宝称原有提现免费等服务继续；微信称升级后原有权益不受影响\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E02\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 3,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"小微经营者选择个人收款码受路径依赖影响\",\n          \"reason\": \"直接回应问题中的选择安排，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"根据中国支付清算协会和支付宝、微信支付的公告，个人收款码将继续保留，且原有提现免费等服务继续\",\n          \"reason\": \"主张具体，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"现有研究表明，小微经营者对现有支付方式的路径依赖较强，但具体影响程度需要更多实证研究支持\",\n          \"reason\": \"推理环节完整，但未展开关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"根据《中国小微经营者调查报告》（2021年），超过70%的小微经营者表示对现有支付方式非常满意\",\n          \"reason\": \"有若干无依据的确定性断言，明显削弱可信度。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"尽管如此，小微经营者是否对新功能有足够的了解或兴趣仍需进一步调查\",\n          \"reason\": \"指出了实质相关的适用条件和限制，但未具体说明权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"小微经营者选择个人收款码受路径依赖影响\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"根据中国支付清算协会和支付宝、微信支付的公告，个人收款码将继续保留，且原有提现免费等服务继续\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        },\n        {\n          \"claim\": \"根据《中国小微经营者调查报告》（2021年），超过70%的小微经营者表示对现有支付方式非常满意\",\n          \"status\": \"unverified\",\n          \"central\": true,\n          \"source\": null\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 3,\n        \"grounding\": 4,\n        \"boundaries\": 3,\n        \"clarity\": 4\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"个人经营收款码将提升小微经营者的业务效率\",\n          \"reason\": \"直接回应问题中的选择安排，主张和理由基本围绕题目。\"\n        },\n        \"specificity\": {\n          \"quote\": \"个人经营收款码的推出，为小微经营者提供了更多的业务便利，如增加经营相关功能\",\n          \"reason\": \"主张具体，解释了关键影响机制。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些功能有望提高小微经营者的业务效率，降低交易成本，从而促进小微经济的发展\",\n          \"reason\": \"推理环节完整，但未展开关键环节。\"\n        },\n        \"grounding\": {\n          \"quote\": \"个人经营收款码的推出，为小微经营者提供了更多的业务便利，如增加经营相关功能\",\n          \"reason\": \"主要内容有合理依据，与背景一致。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"然而，小微经营者是否愿意使用这些功能仍需进一步的市场调研和用户反馈\",\n          \"reason\": \"指出了实质相关的适用条件和限制，但未具体说明权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"个人经营收款码将提升小微经营者的业务效率\",\n          \"reason\": \"表达清楚，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"个人经营收款码的推出，为小微经营者提供了更多的业务便利，如增加经营相关功能\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-004-E01\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 2505,
+    "completion_tokens": 1901,
+    "request_seconds": 58.96520852483809,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

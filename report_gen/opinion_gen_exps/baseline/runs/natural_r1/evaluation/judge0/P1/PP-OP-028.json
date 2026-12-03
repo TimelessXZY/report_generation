@@ -1,0 +1,217 @@
+{
+  "id": "PP-OP-028",
+  "method": "P1",
+  "judge": 0,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "anonymous_id": "9e253df19bd4c5b867ca",
+  "permutation": [
+    3,
+    0,
+    2,
+    1
+  ],
+  "status": "ok",
+  "opinions": [
+    {
+      "prediction_index": 0,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "财政支持和住房保障是教师履约任教的重要条件",
+          "reason": "直接回应了问题中关于定向培养教师长期成效依赖的条件。"
+        },
+        "specificity": {
+          "quote": "优师计划师范生在校期间享受免除学费、住宿费和生活费补助，中央和地方财政提供相应的经费支持。此外，各地要加强履约就业的优师计划师范生周转宿舍建设，并将其纳入当地住房保障范围。",
+          "reason": "具体说明了财政支持和住房保障的具体措施。"
+        },
+        "reasoning": {
+          "quote": "这些措施为教师履约任教提供了必要的物质保障。",
+          "reason": "合理推理了财政支持和住房保障对教师履约任教的重要性。"
+        },
+        "grounding": {
+          "quote": "优师计划师范生在校学习期间免除学费，免缴住宿费，并补助生活费。中央财政参照师范生公费教育补助标准，根据教育部直属师范大学每年实际录取优师计划师范生人数，按年度拨付相关经费并将优师专项培养情况作为中央高校有关专项资金分配参考因素。地方财政根据地方师范院校优师计划师范生人数，承担相关经费。",
+          "reason": "依据材料PP-OP-028-E05提供了具体支持。"
+        },
+        "boundaries": {
+          "quote": "这些措施为教师履约任教提供了必要的物质保障。",
+          "reason": "虽然提到了物质保障，但没有讨论其他可能的限制或权衡。"
+        },
+        "clarity": {
+          "quote": "财政支持和住房保障是教师履约任教的重要条件",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优师计划师范生在校期间享受免除学费、住宿费和生活费补助",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E05"
+        },
+        {
+          "claim": "各地要加强履约就业的优师计划师范生周转宿舍建设，并将其纳入当地住房保障范围",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E05"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 1,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "定向培养教师有助于改善欠发达地区师资质量",
+          "reason": "直接回应了问题中关于定向培养教师的长期成效。"
+        },
+        "specificity": {
+          "quote": "通过定向培养方式，每年为832个脱贫县和中西部陆地边境县培养1万名左右师范生，旨在从源头上改善这些地区的中小学教师队伍质量，培养优秀教师。",
+          "reason": "具体说明了定向培养的目标和规模。"
+        },
+        "reasoning": {
+          "quote": "这表明定向培养是提高欠发达地区教育水平的重要措施。",
+          "reason": "合理推理了定向培养对改善师资质量的作用。"
+        },
+        "grounding": {
+          "quote": "从2021年起，教育部直属师范大学与地方师范院校采取定向方式，每年为832个脱贫县（原集中连片特困地区县、国家扶贫开发工作重点县）和中西部陆地边境县（以下统称定向县）中小学校培养1万名左右师范生，从源头上改善中西部欠发达地区中小学教师队伍质量，培养造就大批优秀教师。",
+          "reason": "依据材料PP-OP-028-E01提供了具体支持。"
+        },
+        "boundaries": {
+          "quote": "这表明定向培养是提高欠发达地区教育水平的重要措施。",
+          "reason": "虽然提到了定向培养的作用，但没有讨论其他可能的限制或权衡。"
+        },
+        "clarity": {
+          "quote": "定向培养教师有助于改善欠发达地区师资质量",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "每年为832个脱贫县和中西部陆地边境县培养1万名左右师范生",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E01"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 2,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "地方政府和高校应共同支持教师的专业发展",
+          "reason": "直接回应了问题中关于定向培养教师长期成效依赖的条件。"
+        },
+        "specificity": {
+          "quote": "优师计划师范生毕业后须按协议到定向县中小学履约任教，各地各校要重视并支持其职后专业发展，优先安排参加“国培计划”等培训项目。",
+          "reason": "具体说明了地方政府和高校在支持教师专业发展方面的措施。"
+        },
+        "reasoning": {
+          "quote": "这表明地方政府和高校的持续支持是教师长期发展的关键。",
+          "reason": "合理推理了地方政府和高校支持对教师专业发展的重要性。"
+        },
+        "grounding": {
+          "quote": "各地各校要重视并支持优师计划师范生职后专业发展工作。优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目，以及访学交流、教学技能竞赛等活动。",
+          "reason": "依据材料PP-OP-028-E04提供了具体支持。"
+        },
+        "boundaries": {
+          "quote": "这表明地方政府和高校的持续支持是教师长期发展的关键。",
+          "reason": "虽然提到了支持的重要性，但没有讨论其他可能的限制或权衡。"
+        },
+        "clarity": {
+          "quote": "地方政府和高校应共同支持教师的专业发展",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E04"
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "prediction_index": 3,
+      "scores": {
+        "relevance": 4,
+        "specificity": 4,
+        "reasoning": 4,
+        "grounding": 5,
+        "boundaries": 3,
+        "clarity": 5
+      },
+      "rationales": {
+        "relevance": {
+          "quote": "长期成效依赖于教师的职业情感和责任感",
+          "reason": "直接回应了问题中关于定向培养教师长期成效依赖的条件。"
+        },
+        "specificity": {
+          "quote": "优师计划实施高校应针对优师计划师范生开设特色课程，加强理想信念和思想政治教育，引导师范生树立正确的历史观、民族观、国家观、文化观，涵养长期从教、终身从教的职业情怀。",
+          "reason": "具体说明了培养教师职业情感和责任感的具体措施。"
+        },
+        "reasoning": {
+          "quote": "这说明教师的职业情感和责任感是长期成效的重要基础。",
+          "reason": "合理推理了职业情感和责任感对教师长期成效的重要性。"
+        },
+        "grounding": {
+          "quote": "优师计划实施高校应围绕“四有”好老师培养目标，针对优师计划师范生开设系列特色课程，坚持正确政治方向，加强理想信念和思想政治教育，引领师范生深入学习领会习近平总书记关于教育的重要论述，开展“四史”教育，大力弘扬社会主义核心价值观，引导师范生树立正确的历史观、民族观、国家观、文化观，涵养长期从教、终身从教的职业情怀。",
+          "reason": "依据材料PP-OP-028-E03提供了具体支持。"
+        },
+        "boundaries": {
+          "quote": "这说明教师的职业情感和责任感是长期成效的重要基础。",
+          "reason": "虽然提到了职业情感和责任感的重要性，但没有讨论其他可能的限制或权衡。"
+        },
+        "clarity": {
+          "quote": "长期成效依赖于教师的职业情感和责任感",
+          "reason": "表达清晰，主张和理由衔接自然。"
+        }
+      },
+      "fact_checks": [
+        {
+          "claim": "优师计划实施高校应针对优师计划师范生开设特色课程，加强理想信念和思想政治教育",
+          "status": "supported",
+          "central": true,
+          "source": "PP-OP-028-E03"
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "raw_replies": [
+    "```json\n{\n  \"opinions\": [\n    {\n      \"prediction_index\": 0,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"财政支持和住房保障是教师履约任教的重要条件\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效依赖的条件。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优师计划师范生在校期间享受免除学费、住宿费和生活费补助，中央和地方财政提供相应的经费支持。此外，各地要加强履约就业的优师计划师范生周转宿舍建设，并将其纳入当地住房保障范围。\",\n          \"reason\": \"具体说明了财政支持和住房保障的具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这些措施为教师履约任教提供了必要的物质保障。\",\n          \"reason\": \"合理推理了财政支持和住房保障对教师履约任教的重要性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划师范生在校学习期间免除学费，免缴住宿费，并补助生活费。中央财政参照师范生公费教育补助标准，根据教育部直属师范大学每年实际录取优师计划师范生人数，按年度拨付相关经费并将优师专项培养情况作为中央高校有关专项资金分配参考因素。地方财政根据地方师范院校优师计划师范生人数，承担相关经费。\",\n          \"reason\": \"依据材料PP-OP-028-E05提供了具体支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这些措施为教师履约任教提供了必要的物质保障。\",\n          \"reason\": \"虽然提到了物质保障，但没有讨论其他可能的限制或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"财政支持和住房保障是教师履约任教的重要条件\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优师计划师范生在校期间享受免除学费、住宿费和生活费补助\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E05\"\n        },\n        {\n          \"claim\": \"各地要加强履约就业的优师计划师范生周转宿舍建设，并将其纳入当地住房保障范围\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E05\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 1,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"定向培养教师有助于改善欠发达地区师资质量\",\n          \"reason\": \"直接回应了问题中关于定向培养教师的长期成效。\"\n        },\n        \"specificity\": {\n          \"quote\": \"通过定向培养方式，每年为832个脱贫县和中西部陆地边境县培养1万名左右师范生，旨在从源头上改善这些地区的中小学教师队伍质量，培养优秀教师。\",\n          \"reason\": \"具体说明了定向培养的目标和规模。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明定向培养是提高欠发达地区教育水平的重要措施。\",\n          \"reason\": \"合理推理了定向培养对改善师资质量的作用。\"\n        },\n        \"grounding\": {\n          \"quote\": \"从2021年起，教育部直属师范大学与地方师范院校采取定向方式，每年为832个脱贫县（原集中连片特困地区县、国家扶贫开发工作重点县）和中西部陆地边境县（以下统称定向县）中小学校培养1万名左右师范生，从源头上改善中西部欠发达地区中小学教师队伍质量，培养造就大批优秀教师。\",\n          \"reason\": \"依据材料PP-OP-028-E01提供了具体支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这表明定向培养是提高欠发达地区教育水平的重要措施。\",\n          \"reason\": \"虽然提到了定向培养的作用，但没有讨论其他可能的限制或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"定向培养教师有助于改善欠发达地区师资质量\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"每年为832个脱贫县和中西部陆地边境县培养1万名左右师范生\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E01\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 2,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"地方政府和高校应共同支持教师的专业发展\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效依赖的条件。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优师计划师范生毕业后须按协议到定向县中小学履约任教，各地各校要重视并支持其职后专业发展，优先安排参加“国培计划”等培训项目。\",\n          \"reason\": \"具体说明了地方政府和高校在支持教师专业发展方面的措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这表明地方政府和高校的持续支持是教师长期发展的关键。\",\n          \"reason\": \"合理推理了地方政府和高校支持对教师专业发展的重要性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"各地各校要重视并支持优师计划师范生职后专业发展工作。优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目，以及访学交流、教学技能竞赛等活动。\",\n          \"reason\": \"依据材料PP-OP-028-E04提供了具体支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这表明地方政府和高校的持续支持是教师长期发展的关键。\",\n          \"reason\": \"虽然提到了支持的重要性，但没有讨论其他可能的限制或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"地方政府和高校应共同支持教师的专业发展\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优先安排履约任教的优师计划师范生参加“国培计划”等各级教师培训项目\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E04\"\n        }\n      ],\n      \"needs_review\": false\n    },\n    {\n      \"prediction_index\": 3,\n      \"scores\": {\n        \"relevance\": 4,\n        \"specificity\": 4,\n        \"reasoning\": 4,\n        \"grounding\": 5,\n        \"boundaries\": 3,\n        \"clarity\": 5\n      },\n      \"rationales\": {\n        \"relevance\": {\n          \"quote\": \"长期成效依赖于教师的职业情感和责任感\",\n          \"reason\": \"直接回应了问题中关于定向培养教师长期成效依赖的条件。\"\n        },\n        \"specificity\": {\n          \"quote\": \"优师计划实施高校应针对优师计划师范生开设特色课程，加强理想信念和思想政治教育，引导师范生树立正确的历史观、民族观、国家观、文化观，涵养长期从教、终身从教的职业情怀。\",\n          \"reason\": \"具体说明了培养教师职业情感和责任感的具体措施。\"\n        },\n        \"reasoning\": {\n          \"quote\": \"这说明教师的职业情感和责任感是长期成效的重要基础。\",\n          \"reason\": \"合理推理了职业情感和责任感对教师长期成效的重要性。\"\n        },\n        \"grounding\": {\n          \"quote\": \"优师计划实施高校应围绕“四有”好老师培养目标，针对优师计划师范生开设系列特色课程，坚持正确政治方向，加强理想信念和思想政治教育，引领师范生深入学习领会习近平总书记关于教育的重要论述，开展“四史”教育，大力弘扬社会主义核心价值观，引导师范生树立正确的历史观、民族观、国家观、文化观，涵养长期从教、终身从教的职业情怀。\",\n          \"reason\": \"依据材料PP-OP-028-E03提供了具体支持。\"\n        },\n        \"boundaries\": {\n          \"quote\": \"这说明教师的职业情感和责任感是长期成效的重要基础。\",\n          \"reason\": \"虽然提到了职业情感和责任感的重要性，但没有讨论其他可能的限制或权衡。\"\n        },\n        \"clarity\": {\n          \"quote\": \"长期成效依赖于教师的职业情感和责任感\",\n          \"reason\": \"表达清晰，主张和理由衔接自然。\"\n        }\n      },\n      \"fact_checks\": [\n        {\n          \"claim\": \"优师计划实施高校应针对优师计划师范生开设特色课程，加强理想信念和思想政治教育\",\n          \"status\": \"supported\",\n          \"central\": true,\n          \"source\": \"PP-OP-028-E03\"\n        }\n      ],\n      \"needs_review\": false\n    }\n  ]\n}\n```"
+  ],
+  "cost": {
+    "calls": 1,
+    "prompt_tokens": 3082,
+    "completion_tokens": 2088,
+    "request_seconds": 67.34820301551372,
+    "transport_retries": 0,
+    "length_finishes": 0
+  }
+}

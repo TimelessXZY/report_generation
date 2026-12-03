@@ -1,0 +1,755 @@
+{
+  "id": "PP-OP-083",
+  "method": "Ours_v2",
+  "run_id": "natural_r1",
+  "split": "test",
+  "status": "ok",
+  "opinions": [
+    {
+      "claim": "整合录用手续需加强数据安全措施",
+      "reasoning": "实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用。这增加了个人信息在多个部门间传输的风险，因此需要加强系统和数据安全防护，采用脱敏加密等技术，确保个人信息的安全。",
+      "evidence_ids": [
+        "PP-OP-083-E04"
+      ]
+    },
+    {
+      "claim": "跨部门数据共享提升公平性",
+      "reasoning": "建立跨部门数据共享交换机制，实现一次采集、多方共用，可以减少企业和群众重复提交材料的负担，提升办事的公平性和透明度。同时，加强系统和数据安全防护，确保商业秘密和个人信息的保护，有助于维护各方的合法权益。",
+      "evidence_ids": [
+        "PP-OP-083-E04"
+      ]
+    },
+    {
+      "claim": "整合录用手续理论上降低企业成本",
+      "reasoning": "将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素，理论上可以减少企业在办理录用手续时的重复工作和时间成本。然而，实际成本降低的程度需要进一步评估，特别是在不同地区实施效果可能存在差异的情况下。",
+      "evidence_ids": [
+        "PP-OP-083-E01",
+        "PP-OP-083-E02"
+      ]
+    },
+    {
+      "claim": "跨部门合作需明确数据安全责任",
+      "reasoning": "人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。这要求各部门在合作过程中明确数据安全责任，确保在数据共享和传输过程中，各方都能遵守商业秘密和个人信息保护规定，避免责任推诿。",
+      "evidence_ids": [
+        "PP-OP-083-E05"
+      ]
+    }
+  ],
+  "native_result": {
+    "claims": [
+      {
+        "id": "topic_security_expert_1",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "整合录用手续需加强数据安全措施",
+        "explanation": "实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用。这增加了个人信息在多个部门间传输的风险，因此需要加强系统和数据安全防护，采用脱敏加密等技术，确保个人信息的安全。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-083-E04",
+            "article_id": "072a3627bb52e69e",
+            "text": "（资料日期：2026-04-01）实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用，同时加强系统和数据安全防护，落实商业秘密、个人信息保护规定，采用脱敏加密等技术，并推动上下级系统对接、避免重复建设。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.9
+      },
+      {
+        "id": "topic_regional_expert_3",
+        "cluster_id": "topic",
+        "role": "regional_expert",
+        "title": "跨部门数据共享提升公平性",
+        "explanation": "建立跨部门数据共享交换机制，实现一次采集、多方共用，可以减少企业和群众重复提交材料的负担，提升办事的公平性和透明度。同时，加强系统和数据安全防护，确保商业秘密和个人信息的保护，有助于维护各方的合法权益。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-083-E04",
+            "article_id": "072a3627bb52e69e",
+            "text": "（资料日期：2026-04-01）实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用，同时加强系统和数据安全防护，落实商业秘密、个人信息保护规定，采用脱敏加密等技术，并推动上下级系统对接、避免重复建设。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.8
+      },
+      {
+        "id": "topic_economic_expert_1",
+        "cluster_id": "topic",
+        "role": "economic_expert",
+        "title": "整合录用手续理论上降低企业成本",
+        "explanation": "将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素，理论上可以减少企业在办理录用手续时的重复工作和时间成本。然而，实际成本降低的程度需要进一步评估，特别是在不同地区实施效果可能存在差异的情况下。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-083-E01",
+            "article_id": "072a3627bb52e69e",
+            "text": "（资料日期：2026-04-01）（一）明确联办事项。各地要认真梳理员工录用涉及的人力资源社会保障、住房城乡建设、医保等部门事项，将就业登记、流动人员人事档案接收、劳动用工备案、职工社会保险参保登记、社会保障卡申领、住房公积金个人账户设立、职工医疗保险参保登记等多个“单项事”整合为“一件事”，统一事项名称、申请条件、申请材料、办理流程、办理时限等要素，形成“一件事”事项清单。编制“一件事”办事指南，依托政府网站、政务新媒体等渠道及时向社会公布，方便企业和群众查询办理。推动构建“自主申请、并行办理”运行机制，由用人单位根据需要，自由选择办理事项，各部门并行办理相关事项，避免业务捆绑和“一环出错、环环卡死”等问题。",
+            "score": 1.0
+          },
+          {
+            "paragraph_id": "PP-OP-083-E02",
+            "article_id": "072a3627bb52e69e",
+            "text": "（资料日期：2026-04-01）（二）优化业务流程。按照减环节、减材料、减时限、减跑动次数的要求，对“一件事”关联事项，厘清内在逻辑，优化办理流程，重构“申请-受理-审核-办理-反馈”业务链条。精简不必要的证明材料，通过共享获取政务数据能够满足履行职责需要的，不再要求企业和群众提供；整合办理环节，取消不必要的中间环节，实现流程再造；缩减办理时限，明确各环节办理时间节点，确保按时办结。有条件的地区，可探索推行容缺受理、告知承诺等制度，对部分条件符合、风险可控的事项，由企业作出承诺后，先行办理，后续再行核查。",
+            "score": 1.0
+          }
+        ],
+        "stance": "supportive",
+        "confidence": 0.6
+      },
+      {
+        "id": "topic_security_expert_3",
+        "cluster_id": "topic",
+        "role": "security_expert",
+        "title": "跨部门合作需明确数据安全责任",
+        "explanation": "人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。这要求各部门在合作过程中明确数据安全责任，确保在数据共享和传输过程中，各方都能遵守商业秘密和个人信息保护规定，避免责任推诿。",
+        "evidence_refs": [
+          {
+            "paragraph_id": "PP-OP-083-E05",
+            "article_id": "072a3627bb52e69e",
+            "text": "（资料日期：2026-04-01）人社部门牵头推进，住房城乡建设部门负责公积金个人账户事项，医保部门负责职工参保登记等事项，各部门按职责协同联办。",
+            "score": 1.0
+          }
+        ],
+        "stance": "cautious",
+        "confidence": 0.7
+      }
+    ],
+    "debate_moves": [
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：虽然材料 [PP-OP-083-E01] 和 [PP-OP-083-E02] 提出了整合录用手续的流程和目标，但没有提供具体实施后的数据或案例来证明这种整合确实显著减少了办事时间和跑动次数，提高了办事效率。这可能是一个推论，缺乏直接证据支持。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：材料 [PP-OP-083-E02] 提到了有条件的地方可以探索推行容缺受理和告知承诺等制度，但并没有具体说明哪些条件是必要的，也没有提供评估不同地区实施效果的具体标准或方法。这可能导致政策执行时的不确定性。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_1：材料 [PP-OP-083-E01] 和 [PP-OP-083-E02] 提出了整合录用手续的流程优化，但没有直接证据表明这些优化措施能够显著降低企业的人力资源管理成本。成本降低的程度和具体影响因素需要进一步研究。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：材料 [PP-OP-083-E04] 提到了建立跨部门数据共享交换机制需要加强数据安全防护，但没有具体说明这些安全措施会增加多少成本，以及这些成本是否会对所有企业都产生同样的影响。这可能导致企业在评估政策影响时缺乏具体依据。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点主要基于流程优化的假设，但未提供具体实施后的实际效果数据，如办事时间减少的具体幅度和跑动次数减少的具体次数，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点指出不同地区实施条件和能力存在差异，但未具体说明哪些条件和能力可能导致实施效果的不同，存在逻辑跳跃的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_2：该观点认为整合录用手续可以提高员工入职体验，减少流失率，但未提供具体数据支持这一推论，如整合前后员工流失率的变化，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点强调数据共享机制需要定期评估和优化，但未具体说明评估和优化的标准和方法，存在概念偷换的问题，即从政策规定直接跳跃到操作层面的具体措施。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "将多个单项事整合为一件事办理，统一事项名称、申请条件、申请材料、办理流程和办理时限，理论上可以减少企业和群众的办事时间和跑动次数，提高地方人力资源和社会保障部门的办事效率。然而，具体实施效果需要进一步的数据和案例支持。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "有条件的地方可以探索推行容缺受理和告知承诺等制度，这表明不同地区的实施条件和能力存在差异。因此，员工录用手续整合为一件事办理在不同地区的实际效果可能有所不同，需要明确具体条件和评估标准，以确保政策的有效性和适应性。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素，理论上可以减少企业在办理录用手续时的重复工作和时间成本。然而，实际成本降低的程度需要进一步评估，特别是在不同地区实施效果可能存在差异的情况下。",
+        "target_claim_id": "topic_economic_expert_1"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "提供线上、线下，一次办或分步办等选择，方便企业和群众查询办理，理论上可以显著改善员工的入职体验。良好的入职体验可能减少新员工在入职初期的流失率，从而降低企业因员工流失而产生的招聘和培训成本。但具体影响需要结合实际数据进行分析。",
+        "target_claim_id": "topic_economic_expert_2"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "建立跨部门数据共享交换机制，需要加强系统和数据安全防护，落实商业秘密和个人信息保护规定。这可能会增加企业在数据安全方面的投入和管理成本，尤其是在技术实施和合规性要求较高的情况下。具体增加的成本和影响因素需要进一步研究。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 1,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各地要及时掌握员工录用‘一件事’各项任务落实情况，建立工作台账，加强工作调度。这表明数据共享机制需要定期评估和优化，以确保其在实际操作中的安全性和有效性，及时发现和解决潜在问题。具体评估和优化的标准和方法需要进一步明确。",
+        "target_claim_id": "topic_security_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点基于理论上的假设，但未提供实际案例或数据支持来证明整合录用手续确实能减少办事时间和跑动次数，提高办事效率。根据[PP-OP-083-E01]和[PP-OP-083-E02]，虽然政策规定了优化流程和减少材料的要求，但实际效果如何，仍需进一步验证。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：此观点强调了不同地区实施条件的差异性，但未具体说明哪些条件可能导致实施效果的不同。依据[PP-OP-083-E02]，有条件的地方可以探索推行容缺受理和告知承诺等制度，但这些条件具体指什么，以及它们如何影响政策实施效果，需要更详细的分析。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点提出了跨部门数据共享可能增加企业成本的问题，但未详细说明为何技术实施和合规性要求较高的情况下会增加成本。根据[PP-OP-083-E04]，虽然政策要求加强数据安全防护，但具体增加的成本和影响因素需要进一步研究和论证。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "challenger",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：此观点指出数据共享机制需要定期评估和优化，但未明确评估和优化的具体标准和方法。根据[PP-OP-083-E06]，虽然政策要求建立工作台账和加强工作调度，但具体的评估标准和优化方法未在材料中详细说明，这可能影响到机制的实际运行效果。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_1：该观点提到整合录用手续理论上可以提高办事效率，但未具体说明如何实现这一目标，也未提供实际案例或数据支持，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_regional_expert_2：该观点指出不同地区实施效果可能不同，但未详细说明哪些条件和评估标准是必要的，存在逻辑跳跃和概念偷换的风险。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_economic_expert_3：该观点认为跨部门数据共享机制可能增加企业成本，但未具体分析哪些因素会导致成本增加，也未提供相关数据支持，存在证据不足的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "policy_reviewer",
+        "action": "challenge",
+        "content": "针对 topic_security_expert_2：该观点提到数据共享机制需定期评估和优化，但未明确具体的评估标准和优化方法，存在逻辑跳跃的问题。",
+        "target_claim_id": null
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "将多个单项事整合为一件事办理，统一事项名称、申请条件、申请材料、办理流程和办理时限，理论上可以减少企业和群众的办事时间和跑动次数，提高地方人力资源和社会保障部门的办事效率。根据[PP-OP-083-E01]和[PP-OP-083-E02]，政策规定了优化流程和减少材料的要求，但具体实施效果仍需进一步的数据和案例支持。",
+        "target_claim_id": "topic_regional_expert_1"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "有条件的地方可以探索推行容缺受理和告知承诺等制度，这表明不同地区的实施条件和能力存在差异。因此，员工录用手续整合为一件事办理在不同地区的实际效果可能有所不同，需要明确具体条件（如技术基础设施、部门协作能力等）和评估标准（如办事时间、群众满意度等），以确保政策的有效性和适应性。",
+        "target_claim_id": "topic_regional_expert_2"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "建立跨部门数据共享交换机制，需要加强系统和数据安全防护，落实商业秘密和个人信息保护规定。这可能会增加企业在数据安全方面的投入和管理成本，尤其是在技术实施和合规性要求较高的情况下。根据[PP-OP-083-E04]，政策要求加强数据安全防护，但具体增加的成本和影响因素需要进一步研究和论证。",
+        "target_claim_id": "topic_economic_expert_3"
+      },
+      {
+        "round_id": 2,
+        "role": "coordinator",
+        "action": "revise",
+        "content": "各地要及时掌握员工录用‘一件事’各项任务落实情况，建立工作台账，加强工作调度。这表明数据共享机制需要定期评估和优化，以确保其在实际操作中的安全性和有效性，及时发现和解决潜在问题。根据[PP-OP-083-E06]，政策要求建立工作台账和加强工作调度，但具体的评估标准（如数据泄露率、系统稳定性等）和优化方法（如技术升级、流程改进等）需要进一步明确。",
+        "target_claim_id": "topic_security_expert_2"
+      }
+    ],
+    "fact_verdicts": [
+      {
+        "claim_id": "topic_regional_expert_1",
+        "supported": false,
+        "score": 0.3875,
+        "issues": [
+          "[零和汇总] Sa=4.0/10, Sb=3.8/10, S=0.388, band=reject",
+          "[A支持视角] 缺乏具体实施后的数据或案例支持",
+          "[A支持视角] 未具体说明如何实现提高办事效率的目标",
+          "[B质疑视角] 缺乏具体实施后的数据或案例来证明整合确实提高了办事效率",
+          "[B质疑视角] 未具体说明如何实现提高办事效率的目标"
+        ],
+        "revised_text": "将多个单项事整合为一件事办理，统一事项名称、申请条件、申请材料、办理流程和办理时限，理论上可以减少企业和群众的办事时间和跑动次数，提高地方人力资源和社会保障部门的办事效率。根据[PP-OP-083-E01]和[PP-OP-083-E02]，政策规定了优化流程和减少材料的要求，但具体实施效果仍需进一步的数据和案例支持。",
+        "band": "reject",
+        "judge_a_support": 4.0,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 4.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_2",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[A支持视角] 材料中确实没有具体说明哪些条件是必要的，也没有提供评估不同地区实施效果的具体标准或方法。",
+          "[B质疑视角] 材料 [PP-OP-083-E02] 没有具体说明哪些条件是必要的，也没有提供评估不同地区实施效果的具体标准或方法。",
+          "[B质疑视角] 观点未具体说明哪些条件和能力可能导致实施效果的不同，存在逻辑跳跃的问题。"
+        ],
+        "revised_text": "有条件的地方可以探索推行容缺受理和告知承诺等制度，这表明不同地区的实施条件和能力存在差异。因此，员工录用手续整合为一件事办理在不同地区的实际效果可能有所不同，需要明确具体条件（如技术基础设施、部门协作能力等）和评估标准（如办事时间、群众满意度等），以确保政策的有效性和适应性。具体条件和评估标准需要进一步研究和明确。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_regional_expert_3",
+        "supported": true,
+        "score": 0.775,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=7.8/10, S=0.775, band=pass",
+          "[B质疑视角] 材料中没有提供具体实施后的数据或案例来证明跨部门数据共享确实提升了公平性和透明度。"
+        ],
+        "revised_text": "建立跨部门数据共享交换机制，实现一次采集、多方共用，可以减少企业和群众重复提交材料的负担，有助于提升办事的公平性和透明度。同时，加强系统和数据安全防护，确保商业秘密和个人信息的保护，有助于维护各方的合法权益。",
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 7.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_1",
+        "supported": true,
+        "score": 0.675,
+        "issues": [
+          "[零和汇总] Sa=6.8/10, Sb=6.8/10, S=0.675, band=pass",
+          "[B质疑视角] 实际成本降低的程度需要进一步评估",
+          "[B质疑视角] 不同地区实施效果可能存在差异"
+        ],
+        "revised_text": "将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素，理论上可以减少企业在办理录用手续时的重复工作和时间成本。然而，实际成本降低的程度和具体影响因素需要进一步研究，特别是在不同地区实施效果可能存在差异的情况下。",
+        "band": "pass",
+        "judge_a_support": 6.75,
+        "judge_b_support": 6.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 6.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_2",
+        "supported": false,
+        "score": 0.525,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=5.2/10, S=0.525, band=conditional",
+          "[A支持视角] 未提供具体数据支持整合前后员工流失率的变化",
+          "[B质疑视角] 未提供具体数据支持整合前后员工流失率的变化"
+        ],
+        "revised_text": "提供线上、线下，一次办或分步办等选择，方便企业和群众查询办理，理论上可以改善员工的入职体验。良好的入职体验可能减少新员工在入职初期的流失率，从而降低企业因员工流失而产生的招聘和培训成本。但具体影响需要结合实际数据进行分析。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 5.25,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 7.0,
+            "reasoning_challenge": 3.0,
+            "support_strength": 5.25
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_economic_expert_3",
+        "supported": false,
+        "score": 0.45,
+        "issues": [
+          "[零和汇总] Sa=5.2/10, Sb=3.8/10, S=0.450, band=conditional",
+          "[A支持视角] 具体增加的成本和影响因素需要进一步研究和论证，缺乏具体数据支持",
+          "[B质疑视角] 材料 [PP-OP-083-E04] 未具体说明数据安全措施会增加多少成本，以及这些成本是否会对所有企业都产生同样的影响。",
+          "[B质疑视角] 观点未详细说明为何技术实施和合规性要求较高的情况下会增加成本。",
+          "[B质疑视角] 观点未具体分析哪些因素会导致成本增加，也未提供相关数据支持。"
+        ],
+        "revised_text": "建立跨部门数据共享交换机制，需要加强系统和数据安全防护，落实商业秘密和个人信息保护规定。这可能会增加企业在数据安全方面的投入和管理成本，尤其是在技术实施和合规性要求较高的情况下。然而，具体增加的成本和影响因素需要进一步研究和论证。",
+        "band": "conditional",
+        "judge_a_support": 5.25,
+        "judge_b_support": 3.75,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 4.5,
+            "evidence_challenge": 5.5,
+            "reasoning_support": 6.0,
+            "reasoning_challenge": 4.0,
+            "support_strength": 5.25
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 3.5,
+            "evidence_challenge": 6.5,
+            "reasoning_support": 4.0,
+            "reasoning_challenge": 6.0,
+            "support_strength": 3.75
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_1",
+        "supported": true,
+        "score": 0.7875,
+        "issues": [
+          "[零和汇总] Sa=7.8/10, Sb=8.0/10, S=0.787, band=pass"
+        ],
+        "revised_text": null,
+        "band": "pass",
+        "judge_a_support": 7.75,
+        "judge_b_support": 8.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 8.0,
+            "reasoning_challenge": 2.0,
+            "support_strength": 7.75
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 8.5,
+            "evidence_challenge": 1.5,
+            "reasoning_support": 7.5,
+            "reasoning_challenge": 2.5,
+            "support_strength": 8.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_2",
+        "supported": true,
+        "score": 0.625,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=5.5/10, S=0.625, band=pass",
+          "[A支持视角] 未具体说明评估和优化的标准和方法",
+          "[B质疑视角] 未具体说明评估和优化的标准和方法，存在逻辑跳跃的问题"
+        ],
+        "revised_text": "各地要及时掌握员工录用‘一件事’各项任务落实情况，建立工作台账，加强工作调度。这表明数据共享机制需要定期评估和优化，以确保其在实际操作中的安全性和有效性，及时发现和解决潜在问题。根据[PP-OP-083-E06]，政策要求建立工作台账和加强工作调度，但具体的评估标准和优化方法需要进一步明确。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 5.5,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 6.5,
+            "evidence_challenge": 3.5,
+            "reasoning_support": 4.5,
+            "reasoning_challenge": 5.5,
+            "support_strength": 5.5
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      },
+      {
+        "claim_id": "topic_security_expert_3",
+        "supported": true,
+        "score": 0.7,
+        "issues": [
+          "[零和汇总] Sa=7.0/10, Sb=7.0/10, S=0.700, band=pass",
+          "[B质疑视角] 数据安全责任的具体分配和执行标准未明确"
+        ],
+        "revised_text": "人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。这要求各部门在合作过程中明确数据安全责任，确保在数据共享和传输过程中，各方都能遵守商业秘密和个人信息保护规定，避免责任推诿。具体的责任分配和执行标准需要进一步明确。",
+        "band": "pass",
+        "judge_a_support": 7.0,
+        "judge_b_support": 7.0,
+        "judge_details": {
+          "budget": 10.0,
+          "judge_a": {
+            "perspective": "supportive",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "judge_b": {
+            "perspective": "skeptical",
+            "evidence_support": 7.5,
+            "evidence_challenge": 2.5,
+            "reasoning_support": 6.5,
+            "reasoning_challenge": 3.5,
+            "support_strength": 7.0
+          },
+          "aggregation": "independent_mean_voting"
+        }
+      }
+    ],
+    "final_clusters": [
+      {
+        "id": "topic",
+        "summary": "### 员工录用手续整合为一件事办理对就业市场的作用\n\n#### 跨部门数据共享提升公平性和透明度\n根据材料 [PP-OP-083-E02]，建立跨部门数据共享交换机制，实现一次采集、多方共用，可以减少企业和群众重复提交材料的负担，有助于提升办事的公平性和透明度。同时，加强系统和数据安全防护，确保商业秘密和个人信息的保护，有助于维护各方的合法权益。然而，反方质询指出，材料中并未提供具体实施后的数据或案例来证明这种整合确实显著减少了办事时间和跑动次数，提高了办事效率，因此这一论点仍需进一步验证。\n\n#### 整合录用手续理论上降低企业成本\n材料 [PP-OP-083-E01] 和 [PP-OP-083-E02] 提出，将多个单项事整合为一件事办理，统一了事项名称、申请条件、申请材料、办理流程和办理时限等要素，理论上可以减少企业在办理录用手续时的重复工作和时间成本。然而，实际成本降低的程度和具体影响因素需要进一步研究，特别是在不同地区实施效果可能存在差异的情况下。反方质询也指出，材料中没有直接证据表明这些优化措施能够显著降低企业的人力资源管理成本，因此这一论点同样需要更多的实证支持。\n\n#### 跨部门合作需明确数据安全责任\n根据材料 [PP-OP-083-E04]，人社部门牵头推进，住房城乡建设部门和医保部门按职责协同联办。这要求各部门在合作过程中明确数据安全责任，确保在数据共享和传输过程中，各方都能遵守商业秘密和个人信息保护规定，避免责任推诿。具体的责任分配和执行标准需要进一步明确。反方质询指出，材料中没有具体说明这些安全措施会增加多少成本，以及这些成本是否会对所有企业都产生同样的影响，这可能导致企业在评估政策影响时缺乏具体依据。\n\n#### 加强数据安全措施\n材料 [PP-OP-083-E04] 强调，实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用。这增加了个人信息在多个部门间传输的风险，因此需要加强系统和数据安全防护，采用脱敏加密等技术，确保个人信息的安全。反方质询指出，虽然加强数据安全措施是必要的，但具体实施成本和对企业的影响需要进一步明确。",
+        "tweets": [
+          {
+            "id": "PP-OP-083-E01",
+            "content_id": "PP-OP-083-E01",
+            "text": "（资料日期：2026-04-01）（一）明确联办事项。各地要认真梳理员工录用涉及的人力资源社会保障、住房城乡建设、医保等部门事项，将就业登记、流动人员人事档案接收、劳动用工备案、职工社会保险参保登记、社会保障卡申领、住房公积金个人账户设立、职工医疗保险参保登记等多个“单项事”整合为“一件事”，统一事项名称、申请条件、申请材料、办理流程、办理时限等要素，形成“一件事”事项清单。编制“一件事”办事指南，依托政府网站、政务新媒体等渠道及时向社会公布，方便企业和群众查询办理。推动构建“自主申请、并行办理”运行机制，由用人单位根据需要，自由选择办理事项，各部门并行办理相关事项，避免业务捆绑和“一环出错、环环卡死”等问题。",
+            "article_id": "072a3627bb52e69e",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-083-E02",
+            "content_id": "PP-OP-083-E02",
+            "text": "（资料日期：2026-04-01）（二）优化业务流程。按照减环节、减材料、减时限、减跑动次数的要求，对“一件事”关联事项，厘清内在逻辑，优化办理流程，重构“申请-受理-审核-办理-反馈”业务链条。精简不必要的证明材料，通过共享获取政务数据能够满足履行职责需要的，不再要求企业和群众提供；整合办理环节，取消不必要的中间环节，实现流程再造；缩减办理时限，明确各环节办理时间节点，确保按时办结。有条件的地区，可探索推行容缺受理、告知承诺等制度，对部分条件符合、风险可控的事项，由企业作出承诺后，先行办理，后续再行核查。",
+            "article_id": "072a3627bb52e69e",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-083-E03",
+            "content_id": "PP-OP-083-E03",
+            "text": "（资料日期：2026-04-01）实施意见要求提供线上、线下，一次办或分步办等选择；依托政务平台开展网上咨询、预约、申请、进度查询、结果反馈，并在服务大厅提供综合窗口和帮办代办。线上线下流程、标准和结果应衔接。",
+            "article_id": "072a3627bb52e69e",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-083-E04",
+            "content_id": "PP-OP-083-E04",
+            "text": "（资料日期：2026-04-01）实施意见要求建立跨部门数据共享交换机制，实现一次采集、多方共用，同时加强系统和数据安全防护，落实商业秘密、个人信息保护规定，采用脱敏加密等技术，并推动上下级系统对接、避免重复建设。",
+            "article_id": "072a3627bb52e69e",
+            "regions": null,
+            "elements": null
+          },
+          {
+            "id": "PP-OP-083-E05",
+            "content_id": "PP-OP-083-E05",
+            "text": "（资料日期：2026-04-01）人社部门牵头推进，住房城乡建设部门负责公积金个人账户事项，医保部门负责职工参保登记等事项，各部门按职责协同联办。",
+            "article_id": "072a3627bb52e69e",
+            "regions": null,
+            "elements": null
+          }
+        ]
+      }
+    ],
+    "editorial_plan": {
+      "title_hint": "员工录用手续整合：就业市场的机遇与挑战",
+      "global_thesis": "员工录用手续整合为一件事办理，理论上可以提升就业市场的效率和透明度，但实际效果和数据安全问题仍需进一步验证和解决。",
+      "sections": [
+        {
+          "id": "section_1",
+          "name": "背景介绍",
+          "goal": "简要介绍员工录用手续整合的政策背景和目的，为后续讨论奠定基础。",
+          "key_points": [
+            "员工录用手续整合为一件事办理的政策背景",
+            "政策的主要目标和预期效果"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_1"
+          ]
+        },
+        {
+          "id": "section_2",
+          "name": "事实铺陈",
+          "goal": "详细描述政策的具体内容和实施措施，引用相关材料。",
+          "key_points": [
+            "跨部门数据共享交换机制的建立",
+            "事项名称、申请条件、申请材料、办理流程和办理时限的统一"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_1",
+            "cluster_2"
+          ]
+        },
+        {
+          "id": "section_3",
+          "name": "分析展开",
+          "goal": "分析整合录用手续对就业市场的潜在正面影响，包括公平性和透明度的提升。",
+          "key_points": [
+            "减少企业和群众重复提交材料的负担",
+            "提升办事的公平性和透明度"
+          ],
+          "related_cluster_ids": [
+            "cluster_0"
+          ]
+        },
+        {
+          "id": "section_4",
+          "name": "问题张力",
+          "goal": "探讨整合录用手续可能面临的挑战和问题，特别是数据安全和实际成本降低的不确定性。",
+          "key_points": [
+            "数据安全责任的明确性",
+            "实际成本降低的程度和影响因素"
+          ],
+          "related_cluster_ids": [
+            "cluster_2",
+            "cluster_3"
+          ]
+        },
+        {
+          "id": "section_5",
+          "name": "路径回应",
+          "goal": "提出解决数据安全和成本问题的具体建议，增强政策的可行性和可信度。",
+          "key_points": [
+            "加强系统和数据安全防护措施",
+            "明确跨部门合作中的数据安全责任",
+            "进一步研究和评估实际成本影响"
+          ],
+          "related_cluster_ids": [
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        },
+        {
+          "id": "section_6",
+          "name": "收束展望",
+          "goal": "总结全文，展望未来整合录用手续政策的发展方向和潜在影响。",
+          "key_points": [
+            "整合录用手续的长远意义",
+            "需要持续关注和改进的方面"
+          ],
+          "related_cluster_ids": [
+            "cluster_0",
+            "cluster_1",
+            "cluster_2",
+            "cluster_3",
+            "cluster_4"
+          ]
+        }
+      ]
+    }
+  },
+  "cost": {
+    "calls": 30,
+    "prompt_tokens": 34067,
+    "completion_tokens": 7645,
+    "request_seconds": 583.8528435481712,
+    "transport_retries": 0,
+    "length_finishes": 0
+  },
+  "elapsed_seconds": 383.89172051567584
+}

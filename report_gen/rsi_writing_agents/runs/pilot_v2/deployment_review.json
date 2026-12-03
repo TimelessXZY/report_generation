@@ -1,0 +1,11 @@
+{
+  "recommend_deployment": false,
+  "retain_baseline": true,
+  "reason": [
+    "No improvement on validation (-0.50).",
+    "Holdout mean gain only +0.30; sole winning sample worsens factual grounding.",
+    "Automatic search did not beat fixed repair; main meta unchanged.",
+    "Secondary judge saturated; not evidence of historical 93-94 target."
+  ],
+  "next_hypothesis": "Require exact source quotations and independent entailment checks for newly added factual claims; evaluate as a separate future experiment."
+}

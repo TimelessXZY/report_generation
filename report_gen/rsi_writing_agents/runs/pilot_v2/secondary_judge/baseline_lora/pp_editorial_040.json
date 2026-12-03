@@ -1,0 +1,86 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [
+          "全文覆盖了草稿所有section的核心事实、关系、问题与行动方向"
+        ],
+        "reason": "各章节核心信息均被保留并整合，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [
+          "所有具体事实如政策发布、老龄化数据、方案内容、案例、筹资机制等均源自草稿"
+        ],
+        "reason": "所有具体事实均受草稿支持，未发现未授权细节或幻觉。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "首句以具体政策事件起笔，第二段即点明‘养老难点’和‘实实在在的困难’"
+        ],
+        "reason": "事件型开篇，前20%内清楚建立核心问题，自然聚焦。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [
+          "结构为：政策引入→问题分析→意义深化→方案解读→案例举证→问题与对策→建议与收束"
+        ],
+        "reason": "引入、问题、分析、深化、建议层层推进，事实判断交替，个案自然上升至体系。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "分析助餐服务关系到‘走出家门’、‘可及性’、‘形成闭环’；论证筹资需在成本、质量、公益间找平衡"
+        ],
+        "reason": "能解释为什么、意味着什么、怎么办，证据有效支持推导，有机制和边界分析。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [
+          "语言具体理性、立场克制，如‘直指现实中的养老难点’、‘关键在于是否能够统筹资源’"
+        ],
+        "reason": "新闻评论语体鲜明，具体清晰，无公文腔或口号，句式有节奏。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [
+          "全文从开篇到结尾保持第三人称、理性分析、克制立场，语体与节奏协调"
+        ],
+        "reason": "语体、视角、力度、立场和节奏高度协调，无跳跃。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "结尾将助餐服务归结为‘养老服务体系建设中的重要一环’，并提出‘建、供、筹、监’的明确方向"
+        ],
+        "reason": "在论证上推进半步，以明确主体和公共价值克制收束。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [
+          "标题正文完整，用词准确，句法自然，衔接顺畅，如‘把网络建起来，把服务供起来…’"
+        ],
+        "reason": "表达流畅，用词准确，句法自然，无格式噪声。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，结构清晰论证深入，语言高度符合澎湃社论语体且风格一致，是一篇优秀的生成社论。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_040"
+}

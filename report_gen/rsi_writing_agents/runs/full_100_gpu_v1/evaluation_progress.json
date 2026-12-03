@@ -1,0 +1,10 @@
+{
+  "lora_generated": 100,
+  "fresh_baseline_judged": 100,
+  "harness_complete": 100,
+  "gpt_control_judged": 100,
+  "api_attempts": 503,
+  "actual_tokens": 1902044,
+  "budget_commitment": 2374924,
+  "updated_at": 1792249216.9251099
+}

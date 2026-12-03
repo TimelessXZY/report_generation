@@ -1,0 +1,75 @@
+{
+  "judgment": {
+    "dimensions": {
+      "D1_content_coverage": {
+        "score": 5,
+        "evidence": [],
+        "reason": "各section核心事实、关系、问题与行动方向全部保留，无实质遗漏或反转。"
+      },
+      "D2_factual_grounding": {
+        "score": 5,
+        "evidence": [],
+        "reason": "所有具体事实均受草稿支持，仅增加合理连接与判断。"
+      },
+      "D3_opening_and_focus": {
+        "score": 5,
+        "evidence": [
+          "国家市场监管总局相关负责人10月17日表示……"
+        ],
+        "reason": "首句具体起笔，前段即点明安全议题与核心判断，焦点清晰。"
+      },
+      "D4_editorial_structure": {
+        "score": 5,
+        "evidence": [],
+        "reason": "引入、问题、分析、深化、建议层层推进，事实判断交替，个案自然上升至产业命题。"
+      },
+      "D5_reasoning_and_evidence": {
+        "score": 5,
+        "evidence": [
+          "体量越大……越需要把安全摆在更加突出的位置",
+          "只有让风险识别更早……才能避免小隐患演变成大危机"
+        ],
+        "reason": "深入分析机制与必要性，证据有效支持推导，解释为什么与怎么办。"
+      },
+      "D6_pengpai_register": {
+        "score": 5,
+        "evidence": [],
+        "reason": "语言具体理性、立场克制，句式有节奏，无公文或学术腔，符合澎湃社论语体。"
+      },
+      "D7_intra_article_consistency": {
+        "score": 5,
+        "evidence": [],
+        "reason": "全文语体、视角、力度、立场协调一致，无跳跃。"
+      },
+      "D8_ending": {
+        "score": 5,
+        "evidence": [
+          "公开透明不是企业的额外负担……才能在高质量发展中行稳致远。"
+        ],
+        "reason": "在论证上推进半步，以明确主体和公共价值克制收束。"
+      },
+      "D9_language_quality": {
+        "score": 5,
+        "evidence": [],
+        "reason": "标题正文完整，用词准确，句法自然，衔接顺畅，节奏良好。"
+      }
+    },
+    "diagnostics": {
+      "omitted_points": [],
+      "unsupported_claims": [],
+      "style_breaks": [],
+      "hard_cliches": []
+    },
+    "raw_total": 100,
+    "triggered_caps": [],
+    "final_total": 100,
+    "verdict": "EXCELLENT",
+    "one_sentence_summary": "候选文全面覆盖草稿事实，论证严谨深入，语言精准克制，完美符合澎湃社论风格与结构要求。",
+    "raw_total_reported_by_judge": 100,
+    "final_total_reported_by_judge": 100,
+    "verdict_reported_by_judge": "EXCELLENT"
+  },
+  "judge_model": "deepseek-ai/DeepSeek-V3.2",
+  "prompt_hash": "593095fb476e02aeddc74588785dac8f250d49e35c334ce410e61994e20f6140",
+  "benchmark_id": "pp_editorial_079"
+}

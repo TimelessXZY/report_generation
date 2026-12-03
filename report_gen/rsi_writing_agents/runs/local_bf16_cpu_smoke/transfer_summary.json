@@ -1,0 +1,87 @@
+{
+  "frozen_strategy": "fixed_repair",
+  "count": 2,
+  "before": {
+    "count": 2,
+    "mean": 91,
+    "min": 88,
+    "max": 94,
+    "dimensions": {
+      "D1_content_coverage": 4,
+      "D2_factual_grounding": 5,
+      "D3_opening_and_focus": 5,
+      "D4_editorial_structure": 4.5,
+      "D5_reasoning_and_evidence": 4,
+      "D6_pengpai_register": 4.5,
+      "D7_intra_article_consistency": 5,
+      "D8_ending": 4,
+      "D9_language_quality": 5
+    },
+    "diagnostics": {
+      "unsupported_claims": {
+        "flagged": 0,
+        "mentions": 0
+      },
+      "omitted_points": {
+        "flagged": 2,
+        "mentions": 2
+      },
+      "style_breaks": {
+        "flagged": 0,
+        "mentions": 0
+      },
+      "hard_cliches": {
+        "flagged": 1,
+        "mentions": 1
+      }
+    }
+  },
+  "after": {
+    "count": 2,
+    "mean": 96.5,
+    "min": 93,
+    "max": 100,
+    "dimensions": {
+      "D1_content_coverage": 4.5,
+      "D2_factual_grounding": 5,
+      "D3_opening_and_focus": 5,
+      "D4_editorial_structure": 4.5,
+      "D5_reasoning_and_evidence": 5,
+      "D6_pengpai_register": 5,
+      "D7_intra_article_consistency": 5,
+      "D8_ending": 4.5,
+      "D9_language_quality": 5
+    },
+    "diagnostics": {
+      "unsupported_claims": {
+        "flagged": 0,
+        "mentions": 0
+      },
+      "omitted_points": {
+        "flagged": 1,
+        "mentions": 1
+      },
+      "style_breaks": {
+        "flagged": 0,
+        "mentions": 0
+      },
+      "hard_cliches": {
+        "flagged": 0,
+        "mentions": 0
+      }
+    }
+  },
+  "paired": {
+    "n": 2,
+    "delta": 5.5,
+    "bootstrap_95": [
+      -1,
+      12
+    ],
+    "wins": 1,
+    "ties": 0,
+    "losses": 1,
+    "scope": "item resampling only; excludes judge/generation variability"
+  },
+  "caveat": "Exploratory n=2; topics already in development split."
+}
